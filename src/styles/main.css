@@ -1,0 +1,9 @@
+/* Cascade order matters — this mirrors the original single <style> block
+   exactly. The cinematic layer intentionally redeclares tokens from the
+   first file to layer dark-mode refinements on top. */
+@import './tokens-base.css';
+@import './layout-surfaces.css';
+@import './controls-lists.css';
+@import './overlays-motion-charts.css';
+@import './goal-layer.css';
+@import './cinematic-engine.css';

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Health OS</title>
+<link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo"><span data-ico="logo"></span></div>
+      <div><h1>Health OS</h1><div class="sub">local · private</div></div>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="navsec">Mission</div>
+      <button data-v="mission" class="on"><span data-ico="target"></span>Mission Control</button>
+      <button data-v="energy"><span data-ico="zap"></span>Energy</button>
+      <button data-v="rec"><span data-ico="sparkles"></span>What to fix next</button>
+      <div class="navsec">Daily</div>
+      <button data-v="today"><span data-ico="today"></span>Today<span class="cnt" id="n-today">0</span></button>
+      <button data-v="log"><span data-ico="pen"></span>Journal</button>
+      <button data-v="cal"><span data-ico="calendar"></span>Calendar</button>
+      <button data-v="cog"><span data-ico="target"></span>Cognitive</button>
+      <div class="navsec">Your stack</div>
+      <button data-v="stack"><span data-ico="stack"></span>Compounds<span class="cnt" id="n-stack">0</span></button>
+      <button data-v="ix"><span data-ico="alert"></span>Interactions<span class="cnt" id="n-ix">0</span></button>
+      <button data-v="sim"><span data-ico="flask"></span>Simulator</button>
+      <div class="navsec">Intelligence</div>
+      <button data-v="discover"><span data-ico="sparkles"></span>Active knowledge</button>
+      <button data-v="causal"><span data-ico="chart"></span>Causal inference</button>
+      <button data-v="decide"><span data-ico="target"></span>Decision engine</button>
+      <button data-v="hypo"><span data-ico="sparkles"></span>Hypotheses</button>
+      <button data-v="mc"><span data-ico="flask"></span>Simulation</button>
+      <button data-v="council"><span data-ico="shield"></span>Specialist council</button>
+      <button data-v="engines"><span data-ico="grid"></span>Engines</button>
+      <div class="navsec">Systems</div>
+      <button data-v="brain"><span data-ico="body"></span>Brain network</button>
+      <button data-v="sys"><span data-ico="body"></span>Body systems</button>
+      <button data-v="smap"><span data-ico="grid"></span>Systems map</button>
+      <button data-v="know"><span data-ico="book"></span>Knowledge graph</button>
+      <div class="navsec">Progress</div>
+      <button data-v="labs"><span data-ico="drop"></span>Biomarkers</button>
+      <button data-v="viz"><span data-ico="chart"></span>Insights</button>
+      <button data-v="work"><span data-ico="chart"></span>Work</button>
+      <button data-v="ach"><span data-ico="shield"></span>Achievements</button>
+      <div class="navsec">Reference</div>
+      <button data-v="lib"><span data-ico="book"></span>Library<span class="cnt" id="n-lib">0</span></button>
+      <button data-v="proto"><span data-ico="checks"></span>Protocols</button>
+      <button data-v="set"><span data-ico="settings"></span>Data &amp; settings</button>
+    </nav>
+    <div class="sidefoot">
+      <b>Not medical advice</b>
+      An organiser and a reference, not a clinician. Every flag is a prompt to ask a pharmacist — never a verdict.
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb"><span data-ico="grid" style="width:14px;height:14px;display:block;opacity:.5"></span> Health OS <span style="opacity:.4">/</span> <b id="crumbNow">Today</b></div>
+      <div class="sp"></div>
+      <button class="kbtn" id="searchBtn"><span data-ico="search"></span> Search compounds, views, actions<span class="kbd" id="kHint">⌘K</span></button>
+      <button class="iconbtn" id="themeBtn" title="Switch theme"><span data-ico="moon"></span></button>
+      <button class="btn pri" id="btnAddTop"><span data-ico="plus"></span>Add compound</button>
+    </header>
+
+    <div class="page">
+    <!-- ============ MISSION CONTROL ============ -->
+    <section data-p="mission">
+      <div class="cc">
+        <div>
+          <div class="mod" onclick="go('energy')">
+            <div class="modH"><svg class="modIc" data-ico2="zap"></svg>Executive function</div>
+            <div class="modV" id="ccExec">—</div><div class="modS" id="ccExecS">rate it in the journal</div>
+          </div>
+          <div class="mod" onclick="go('energy')">
+            <div class="modH"><svg class="modIc" data-ico2="shield"></svg>Recovery</div>
+            <div class="modV" id="ccRec">—</div><div class="modS" id="ccRecS">sleep, HRV, load</div>
+          </div>
+          <div class="mod" onclick="go('cog')">
+            <div class="modH"><svg class="modIc" data-ico2="target"></svg>Cognitive</div>
+            <div class="modV" id="ccCog">—</div><div class="modS" id="ccCogS">no baseline yet</div>
+          </div>
+          <div class="mod" onclick="go('labs')">
+            <div class="modH"><svg class="modIc" data-ico2="drop"></svg>Biological age</div>
+            <div class="modV" id="ccBio">—</div><div class="modS" id="ccBioS">add date of birth</div>
+          </div>
+        </div>
+
+        <div class="ccCore">
+          <div id="msStatement" hidden></div>
+          <div class="greet" id="ccGreet">Good morning</div>
+          <p class="identity" id="ccIdentity">You are becoming a <b>higher-performance human</b>.</p>
+          <div id="ccCore" style="width:100%;max-width:300px;margin:20px auto 6px"></div>
+          <div id="ccConf" class="modS" style="margin-top:2px"></div>
+          <div style="margin-top:20px;text-align:left" id="ccMission"></div>
+        </div>
+
+        <div>
+          <div class="mod" onclick="go('rec')">
+            <div class="modH"><svg class="modIc" data-ico2="sparkles"></svg>Today's mission</div>
+            <div id="ccTask"></div>
+          </div>
+          <div class="mod" onclick="go('ach')">
+            <div class="modH"><svg class="modIc" data-ico2="checks"></svg>Current streak</div>
+            <div class="modV" id="ccStreak">0</div><div class="modS" id="ccStreakS">days</div>
+          </div>
+          <div class="mod" onclick="go('ach')">
+            <div class="modH"><svg class="modIc" data-ico2="shield"></svg>Next achievement</div>
+            <div id="ccNextAch"></div>
+          </div>
+          <div class="mod" onclick="go('discover')">
+            <div class="modH"><svg class="modIc" data-ico2="sparkles"></svg>Discovered today</div>
+            <div id="ccDiscover"></div>
+          </div>
+          <div class="mod" onclick="go('work')">
+            <div class="modH"><svg class="modIc" data-ico2="chart"></svg>Deep work · 7d</div>
+            <div class="modV" id="ccDW">—</div><div class="modS">hours per day</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel hoverable" style="margin-top:16px"><h3>Today</h3><div class="rail" id="rail"></div></div>
+
+      <div class="grid g2" style="margin-top:16px">
+        <div class="panel hoverable"><h3>Mission progress</h3><div id="msMission"></div>
+          <div style="margin-top:18px" id="msMilestones"></div></div>
+        <div>
+          <div class="panel hoverable"><h3>Biggest return right now</h3><div id="msNext"></div></div>
+          <div class="panel hoverable"><h3>Streaks</h3><div id="msStreaks"></div></div>
+        </div>
+      </div>
+      <div class="grid g3" style="margin-top:16px">
+        <div class="panel hoverable" style="grid-column:span 2"><h3>Pillars</h3><div class="pillars" id="msPillars"></div></div>
+        <div class="panel hoverable"><h3>Achievements</h3><div id="msAch"></div></div>
+      </div>
+      <div class="grid g4" id="msNorth" style="margin-top:16px"></div>
+    </section>
+
+    <!-- ============ ENERGY ============ -->
+    <section data-p="energy" hidden>
+      <div class="head"><div><h2>Energy</h2><p>The number everything else in this app exists to move. Five components, each built from what you log.</p></div>
+        <button class="btn" id="btnLogDay">Log today</button></div>
+      <div class="grid g2">
+        <div>
+          <div class="panel"><h3>Today</h3><div id="enBars"></div></div>
+          <div class="panel"><h3>Tomorrow's forecast</h3><div id="enFc"></div></div>
+          <div class="panel"><h3>30-day trend</h3><div id="enTrend"></div></div>
+        </div>
+        <div>
+          <div class="panel"><h3>Executive function</h3><div id="enExec"></div></div>
+          <div class="panel"><h3>What is driving today's number</h3><div id="enWhy"></div></div>
+          <div class="panel"><h3>Biological age</h3><div id="enBio"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RECOMMENDATIONS ============ -->
+    <section data-p="rec" hidden>
+      <div class="head"><div><h2>What to fix next</h2><p id="recSummary"></p></div></div>
+      <div class="panel" style="margin-bottom:16px"><div id="recGoal"></div></div>
+      <div id="recList"></div>
+    </section>
+
+    <!-- ============ BRAIN ============ -->
+    <section data-p="brain" hidden>
+      <div class="head"><div><h2>Brain Network</h2><p id="ntSummary"></p></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Neurotransmitter systems</h3><div id="ntBars"></div></div>
+        <div id="ntDetail"></div>
+      </div>
+    </section>
+
+    <!-- ============ SYSTEMS MAP ============ -->
+    <section data-p="smap" hidden>
+      <div class="head"><div><h2>Human Systems Map</h2><p>Every tier is capped by the one beneath it. Find the lowest broken layer and fix that first.</p></div></div>
+      <div class="panel" style="margin-bottom:16px"><div id="smWeak"></div></div>
+      <div class="grid g2">
+        <div class="panel"><div id="smTree"></div></div>
+        <div id="smDetail"></div>
+      </div>
+    </section>
+
+    <!-- ============ KNOWLEDGE ============ -->
+    <section data-p="know" hidden>
+      <div class="head"><div><h2>Knowledge Graph</h2><p>Molecular targets, the pathways they sit on, and the outcomes downstream. Click anything to walk the graph.</p></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Nodes</h3><div id="kgNodes"></div></div>
+        <div>
+          <div class="panel"><div id="kgDetail"></div></div>
+          <div class="panel"><h3>Research shortcuts</h3><div id="kgResearch"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SIMULATOR ============ -->
+    <section data-p="sim" hidden>
+      <div class="head"><div><h2>Simulator</h2><p>Pharmacokinetics through the day, projected effects over time, and what-if scenarios on your own baseline.</p></div></div>
+      <div class="panel"><h3>Compound timeline</h3><div id="simPK"></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Projected effects</h3><div id="simPick" style="margin-bottom:16px"></div><div id="simOut"></div></div>
+        <div class="panel"><h3>Digital twin</h3>
+          <p style="font-size:12.5px;color:var(--ink-2);margin:0 0 16px;line-height:1.6">Move any lever and see the projected effect on your energy components, starting from your actual current values.</p>
+          <div id="twSliders"></div><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><div id="twOut"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ COGNITIVE ============ -->
+    <section data-p="cog" hidden>
+      <div class="head"><div><h2>Cognitive Battery</h2><p>Five short tests, about two minutes. Same time of day, once a week, gives you a real trend.</p></div>
+        <button class="btn pri" id="btnCogStart">Start battery</button></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Latest result</h3><div id="cogHead"></div></div>
+        <div>
+          <div class="panel"><h3>Trend</h3><div id="cogTrend"></div></div>
+          <div class="panel"><h3>What it measures</h3><div id="cogTests"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section data-p="work" hidden>
+      <div class="head"><div><h2>Work</h2><p>Where health stops being abstract — deep work delivered, and what actually predicts it.</p></div></div>
+      <div class="grid g3" id="wkStats" style="margin-bottom:16px"></div>
+      <div class="panel"><h3>Deep work · 28 days</h3><div id="wkTrend"></div></div>
+      <div class="panel"><h3>What correlates with your output</h3><div id="wkCorr"></div></div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section data-p="ach" hidden>
+      <div class="head"><div><h2>Streaks &amp; Achievements</h2><p>Consistency compounds. These exist to make that visible.</p></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Active streaks</h3><div id="achStreaks"></div></div>
+        <div class="panel"><h3>Achievements</h3><div id="achList"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ ENGINES ============ -->
+    <section data-p="engines" hidden>
+      <div class="head"><div><h2>Engines</h2><p>The state of the machine underneath. Nothing here is stored as a number — it is derived from an immutable event log.</p></div></div>
+      <div class="grid g2">
+        <div class="panel hoverable"><h3>State machines</h3><div id="engStates"></div></div>
+        <div>
+          <div class="panel hoverable"><h3>Temporal fact store</h3><div id="engFacts"></div></div>
+          <div class="panel hoverable"><h3>Rewind</h3><div id="engRewind"></div></div>
+        </div>
+      </div>
+      <div class="panel hoverable"><h3>Event log</h3><div id="engEvents"></div></div>
+    </section>
+
+    <!-- ============ CAUSAL ============ -->
+    <section data-p="causal" hidden>
+      <div class="head"><div><h2>Causal Inference</h2><p>How much of the change was caused by each driver — estimated by adjusting every driver for all the others simultaneously.</p></div></div>
+      <div id="cauPick"></div>
+      <div class="grid g2">
+        <div class="panel hoverable"><h3>Adjusted effects</h3><div id="cauOut"></div></div>
+        <div>
+          <div class="panel hoverable"><h3>Decomposing the last 28 days</h3><div id="cauDecomp"></div></div>
+          <div class="panel hoverable"><h3>Explainability</h3><div id="cauExplain"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DECISIONS ============ -->
+    <section data-p="decide" hidden>
+      <div class="head"><div><h2>Decision Engine</h2><p>Not a list of suggestions. An action space, scored against your goal under real constraints, with one chosen.</p></div></div>
+      <div class="panel hoverable" style="margin-bottom:16px"><div id="decGoal"></div></div>
+      <div class="grid g2">
+        <div class="panel hoverable"><h3>Decision</h3><div id="decBest"></div></div>
+        <div>
+          <div class="panel hoverable"><h3>Ranked action space</h3><div id="decRanked"></div></div>
+          <div class="panel hoverable"><h3>Optimised protocol</h3><div id="decOpt"></div></div>
+        </div>
+      </div>
+      <div class="panel hoverable"><h3>Constraint solver — optimal schedule</h3><div id="decSched"></div></div>
+    </section>
+
+    <!-- ============ MONTE CARLO ============ -->
+    <section data-p="mc" hidden>
+      <div class="head"><div><h2>Simulation</h2><p>Not a point prediction. Thousands of runs sampling your own variability, returning a distribution.</p></div></div>
+      <div class="grid g2">
+        <div class="panel hoverable"><h3>Scenario</h3><div id="mcSliders"></div></div>
+        <div class="panel hoverable"><h3>Outcome distribution</h3><div id="mcOut"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ HYPOTHESES ============ -->
+    <section data-p="hypo" hidden>
+      <div class="head"><div><h2>Hypotheses &amp; Experiments</h2><p>The system forms its own explanations, argues both sides, and designs the n-of-1 experiment that would settle each one.</p></div></div>
+      <div id="hypList"></div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="panel hoverable"><h3>Running &amp; concluded</h3><div id="expList"></div></div>
+        <div class="panel hoverable"><h3>Knowledge about you</h3><div id="expKnow"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ COUNCIL ============ -->
+    <section data-p="council" hidden>
+      <div class="head"><div><h2>Specialist Council</h2><p>Five domain reasoners examine the same data independently. Where they converge without coordinating, that means something.</p></div></div>
+      <div class="panel hoverable" style="margin-bottom:16px"><h3>Consensus</h3><div id="cnConsensus"></div></div>
+      <div class="grid g2">
+        <div class="panel hoverable"><h3>Individual reports</h3><div id="cnPanel"></div></div>
+        <div class="panel hoverable"><h3>Where they disagree</h3><div id="cnDisagree"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ DISCOVERIES ============ -->
+    <section data-p="discover" hidden>
+      <div class="head"><div><h2>Active Knowledge</h2><p id="dscCount"></p></div></div>
+      <div class="panel hoverable"><div id="dscList"></div></div>
+    </section>
+
+    <!-- ============ TODAY ============ -->
+    <section data-p="today">
+      <div class="head">
+        <div><h2 id="todayTitle">Today</h2><p id="todaySub"></p></div>
+        <div class="row">
+          <button class="btn sm" id="btnPrevDay"><span data-ico="left"></span></button>
+          <button class="btn sm" id="btnToday">Today</button>
+          <button class="btn sm" id="btnNextDay"><span data-ico="right"></span></button>
+        </div>
+      </div>
+      <div class="grid g4" style="margin-bottom:16px">
+        <div class="stat"><div class="k"><span data-ico="check"></span>Doses today</div><div class="v" id="s-doses">0</div><div class="d" id="s-doses-d">—</div><div class="spark" id="sp-doses"></div></div>
+        <div class="stat good"><div class="k"><span data-ico="target"></span>Adherence · 30d</div><div class="v" id="s-adh">—</div><div class="d" id="s-adh-d">no history yet</div><div class="spark" id="sp-adh"></div></div>
+        <div class="stat" id="s-ix-card"><div class="k"><span data-ico="alert"></span>Active flags</div><div class="v" id="s-ix">0</div><div class="d" id="s-ix-d">nothing flagged</div></div>
+        <div class="stat"><div class="k"><span data-ico="chart"></span>Cost / month</div><div class="v" id="s-cost">—</div><div class="d">from entered prices</div></div>
+      </div>
+      <div class="grid g2">
+        <div>
+          <div class="panel"><h3><span data-ico="target" style="width:13px;height:13px;display:block"></span>Today at a glance</h3>
+            <div class="ringwrap"><div id="ring"></div>
+              <div class="ringtxt" style="flex:1;min-width:170px">
+                <div class="big" id="ringPct">—</div><div class="sm" id="ringSub">nothing scheduled yet</div>
+                <div class="legend" id="ringLeg"></div>
+              </div></div>
+          </div>
+          <div class="panel"><h3><span data-ico="clock" style="width:13px;height:13px;display:block"></span>24-hour timeline <span class="tag">absorption windows shaded</span></h3><div id="tl24"></div></div>
+          <div class="panel"><h3><span data-ico="checks" style="width:13px;height:13px;display:block"></span>Dose schedule</h3><div id="schedule"></div></div>
+        </div>
+        <div>
+          <div class="panel"><h3><span data-ico="alert" style="width:13px;height:13px;display:block"></span>Needs attention</h3><div id="todayAlerts"></div></div>
+          <div class="panel"><h3><span data-ico="zap" style="width:13px;height:13px;display:block"></span>Cycling &amp; timers</h3><div id="cycles"></div></div>
+          <div class="panel"><h3><span data-ico="calendar" style="width:13px;height:13px;display:block"></span>Consistency · 60 days</h3><div class="heat" id="heat"></div>
+            <div class="row" style="margin-top:11px;font-size:11px;color:var(--ink-3)"><span>less</span><span class="sp"></span><span>more</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CALENDAR ============ -->
+    <section data-p="cal" hidden>
+      <div class="head">
+        <div><h2>Calendar</h2><p>Adherence, cycling windows and journal entries across the month. Click any day to open it.</p></div>
+        <div class="row">
+          <button class="btn sm" id="calPrev"><span data-ico="left"></span></button>
+          <button class="btn sm" id="calNow">This month</button>
+          <button class="btn sm" id="calNext"><span data-ico="right"></span></button>
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="panel">
+          <div class="calhead"><h4 id="calTitle"></h4><span class="sp"></span><span class="tag acc" id="calStat"></span></div>
+          <div class="cal" id="calGrid"></div>
+          <div class="legend" id="calLeg"></div>
+        </div>
+        <div>
+          <div class="panel"><h3><span data-ico="zap" style="width:13px;height:13px;display:block"></span>Cycling bands this month</h3><div id="calBands"></div></div>
+          <div class="panel"><h3><span data-ico="chart" style="width:13px;height:13px;display:block"></span>Month summary</h3><div id="calSum"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section data-p="stack" hidden>
+      <div class="head">
+        <div><h2>My Stack</h2><p>Everything you currently take. Edit freely — the interaction engine re-runs on every change.</p></div>
+        <div class="row">
+          <button class="btn" id="btnStackAll"><span data-ico="archive"></span>Show archived</button>
+          <button class="btn pri" id="btnAdd"><span data-ico="plus"></span>Add compound</button>
+        </div>
+      </div>
+      <div class="pills" id="stackFilters"></div>
+      <div class="panel"><div id="stackList"></div></div>
+    </section>
+
+    <!-- ============ INTERACTIONS ============ -->
+    <section data-p="ix" hidden>
+      <div class="head">
+        <div><h2>Interaction Analysis</h2><p>Automatic pairwise screening of your active stack by pharmacological mechanism.</p></div>
+        <button class="btn" id="btnCheckPair"><span data-ico="shield"></span>Check any two compounds</button>
+      </div>
+      <div class="disc" style="margin-bottom:16px">
+        <b>Read this first.</b> This screen catches mechanism-level conflicts from a curated rule set. It is <b>not exhaustive</b> and cannot know your labs, kidney or liver function, genetics, or full history. Absence of a flag is not clearance. Bring your full list — including everything here — to a pharmacist or prescriber before combining anything, and never stop a prescribed medicine because of a flag on this screen.
+      </div>
+      <div class="pills" id="ixFilters"></div>
+      <div class="panel"><h3>Flags from your active stack</h3><div id="ixList"></div></div>
+      <div class="panel"><h3>Timing &amp; absorption conflicts</h3><div id="ixTiming"></div></div>
+      <div class="panel"><h3>Load watch — cumulative mechanism burden</h3><div id="ixLoad"></div></div>
+    </section>
+
+    <!-- ============ BODY SYSTEMS ============ -->
+    <section data-p="sys" hidden>
+      <div class="head"><div><h2>Body Systems</h2><p>Where your stack actually acts. Click a system on the figure or in the list.</p></div></div>
+      <div class="disc" style="margin-bottom:16px">
+        This map is a <b>simplification for orientation</b>, not anatomy or physiology. A compound is placed on a system because one of its recorded mechanisms touches that system — it says nothing about how strongly, in which direction, or whether that matters for you.
+      </div>
+      <div class="panel">
+        <div class="bodywrap">
+          <div><div id="bodyFig"></div></div>
+          <div><div class="syslist" id="sysList"></div><div id="sysDetail" style="margin-top:20px"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSIGHTS ============ -->
+    <section data-p="viz" hidden>
+      <div class="head"><div><h2>Insights</h2><p>What your stack looks like in aggregate — composition, evidence quality, mechanism overlap, cost and consistency.</p></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Composition by category</h3><div id="vizDonut"></div></div>
+        <div class="panel"><h3>Evidence quality of your stack</h3><div id="vizEv"></div></div>
+      </div>
+      <div class="panel"><h3>Mechanism overlap map</h3>
+        <p style="font-size:12.5px;color:var(--ink-2);margin:0 0 14px;line-height:1.6;max-width:78ch">Every line is a shared pharmacological mechanism between two compounds. Thick coloured lines are where the interaction engine has raised a flag. A dense cluster means several things pushing the same lever. Hover a node to isolate it.</p>
+        <div id="vizNet"></div>
+      </div>
+      <div class="grid g2">
+        <div class="panel"><h3>Adherence trend · 12 weeks</h3><div id="vizAdh"></div></div>
+        <div class="panel"><h3>Monthly cost</h3><div id="vizCost"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ LIBRARY ============ -->
+    <section data-p="lib" hidden>
+      <div class="head">
+        <div><h2>Compound Library</h2><p id="libSub">Reference monographs: mechanism, typical ranges, evidence strength, cautions.</p></div>
+        <div style="min-width:280px"><input type="text" id="libSearch" placeholder="Search name, mechanism, use, tag…"></div>
+      </div>
+      <div class="pills" id="libFilters"></div>
+      <div class="panel"><div id="libList"></div></div>
+    </section>
+
+    <!-- ============ LABS ============ -->
+    <section data-p="labs" hidden>
+      <div class="head">
+        <div><h2>Biomarkers</h2><p>Track the numbers your stack is supposed to move. Reference ranges are general adult ranges — your lab's ranges win.</p></div>
+        <button class="btn pri" id="btnAddLab"><span data-ico="plus"></span>Log result</button>
+      </div>
+      <div class="panel"><h3>Trends</h3><div id="labCharts"></div></div>
+      <div class="panel"><h3>Results</h3><div id="labList"></div></div>
+      <div class="panel"><h3>Suggested panel for your stack</h3><div id="labSuggest"></div></div>
+    </section>
+
+    <!-- ============ JOURNAL ============ -->
+    <section data-p="log" hidden>
+      <div class="head"><div><h2>Journal</h2><p>Subjective signal. Rate the day, note effects and side effects — this is how you find out what actually works.</p></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Log for <span id="jDate"></span></h3><div id="jForm"></div></div>
+        <div class="panel"><h3>Daily metrics</h3><div id="jMetrics"></div></div>
+        <div class="panel"><h3>History</h3><div id="jHist"></div></div>
+      </div>
+      <div class="panel"><h3>Trends</h3><div id="jTrend"></div></div>
+    </section>
+
+    <!-- ============ PROTOCOLS ============ -->
+    <section data-p="proto" hidden>
+      <div class="head"><div><h2>Protocols</h2><p>Starter templates. Load one to populate your stack, then edit everything to fit you.</p></div></div>
+      <div class="disc" style="margin-bottom:16px"><b>Templates are starting points, not prescriptions.</b> They ignore your labs, medications, and conditions. Review every item and clear it with a clinician before starting.</div>
+      <div class="grid g3" id="protoList"></div>
+    </section>
+
+    <!-- ============ SETTINGS ============ -->
+    <section data-p="set" hidden>
+      <div class="head"><div><h2>Data &amp; Settings</h2><p>Everything lives in this browser. Nothing is uploaded anywhere.</p></div></div>
+      <div class="grid g2">
+        <div class="panel"><h3>Backup &amp; restore</h3>
+          <p style="font-size:12.5px;color:var(--ink-2);margin:0 0 14px;line-height:1.6">Your stack changes often — export before big edits, or when moving to a new machine or browser.</p>
+          <div class="row">
+            <button class="btn pri" id="btnExport"><span data-ico="down"></span>Export JSON</button>
+            <button class="btn" id="btnImport"><span data-ico="up"></span>Import JSON</button>
+            <button class="btn" id="btnCsv"><span data-ico="down"></span>Stack as CSV</button>
+            <button class="btn" id="btnPrint"><span data-ico="printer"></span>Printable stack sheet</button>
+          </div>
+          <input type="file" id="fileIn" accept=".json" hidden>
+          <div class="hint">The print sheet is the one to hand your doctor or pharmacist — it lists every compound, dose, and timing on one page.</div>
+        </div>
+        <div class="panel"><h3>Profile</h3><div id="profForm"></div></div>
+      </div>
+      <div class="grid g2">
+        <div class="panel"><h3>Mission &amp; milestones</h3><div id="missionForm"></div></div>
+        <div class="panel"><h3>Slot times</h3><div id="slotForm2" hidden></div><div class="hint">Slot times are below.</div></div>
+      </div>
+      <div class="panel"><h3>Slot times</h3><div id="slotForm"></div></div>
+      <div class="panel"><h3>Danger zone</h3>
+        <div class="row"><button class="btn dgr" id="btnWipe"><span data-ico="trash"></span>Erase all local data</button>
+        <span class="hint" style="margin:0">Irreversible. Export first.</span></div>
+      </div>
+      <div class="panel"><h3>About the data in here</h3>
+        <div style="font-size:13px;color:var(--ink-2);line-height:1.72;max-width:82ch">
+          <p style="margin-top:0">The library holds curated reference entries spanning vitamins, minerals, amino acids, botanicals, nootropics, longevity compounds, research peptides, and major prescription drug classes. Dose figures are <b>typical ranges reported in the literature and on product labels</b> — they are not recommendations, and they are not adjusted for your body weight, age, renal or hepatic function, pregnancy status, or genetics.</p>
+          <p><b>Evidence tiers</b> reflect the weight of human clinical evidence for the primary use: five dots means multiple good RCTs or established clinical use, three means mixed or modest human data, one means preclinical, anecdotal, or human data essentially absent.</p>
+          <p><b>Research compounds and peptides</b> in this library are included because people use them, not because they are established or safe. Most are not approved for human use, are sold as "research chemicals" with real purity and dosing uncertainty, and lack long-term safety data. Treat the risk sections as the important part of those entries.</p>
+          <p style="margin-bottom:0">Interaction rules are mechanism-based (serotonergic load, bleeding risk, CYP450 and P-gp effects, QT, glycaemic and blood-pressure effects, mineral chelation, and others). They will produce false positives and will miss real interactions. They are conversation-starters for a pharmacist, nothing more.</p>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+</div>
+
+<div class="mask" id="mask"><div class="modal" id="modal"></div></div>
+
+<div class="cmdk" id="cmdk">
+  <div class="cmdbox">
+    <div class="cmdin"><span data-ico="search"></span><input type="text" id="cmdInput" placeholder="Search compounds, jump to a view, run an action…" autocomplete="off" spellcheck="false"></div>
+    <div class="cmdlist" id="cmdList"></div>
+    <div class="cmdfoot"><span class="kbd">↑↓</span> navigate <span class="kbd">↵</span> open <span class="kbd">esc</span> close
+      <span class="sp"></span><span style="opacity:.7">372 monographs indexed</span></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

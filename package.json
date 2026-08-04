@@ -1,0 +1,17 @@
+{
+  "name": "health-os",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Local-first supplement, medication and performance tracker with a built-in reasoning layer. Ships as a single self-contained HTML file.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/postbuild.mjs",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.1.0"
+  }
+}
