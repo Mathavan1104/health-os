@@ -13,6 +13,7 @@ import { renderCal } from './timeline-calendar.js';
 import { ico } from '../icons.js';
 import { RM, flash } from '../charts.js';
 import { sfx, adaptTheme, celebrate } from '../fx.js';
+import { renderImportPanel, renderPgxForm } from './import-pgx.js';
 import { go, render, ixCard, freqLabel } from './today.js';
 
 export function openEdit(id,refId){
@@ -273,6 +274,9 @@ export function renderSet(){
    '<span class="pill'+(S.profile.adaptive!==0?' on':'')+'" onclick="S.profile.adaptive=S.profile.adaptive===0?1:0;save();adaptTheme();render()">Adaptive accent</span>'+
    '<span class="pill" onclick="celebrate(\'Preview\',\'Achievement unlocked\',\'This is what it feels like\')">Test celebration</span>'+
    '</div><div class="hint">Sounds are synthesized in the browser — no files, no network. Adaptive accent shifts the palette with time of day and your energy state.</div>');
+
+  renderImportPanel();
+  renderPgxForm();
 }
 export function exportJSON(){
   const blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});

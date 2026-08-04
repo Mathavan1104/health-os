@@ -14,6 +14,7 @@ import { bayes } from '../../engine/stats.js';
 import { personalRefs } from '../../engine/knowledge.js';
 import { ico } from '../icons.js';
 import { modal, closeModal, openEdit } from './editor-labs-journal.js';
+import { pgxRelevant } from '../../engine/pgx.js';
 import { previewIx, ixCard } from './today.js';
 import { bars } from './engines.js';
 
@@ -40,7 +41,8 @@ export function renderMono(){
       '<div class="lbl2" style="margin-top:18px">Knowledge completeness — '+c.verdict.toLowerCase()+' ('+c.overall+'%)</div>'+
       bars(c.dims)+
       (c.gaps.length?'<div class="hint" style="margin-top:10px">Weakest dimensions: '+esc(c.gaps.join(', '))+'.</div>':'')+
-      '<div class="disc" style="margin-top:16px"><b>Cautions.</b> '+esc(x.w)+'</div>';
+      '<div class="disc" style="margin-top:16px"><b>Cautions.</b> '+esc(x.w)+'</div>'+
+      pgxNoteHtml(x);
   } else if(UI.monoTab==='mech'){
     body='<p class="xwhy">'+esc(x.m)+'</p>';
     const nodes=xr.pathways;
@@ -133,4 +135,18 @@ export function renderMono(){
             :'<button class="btn pri" onclick="closeModal();openEdit(null,\''+id+'\')">'+ico('plus')+'Add to stack</button>')+
     '<button class="btn" onclick="previewIx(\''+id+'\')">'+ico('shield')+'Screen against stack</button>'+
     '<span class="sp"></span><button class="btn" onclick="closeModal()">Close</button></div>','wide');
+}
+
+/** Only shows up if you've filled in the pharmacogenomic profile in
+ *  Settings AND this specific compound is tagged as metabolised by an
+ *  enzyme you recorded a non-normal status for. Points back at the
+ *  cautions above rather than asserting anything new. */
+function pgxNoteHtml(x){
+  const rel = pgxRelevant(x.tg || []);
+  if (!rel.length) return '';
+  return '<div class="disc" style="margin-top:12px;background:color-mix(in srgb,var(--violet) 8%,transparent);border-color:color-mix(in srgb,var(--violet) 24%,transparent)">' +
+    '<b style="color:var(--violet)">Your genetics.</b> ' +
+    rel.map(m => 'You\'ve recorded yourself as a ' + esc(m.statusLabel).toLowerCase() + ' for ' + esc(m.enzyme) +
+      ', which ' + esc(m.tagLabel).toLowerCase() + '. See the caution above for what that means — this just tells you it is worth reading closely.').join(' ') +
+    '</div>';
 }
