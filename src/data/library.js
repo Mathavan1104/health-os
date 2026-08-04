@@ -799,5 +799,3 @@ export const LIB = [
 for(let i=LIB.length-1;i>=0;i--){const x=LIB[i];
   if(!x||!x.i||!x.n||!x.c||!CATS[x.c]){LIB.splice(i,1);continue}
   x.tg=(x.tg||[]).filter(t=>!!TAGDEF[t]); x.e=Math.max(1,Math.min(5,x.e||1));}
-
-/* ==========================================================================

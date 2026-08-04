@@ -29,7 +29,20 @@ export default [
         AudioContext: 'readonly',
         webkitAudioContext: 'readonly',
         Float64Array: 'readonly',
-        alert: 'readonly'
+        alert: 'readonly',
+        getComputedStyle: 'readonly',
+        innerWidth: 'readonly',
+        innerHeight: 'readonly',
+        sessionStorage: 'readonly',
+        MediaQueryList: 'readonly',
+        DOMParser: 'readonly',
+        // cognitive-battery minigames assign window.X = fn then call the
+        // bare name from a generated onclick="" — valid at runtime (global
+        // object properties are accessible unqualified) but not something
+        // static analysis can see through, so declared explicitly here
+        wmCheck: 'writable',
+        psPick: 'writable',
+        flexPick: 'writable'
       }
     },
     rules: {

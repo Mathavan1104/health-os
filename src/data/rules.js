@@ -1,3 +1,4 @@
+/* ==========================================================================
    INTERACTION ENGINE
    Mechanism-tag pair rules. Deliberately errs toward flagging.
    A flag means "ask a pharmacist about this", never "this is forbidden",
@@ -352,4 +353,3 @@ export const ADVISE = [
  d:'Botanical extracts vary widely in standardisation and are the most common source of unexpected supplement interactions and liver injury reports.',
  x:'Consider whether every one of these is earning its place. Introducing one at a time is the only way to know what works.'}
 ];
-

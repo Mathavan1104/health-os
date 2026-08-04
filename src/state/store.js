@@ -54,7 +54,24 @@ export const UI = {
   libQ: '',
   stackFilter: 'all',
   ixFilter: 'all',
-  showArchived: false
+  showArchived: false,
+  // every one of these below followed the same pattern in the original code:
+  // a module-level `let` reassigned from generated onclick="" HTML strings
+  sysSel: null,
+  calMonth: (()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),1)})(),
+  ntSel: null,
+  sysmapSel: null,
+  kgSel: 'ppard',
+  simSel: null,
+  simWeeks: 12,
+  simOverlay: [],
+  cogRun: null,
+  causalOutcome: 'energy',
+  monoTab: 'overview',
+  monoId: null,
+  mcDeltas: { sleepH: 0.75, vo2: 4 },
+  mcRuns: 20000,
+  mcBuilt: false
 };
 
 export const EVBASIS = {5:'Multiple human RCTs, meta-analyses, or established clinical use',
