@@ -35,6 +35,18 @@ export function seriesConsistency(key,days){
   const sd=Math.sqrt(v.reduce((a,b)=>a+(b-mu)*(b-mu),0)/v.length);
   const cv=mu?sd/Math.abs(mu):1;
   return Math.max(10,Math.min(100,Math.round((1-Math.min(1,cv*2.2))*100)))}
+/** Cohen's (1988) rough convention for interpreting a standardised effect
+ *  size — |d| < 0.2 negligible, < 0.5 small, < 0.8 medium, else large. This
+ *  is a widely used labelling convention, not a claim that every value fed
+ *  into it is a textbook Cohen's d; it is applied here to any standardised
+ *  coefficient (regression beta on z-scored variables, or a true two-group
+ *  d) as a common yardstick for "is this actually a big effect or not". */
+export function effectLabel(d){
+  const a=Math.abs(d==null?0:d);
+  if(a<0.2)return'negligible';
+  if(a<0.5)return'small';
+  if(a<0.8)return'medium';
+  return'large'}
 export function missingFor(target){
   const need={energy:['sleepH','hrv','rhr','stress'],exec:['sleepH','deepWork','stress','caffLast'],
     recovery:['sleepH','hrv','rhr','trainMin'],bioage:['rhr','hrv','vo2','bodyfat']}[target]||['sleepH'];

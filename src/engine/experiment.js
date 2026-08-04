@@ -2,7 +2,7 @@
 import { S, uid, today, addDays, daysBetween, save } from '../state/store.js';
 import { emit } from '../state/events.js';
 import { OUTCOMES } from './causal.js';
-import { zstats, tCDF, bayes } from './stats.js';
+import { zstats, tCDF, bayes, effectLabel } from './stats.js';
 
 export function startExperiment(h){
   S.experiments=S.experiments||[];
@@ -31,13 +31,25 @@ export function analyseExperiment(e){
   const p=Math.min(1,tCDF(Math.abs(t),df));
   const d=(sb.mu-sa.mu)/(sp||1);
   const post=bayes(3,p<.05?1:0,1,1);
+  // Minimum detectable effect: the smallest true difference this sample size
+  // could reliably (80% power) distinguish from noise at alpha=.05 two-sided,
+  // via the standard z-approximation for a two-sample comparison:
+  // d_min ≈ (z_.975 + z_.80) × sqrt(1/nA + 1/nB) = 2.80 × sqrt(1/nA + 1/nB).
+  // This is deliberately conservative (a normal approximation to the t-test)
+  // and independent of whether this particular run found a significant result.
+  const mdeD=Math.round(2.80*Math.sqrt(1/sa.n+1/sb.n)*100)/100;
+  const mdePoints=Math.round(mdeD*(sp||1)*10)/10;
   return{ok:true,A:sa,B:sb,diff:Math.round((sb.mu-sa.mu)*10)/10,
     ci:[Math.round((sb.mu-sa.mu-1.96*se)*10)/10,Math.round((sb.mu-sa.mu+1.96*se)*10)/10],
     t:Math.round(t*100)/100,p:Math.round(p*1000)/1000,d:Math.round(d*100)/100,
+    dLabel:effectLabel(d),
     sig:p<.05,posterior:post,
     verdict:p<.05?(sb.mu>sa.mu?'The intervention phase scored meaningfully higher':'The intervention phase scored meaningfully lower')
       :'No detectable difference at this sample size',
-    power:sa.n+sb.n<20?'Underpowered — a real effect smaller than about '+Math.round(sp*1.3)+' points would be missed':'Reasonably powered for a moderate effect'}}
+    mde:{d:mdeD,points:mdePoints,label:effectLabel(mdeD)},
+    power:'At '+sa.n+' vs '+sb.n+' measured days, this design can reliably detect (80% power, two-sided) a true difference of about '+
+      mdePoints+' points or larger (d≈'+mdeD+', a '+effectLabel(mdeD)+' effect by Cohen’s convention). '+
+      'A true effect smaller than that can easily look like "no difference" here even though it is real — that is a limit of the sample size, not evidence of no effect.'}}
 export function concludeExperiment(id){
   const e=(S.experiments||[]).find(x=>x.id===id); if(!e)return;
   const a=analyseExperiment(e);

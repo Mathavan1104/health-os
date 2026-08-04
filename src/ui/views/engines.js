@@ -113,9 +113,11 @@ export function renderCausal(){
       '<div class="cbarwrap"><div class="cbar '+(pos?'pos':'neg')+'" style="width:'+w/2+'%"></div></div>'+
       '<span class="ceff num">'+(e.perUnit>0?'+':'')+e.perUnit+'<span class="cu"> / '+esc(e.unit)+'</span></span>'+
       '<span class="tag'+(e.sig?' acc':'')+'">'+(e.sig?'p='+e.p:'n.s.')+'</span>'+
+      '<span class="tag">'+esc(e.dLabel)+'</span>'+
       '<span class="tag">'+e.share+'% of total</span></div>'}).join('')+
     '<div class="hint" style="margin-top:14px">Bars show standardised effect size so drivers are comparable; the number beside each is the change in '+
-    esc(OUTCOMES[UI.causalOutcome].n.toLowerCase())+' per one natural unit of that driver, holding the others fixed.</div>'+
+    esc(OUTCOMES[UI.causalOutcome].n.toLowerCase())+' per one natural unit of that driver, holding the others fixed. The tag beside the p-value labels the standardised effect size using Cohen’s rough convention (negligible / small / medium / large).</div>'+
+    (c.multipleComparisons&&c.multipleComparisons.note?'<div class="disc" style="margin-top:10px"><b>Multiple comparisons.</b> '+esc(c.multipleComparisons.note)+'</div>':'')+
     (c.collinear.length?'<div class="lbl2" style="margin-top:16px">Drivers the model cannot separate</div>'+
       c.collinear.map(x=>'<div class="drv"><span>'+esc(x.a)+' &amp; '+esc(x.b)+'</span><span class="sp"></span>'+
       '<b class="num" style="color:var(--warn)">r = '+x.r+'</b></div>').join('')+
@@ -320,7 +322,7 @@ export function renderHypo(){
         '<span class="tag'+(a.sig?' acc':'')+'">diff '+(a.diff>0?'+':'')+a.diff+'</span>'+
         '<span class="tag">95% CI '+a.ci[0]+' to '+a.ci[1]+'</span>'+
         '<span class="tag'+(a.sig?' acc':'')+'">p='+a.p+'</span>'+
-        '<span class="tag">d='+a.d+'</span></div>'+
+        '<span class="tag">d='+a.d+' ('+esc(a.dLabel)+')</span></div>'+
         '<div class="hint" style="margin-top:8px"><b style="color:var(--ink)">'+esc(a.verdict)+'.</b> '+esc(a.power)+'</div>'
         :'<div class="hint" style="margin-top:8px">'+esc(a.need||'')+' (A: '+a.A+' days, B: '+a.B+' days)</div>')+
       (e.status==='running'?'<div class="row" style="margin-top:10px">'+

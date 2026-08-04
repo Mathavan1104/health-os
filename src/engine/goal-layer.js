@@ -64,6 +64,14 @@ export function trainLoad(){
   return{acute:Math.round(a.v*r.v),chronic:Math.round(c.v*r.v),ratio:Math.round(ratio*100)/100,
     flag:ratio>1.5?'spiking':ratio<0.8?'detraining':'steady'}}
 
+/** How the four sub-scores (Mental, Physical, Motivation, Executive
+ *  function, Recovery) combine into the single Energy number. These are
+ *  the literal weights the formula below uses — not a copy kept in sync by
+ *  hand — so the Methodology panel can read this constant directly and
+ *  never drift from what energyModel() actually computes. Hand-set by the
+ *  author, not fit to population data: a transparent heuristic, not a
+ *  validated instrument. */
+export const ENERGY_WEIGHTS={mental:.3,physical:.22,motivation:.18,exec:.2,recovery:.1};
 export function energyModel(d){
   d=d||today();
   const l=S.log[d]||{},m=met(d),why={};
@@ -105,7 +113,8 @@ export function energyModel(d){
   const dw=normMet('deepWork',m.deepWork); if(dw!=null){mot+=(dw-.5)*16;push('motivation','Deep work delivered',(dw-.5)*16)}
   const ad=adherence(7); if(ad){mot+=(ad.pct/100-.6)*14;push('motivation','Protocol adherence',(ad.pct/100-.6)*14)}
   mot=Math.max(0,Math.min(100,mot));
-  const overall=Math.round(ment*.3+phys*.22+mot*.18+exec*.2+rec*.1);
+  const overall=Math.round(ment*ENERGY_WEIGHTS.mental+phys*ENERGY_WEIGHTS.physical+
+    mot*ENERGY_WEIGHTS.motivation+exec*ENERGY_WEIGHTS.exec+rec*ENERGY_WEIGHTS.recovery);
   const filled=[m.sleepH,m.hrv,m.rhr,l.mood,l.energy,l.focus,ex&&ex.n].filter(x=>x!=null&&x!==0).length;
   return{overall,mental:Math.round(ment),physical:Math.round(phys),motivation:Math.round(mot),
     exec:Math.round(exec),recovery:Math.round(rec),why,confidence:Math.min(100,Math.round(filled/7*100)),

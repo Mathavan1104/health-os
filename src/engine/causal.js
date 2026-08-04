@@ -7,7 +7,7 @@
    weak to support the claim.                                             */
 import { S, today, addDays } from '../state/store.js';
 import { met, energyModel, execScore, pearson } from './goal-layer.js';
-import { ridgeSolve, zstats, tCDF } from './stats.js';
+import { ridgeSolve, zstats, tCDF, effectLabel } from './stats.js';
 
 export const CAUSAL_VARS=[
  {k:'sleepH',n:'Sleep duration',unit:'h',lag:1},
@@ -74,6 +74,8 @@ export function causalEffects(outcome,days){
       lo:Math.round((perUnit-1.96*se*(ystat.sd/cols[j].sd))*100)/100,
       hi:Math.round((perUnit+1.96*se*(ystat.sd/cols[j].sd))*100)/100,
       p:Math.round(pval*1000)/1000,sig:pval<.05,
+      sigStrict:pval<(.05/Math.max(1,vars.length)),
+      dLabel:effectLabel(b),
       obsSd:Math.round(cols[j].sd*100)/100}});
   effects.sort((a,b)=>Math.abs(b.beta)-Math.abs(a.beta));
   // Collinearity: when two drivers move together the model cannot tell them
@@ -87,8 +89,21 @@ export function causalEffects(outcome,days){
   collinear.sort((x,y)=>Math.abs(y.r)-Math.abs(x.r));
   const shares=(()=>{const tot=effects.reduce((a,e)=>a+Math.abs(e.beta),0)||1;
     return effects.map(e=>({...e,share:Math.round(Math.abs(e.beta)/tot*100)}))})();
+  // Multiple comparisons: testing p drivers at once against the same p<.05
+  // threshold means, by chance alone, p*.05 of them are expected to look
+  // "significant" even if nothing real is going on. Bonferroni is the
+  // simplest correction — divide alpha by the number of tests — and is
+  // deliberately conservative; sigStrict on each effect uses it.
+  const expectedFalsePositives=Math.round(p*.05*10)/10;
+  const bonferroniAlpha=Math.round((.05/p)*10000)/10000;
+  const multipleComparisons={tested:p,expectedFalsePositives,bonferroniAlpha,
+    note:p>=3?('Testing '+p+' drivers at once means roughly '+expectedFalsePositives+
+      ' "significant" result(s) are expected here purely by chance at the 5% threshold used for the p= badges above. '+
+      'A driver only clears the stricter, multiple-comparison-adjusted bar (p < '+bonferroniAlpha+
+      ') if its p-value is small enough to survive dividing 0.05 by the number of drivers tested.'):null};
   return{ok:true,n,p,r2:Math.round(r2*100),effects:shares,outcome,collinear:collinear.slice(0,5),
     ystat:{mu:Math.round(ystat.mu*10)/10,sd:Math.round(ystat.sd*10)/10},
+    multipleComparisons,
     assumptions:[
       'All meaningful confounders are among the '+p+' drivers being adjusted for. Anything unmeasured — illness, travel, a life event — is absorbed into the estimate.',
       'The relationship is approximately linear over the range you have actually experienced. Extrapolating beyond it is not supported.',
@@ -96,7 +111,8 @@ export function causalEffects(outcome,days){
       'Days are treated as independent. Real biology carries over, so true uncertainty is wider than the intervals shown.',
       'Ridge regularisation shrinks coefficients toward zero, so effects are conservative by design.'
     ].concat(collinear.length?['Some drivers move together — '+collinear.slice(0,2).map(c=>c.a+' and '+c.b+' (r='+c.r+')').join(', ')+
-      '. When that happens the model cannot separate them and splits the credit, so neither one\u2019s ranking should be read as its true importance.']:[]),
+      '. When that happens the model cannot separate them and splits the credit, so neither one\u2019s ranking should be read as its true importance.']:[])
+     .concat(multipleComparisons.note?[multipleComparisons.note]:[]),
     caveat:'These are covariate-adjusted associations from your own observational data. They are much stronger than a raw correlation and much weaker than a randomised experiment. To move from association to cause, run the experiment the engine proposes.'}}
 export function decomposeChange(outcome,windowA,windowB){
   const res=causalEffects(outcome,180);

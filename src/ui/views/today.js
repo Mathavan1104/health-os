@@ -23,6 +23,7 @@ import { renderViz } from './insights.js';
 import { renderMission, renderEnergy, renderRec, renderBrain, renderSysmap, renderKnow,
   renderSim, renderTwin, renderCog, renderWork, renderAch } from './mission-energy.js';
 import { renderEngines, renderCausal, renderDecide, renderMC, renderHypo, renderCouncil, renderDiscover } from './engines.js';
+import { renderMethodology } from './methodology.js';
 
 export function go(v){UI.curView=v;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   const cb=$('#crumbNow'),vv=VIEWS.find(x=>x[0]===v); if(cb&&vv)cb.textContent=vv[1];
@@ -69,6 +70,7 @@ export function render(){
     if(UI.curView==='hypo')renderHypo();
     if(UI.curView==='council')renderCouncil();
     if(UI.curView==='discover')renderDiscover();
+    if(UI.curView==='methodology')renderMethodology();
   }catch(e){console.error('engine view',e)}
   try{
     if(UI.curView==='mission'||UI.curView==='today')renderRail();
@@ -163,7 +165,10 @@ export function ixCard(f,compact){
     '<span class="pair">'+(f.pair?esc(f.pair[0])+' + '+esc(f.pair[1]):esc(f.t))+'</span>'+
     (f.pair?'<span class="tag">'+esc(f.t)+'</span>':'')+'</div>'+
     '<div class="body">'+esc(f.d)+'</div>'+
-    (compact?'':'<div class="act"><b>What to do</b>'+esc(f.x)+'</div>')+'</div>';
+    (compact?'':'<div class="act"><b>What to do</b>'+esc(f.x)+'</div>'+
+      (f.refs&&f.refs.length?'<div class="src" style="margin-top:8px;font-size:11px;color:var(--ink3)"><b style="color:var(--ink2)">Sources</b> '+
+        f.refs.map(r=>'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">'+esc(r.title)+'</a>').join(' · ')+'</div>':''))+
+    '</div>';
 }
 
 /* ---------------------------- STACK ---------------------------- */

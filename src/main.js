@@ -171,6 +171,7 @@ function seedViews(){
    ['know','Knowledge Graph','book'],['cog','Cognitive Battery','target'],['labs','Biomarkers','drop'],
    ['viz','Insights','chart'],['work','Work','chart'],['ach','Achievements','shield'],
    ['lib','Library','book'],['proto','Protocols','checks'],['set','Data & settings','settings'],
+   ['methodology','Methodology','book'],
    ['engines','Engines','grid'],['causal','Causal Inference','chart'],['decide','Decision Engine','target'],
    ['mc','Simulation','flask'],['hypo','Hypotheses','sparkles'],['council','Specialist Council','shield'],
    ['discover','Active Knowledge','sparkles']

@@ -13,7 +13,7 @@ export function computeFlags(list){
       const m=(ta.includes(r.a)&&tb.includes(r.b))||(ta.includes(r.b)&&tb.includes(r.a));
       if(!m)continue;
       const k=[A.id,B.id].sort().join('~')+'~'+r.t; if(seen.has(k))continue; seen.add(k);
-      out.push({s:r.s,t:r.t,d:r.d,x:r.x,pair:[A.name,B.name],ids:[A.id,B.id],via:r.a+' × '+r.b});
+      out.push({s:r.s,t:r.t,d:r.d,x:r.x,refs:r.refs,pair:[A.name,B.name],ids:[A.id,B.id],via:r.a+' × '+r.b});
     }
     for(const p of PAIRS){
       let m;
@@ -21,11 +21,11 @@ export function computeFlags(list){
       else m=(A.ref===p.x&&B.ref===p.y)||(A.ref===p.y&&B.ref===p.x);
       if(!m)continue;
       const k=[A.id,B.id].sort().join('~')+'~'+p.t; if(seen.has(k))continue; seen.add(k);
-      out.push({s:p.s,t:p.t,d:p.d,x:p.act,pair:[A.name,B.name],ids:[A.id,B.id],via:'specific pair'});
+      out.push({s:p.s,t:p.t,d:p.d,x:p.act,refs:p.refs,pair:[A.name,B.name],ids:[A.id,B.id],via:'specific pair'});
     }
   }
   for(const a of ADVISE){ let ok=false; try{ok=a.if(items)}catch(e){}
-    if(ok)out.push({s:a.s,t:a.t,d:a.d,x:a.x,pair:null,via:'stack advisory'}); }
+    if(ok)out.push({s:a.s,t:a.t,d:a.d,x:a.x,refs:a.refs,pair:null,via:'stack advisory'}); }
   return out.sort((x,y)=>SEV[y.s].r-SEV[x.s].r);
 }
 export function timingConflicts(){

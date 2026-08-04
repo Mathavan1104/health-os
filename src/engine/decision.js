@@ -66,11 +66,19 @@ export function actionSpace(){
     why:'Executive function peaks early and decays with each decision you make.',
     how:'Block it before anything else touches the calendar. No meetings before noon.'});
   return A}
-/* Multi-objective score: maximise energy gain, minimise risk, cost and time. */
+/* Multi-objective score: maximise energy gain, minimise risk, cost and time.
+   Both weight sets below are the literal constants the formula uses — the
+   Methodology panel reads them directly rather than keeping a hand-copied
+   description in sync. Hand-set by the author, not fit to data: this ranks
+   actions by a stated, inspectable preference, not a validated utility
+   function. */
+export const GAIN_WEIGHTS={energy:1,exec:.7,recovery:.4,physical:.5,motivation:.5};
+export const DEFAULT_DECISION_WEIGHTS={energy:1,risk:.8,cost:.35,time:.3};
 export function scoreAction(a,w){
-  w=w||{energy:1,risk:.8,cost:.35,time:.3};
-  const gain=(a.eff.energy||0)*1+(a.eff.exec||0)*.7+(a.eff.recovery||0)*.4+
-    (a.eff.physical||0)*.5+(a.eff.motivation||0)*.5;
+  w=w||DEFAULT_DECISION_WEIGHTS;
+  const gain=(a.eff.energy||0)*GAIN_WEIGHTS.energy+(a.eff.exec||0)*GAIN_WEIGHTS.exec+
+    (a.eff.recovery||0)*GAIN_WEIGHTS.recovery+(a.eff.physical||0)*GAIN_WEIGHTS.physical+
+    (a.eff.motivation||0)*GAIN_WEIGHTS.motivation;
   const conf=bayes(a.evidence,0,0).mean/100;
   const lagPenalty=1/(1+a.lag/45);
   const util=gain*conf*(0.55+0.45*lagPenalty)*w.energy
