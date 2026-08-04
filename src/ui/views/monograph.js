@@ -126,7 +126,7 @@ export function renderMono(){
   modal('<div class="row" style="align-items:flex-start"><div style="flex:1">'+
     '<h3>'+esc(x.n)+'</h3><div class="msub">'+(x.a?esc(x.a)+' · ':'')+esc(CATS[x.c].n)+
     ' · evidence '+x.e+'/5 · '+c.overall+'% characterised</div></div>'+
-    '<button class="mclose" onclick="closeModal()">'+ico('x')+'</button></div>'+
+    '<button class="mclose" aria-label="Close" onclick="closeModal()">'+ico('x')+'</button></div>'+
     '<div class="mtabs">'+tabs.map(([k,n])=>'<span class="mtab'+(UI.monoTab===k?' on':'')+
       '" onclick="UI.monoTab=\''+k+'\';renderMono()">'+esc(n)+'</span>').join('')+'</div>'+
     '<div id="monoBody">'+body+'</div>'+

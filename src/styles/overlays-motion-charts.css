@@ -161,6 +161,10 @@ section[data-p] > .grid > .panel{animation:fadeUp .42s var(--ease) both}
 .day .bands{position:absolute;left:0;right:0;bottom:0;height:4px;display:flex;z-index:1}
 .day .bands i{flex:1;height:100%}
 .day .mini{position:absolute;inset:0;display:grid;place-items:center;z-index:1}
+/* aspect-ratio scales .day with the grid, but on a narrow phone with 6px
+   gaps across 7 columns it can still shrink below a comfortable tap
+   target — put a floor under it rather than letting it go arbitrarily small. */
+@media(max-width:480px){.day{min-height:42px;min-width:42px}}
 .calhead{display:flex;align-items:center;gap:12px;margin-bottom:16px}
 .calhead h4{font-size:16px;letter-spacing:-.028em;min-width:170px}
 

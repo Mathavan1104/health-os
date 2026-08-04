@@ -411,7 +411,7 @@ export function cogNext(){
   const t=COGTESTS[UI.cogRun.i];
   modal('<div class="row" style="align-items:flex-start"><div style="flex:1"><h3>'+esc(t.n)+'</h3>'+
     '<div class="msub">Test '+(UI.cogRun.i+1)+' of '+COGTESTS.length+' · '+esc(t.d)+'</div></div>'+
-    '<button class="mclose" onclick="UI.cogRun=null;closeModal()">'+ico('x')+'</button></div>'+
+    '<button class="mclose" aria-label="Close" onclick="UI.cogRun=null;closeModal()">'+ico('x')+'</button></div>'+
     '<div id="cogStage" class="cogstage"></div>');
   ({rt:cogRT,wm:cogWM,att:cogATT,ps:cogPS,flex:cogFLEX})[t.k]();
 }

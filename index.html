@@ -63,7 +63,7 @@
       <div class="crumb"><span data-ico="grid" style="width:14px;height:14px;display:block;opacity:.5"></span> Health OS <span style="opacity:.4">/</span> <b id="crumbNow">Today</b></div>
       <div class="sp"></div>
       <button class="kbtn" id="searchBtn"><span data-ico="search"></span> Search compounds, views, actions<span class="kbd" id="kHint">⌘K</span></button>
-      <button class="iconbtn" id="themeBtn" title="Switch theme"><span data-ico="moon"></span></button>
+      <button class="iconbtn" id="themeBtn" title="Switch theme" aria-label="Switch theme"><span data-ico="moon"></span></button>
       <button class="btn pri" id="btnAddTop"><span data-ico="plus"></span>Add compound</button>
     </header>
 
@@ -521,12 +521,12 @@
   </main>
 </div>
 
-<div class="mask" id="mask"><div class="modal" id="modal"></div></div>
+<div class="mask" id="mask"><div class="modal" id="modal" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 
-<div class="cmdk" id="cmdk">
+<div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Command palette">
   <div class="cmdbox">
-    <div class="cmdin"><span data-ico="search"></span><input type="text" id="cmdInput" placeholder="Search compounds, jump to a view, run an action…" autocomplete="off" spellcheck="false"></div>
-    <div class="cmdlist" id="cmdList"></div>
+    <div class="cmdin"><span data-ico="search"></span><input type="text" id="cmdInput" placeholder="Search compounds, jump to a view, run an action…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="cmdList" aria-autocomplete="list"></div>
+    <div class="cmdlist" id="cmdList" role="listbox" aria-label="Results"></div>
     <div class="cmdfoot"><span class="kbd">↑↓</span> navigate <span class="kbd">↵</span> open <span class="kbd">esc</span> close
       <span class="sp"></span><span style="opacity:.7">372 monographs indexed</span></div>
   </div>

@@ -17,7 +17,7 @@ import { startExperiment, experimentPhase, analyseExperiment, concludeExperiment
 import { SPECIALISTS, council, explain } from '../../engine/council.js';
 import { discoveries } from '../../engine/knowledge.js';
 import { ico } from '../icons.js';
-import { svg, lineSVG } from '../charts.js';
+import { svg, lineSVG, withSkeleton } from '../charts.js';
 import { jvToggle, jvSay } from '../fx.js';
 
 export function bars(dims){return dims.map(d=>{
@@ -97,6 +97,9 @@ export function renderCausal(){
   $('#cauPick').innerHTML='<div class="pills">'+Object.keys(OUTCOMES).map(k=>
     '<span class="pill'+(UI.causalOutcome===k?' on':'')+'" onclick="UI.causalOutcome=\''+k+'\';renderCausal()">'+
     esc(OUTCOMES[k].n)+'</span>').join('')+'</div>';
+  withSkeleton('cauOut',()=>renderCausalOut());
+}
+function renderCausalOut(){
   const c=causalEffects(UI.causalOutcome,180);
   if(!c.ok){$('#cauOut').innerHTML='<div class="empty"><div class="big">'+ico('chart')+'</div>'+
     '<b>Not enough overlapping data</b>'+esc(c.reason)+

@@ -27,7 +27,7 @@ function openImportModal(kind){
   modal(
     '<div class="row" style="align-items:flex-start"><div style="flex:1"><h3>' + (kind === 'metrics' ? 'Import metrics CSV' : 'Import lab results CSV') + '</h3>' +
     '<div class="msub">' + (kind === 'metrics' ? 'One row per day, any number of metric columns' : 'One row per result: date, marker, value, and optionally unit') + '</div></div>' +
-    '<button class="mclose" onclick="closeModal()">' + ico('x') + '</button></div>' +
+    '<button class="mclose" aria-label="Close" onclick="closeModal()">' + ico('x') + '</button></div>' +
     '<div class="field"><label>CSV file</label><input type="file" id="imp_file" accept=".csv,text/csv"></div>' +
     '<div id="imp_body"></div>'
   );

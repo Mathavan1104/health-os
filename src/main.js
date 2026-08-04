@@ -142,7 +142,7 @@ function wireChrome(){
     const opts = x => LIB.map(x2 => '<option value="' + x2.i + '">' + esc(x2.n) + '</option>').join('');
     modal('<div class="row" style="align-items:flex-start"><div style="flex:1"><h3>Check any two compounds</h3>' +
       '<div class="msub">Screen a pair from the library, whether or not they are in your stack</div></div>' +
-      '<button class="mclose" onclick="closeModal()">' + ico('x') + '</button></div>' +
+      '<button class="mclose" aria-label="Close" onclick="closeModal()">' + ico('x') + '</button></div>' +
       '<div class="grid g2" style="gap:0 14px">' + ['a', 'b'].map(k => '<div class="field"><label>Compound ' + k.toUpperCase() + '</label>' +
         '<select id="c_' + k + '">' + opts() + '</select></div>').join('') + '</div>' +
       '<div class="row"><button class="btn pri" onclick="runPair()">Check</button><span class="sp"></span><button class="btn" onclick="closeModal()">Close</button></div>' +

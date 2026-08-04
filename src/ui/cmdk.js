@@ -13,13 +13,15 @@ export const VIEWS=[['today','Today','today'],['cal','Calendar','calendar'],['st
  ['ix','Interactions','alert'],['sys','Body Systems','body'],['lib','Compound Library','book'],
  ['labs','Biomarkers','drop'],['log','Journal','pen'],['viz','Insights','chart'],
  ['proto','Protocols','checks'],['set','Data & Settings','settings']];
-let cmdSel=0,cmdRows=[];
+let cmdSel=0,cmdRows=[],cmdLastFocus=null;
 
 export function cmdOpen(){
+  cmdLastFocus=document.activeElement;
   $('#cmdk').classList.add('on'); document.body.style.overflow='hidden';
   const i=$('#cmdInput'); i.value=''; cmdSel=0; cmdFilter(''); setTimeout(()=>i.focus(),40);
 }
-export function cmdClose(){$('#cmdk').classList.remove('on');document.body.style.overflow=''}
+export function cmdClose(){$('#cmdk').classList.remove('on');document.body.style.overflow='';
+  if(cmdLastFocus&&cmdLastFocus.focus){cmdLastFocus.focus();cmdLastFocus=null}}
 export function cmdFilter(q){
   q=(q||'').trim().toLowerCase(); const rows=[];
   const hit=s=>!q||s.toLowerCase().includes(q);
@@ -44,20 +46,22 @@ export function cmdFilter(q){
   let html='',lastG='';
   rows.forEach((r,i)=>{
     if(r.g!==lastG){html+='<div class="cmdgrp">'+esc(r.g)+'</div>';lastG=r.g}
-    html+='<div class="cmditem'+(i===cmdSel?' sel':'')+'" data-i="'+i+'">'+
+    html+='<div class="cmditem'+(i===cmdSel?' sel':'')+'" data-i="'+i+'" role="option" id="cmd-opt-'+i+'" aria-selected="'+(i===cmdSel)+'">'+
       '<span class="ic">'+ico(r.ic)+'</span><span class="nm">'+esc(r.nm)+'</span>'+
       '<span class="ds">'+esc(r.ds||'')+'</span></div>'});
   $('#cmdList').innerHTML=html||'<div class="empty" style="padding:34px"><b>Nothing matches</b>Try a compound name, a view, or an action.</div>';
   $('#cmdList').querySelectorAll('.cmditem').forEach(el=>{
     el.onmouseenter=()=>{cmdSel=+el.dataset.i;
-      $('#cmdList').querySelectorAll('.cmditem').forEach(x=>x.classList.toggle('sel',x===el))};
+      $('#cmdList').querySelectorAll('.cmditem').forEach(x=>{const sel=x===el;x.classList.toggle('sel',sel);x.setAttribute('aria-selected',sel)})};
     el.onclick=()=>cmdRun(+el.dataset.i)});
+  $('#cmdInput').setAttribute('aria-activedescendant',rows.length?'cmd-opt-'+cmdSel:'');
 }
 export function cmdRun(i){const r=cmdRows[i]; if(!r)return; cmdClose(); setTimeout(()=>r.run(),60)}
 export function cmdMove(d){
   if(!cmdRows.length)return; cmdSel=(cmdSel+d+cmdRows.length)%cmdRows.length;
   const els=$('#cmdList').querySelectorAll('.cmditem');
-  els.forEach((x,i)=>x.classList.toggle('sel',i===cmdSel));
+  els.forEach((x,i)=>{x.classList.toggle('sel',i===cmdSel);x.setAttribute('aria-selected',i===cmdSel)});
+  $('#cmdInput').setAttribute('aria-activedescendant','cmd-opt-'+cmdSel);
   const cur=els[cmdSel]; if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:'nearest'});
 }
 

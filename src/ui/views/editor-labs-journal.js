@@ -24,7 +24,7 @@ export function openEdit(id,refId){
   const f=it.freq||{t:'daily'};
   modal('<div class="row" style="align-items:flex-start"><div style="flex:1"><h3>'+(ex?'Edit ':'Add ')+'compound</h3>'+
    '<div class="msub">'+(l?'From library: '+esc(l.n)+' · typical '+esc(l.d):'Custom entry — add mechanism tags so the interaction engine can screen it')+'</div></div>'+
-   '<button class="mclose" onclick="closeModal()">'+ico('x')+'</button></div>'+
+   '<button class="mclose" aria-label="Close" onclick="closeModal()">'+ico('x')+'</button></div>'+
    (l?'':'<div class="field"><label>Search the library instead</label><input type="text" id="e_search" placeholder="Type a name — e.g. magnesium, sertraline, ashwagandha…" oninput="libPick(this.value)"><div id="e_picks"></div></div>')+
    '<div class="grid g2" style="gap:0 14px">'+
    '<div class="field"><label>Name</label><input type="text" id="e_name" value="'+esc(it.name)+'"></div>'+
@@ -114,7 +114,7 @@ export function renderLabs(){
       '<td class="num">'+esc(r.value)+' '+esc(r.unit||'')+
       (dv!==null?' <span class="tag" style="color:'+(dv>0?'#5eead4':'#fdba74')+'">'+(dv>0?'+':'')+(+dv.toFixed(2))+'</span>':'')+'</td>'+
       '<td style="color:var(--ink2)">'+esc(r.note||'')+'</td>'+
-      '<td style="text-align:right"><button class="btn sm" onclick="delLab(\''+r.id+'\')">'+ico('trash')+'</button></td></tr>'}).join('')+'</tbody></table>'
+      '<td style="text-align:right"><button class="btn sm" aria-label="Delete result" onclick="delLab(\''+r.id+'\')">'+ico('trash')+'</button></td></tr>'}).join('')+'</tbody></table>'
     :'<div class="empty"><div class="big">'+ico('drop')+'</div><b>No results logged</b>Bloodwork is the only way to know whether any of this is doing what you think it is.<br><br><button class="btn pri" onclick="openLab()">'+ico('plus')+'Log a result</button></div>';
   const want=new Set();
   for(const it of active()){const l=it.ref?libOf(it.ref):null; if(l&&l.lab)l.lab.forEach(m=>{if(m!=='—')want.add(m)})}
@@ -126,7 +126,7 @@ export function renderLabs(){
 export function openLab(pre){
   modal('<div class="row" style="align-items:flex-start"><div style="flex:1"><h3>Log a result</h3>'+
    '<div class="msub">Use your lab\'s own reference range — they vary between labs and assays</div></div>'+
-   '<button class="mclose" onclick="closeModal()">'+ico('x')+'</button></div>'+
+   '<button class="mclose" aria-label="Close" onclick="closeModal()">'+ico('x')+'</button></div>'+
    '<div class="grid g2" style="gap:0 14px">'+
    '<div class="field"><label>Date</label><input type="date" id="l_date" value="'+today()+'"></div>'+
    '<div class="field"><label>Marker</label><input type="text" id="l_marker" list="mklist" value="'+esc(pre||'')+'" placeholder="e.g. 25(OH)D">'+
@@ -263,7 +263,7 @@ export function renderSet(){
       '<select onchange="S.mission.milestones['+i+'].dir=this.value;save();render()" style="width:100px">'+
       '<option value="below"'+(ms.dir==='below'?' selected':'')+'>at or below</option>'+
       '<option value="above"'+(ms.dir==='above'?' selected':'')+'>at or above</option></select>'+
-      '<button class="btn sm dgr" onclick="S.mission.milestones.splice('+i+',1);save();render()">'+ico('trash')+'</button></div>').join('')+
+      '<button class="btn sm dgr" aria-label="Delete milestone" onclick="S.mission.milestones.splice('+i+',1);save();render()">'+ico('trash')+'</button></div>').join('')+
     '<button class="btn sm" onclick="S.mission.milestones.push({k:\'m\'+Date.now(),n:\'New milestone\',met:\'sleepH\',target:8,dir:\'above\'});save();render()">'+ico('plus')+'Add milestone</button>'+
     '<div class="hint">Milestones read from your biomarkers and metrics automatically — a milestone named after a lab marker or metric key will track itself.</div>';
 
@@ -323,13 +323,32 @@ export function printSheet(){
 }
 /* ---------------------------- MODAL ---------------------------- */
 /** `cls==='wide'` toggles the wider monograph layout — added on top of the
- *  original single-width modal. */
+ *  original single-width modal. Also traps Tab inside the modal and returns
+ *  focus to whatever triggered it on close, since the modal is rendered via
+ *  raw innerHTML and would otherwise leave keyboard focus stranded. */
+let modalLastFocus=null;
+const FOCUSABLE='button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
+function trapModalTab(e){
+  if(e.key!=='Tab')return;
+  const m=$('#modal'),els=m.querySelectorAll(FOCUSABLE);
+  if(!els.length)return;
+  const first=els[0],last=els[els.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+}
 export function modal(html,cls){
+  modalLastFocus=document.activeElement;
   $('#modal').innerHTML=html;$('#mask').classList.add('on');document.body.style.overflow='hidden';
   const m=$('#modal');
   m.classList.toggle('wide',cls==='wide');
+  document.removeEventListener('keydown',trapModalTab);
+  document.addEventListener('keydown',trapModalTab);
+  const first=m.querySelector(FOCUSABLE);
+  (first||m).focus();
 }
-export function closeModal(){$('#mask').classList.remove('on');document.body.style.overflow=''}
+export function closeModal(){$('#mask').classList.remove('on');document.body.style.overflow='';
+  document.removeEventListener('keydown',trapModalTab);
+  if(modalLastFocus&&modalLastFocus.focus){modalLastFocus.focus();modalLastFocus=null}}
 
 export function runPair(){
   const a=libOf($('#c_a').value),b=libOf($('#c_b').value);

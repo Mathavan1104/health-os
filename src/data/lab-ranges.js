@@ -2,7 +2,7 @@
    BIOMARKER TRENDS — general adult ranges only. Your lab's range wins.
    ========================================================================== */
 import { S, $, esc } from '../state/store.js';
-import { lineSVG } from '../ui/charts.js';
+import { lineSVG, withSkeleton } from '../ui/charts.js';
 
 export const RANGES={'25(OH)D':[30,60,'ng/mL'],'Ferritin':[30,300,'ng/mL'],'B12':[300,900,'pg/mL'],
  'Homocysteine':[5,10,'µmol/L'],'TSH':[0.4,4,'mIU/L'],'HbA1c':[4,5.6,'%'],'Fasting glucose':[70,99,'mg/dL'],
@@ -11,6 +11,10 @@ export const RANGES={'25(OH)D':[30,60,'ng/mL'],'Ferritin':[30,300,'ng/mL'],'B12'
  'Creatinine':[0.7,1.3,'mg/dL'],'eGFR':[90,140,'mL/min'],'Potassium':[3.5,5.1,'mmol/L'],
  'Haematocrit':[38,50,'%'],'IGF-1':[80,250,'ng/mL'],'Total testosterone':[300,1000,'ng/dL'],'INR':[2,3,'target range on warfarin']};
 export function renderMarkerCharts(){
+  if(!$('#labCharts'))return;
+  withSkeleton('labCharts',()=>renderMarkerChartsNow());
+}
+function renderMarkerChartsNow(){
   const el=$('#labCharts'); if(!el)return;
   const by={};
   S.labs.forEach(r=>{const v=parseFloat(r.value); if(isNaN(v))return;(by[r.marker]=by[r.marker]||[]).push({d:r.date,v,u:r.unit})});

@@ -274,7 +274,7 @@ export function previewIx(id){
   const flags=computeFlags([...active(),fake]).filter(f=>!f.ids||f.ids.includes('__preview'));
   modal('<div class="row" style="align-items:flex-start"><div style="flex:1"><h3>Adding '+esc(x.n)+'</h3>'+
     '<div class="msub">Screened against your '+active().length+' active compounds</div></div>'+
-    '<button class="mclose" onclick="closeModal()">'+ico('x')+'</button></div>'+
+    '<button class="mclose" aria-label="Close" onclick="closeModal()">'+ico('x')+'</button></div>'+
     (flags.length?flags.map(f=>ixCard(f)).join(''):'<div class="empty">No mechanism conflicts found with your current stack.<div style="font-size:11px;margin-top:6px">This is not clearance — it only means none of the encoded rules matched.</div></div>')+
     '<div class="row" style="margin-top:14px"><button class="btn pri" onclick="closeModal();openEdit(null,\''+x.i+'\')">Add anyway</button>'+
     '<button class="btn" onclick="openMono(\''+x.i+'\')">Back</button></div>');

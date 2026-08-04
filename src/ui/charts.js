@@ -10,6 +10,18 @@ export const RAF=(window.requestAnimationFrame||(f=>setTimeout(()=>f(NOW()),16))
 export const NOW=()=>(window.performance&&performance.now?performance.now():Date.now());
 export const CATCOL=c=>(CATS[c]||{}).c||'#64748b';
 
+/** Renders a skeleton into a container, then defers the real (possibly
+ *  expensive — ridge regression, many lab points) render to the next
+ *  animation frame so the skeleton actually gets a chance to paint instead
+ *  of being overwritten in the same synchronous tick. Gated on
+ *  dataset.ready so re-renders of an already-populated panel (e.g. moving
+ *  a slider) don't re-flash the skeleton every time. */
+export function withSkeleton(id,compute){
+  const el=$('#'+id); if(!el)return;
+  if(!el.dataset.ready)el.innerHTML='<div class="sk b"></div><div class="sk t"></div><div class="sk s"></div>';
+  RAF(()=>{compute();el.dataset.ready='1'});
+}
+
 /* --- animated number --- */
 export function countUp(el,to,suffix){
   if(!el)return; const from=parseFloat(el.dataset.v||'0')||0; el.dataset.v=to;
