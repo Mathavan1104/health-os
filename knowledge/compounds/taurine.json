@@ -12,5 +12,46 @@
     "iupacName": "2-aminoethanesulfonic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Sulfonic acid amino acid derivative",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement. Underwent a major surge of scientific and public interest after a 2023 Science paper proposed it as a driver of aging; that specific claim has since been substantially challenged by follow-up research (see evidence.human below).",
+  "mechanism": "Functions as an osmolyte and calcium-flux modulator across cell membranes, acts as an agonist at glycine receptors, and conjugates bile acids in the liver (taurocholic acid) as part of normal bile physiology.",
+  "targets": { "primary": ["Glycine receptor (agonist)"], "secondary": ["Cellular osmoregulation", "Calcium-channel modulation"] },
+  "receptors": ["Glycine receptor"],
+  "pathways": ["Bile acid conjugation", "Osmoregulation"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver (bile conjugation)", "Cardiovascular system", "Skeletal muscle"],
+  "biomarkers": ["Blood pressure", "Triglycerides"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Modest reduction in blood pressure and triglycerides in short-term human trials"],
+    "sideEffects": ["Well tolerated at typical gram doses"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Mild blood-pressure-lowering effect is additive with antihypertensive medication."
+  ],
+  "evidence": {
+    "human": "This compound's evidence picture changed substantially between 2023 and 2025, and both sides deserve to be represented honestly. The 2023 Science paper (Singh et al., 'Taurine deficiency as a driver of aging') reported that taurine supplementation extended healthy lifespan in worms, rodents and non-human primates, and included a large human cross-sectional correlation (~12,000 adults) — but the authors themselves stated this correlational human data could not establish causation. Since then: a 2025 Science paper directly examining whether taurine is a valid aging biomarker ('Is taurine an aging biomarker?') found that blood taurine levels actually rise or stay flat with age across humans, monkeys, and mice rather than declining, undermining the premise that falling taurine drives aging, and found no association between circulating taurine and age, muscle mass, strength, physical performance, or mitochondrial function in humans. A 2025 Aging Cell paper independently reported experimental evidence against taurine deficiency as a driver of human aging. Separately, a 2024 meta-analysis of 25 randomised trials (~1,000 people) found taurine supplementation lowered systolic blood pressure by roughly 4 mmHg and triglycerides by about 18 mg/dL — real, modest short-term physiological effects, but with no data on hard outcomes like heart attacks, mortality, or biological age. The honest summary is: real modest cardiometabolic effects are supported by RCT data, but the 2023 'taurine drives aging' narrative that drove much of the recent supplement interest has been substantially undercut by 2025 follow-up work.",
+    "animal": "The original 2023 paper's rodent and primate lifespan/healthspan findings remain the basis for ongoing interest, though the biomarker premise behind them has been challenged by 2025 follow-up studies as described above.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a single-value regulatory-label standard.",
+    "bioavailability": "Well absorbed orally.",
+    "metabolism": "Endogenously synthesised from cysteine; also obtained from the diet, particularly animal protein.",
+    "elimination": "Renal."
+  },
+  "dosing": { "rangesFromLiterature": "1–3 g/day in the trials reviewed above.", "notes": "" },
+  "unknowns": ["Whether any of the modest short-term cardiometabolic benefits translate into hard long-term outcomes (cardiovascular events, mortality, biological age) remains untested by the current trial literature.", "The aging-biomarker question itself is now genuinely unsettled following the 2025 contradicting findings."],
+  "safetyNotes": "This is a useful example of how quickly a single high-profile paper's framing can outrun the evidence — the 2023 'anti-aging' narrative should now be read alongside the 2025 findings that directly challenge its core premise, not in isolation.",
+  "references": [
+    { "title": "Taurine deficiency as a driver of aging (Science, 2023)", "url": "https://www.science.org/doi/10.1126/science.abn9257", "type": "primary_study" },
+    { "title": "Is taurine an aging biomarker? (Science, 2025)", "url": "https://www.science.org/doi/10.1126/science.adl2116", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["amino-acid", "aging", "cardiometabolic", "contested-evidence", "otc"],
+  "lastVerified": "2026-08-05"
 }

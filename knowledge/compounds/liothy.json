@@ -14,5 +14,46 @@
     "iupacName": "(2S)-2-amino-3-[4-(4-hydroxy-3-iodophenoxy)-3,5-diiodophenyl]propanoic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Thyroid hormone replacement (synthetic T3)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved for hypothyroidism, particularly where T4 alone is judged inadequate, and used off-label as an augmentation strategy in treatment-resistant depression.",
+  "mechanism": "Synthetic form of triiodothyronine (T3), the biologically active thyroid hormone. Unlike levothyroxine (T4), which requires peripheral deiodination to become active, liothyronine acts directly at nuclear thyroid hormone receptors without that conversion step. T3 and T4 diffuse into the cell nucleus and bind thyroid receptor proteins on DNA, activating transcription of target genes. Because T3 is not firmly protein-bound in serum and has a much shorter half-life than T4, dosing produces sharper peaks and troughs rather than the flat, buffered levels T4 provides.",
+  "targets": { "primary": ["Thyroid hormone receptor"], "secondary": [] },
+  "receptors": ["Thyroid hormone receptor"],
+  "pathways": ["Thyroid hormone signalling"],
+  "neurotransmitters": [],
+  "hormones": ["Triiodothyronine (T3)", "TSH (suppressed via negative feedback)"],
+  "organs": ["Heart", "Bone", "Brain"],
+  "biomarkers": ["TSH (unreliable as a sole guide on T3-containing regimens)", "Free T3", "Free T4", "Resting heart rate", "Bone density (with long-term use)"],
+  "diseases": ["Hypothyroidism (T4-inadequate cases)", "Treatment-resistant depression (off-label augmentation)"],
+  "effects": {
+    "expected": ["Rapid onset of thyroid hormone effect (within hours, per the FDA label) compared to T4's gradual onset"],
+    "sideEffects": ["Palpitations", "Tremor", "Anxiety", "Atrial fibrillation risk with over-replacement", "Accelerated bone loss with chronic over-replacement"]
+  },
+  "contraindications": ["Untreated adrenal insufficiency", "Uncorrected thyrotoxicosis", "Recent myocardial infarction (relative, given cardiac stimulant effect)"],
+  "interactions": [
+    "Same absorption-blocking interactions as levothyroxine: calcium, iron, magnesium, and high-fibre or high-coffee intake reduce absorption — fasted dosing, separated from other substances, is standard practice.",
+    "Additive cardiac stimulant burden with other stimulants given T3's more pronounced cardiac effect relative to T4."
+  ],
+  "evidence": {
+    "human": "Long clinical use and pharmacokinetic characterisation support the FDA-approved hypothyroidism indication. Which patients genuinely benefit from combination T4/T3 therapy over T4 alone remains an active, unresolved controversy in endocrinology — the FDA label and pharmacology reviews document liothyronine's rapid onset and short half-life, but comparative outcome trials versus T4-alone are mixed.",
+    "animal": "Not applicable in the same sense as a novel compound — liothyronine is a synthetic version of an endogenous human hormone.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Approximately 2.5 days — substantially shorter than T4's ~7.5 days.",
+    "bioavailability": "Almost completely absorbed orally — about 95% within 4 hours, per the FDA label. Onset of activity within a few hours; maximum pharmacologic response within 2–3 days.",
+    "metabolism": "Not firmly protein-bound in serum (unlike T4), which contributes to its faster onset and clearance.",
+    "elimination": "A portion of conjugated hormone reaches the colon unchanged and is eliminated in faeces; the remainder is cleared via standard hepatic/renal routes."
+  },
+  "dosing": { "rangesFromLiterature": "5–25 mcg/day, usually given in divided doses (FDA label).", "notes": "Because TSH lags and can be misleading on T3-containing regimens, timing of any blood draw relative to the dose changes the result — this is a genuine measurement pitfall, not just a dosing one." },
+  "unknowns": ["Which hypothyroid patients derive a genuine incremental benefit from adding T3 to T4 therapy, versus T4 alone, remains actively debated."],
+  "safetyNotes": "Much less forgiving than levothyroxine because of its short half-life and direct receptor activity — over-replacement risk (palpitations, atrial fibrillation, accelerated bone loss) rises with age and pre-existing cardiac disease.",
+  "references": [
+    { "title": "CYTOMEL (liothyronine sodium) — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/010379s054lbl.pdf", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["thyroid", "hormone-replacement", "t3", "narrow-therapeutic-index"],
+  "lastVerified": "2026-08-05"
 }

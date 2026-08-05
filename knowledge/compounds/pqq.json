@@ -14,5 +14,44 @@
     "iupacName": "4,5-dioxo-1H-pyrrolo[2,3-f]quinoline-2,7,9-tricarboxylic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Redox-active quinone cofactor",
+  "status": "otc",
+  "researchStatus": "Sold as a dietary supplement; not an approved drug for any indication.",
+  "mechanism": "A redox-active o-quinone that stimulates mitochondrial biogenesis primarily through activation of the CREB/PGC-1α signalling pathway: PQQ exposure phosphorylates CREB at serine 133, activates the PGC-1α gene promoter, and increases PGC-1α mRNA and protein expression. It can also enhance mitochondrial function via upregulation of SIRT3, and acts as a direct antioxidant.",
+  "targets": { "primary": ["CREB (phosphorylation)"], "secondary": ["PGC-1α", "SIRT3"] },
+  "receptors": [],
+  "pathways": ["CREB/PGC-1α signalling", "Mitochondrial biogenesis", "SIRT3 activation"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": [],
+  "biomarkers": [],
+  "diseases": ["Mild cognitive impairment (studied)"],
+  "effects": {
+    "expected": ["Increased PGC-1α expression and mitochondrial biogenesis markers", "Reported improvement in peak oxygen consumption in human supplementation studies"],
+    "sideEffects": ["Generally well tolerated at studied doses"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "Human supplementation has been reported to improve peak oxygen consumption and elevate PGC-1α protein content, alongside improved antioxidant status and reduced inflammatory markers. A randomised controlled trial examined medium-term PQQ (combined with dihydrogen) supplementation on mitochondrial biomarkers, brain metabolism, and cognition in elderly individuals with mild cognitive impairment. This is a real but still comparatively limited human RCT base relative to a fully established therapeutic.",
+    "animal": "Cell and animal studies established the CREB/PGC-1α/SIRT3 mechanism for mitochondrial biogenesis.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a formal regulatory-label standard.",
+    "bioavailability": "Orally absorbed; specific human bioavailability figures were not found to a regulatory-label standard.",
+    "metabolism": "Not established to a formal regulatory-label standard.",
+    "elimination": "Not established to a formal regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "10–20 mg/day in typical supplement use.", "notes": "" },
+  "unknowns": ["Whether the mitochondrial-biomarker changes seen in short/medium-term human trials translate into durable clinical benefit is not yet well established."],
+  "safetyNotes": "Generally well tolerated at studied doses; the human evidence base, while real and growing, is still smaller than for the FDA-approved compounds in this database.",
+  "references": [
+    { "title": "Pyrroloquinoline quinone stimulates mitochondrial biogenesis through cAMP response element-binding protein phosphorylation and increased PGC-1alpha expression (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/19861415/", "type": "primary_study" },
+    { "title": "The impact of six-week dihydrogen-pyrroloquinoline quinone supplementation on mitochondrial biomarkers, brain metabolism, and cognition in elderly individuals with mild cognitive impairment: a randomized controlled trial (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12878601/", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["mitochondrial", "pgc-1a", "antioxidant", "otc"],
+  "lastVerified": "2026-08-05"
 }

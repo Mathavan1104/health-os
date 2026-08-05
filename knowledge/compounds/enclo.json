@@ -12,5 +12,44 @@
     "iupacName": "2-[4-[(E)-2-chloro-1,2-diphenylethenyl]phenoxy]-N,N-diethylethanamine",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Selective estrogen receptor modulator (SERM)",
+  "status": "investigational",
+  "researchStatus": "NOT FDA-approved for any indication. The branded formulation (Androxal) received a Complete Response Letter from the FDA in 2015, which cited inadequate study design and insufficient demonstration of clinical benefit; the FDA recommended further Phase 3 studies that were never completed. It is currently available only through compounding pharmacies by prescription.",
+  "mechanism": "Clomiphene citrate is a racemic mixture of two isomers, zuclomiphene (cis) and enclomiphene (trans), with materially different pharmacology. Enclomiphene is the more anti-estrogenic of the two: it antagonises estrogen receptors at the hypothalamus and pituitary, reducing the negative feedback that estrogen normally exerts on the hypothalamic-pituitary-gonadal axis. This raises LH and FSH output, which in turn raises endogenous testosterone production and supports spermatogenesis — the opposite HPG-axis effect from exogenous testosterone, which suppresses LH/FSH.",
+  "targets": { "primary": ["Estrogen receptor (hypothalamic/pituitary, antagonist)"], "secondary": [] },
+  "receptors": ["Estrogen receptor"],
+  "pathways": ["Hypothalamic-pituitary-gonadal (HPG) axis (stimulated)"],
+  "neurotransmitters": [],
+  "hormones": ["LH (raised)", "FSH (raised)", "Testosterone (raised, endogenous)", "Estradiol"],
+  "organs": ["Hypothalamus", "Pituitary", "Testes"],
+  "biomarkers": ["Total and free testosterone", "Estradiol", "LH", "FSH", "Semen analysis", "Haematocrit"],
+  "diseases": ["Male hypogonadism (secondary, HPG-axis-intact)"],
+  "effects": {
+    "expected": ["Raised LH, FSH, and endogenous testosterone within 1–2 weeks; sperm parameter changes take 3+ months"],
+    "sideEffects": ["Visual disturbances", "Mood changes", "Raised estradiol (though less than clomiphene overall)"]
+  },
+  "contraindications": ["Primary testicular failure (requires an intact HPG axis to work at all)"],
+  "interactions": [],
+  "evidence": {
+    "human": "A head-to-head comparison found enclomiphene produced a greater median testosterone increase than clomiphene (166 ng/dL vs 98 ng/dL), with a significantly smaller rise in estradiol and fewer adverse effects (decreased libido, reduced energy, mood changes) than clomiphene. However, the pivotal trials submitted to the FDA were judged inadequate for approval, and no completed Phase 3 programme has followed the 2015 Complete Response Letter — this is real but incomplete regulatory-grade evidence, not the same standing as an approved drug.",
+    "animal": "Not the primary evidence base for this compound given the amount of available human pharmacology data from the clomiphene/enclomiphene comparison literature.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to FDA-label standard given the absence of an approved product; reported as shorter than zuclomiphene's, which is one proposed reason for its more favourable side-effect profile relative to racemic clomiphene.",
+    "bioavailability": "Not established to FDA-label standard.",
+    "metabolism": "Hepatic, consistent with other triphenylethylene SERMs.",
+    "elimination": "Not established to FDA-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "12.5–25 mg/day in protocols reported in the clinical and compounding-pharmacy literature — not an FDA-approved dose.", "notes": "Available only via compounding pharmacies; purity and dose accuracy are not backed by the same manufacturing oversight as an approved drug." },
+  "unknowns": ["Long-term safety data beyond a few years are absent, and bone and cardiovascular outcomes with sustained use are unstudied.", "Whether the FDA will ultimately approve any enclomiphene product is unresolved — no active Phase 3 programme has been confirmed as completed."],
+  "safetyNotes": "This manipulates a hormonal feedback loop and needs monitoring like any endocrine therapy — it is not a lifestyle supplement, and its regulatory status (not approved, compounded-only) is a real access and quality-control consideration distinct from its pharmacology.",
+  "references": [
+    { "title": "British Society of Sexual Medicine: Position Statement for the Potential Use of Enclomiphene in the Treatment of Male Hypogonadism (World Journal of Men's Health)", "url": "https://wjmh.org/DOIx.php?id=10.5534%2Fwjmh.250395", "type": "clinical_guideline" },
+    { "title": "Safety and efficacy of enclomiphene and clomiphene for hypogonadal men (Translational Andrology and Urology)", "url": "https://tau.amegroups.org/article/view/129106/html", "type": "review" }
+  ],
+  "confidence": "medium",
+  "tags": ["serm", "hpg-axis", "testosterone", "not-fda-approved", "compounded"],
+  "lastVerified": "2026-08-05"
 }

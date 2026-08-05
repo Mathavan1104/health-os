@@ -12,5 +12,45 @@
     "iupacName": "(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Essential amino acid",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement and essential dietary amino acid; briefly withdrawn from the US market in 1989–1990 due to a manufacturing-contamination crisis (see safetyNotes) before being restored.",
+  "mechanism": "Precursor to 5-HTP, which is in turn converted to serotonin; also feeds the separate kynurenine metabolic pathway, which is the major route (quantitatively larger than the serotonin pathway) for tryptophan breakdown and produces its own bioactive metabolites.",
+  "targets": { "primary": ["Tryptophan hydroxylase (rate-limiting step to serotonin, via 5-HTP)"], "secondary": ["Kynurenine pathway enzymes"] },
+  "receptors": [],
+  "pathways": ["Serotonin synthesis", "Kynurenine pathway"],
+  "neurotransmitters": ["Serotonin"],
+  "hormones": [],
+  "organs": ["Brain", "Gut (kynurenine pathway activity)"],
+  "biomarkers": [],
+  "diseases": [],
+  "effects": {
+    "expected": ["Support for sleep onset and mood via the serotonin pathway"],
+    "sideEffects": ["Sedation"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Serotonin syndrome risk when combined with SSRIs, SNRIs, MAOIs, triptans, tramadol, or St John's Wort — the same mechanism and risk class as 5-HTP, since tryptophan is directly upstream of it."
+  ],
+  "evidence": {
+    "human": "Long history of use and study as an essential amino acid and sleep/mood aid via the serotonin pathway. Its most significant historical safety event was NOT a property of tryptophan itself: in late 1989 an epidemic of eosinophilia-myalgia syndrome (EMS) — several thousand cases and 36 deaths — was traced specifically to L-tryptophan manufactured by a single company, Showa Denko K.K. of Japan, using a genetically modified bacterial strain (Bacillus amyloliquefaciens) introduced in December 1988; batches also bypassed a filtration step and used reduced purification during the outbreak period. Of six manufacturers supplying L-tryptophan at the time, only Showa Denko's product was associated with illness, and the causal agent was one or more trace manufacturing contaminants, not the amino acid itself. This is documented in a New England Journal of Medicine investigation and remains the textbook example of a supplement-safety crisis caused by a manufacturing failure rather than the substance itself.",
+    "animal": "Not the primary evidence base for this compound given its status as an essential dietary amino acid with an extensive human literature.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a single regulatory-label standard.",
+    "bioavailability": "Well absorbed orally as a standard amino acid.",
+    "metabolism": "Converted via tryptophan hydroxylase to 5-HTP then serotonin (a minor pathway by volume), or via the kynurenine pathway (the major route).",
+    "elimination": "Standard amino acid catabolism and renal clearance of metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "500–2,000 mg at night.", "notes": "" },
+  "unknowns": [],
+  "safetyNotes": "The 1989–90 EMS crisis is the single most important historical fact about this compound, and it is frequently mischaracterised online as 'tryptophan is dangerous' rather than the more accurate 'one manufacturer's contaminated batches caused a serious outbreak' — the distinction matters for interpreting the compound's actual safety profile today, though the sedation and serotonin-syndrome cautions remain genuinely relevant regardless of that history.",
+  "references": [
+    { "title": "An Investigation of the Cause of the Eosinophilia-Myalgia Syndrome Associated with Tryptophan Use (New England Journal of Medicine)", "url": "https://www.nejm.org/doi/full/10.1056/NEJM199008093230601", "type": "primary_study" }
+  ],
+  "confidence": "high",
+  "tags": ["amino-acid", "serotonin", "sleep", "serotonin-syndrome-risk", "otc"],
+  "lastVerified": "2026-08-05"
 }

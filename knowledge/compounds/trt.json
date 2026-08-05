@@ -12,5 +12,48 @@
     "iupacName": "(8R,9S,10R,13S,14S,17S)-17-hydroxy-10,13-dimethyl-1,2,6,7,8,9,11,12,14,15,16,17-dodecahydrocyclopenta[a]phenanthren-3-one",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Androgen (endogenous steroid hormone, exogenous replacement)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved for diagnosed male hypogonadism (primary or secondary). Not approved as a general anti-ageing or performance therapy for men with normal endogenous levels. In 2025 the FDA removed the class-wide cardiovascular black-box warning from testosterone products after the 2023 TRAVERSE trial provided reassuring cardiovascular safety data in hypogonadal men.",
+  "mechanism": "Androgen receptor agonist that restores physiological testosterone signalling in diagnosed hypogonadism. Exogenous testosterone suppresses the hypothalamic-pituitary-gonadal axis via negative feedback, reducing endogenous LH/FSH and therefore endogenous testosterone production and spermatogenesis — the mechanistic reason TRT differs fundamentally from HPG-axis-preserving approaches like enclomiphene or hCG.",
+  "targets": { "primary": ["Androgen receptor"], "secondary": ["Aromatase (peripheral conversion to estradiol)"] },
+  "receptors": ["Androgen receptor", "Estrogen receptor (via aromatisation)"],
+  "pathways": ["Hypothalamic-pituitary-gonadal (HPG) axis (suppressed)", "Erythropoiesis (stimulated)"],
+  "neurotransmitters": [],
+  "hormones": ["Testosterone", "LH (suppressed)", "FSH (suppressed)", "Estradiol (via aromatisation)"],
+  "organs": ["Testes (endogenous production suppressed)", "Bone marrow (erythropoiesis)", "Prostate", "Cardiovascular system"],
+  "biomarkers": ["Total and free testosterone", "Haematocrit", "PSA", "Estradiol", "LH/FSH"],
+  "diseases": ["Male hypogonadism (primary or secondary)"],
+  "effects": {
+    "expected": ["Restoration of libido, energy, muscle mass, and mood toward normal in diagnosed hypogonadism"],
+    "sideEffects": ["Erythrocytosis (elevated haematocrit)", "Acne", "Fluid retention", "Worsened sleep apnoea", "Suppressed fertility"]
+  },
+  "contraindications": ["Untreated or suspected prostate/breast cancer", "Severe untreated sleep apnoea (relative)", "Desire to preserve fertility without concurrent HPG-axis support"],
+  "interactions": [
+    "Can potentiate the effect of oral anticoagulants, requiring closer INR monitoring.",
+    "Elevated haematocrit from testosterone therapy raises thromboembolic risk independent of other interactions.",
+    "May potentiate obstructive sleep apnoea, especially in patients with obesity or chronic lung disease."
+  ],
+  "evidence": {
+    "human": "Well-established randomised trial and long clinical-use evidence for symptomatic benefit in diagnosed hypogonadism. The 2023 TRAVERSE trial specifically addressed cardiovascular safety in hypogonadal men and its reassuring results led the FDA to remove the class-wide cardiovascular boxed warning in 2025.",
+    "animal": "Not applicable in the same sense as a novel compound — testosterone is the endogenous human androgen.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Varies substantially by formulation (injectable esters, gels, patches, pellets) — not a single fixed value.",
+    "bioavailability": "Formulation-dependent; oral unmodified testosterone has poor bioavailability due to first-pass hepatic metabolism, which is why most products are injectable, transdermal, or use alternative absorption routes.",
+    "metabolism": "Hepatic; partly aromatised to estradiol and reduced to dihydrotestosterone (DHT), both biologically active metabolites.",
+    "elimination": "Renal, primarily as glucuronide and sulfate conjugates."
+  },
+  "dosing": { "rangesFromLiterature": "Prescription only, individually titrated to symptoms and serum testosterone levels (FDA label) — there is no standard 'typical' dose independent of formulation and monitoring targets.", "notes": "Haematocrit should be checked before starting, again at 3–6 months, then annually; current guidance intervenes (dose reduction or phlebotomy) if haematocrit exceeds roughly 54%." },
+  "unknowns": ["Long-term prostate cancer risk in men without a prior diagnosis remains incompletely resolved despite reassuring cardiovascular data from TRAVERSE."],
+  "safetyNotes": "This is a supervised medical therapy requiring ongoing monitoring, not a wellness supplement — the fertility suppression is often only partially reversible after long-term use, and haematocrit elevation is a genuine, monitorable thrombosis risk.",
+  "references": [
+    { "title": "Testosterone Cypionate Injection — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/216318s000lbl.pdf", "type": "regulatory_label" },
+    { "title": "Testosterone therapy-induced erythrocytosis: can phlebotomy be justified? (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11466264/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["androgen", "hormone-replacement", "hypogonadism", "erythrocytosis-risk"],
+  "lastVerified": "2026-08-05"
 }

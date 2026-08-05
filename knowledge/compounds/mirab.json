@@ -14,5 +14,47 @@
     "iupacName": "2-(2-amino-1,3-thiazol-4-yl)-N-[4-[2-[[(2R)-2-hydroxy-2-phenylethyl]amino]ethyl]phenyl]acetamide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Beta-3 adrenergic receptor agonist",
+  "status": "prescription",
+  "researchStatus": "FDA-approved for overactive bladder. Beta-3-mediated brown adipose tissue activation is an active research interest for metabolic disease but is not an approved use, and the doses studied for that purpose exceed the approved bladder dose.",
+  "mechanism": "Selective agonist at the human beta-3 adrenergic receptor, which relaxes detrusor (bladder) smooth muscle during the storage phase of the fill-void cycle, increasing bladder capacity without the anticholinergic side-effect profile of older overactive-bladder drugs. Beta-3 adrenergic receptors are also expressed on brown adipose tissue, which is the mechanistic basis for research interest in mirabegron as a non-shivering thermogenesis / metabolic agent, separate from its approved urological use.",
+  "targets": { "primary": ["Beta-3 adrenergic receptor"], "secondary": ["CYP2D6 (as an inhibitor of this enzyme, not a target of it)"] },
+  "receptors": ["Beta-3 adrenergic receptor"],
+  "pathways": ["Adrenergic signalling", "Non-shivering thermogenesis (brown adipose tissue, research interest)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bladder (detrusor muscle)", "Brown adipose tissue"],
+  "biomarkers": ["Blood pressure"],
+  "diseases": ["Overactive bladder"],
+  "effects": {
+    "expected": ["Reduced urinary urgency/frequency and incontinence episodes"],
+    "sideEffects": ["Increased blood pressure", "Headache", "Nasopharyngitis", "Urinary tract infection"]
+  },
+  "contraindications": ["Severe uncontrolled hypertension"],
+  "interactions": [
+    "Moderate CYP2D6 inhibitor — raises levels of CYP2D6 substrates including metoprolol and many antidepressants.",
+    "Genotypic CYP2D6 poor metabolisers show modestly higher mirabegron exposure themselves (about 16–17% higher Cmax/AUC) than extensive metabolisers, though the FDA label indicates CYP2D6 and CYP3A4 play only a limited overall role in its elimination."
+  ],
+  "evidence": {
+    "human": "Multiple randomised placebo-controlled trials in overactive bladder support FDA approval. The brown-fat/metabolic research studies used doses higher than the approved bladder dose and observed meaningful cardiovascular effects at those higher doses — that use remains experimental, not an approved indication.",
+    "animal": "Preclinical work established beta-3 selectivity for detrusor muscle relaxation.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not explicitly separated from clearance data in the sources reviewed; total body clearance from plasma is approximately 57 L/h after IV administration, with renal clearance (~13 L/h) accounting for roughly a quarter of total clearance.",
+    "bioavailability": "Absolute oral bioavailability 29–35%; peak plasma concentration reached 3–4 hours after dosing; approximately 71% plasma protein bound.",
+    "metabolism": "In vitro data suggest a role for CYP2D6 and CYP3A4, but in vivo studies indicate these isoenzymes play only a limited role in overall elimination.",
+    "elimination": "Renal elimination is primarily via active tubular secretion plus glomerular filtration."
+  },
+  "dosing": { "rangesFromLiterature": "25–50 mg once daily (FDA label).", "notes": "Bladder symptom benefit typically assessed over 4–8 weeks. Research doses for metabolic/brown-fat effects exceed this and are experimental." },
+  "unknowns": ["Whether beta-3 agonism produces durable, tolerable metabolic benefit in humans at doses that don't raise blood pressure meaningfully is unresolved."],
+  "safetyNotes": "Blood pressure should be measured before and during treatment; avoid in severe uncontrolled hypertension. Its CYP2D6 inhibition is clinically relevant for anyone also taking metoprolol or many antidepressants.",
+  "references": [
+    { "title": "MYRBETRIQ (mirabegron) — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/213801s000lbl.pdf", "type": "regulatory_label" },
+    { "title": "Genetic Variation in CYP2D6, UGT1A4, SLC6A2 and SLCO1B1 Alters the Pharmacokinetics and Safety of Mirabegron (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11359404/", "type": "primary_study" }
+  ],
+  "confidence": "high",
+  "tags": ["beta-3-agonist", "overactive-bladder", "cyp2d6-inhibitor", "brown-fat"],
+  "lastVerified": "2026-08-05"
 }

@@ -14,5 +14,43 @@
     "iupacName": "[(E)-4-[(4-amino-2-methylpyrimidin-5-yl)methyl-formylamino]-3-[[(E)-2-[(4-amino-2-methylpyrimidin-5-yl)methyl-formylamino]-5-(2-methylpropanoyloxy)pent-2-en-3-yl]disulfanyl]pent-3-enyl] 2-methylpropanoate",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Synthetic thiamine (vitamin B1) disulphide derivative",
+  "status": "prescription",
+  "researchStatus": "Approved in France (brand name Arcalion, marketed since 1973) for psychoasthenia and functional fatigue/asthenic conditions. Not approved as a drug in the US, UK, or most other countries, where it is sold as a supplement or research chemical.",
+  "mechanism": "Two thiamine (vitamin B1) molecules joined by a disulphide bridge, which gives the combined molecule far greater lipophilicity and blood-brain-barrier penetration than thiamine itself. This raises central thiamine phosphate ester levels beyond what plain thiamine supplementation achieves, and is proposed to modulate dopaminergic and cholinergic transmission in the prefrontal cortex on top of its vitamin-cofactor role.",
+  "targets": { "primary": ["Thiamine-dependent enzyme cofactor pathways (via raised brain thiamine phosphate esters)"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Thiamine/cofactor metabolism", "Dopaminergic signalling (proposed)", "Cholinergic signalling (proposed)"],
+  "neurotransmitters": ["Dopamine", "Acetylcholine"],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": ["Psychoasthenia / functional fatigue (French-approved indication)", "Multiple sclerosis-related fatigue (studied)"],
+  "effects": {
+    "expected": ["Reduced subjective fatigue in some trial populations"],
+    "sideEffects": ["Rapid tolerance with continued daily use (widely reported)", "Reports of low mood on withdrawal after heavy continuous use (anecdotal, not from controlled trials)"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "A double-blind, placebo-controlled trial in multiple sclerosis patients found sulbutiamine significantly reduced total fatigue intensity scores and improved physical, cognitive, and psychosocial functioning subscales versus placebo. French trials from the late 1970s–80s, some double-blind and placebo-controlled, supported the original psychoasthenia indication. Evidence quality and effect size vary meaningfully across different fatigue-related populations studied — the MS trial is a genuine positive RCT result, but the overall literature beyond post-infectious fatigue and diabetic asthenia is comparatively thin by modern standards.",
+    "animal": "Not the primary evidence base for this compound given its long history of use as a modified vitamin in French clinical practice.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a modern regulatory-label standard.",
+    "bioavailability": "Substantially better brain penetration than thiamine itself, per its lipophilic disulphide-bridge structure — this is the core pharmacological rationale for using it instead of plain thiamine.",
+    "metabolism": "Cleaved to release thiamine centrally.",
+    "elimination": "Not established to a modern regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "200–600 mg/day, often cycled rather than taken continuously (French label dosing and reported practice).", "notes": "Tolerance building within 2–3 weeks of continuous daily use is the most consistently reported practical limitation, which is why cycling is common practice." },
+  "unknowns": ["Long-term effects of chronic continuous use, and the mechanism of the tolerance widely reported by users, are not well characterised in the published literature."],
+  "safetyNotes": "This is 'thiamine plus a delivery-enhancing modification', not a novel unrelated molecule — its safety profile is generally reassuring given its vitamin heritage, but that heritage does not by itself validate the dopaminergic/cholinergic claims specific to the modified molecule.",
+  "references": [
+    { "title": "Sulbutiamine shows promising results in reducing fatigue in patients with multiple sclerosis (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/28755683/", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["vitamin-derivative", "thiamine", "fatigue", "france-approved", "tolerance"],
+  "lastVerified": "2026-08-05"
 }

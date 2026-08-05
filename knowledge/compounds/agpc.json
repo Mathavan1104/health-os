@@ -6,7 +6,54 @@
   ],
   "libraryRef": "agpc",
   "identifiers": {
-    "unavailable": true,
-    "reason": "No PubChem CID found for this name or its aliases — likely a peptide mixture, biologic, or category label rather than a single defined chemical entity."
-  }
+    "pubchemCID": 657272,
+    "molecularFormula": "C8H20NO6P",
+    "molecularWeight": "257.22",
+    "smiles": "C[N+](C)(C)CCOP(=O)([O-])OC[C@@H](CO)O",
+    "inchiKey": "SUHOQUVVVLNYQR-MRVPVSSYSA-N",
+    "iupacName": "[(2R)-2,3-dihydroxypropyl] 2-(trimethylazaniumyl)ethyl phosphate",
+    "source": "PubChem PUG REST (manually verified — the automated name-matcher missed this one; confirmed directly against the live PubChem API under the synonym 'choline alfoscerate')",
+    "fetchedAt": "2026-08-05"
+  },
+  "class": "Choline donor (phospholipid-derived)",
+  "status": "otc",
+  "researchStatus": "Sold over-the-counter as a dietary supplement in most markets; also marketed as a prescription drug (choline alfoscerate) for cognitive impairment in some countries, including South Korea.",
+  "mechanism": "Crosses the blood-brain barrier and supplies choline, the rate-limiting substrate for acetylcholine synthesis, as well as for phosphatidylcholine membrane synthesis. This is the mechanistic basis for its use as a cognitive/cholinergic-support supplement and as a power-output aid.",
+  "targets": { "primary": ["Acetylcholine synthesis pathway (choline substrate supply)"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Cholinergic signalling", "Trimethylamine N-oxide (TMAO) production, via gut microbial metabolism of the choline moiety"],
+  "neurotransmitters": ["Acetylcholine"],
+  "hormones": [],
+  "organs": ["Brain", "Cardiovascular system (via TMAO pathway)"],
+  "biomarkers": ["TMAO (theoretical relevance given the cardiovascular association below)"],
+  "diseases": ["Cognitive impairment (studied, and an approved indication in some countries)"],
+  "effects": {
+    "expected": ["Increased choline availability for acetylcholine and phosphatidylcholine synthesis"],
+    "sideEffects": ["Headache from excess choline (commonly reported)"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Additive cholinergic effect with acetylcholinesterase inhibitors."
+  ],
+  "evidence": {
+    "human": "The evidence picture here is genuinely mixed and worth presenting as such rather than picking one side. A 2021 observational study, 'Association of L-α Glycerylphosphorylcholine With Subsequent Stroke Risk After 10 Years', found an association between GPC use and increased 10-year incident stroke risk in a South Korean cohort, and the authors recommended caution. A related mechanistic paper from the same research area, 'The Nutritional Supplement L-Alpha Glycerylphosphorylcholine Promotes Atherosclerosis', proposed that gut-microbial metabolism of GPC's choline moiety to trimethylamine N-oxide (TMAO) — a compound linked to platelet hyperreactivity and thrombosis in prior cardiovascular research — is the plausible mechanism connecting the two. However, more recent South Korean nationwide longitudinal data examining GPC use and dementia/stroke outcomes found GPC did NOT increase stroke risk in the overall population studied, and was associated with reduced risk of both dementia conversion and stroke in a subgroup with mild cognitive impairment that did not progress to dementia — a materially more reassuring finding that complicates the original 2021 signal rather than confirming it. This is an active, unresolved area, not a settled one in either direction.",
+    "animal": "Not the primary evidence base for this compound given the volume of available human observational data.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a uniform regulatory-label standard across the markets where it is sold.",
+    "bioavailability": "Well absorbed orally and crosses the blood-brain barrier, which is the basis for its use as a central choline source rather than a peripheral one.",
+    "metabolism": "Gut microbiota metabolise a portion of its choline moiety to trimethylamine, which is then oxidised hepatically to TMAO.",
+    "elimination": "Not established to a uniform regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "300–600 mg/day in typical supplement use.", "notes": "" },
+  "unknowns": ["Whether the stroke-risk association reflects a real causal TMAO-mediated mechanism, confounding in the observational cohorts, or is offset by the more recent reassuring dementia/stroke findings — this is not resolved by the current literature."],
+  "safetyNotes": "The honest position on this compound is genuine uncertainty: one well-cited observational study raised a real stroke-risk signal with a plausible TMAO mechanism, and a more recent, larger longitudinal analysis did not confirm increased risk and found protective associations in a subgroup. Neither should be presented as the final word.",
+  "references": [
+    { "title": "Association of L-α Glycerylphosphorylcholine With Subsequent Stroke Risk After 10 Years (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8613599/", "type": "primary_study" },
+    { "title": "The Nutritional Supplement L-Alpha Glycerylphosphorylcholine Promotes Atherosclerosis (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708068/", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["choline", "cholinergic", "tmao", "contested-evidence", "otc"],
+  "lastVerified": "2026-08-05"
 }

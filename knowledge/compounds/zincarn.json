@@ -14,5 +14,46 @@
     "iupacName": "zinc (2S)-2-(3-aminopropanoylamino)-3-imidazol-1-id-4-ylpropanoate",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Zinc-carnosine chelate complex",
+  "status": "otc",
+  "researchStatus": "CONFIRMED: approved as a gastric mucosal protective medicine in Japan (marketed for over 20 years there for gastric ulcer treatment), where it has genuine regulatory drug status, not merely supplement status. Sold as a dietary supplement elsewhere, including the US.",
+  "mechanism": "A chelate that adheres preferentially to ulcerated or damaged gastric mucosa and releases zinc and carnosine locally at the injury site — a local mucosal effect rather than simply a systemic zinc effect. Mechanistically, it is a potent inducer of heme oxygenase-1 (HO-1), an anti-oxidative-stress enzyme (HO-1 mRNA increased roughly 4-fold and protein roughly 3-fold in preclinical work), and separately increases heat-shock protein expression, provides antioxidant and antiapoptotic effects, inhibits inflammatory factor expression, and stimulates proliferation/migration of granulation tissue in injured epithelial cells.",
+  "targets": { "primary": ["Heme oxygenase-1 (HO-1, induction)"], "secondary": ["Heat-shock proteins (induction)"] },
+  "receptors": [],
+  "pathways": ["Antioxidant/anti-inflammatory mucosal defence", "Tissue repair/granulation"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Gastric mucosa", "Intestinal mucosa"],
+  "biomarkers": ["Zinc", "Copper (chronic zinc-load monitoring)"],
+  "diseases": ["Gastric ulcer (Japanese-approved indication)", "H. pylori (adjunct to eradication therapy)", "Oral mucositis", "Pressure ulcers (studied)"],
+  "effects": {
+    "expected": ["Gastric/intestinal mucosal protection and repair support", "Improved H. pylori eradication rates as an adjunct"],
+    "sideEffects": ["Generally well tolerated"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Counts toward total zinc intake — chronic use alongside other zinc products raises the same copper-depletion risk as any zinc supplementation."
+  ],
+  "evidence": {
+    "human": "Clinical evidence from Japanese trials supports modest benefit for gastric ulcer healing when combined with standard acid-suppressing medication, and improved H. pylori eradication rates as an adjunct therapy — both verified in clinical practice over decades of use in Japan. Beyond the gastric indication, it has also been studied for oral mucositis, taste disorders, and pressure ulcer healing (an 8-week open-label trial reported benefit), and a systematic review and dose-response meta-analysis of individual patient data has evaluated its efficacy and safety specifically for zinc deficiency.",
+    "animal": "Preclinical work established the HO-1 induction and heat-shock-protein mechanisms underlying its local mucosal-protective effect.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a locally-acting mucosal-adherent chelate; standard clinical dosing is 150 mg/day (116 mg L-carnosine + 34 mg zinc) per Japanese trial protocols.",
+    "bioavailability": "Delivers roughly 16–34 mg elemental zinc depending on the total dose used.",
+    "metabolism": "Not established to a single regulatory-label standard beyond its local mucosal-adherence mechanism.",
+    "elimination": "Zinc component follows standard renal/faecal mineral elimination pathways."
+  },
+  "dosing": { "rangesFromLiterature": "75–150 mg/day, delivering roughly 16–34 mg elemental zinc (standard Japanese clinical dosing is 150 mg/day).", "notes": "Same mineral-chelation timing considerations as any zinc product apply to co-administered medications." },
+  "unknowns": [],
+  "safetyNotes": "This is one of the more genuinely evidence-backed compounds in this 'research chemical adjacent' section of the database — real regulatory drug approval in Japan, decades of clinical use, and a systematic review/meta-analysis base, which is a materially stronger evidentiary position than most compounds sold purely as supplements.",
+  "references": [
+    { "title": "Polaprezinc (Zinc L-carnosine) is a potent inducer of anti-oxidative stress enzyme, heme oxygenase (HO)-1 — a new mechanism of gastric mucosal protection (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/19542683/", "type": "primary_study" },
+    { "title": "Efficacy and Safety of Polaprezinc (Zinc Compound) on Zinc Deficiency: A Systematic Review and Dose-Response Meta-Analysis of Randomized Clinical Trials Using Individual Patient Data (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7230469/", "type": "systematic_review" }
+  ],
+  "confidence": "high",
+  "tags": ["zinc", "gastric-protection", "japan-approved", "mucosal-repair", "otc"],
+  "lastVerified": "2026-08-05"
 }

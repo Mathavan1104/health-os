@@ -14,5 +14,45 @@
     "iupacName": "2-(2-oxo-4-phenylpyrrolidin-1-yl)acetamide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Racetam nootropic (stimulant-active)",
+  "status": "research_chemical",
+  "researchStatus": "Not approved in the US or UK; approved as Phenotropil in Russia. CONFIRMED on the current WADA Prohibited List, Section S6 (Stimulants), listed as a non-specified stimulant since 1998 — this claim was independently verified for this record, not merely repeated.",
+  "mechanism": "A phenyl-substituted analogue of piracetam. The phenyl group increases lipophilicity substantially and, unlike piracetam, gives it genuine stimulant-like activity attributed by Latvian Institute of Organic Synthesis research to dopamine transporter inhibition, on top of whatever AMPA/glutamatergic activity it shares with the racetam family.",
+  "targets": { "primary": ["Dopamine transporter (inhibition)"], "secondary": ["AMPA receptor (shared racetam-family activity, less characterised for this specific compound)"] },
+  "receptors": [],
+  "pathways": ["Dopaminergic signalling"],
+  "neurotransmitters": ["Dopamine"],
+  "hormones": [],
+  "organs": ["Brain", "Cardiovascular system (stimulant load)"],
+  "biomarkers": ["Blood pressure"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Stimulant-like alertness and reported cognitive benefit, more pronounced than other racetams due to the dopaminergic component"],
+    "sideEffects": ["Insomnia if dosed late", "Elevated blood pressure", "Rapid tolerance with daily use"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Additive stimulant load with other stimulants, raising heart rate and blood pressure."
+  ],
+  "evidence": {
+    "human": "A search of ClinicalTrials.gov in July 2026 returned zero registered studies using phenylpiracetam as an intervention, indicating essentially no formal Western clinical trial base. Russian clinical literature exists supporting its approval as Phenotropil but is not the primary evidence reviewed here.",
+    "animal": "Preclinical work supports the dopamine-transporter-inhibition mechanism for its stimulant character.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a Western regulatory-label standard.",
+    "bioavailability": "Reported as well absorbed orally in the Russian clinical literature.",
+    "metabolism": "Not established to a Western regulatory-label standard.",
+    "elimination": "Not established to a Western regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "100–200 mg, not used daily according to reported use.", "notes": "Tolerance develops within days of daily use — this is the most consistently reported practical limitation." },
+  "unknowns": ["Long-term cardiovascular effects of repeated stimulant-dose use are not characterised in Western trial literature."],
+  "safetyNotes": "This is the one compound in this racetam batch with a confirmed, specific anti-doping prohibition — treat that as settled rather than uncertain, unlike the WADA status of the other four racetams reviewed alongside it, which returned no listing.",
+  "references": [
+    { "title": "The Prohibited List — World Anti-Doping Agency", "url": "https://www.wada-ama.org/en/prohibited-list", "type": "regulatory_label" }
+  ],
+  "confidence": "medium",
+  "tags": ["racetam", "stimulant", "dopamine", "wada-banned", "not-fda-approved"],
+  "lastVerified": "2026-08-05"
 }

@@ -12,5 +12,46 @@
     "iupacName": "[7-(dimethylamino)phenothiazin-3-ylidene]-dimethylazanium chloride",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Phenothiazine dye / redox-active electron carrier",
+  "status": "prescription",
+  "researchStatus": "FDA-approved (as an IV product, e.g. Provayblue) for treatment of acquired methaemoglobinaemia, with orphan-drug designation and accelerated approval based on reduction of methaemoglobin within 1 hour of IV administration. Also used off-label/procedurally for parathyroid surgery visualisation, vasoplegic syndrome, ifosfamide-induced encephalopathy, and cyanide poisoning. Low-dose oral 'microdosing' for cognition/mitochondrial support is not an approved use.",
+  "mechanism": "Acts as an alternative electron carrier in the mitochondrial electron transport chain, bypassing complexes I–III to donate electrons directly to complex IV — at low doses this is proposed to function as an antioxidant, while at higher doses the same redox activity becomes pro-oxidant. Separately and critically, methylene blue is a potent, reversible inhibitor of monoamine oxidase-A (MAO-A), the enzyme that breaks down serotonin in the brain — this MAO-A inhibition is the mechanism behind its serious interaction with serotonergic drugs.",
+  "targets": { "primary": ["Mitochondrial electron transport chain (complex IV electron donation)"], "secondary": ["Monoamine oxidase-A (MAO-A, inhibition)"] },
+  "receptors": [],
+  "pathways": ["Mitochondrial electron transport", "Monoamine oxidase metabolism"],
+  "neurotransmitters": ["Serotonin (via MAO-A inhibition)"],
+  "hormones": [],
+  "organs": ["Blood (methaemoglobin reduction)", "Brain"],
+  "biomarkers": ["Methaemoglobin level (approved indication)"],
+  "diseases": ["Acquired methaemoglobinaemia", "Vasoplegic syndrome", "Ifosfamide-induced encephalopathy", "Cyanide poisoning"],
+  "effects": {
+    "expected": ["Rapid reduction of methaemoglobin to haemoglobin in its approved indication"],
+    "sideEffects": ["Turns urine and stools blue-green (harmless)", "Serious/fatal serotonin syndrome when combined with serotonergic drugs (see interactions)", "Haemolysis in G6PD deficiency"]
+  },
+  "contraindications": ["G6PD deficiency (risk of haemolysis)", "Known hypersensitivity"],
+  "interactions": [
+    "The FDA issued Drug Safety Communications (October 2011) specifically warning that methylene blue (and separately, linezolid, another MAO-inhibiting drug) can cause serious, sometimes fatal, serotonin syndrome when co-administered with serotonergic psychiatric medications — this is a documented, regulator-confirmed interaction, not a theoretical one. Reported cases clustered around intravenous doses of 1–8 mg/kg, often during parathyroid surgery, most commonly with concurrent SSRIs, SNRIs, or clomipramine."
+  ],
+  "evidence": {
+    "human": "Randomised and clinical evidence supports the FDA-approved methaemoglobinaemia indication (accelerated approval based on methaemoglobin reduction within 1 hour). The serotonin syndrome interaction is documented via FDA adverse event reporting system (AERS) review and published case literature, leading to the 2011 Drug Safety Communications. Low-dose oral 'microdosing' for cognition or mitochondrial support has essentially no controlled human trial base of its own — the approved-indication evidence does not transfer to that off-label use.",
+    "animal": "Preclinical work established the complex-IV electron-donation mechanism at the mitochondrial level.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a single-value standard across its various clinical uses; label-specific pharmacokinetics apply to the approved IV product.",
+    "bioavailability": "Approved product is intravenous; oral 'microdosing' pharmacokinetics are not established to a regulatory-label standard.",
+    "metabolism": "Reduced to leucomethylene blue and re-oxidised in a redox cycle central to its mechanism of action.",
+    "elimination": "Primarily renal, as methylene blue and its reduced/metabolite forms."
+  },
+  "dosing": { "rangesFromLiterature": "Approved IV dosing per the FDA label for methaemoglobinaemia; oral 'microdosing' protocols circulating online (commonly 0.5–4 mg) are not FDA-reviewed doses.", "notes": "Pharmaceutical-grade product only — aquarium-grade methylene blue is not manufactured to a standard fit for human use." },
+  "unknowns": ["Whether low-dose oral use for cognitive or mitochondrial purposes carries any of the same MAO-A-mediated interaction risk at those doses is not specifically studied — the serotonin syndrome cases in the literature are predominantly from higher IV procedural doses, and it would be a mistake to assume small oral doses are automatically exempt from the same mechanism."],
+  "safetyNotes": "This is one of the more serious interaction risks in this database: an FDA-confirmed, sometimes-fatal drug interaction via MAO-A inhibition, on a compound that is also sold and self-administered as an unregulated low-dose 'nootropic'. Anyone taking any serotonergic medication or supplement should treat methylene blue as contraindicated without medical clearance, regardless of the dose being considered.",
+  "references": [
+    { "title": "PROVAYBLUE (methylene blue) injection — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/204630s021lbl.pdf", "type": "regulatory_label" },
+    { "title": "Methylene Blue and the Risk of Serotonin Toxicity (Anesthesia Patient Safety Foundation)", "url": "https://www.apsf.org/article/methylene-blue-and-the-risk-of-serotonin-toxicity/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["maoi", "serotonin-syndrome-risk", "methemoglobinemia", "mitochondrial", "fda-approved-narrow-use"],
+  "lastVerified": "2026-08-05"
 }

@@ -10,7 +10,8 @@
     "lint": "eslint src",
     "kb:build": "node scripts/build-knowledge-db.mjs",
     "kb:fetch-ids": "node scripts/fetch-pubchem.mjs",
-    "kb:seed": "node scripts/seed-pilot.mjs"
+    "kb:seed": "node scripts/seed-pilot.mjs",
+    "kb:verify": "node scripts/verify-citations.mjs"
   },
   "devDependencies": {
     "eslint": "^9.15.0",

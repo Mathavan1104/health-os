@@ -14,5 +14,44 @@
     "iupacName": "3-[(trimethylazaniumyl)amino]propanoate",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Gamma-butyrobetaine hydroxylase inhibitor (metabolic modulator)",
+  "status": "prescription",
+  "researchStatus": "Manufactured in Latvia (brand name Mildronate) and used clinically in Latvia, Russia, and elsewhere in Eastern Europe for ischaemic conditions. Not approved in the US, UK, or EU. Added to the WADA Prohibited List on 1 January 2016 as a 'metabolic modulator', with the stated rationale that it can help supply muscles with more oxygen and that WADA had evidence of use by athletes intending to enhance performance.",
+  "mechanism": "Inhibits gamma-butyrobetaine hydroxylase, the enzyme that synthesises carnitine. Lowering carnitine synthesis reduces long-chain fatty-acid transport into mitochondria, shifting cellular metabolism away from fatty-acid oxidation and toward glucose oxidation — a more oxygen-efficient fuel source under ischaemic conditions, which is the rationale for its cardioprotective/anti-ischaemic use.",
+  "targets": { "primary": ["Gamma-butyrobetaine hydroxylase"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Carnitine biosynthesis", "Fatty acid oxidation (reduced)", "Glucose oxidation (favoured)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Heart", "Skeletal muscle"],
+  "biomarkers": [],
+  "diseases": ["Ischaemic heart disease (Eastern European clinical use)"],
+  "effects": {
+    "expected": ["Reported cardioprotective and anti-ischaemic effects, and improved exercise capacity in the clinical literature from its markets of use"],
+    "sideEffects": ["Not well characterised outside the Latvian/Russian literature"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "Clinical evidence base is almost entirely Latvian and Russian, published predominantly in those regions' medical literature, which is difficult for outside reviewers to independently appraise. Its anti-doping notoriety follows the January 2016 WADA ban and the resulting positive test by tennis player Maria Sharapova, who stated she had been taking it for roughly a decade for a legitimate prescribed medical reason before the ban took effect — the case became the most widely publicised illustration of the ban, and subsequent reporting found many other athletes, particularly from Eastern Europe, had also been using it, reflecting how embedded it was in that region's sports medicine before prohibition. Its extremely long tissue half-life meant many athletes tested positive for residual levels from use before the ban date, which became a genuine point of contention in several doping cases.",
+    "animal": "Preclinical work supports the gamma-butyrobetaine-hydroxylase-inhibition mechanism and the resulting metabolic fuel shift.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Reported as very long in tissue, such that it remains detectable in urine for months after stopping — this pharmacokinetic property is precisely what caught out several athletes who had used it before the 2016 ban took effect.",
+    "bioavailability": "Not established to a Western regulatory-label standard.",
+    "metabolism": "Not established to a Western regulatory-label standard.",
+    "elimination": "Long tissue retention with slow clearance, per its detectability in urine for months."
+  },
+  "dosing": { "rangesFromLiterature": "500–1,000 mg/day in its clinical use in Eastern Europe.", "notes": "" },
+  "unknowns": ["Independent, Western-standard trial data are essentially absent, making the true efficacy and safety profile harder to assess than for a drug with an internationally replicated evidence base."],
+  "safetyNotes": "The WADA prohibition and the Sharapova case are the most publicly documented facts about this compound, but they concern anti-doping status, not human safety per se — the underlying clinical evidence base remains genuinely thin from a Western regulatory-review standpoint regardless of the compound's real prescription use in its home region.",
+  "references": [
+    { "title": "Meldonium and the Prohibited List (PMC / NIH)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919179/", "type": "review" },
+    { "title": "Meldonium and the WADA Prohibited List (Australian Prescriber)", "url": "https://australianprescriber.tg.org.au/articles/meldonium-and-the-wada-prohibited-list.html", "type": "review" }
+  ],
+  "confidence": "medium",
+  "tags": ["metabolic-modulator", "cardioprotective", "wada-banned", "not-fda-approved", "long-half-life"],
+  "lastVerified": "2026-08-05"
 }

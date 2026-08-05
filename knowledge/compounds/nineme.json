@@ -14,5 +14,45 @@
     "iupacName": "9-methylpyrido[3,4-b]indole",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Beta-carboline alkaloid",
+  "status": "research_chemical",
+  "researchStatus": "Preclinical only. No human trials, no regulatory approval anywhere, and no completed drug-development programme. Sold only as an unregulated research chemical.",
+  "mechanism": "In rat and primary mesencephalic-culture models, 9-Me-BC stimulates tyrosine hydroxylase expression in surviving dopaminergic neurons, promotes neurite outgrowth of those neurons, and increases hippocampal dopamine levels alongside dendritic and synaptic proliferation. The effect is attributed to interaction with several tyrosine kinase pathways (protein kinase A and C, EGF receptor, FGF receptor, and neural cell adhesion molecule signalling), and to upregulation of neurotrophic factors including BDNF and GDNF. In an MPP+ neurotoxin rat model of Parkinsonism, 9-Me-BC reversed the toxin's dopamine-depleting effect in the striatum.",
+  "targets": { "primary": ["Tyrosine hydroxylase (upregulation)"], "secondary": ["BDNF/GDNF expression", "Protein kinase A/C", "EGF receptor", "FGF receptor"] },
+  "receptors": [],
+  "pathways": ["Dopaminergic neurogenesis", "Neurotrophic factor signalling"],
+  "neurotransmitters": ["Dopamine"],
+  "hormones": [],
+  "organs": ["Brain (substantia nigra, striatum)"],
+  "biomarkers": [],
+  "diseases": [],
+  "effects": {
+    "expected": ["Increased dopaminergic neuron activity and dendritic complexity in rodent models"],
+    "sideEffects": ["Unknown in humans — no human data exists"]
+  },
+  "contraindications": ["No established human dose or safety profile exists"],
+  "interactions": [
+    "This compound has mild MAO-inhibiting activity reported in the preclinical literature; combined with serotonergic drugs or supplements this is a theoretical serotonin syndrome risk even though it has never been tested in humans."
+  ],
+  "evidence": {
+    "human": "None. No human trials of any kind have been conducted.",
+    "animal": "Multiple rat and cell-culture studies support dopaminergic neuroprotective and neurogenic effects, including reversal of MPP+-induced dopamine depletion in a Parkinsonism model.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Unknown in humans.",
+    "bioavailability": "Unknown in humans.",
+    "metabolism": "Unknown in humans.",
+    "elimination": "Unknown in humans."
+  },
+  "dosing": { "rangesFromLiterature": "No established human dose exists.", "notes": "" },
+  "unknowns": ["Human safety, mutagenicity, dose and efficacy are entirely unknown.", "Beta-carbolines as a chemical class include some compounds with mutagenic or DNA-intercalating properties distinct from this specific molecule's studied effects — this is a class-level caution, not a finding specific to 9-Me-BC itself, and it has not been independently resolved either way for this compound."],
+  "safetyNotes": "Every safety-relevant fact about this compound in humans is unknown by default. Treat any dosing information found online as entirely unverified extrapolation from rodent data.",
+  "references": [
+    { "title": "The exceptional properties of 9-methyl-beta-carboline: stimulation, protection and regeneration of dopaminergic neurons coupled with anti-inflammatory effects (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/20374418/", "type": "review" }
+  ],
+  "confidence": "low",
+  "tags": ["beta-carboline", "research-chemical", "dopamine", "no-human-data", "maoi-theoretical"],
+  "lastVerified": "2026-08-05"
 }

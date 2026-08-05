@@ -15,5 +15,46 @@
     "iupacName": "cobalt(3+);[(2R,3S,5S)-5-(5,6-dimethylbenzimidazol-1-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl] [(2R)-1-[3-[(1R,2R,3R,4Z,7S,9Z,12S,13S,14Z,17S,18S,19R)-2,13,18-tris(2-amino-2-oxoethyl)-7,12,17-tris(3-amino-3-oxopropyl)-3,5,8,8,13,15,18,19-octamethyl-2,7,12,17-tetrahydro-1H-corrin-21-id-3-yl]propanoylamino]propan-2-yl] phosphate;cyanide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Cobalamin (essential vitamin)",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; also given by prescription injection for confirmed deficiency in some clinical contexts.",
+  "mechanism": "Essential cofactor for two enzymes: methionine synthase, which (alongside folate) remethylates homocysteine to methionine, and methylmalonyl-CoA mutase, which is required for propionate metabolism. Deficiency in either pathway has distinct consequences — impaired methionine synthase activity contributes to the megaloblastic anaemia of B12 deficiency, while impaired methylmalonyl-CoA mutase activity is linked to the neurological damage that can become irreversible if deficiency is prolonged.",
+  "targets": { "primary": ["Methionine synthase (cofactor)"], "secondary": ["Methylmalonyl-CoA mutase (cofactor)"] },
+  "receptors": [],
+  "pathways": ["Homocysteine remethylation", "Propionate metabolism"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone marrow (red cell production)", "Peripheral and central nervous system"],
+  "biomarkers": ["B12", "Methylmalonic acid (MMA)", "Homocysteine"],
+  "diseases": ["B12 deficiency (pernicious anaemia and other causes)"],
+  "effects": {
+    "expected": ["Correction of megaloblastic anaemia and prevention/reversal of early neurological symptoms of deficiency"],
+    "sideEffects": ["Well tolerated; essentially no established toxicity from excess oral intake"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Metformin and proton pump inhibitors (PPIs) both reduce B12 absorption with chronic use — worth screening for deficiency in anyone on either long-term.",
+    "Vegan diets carry a real deficiency risk since B12 is essentially absent from plant foods."
+  ],
+  "evidence": {
+    "human": "A 2025 systematic review and meta-analysis (Frontiers in Pharmacology) directly comparing sublingual and oral B12 against intramuscular administration found sublingual and oral routes appear as effective as IM injection for improving cobalamin status and reducing homocysteine, and found sublingual B12 offers no significant absorption advantage over oral capsules — this specifically verifies the commonly repeated claim rather than merely restating it. The review noted substantial heterogeneity across the pooled studies, so this should be read as 'reasonably well-supported' rather than definitively settled. At typical supplement doses (500–2,000 mcg), only about 1–2% is absorbed via passive diffusion regardless of oral vs sublingual route, which is still sufficient to treat deficiency.",
+    "animal": "Not the primary evidence base for this compound given its status as an essential vitamin with extensive human clinical data.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a vitamin stored in substantial hepatic reserves (which is why deficiency can take years to develop even after absorption stops).",
+    "bioavailability": "At high oral doses, absorption is dominated by passive diffusion (roughly 1–2% of the dose) rather than the saturable intrinsic-factor-mediated active transport pathway, which is why very high oral doses can still correct deficiency even without functional intrinsic factor.",
+    "metabolism": "Converted to its active coenzyme forms (methylcobalamin, adenosylcobalamin) intracellularly.",
+    "elimination": "Renal, with substantial hepatic storage buffering short-term intake fluctuations."
+  },
+  "dosing": { "rangesFromLiterature": "250–1,000 mcg/day oral.", "notes": "Screen for deficiency specifically if on metformin, PPIs, or following a vegan diet." },
+  "unknowns": [],
+  "safetyNotes": "Deficiency-related nerve damage can become irreversible if prolonged, which is the main reason to screen proactively in the higher-risk groups above rather than waiting for symptoms.",
+  "references": [
+    { "title": "Efficacy of sublingual and oral vitamin B12 versus intramuscular administration: insights from a systematic review and meta-analysis (Frontiers in Pharmacology / PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12757266/", "type": "meta_analysis" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "cobalamin", "methylation", "deficiency-risk-groups", "otc"],
+  "lastVerified": "2026-08-05"
 }

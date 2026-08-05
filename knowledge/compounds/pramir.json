@@ -12,5 +12,44 @@
     "iupacName": "N-[2-[di(propan-2-yl)amino]ethyl]-2-(2-oxopyrrolidin-1-yl)acetamide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Racetam nootropic (acetamide group)",
+  "status": "research_chemical",
+  "researchStatus": "Not approved in the US or UK. WADA verification: not found on the current WADA prohibited list (unlike phenylpiracetam, verified separately in this database).",
+  "mechanism": "Increases sodium-dependent, high-affinity choline uptake in hippocampal synaptosomes, altering choline transport across the blood-brain barrier and into neuronal membranes, which in turn affects acetylcholine synthesis and release. Reported to be substantially more potent by weight than piracetam.",
+  "targets": { "primary": ["High-affinity choline transporter (hippocampal)"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Cholinergic signalling"],
+  "neurotransmitters": ["Acetylcholine"],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": ["Memory/cognitive impairment following head injury or anoxia (studied population)"],
+  "effects": {
+    "expected": ["Improved delayed recall reported in a head-injury trial population"],
+    "sideEffects": ["Choline-depletion headaches (commonly reported)"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "A double-blind, placebo-controlled study in young males with memory and cognitive problems resulting from head injury and anoxia (400 mg three times daily) found clinically significant improvement in memory measures, particularly delayed recall, versus placebo. Separately, an Alzheimer's disease trial found little meaningful benefit, and there is no convincing clinical evidence of cognitive enhancement in healthy adults specifically. A dedicated human pharmacokinetics study established rapid absorption. This is a smaller and more population-specific trial base than the FDA-approved drugs in this database.",
+    "animal": "Preclinical work supports the high-affinity choline-uptake mechanism.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Reported as moderately long, per the dedicated human pharmacokinetics study.",
+    "bioavailability": "Peak plasma concentration reached relatively quickly, generally within about 30 minutes, per human pharmacokinetic data; fat-soluble, so absorption is affected by whether it is taken with dietary fat.",
+    "metabolism": "Not established to a modern regulatory-label standard.",
+    "elimination": "Not established to a modern regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "400–1,200 mg/day divided, based on the dosing used in the head-injury trial and general reported use.", "notes": "High choline demand — headaches are the usual sign of insufficient dietary or supplemental choline alongside it." },
+  "unknowns": ["Efficacy in healthy adults without a specific cognitive impairment is essentially untested by controlled trial."],
+  "safetyNotes": "The positive human trial evidence here is specific to a head-injury/anoxia population, not healthy adults seeking general cognitive enhancement — that distinction matters for interpreting the evidence honestly.",
+  "references": [
+    { "title": "Placebo-controlled study of pramiracetam in young males with memory and cognitive problems resulting from head injury and anoxia (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/1786500/", "type": "primary_study" },
+    { "title": "Pharmacokinetics of pramiracetam in healthy volunteers after oral administration (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/1473879/", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["racetam", "cholinergic", "nootropic", "not-fda-approved"],
+  "lastVerified": "2026-08-05"
 }

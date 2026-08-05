@@ -14,5 +14,43 @@
     "iupacName": "ethyl 2-[[(2S)-1-(2-phenylacetyl)pyrrolidine-2-carbonyl]amino]acetate",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Racetam-family dipeptide prodrug",
+  "status": "prescription",
+  "researchStatus": "Approved as a prescription nootropic in Russia in 2006 for cognitive disorder. Not approved in the US, UK, or EU; classified in the US as an active pharmaceutical ingredient with no current approved medical use, and sold there only as an unregulated research chemical. WADA verification: not found on the current WADA prohibited list (unlike phenylpiracetam, verified separately in this database).",
+  "mechanism": "A dipeptide prodrug of the endogenous compound cycloprolylglycine, which modulates AMPA receptors and exerts neuroprotective effects dependent on both AMPA- and TrkB-receptor activation. Also reported to raise BDNF and NGF expression in animal work, and to have anxiolytic activity at lower doses alongside its nootropic effects.",
+  "targets": { "primary": ["AMPA receptor"], "secondary": ["NMDA receptor", "TrkB receptor"] },
+  "receptors": ["AMPA receptor", "NMDA receptor", "TrkB"],
+  "pathways": ["Glutamatergic signalling", "BDNF/NGF signalling"],
+  "neurotransmitters": ["Glutamate"],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": ["Cognitive disorder (Russian-approved indication)"],
+  "effects": {
+    "expected": ["Reported nootropic and anxiolytic effects in Russian clinical use"],
+    "sideEffects": ["Headache (choline-responsive per user reports)", "Irritability with chronic use (commonly reported)"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "Phase III trials supporting Russian regulatory approval exist, but detailed publications in English-language indexed journals are limited — the trials were conducted in Russian clinical settings, published predominantly in Russian-language journals, generally open-label rather than double-blind randomised, and were not internationally registered. This is a materially weaker evidentiary standing than an internationally peer-reviewed, registered RCT programme, even though the drug does have genuine regulatory approval in its home market.",
+    "animal": "Preclinical work established the AMPA/NMDA/TrkB-dependent neuroprotective mechanism and BDNF/NGF upregulation.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to Western regulatory-label standard.",
+    "bioavailability": "Reported as well absorbed orally with rapid onset in the Russian clinical literature.",
+    "metabolism": "Not established to Western regulatory-label standard.",
+    "elimination": "Not established to Western regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "10–30 mg/day, per Russian clinical use and online research-chemical protocols.", "notes": "Sold outside Russia only as an unregulated research chemical with variable purity." },
+  "unknowns": ["Whether the Russian trial results would replicate under internationally registered, double-blind RCT conditions."],
+  "safetyNotes": "Genuine prescription approval in Russia is a real regulatory fact, but should not be read as equivalent to FDA/EMA-standard evidence — the underlying trial publications are harder for an outside reader to independently verify.",
+  "references": [
+    { "title": "Noopept — Cognitive Vitality For Researchers (Alzheimer's Drug Discovery Foundation)", "url": "https://www.alzdiscovery.org/uploads/cognitive_vitality_media/Noopept-Cognitive-Vitality-For-Researchers.pdf", "type": "review" }
+  ],
+  "confidence": "medium",
+  "tags": ["racetam", "dipeptide", "russian-approved", "ampa", "not-fda-approved"],
+  "lastVerified": "2026-08-05"
 }

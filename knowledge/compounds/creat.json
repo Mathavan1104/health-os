@@ -12,5 +12,43 @@
     "iupacName": "2-[carbamimidoyl(methyl)amino]acetic acid;hydrate",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Amino acid derivative / phosphagen system substrate",
+  "status": "otc",
+  "researchStatus": "Widely available OTC dietary supplement; among the most extensively studied sports-nutrition supplements in existence. Not a prescription drug.",
+  "mechanism": "Expands intramuscular phosphocreatine stores, which regenerate ATP rapidly during short, high-intensity effort via the phosphagen system. Brain tissue uses a similar creatine/phosphocreatine energy buffer, which is the mechanistic basis for emerging interest in cognitive effects, particularly under conditions of metabolic stress (sleep deprivation, hypoxia).",
+  "targets": { "primary": ["Creatine kinase / phosphocreatine system"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["ATP-phosphocreatine energy buffering"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Brain", "Kidney (creatinine clearance pathway)"],
+  "biomarkers": ["Serum creatinine (rises without reflecting kidney damage — a lab-interpretation caveat, not a safety signal)"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Increased high-intensity exercise capacity and lean body mass with training", "Possible modest cognitive benefit under metabolic stress (emerging evidence)"],
+    "sideEffects": ["Mild water retention", "GI upset at high single doses (uncommon)"]
+  },
+  "contraindications": ["Pre-existing significant kidney disease (relative caution, discuss with a physician)"],
+  "interactions": [],
+  "evidence": {
+    "human": "The International Society of Sports Nutrition's position stand concludes creatine monohydrate is the most effective ergogenic nutritional supplement currently available for increasing high-intensity exercise capacity and lean body mass with training — a conclusion drawn from decades of randomised trial data. A 2019 systematic review and meta-analysis found creatine supplementation did not significantly alter serum creatinine or plasma urea in healthy individuals, and the ISSN position stand states there is no compelling evidence that short- or long-term use (up to 30 g/day for 5 years in studied protocols) has detrimental effects in otherwise healthy people.",
+    "animal": "Not the primary evidence base for this compound given the extensive human trial literature.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a dietary substrate that accumulates in a saturable muscle pool rather than acting via a single plasma concentration curve.",
+    "bioavailability": "Absorption into blood is essentially complete (near 100%) after oral intake; conversion of creatine to creatinine in the GI tract is minimal regardless of transit time.",
+    "metabolism": "Non-enzymatically cyclises to creatinine at a slow, relatively constant rate, which is the source of the harmless serum creatinine elevation seen with supplementation.",
+    "elimination": "Renal, as creatinine."
+  },
+  "dosing": { "rangesFromLiterature": "3–5 mg/day maintenance, no loading phase required (though a loading protocol of ~20g/day for 5-7 days is sometimes used to saturate stores faster).", "notes": "Tell any clinician ordering kidney-function tests that creatine is being supplemented, since the resulting serum creatinine rise can otherwise be misread as reduced kidney function." },
+  "unknowns": ["The cognitive-benefit literature, while growing, is less extensive than the exercise-performance literature and effect sizes for cognition specifically are still being characterised."],
+  "safetyNotes": "This is among the best-safety-profile compounds in this entire database — the main practical risk is not a physiological one but an interpretive one: an uninformed clinician misreading a harmless creatinine rise as kidney impairment.",
+  "references": [
+    { "title": "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/", "type": "clinical_guideline" }
+  ],
+  "confidence": "high",
+  "tags": ["sports-nutrition", "phosphocreatine", "otc", "well-studied", "creatinine-lab-caveat"],
+  "lastVerified": "2026-08-05"
 }

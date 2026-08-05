@@ -14,5 +14,46 @@
     "iupacName": "(2S)-2-[[4-[(2-amino-4-oxo-3H-pteridin-6-yl)methylamino]benzoyl]amino]-5-methoxy-5-oxopentanoic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Active folate (vitamin B9) form",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; the active, already-reduced form of folate that does not require MTHFR-enzyme conversion, which is the basis for its popularity among people with reduced MTHFR enzyme activity.",
+  "mechanism": "Serves as the methyl donor for methionine synthase, the enzyme (also requiring vitamin B12 as a cofactor) that remethylates homocysteine to methionine. Methionine is then converted to S-adenosylmethionine (SAM), the universal methyl donor for DNA, histone, neurotransmitter, and phospholipid methylation reactions throughout the body — making this a genuinely central metabolic hub, not a narrow one.",
+  "targets": { "primary": ["Methionine synthase (methyl donor substrate)"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Homocysteine remethylation (methionine cycle)", "One-carbon metabolism"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone marrow (red cell production)", "Nervous system (neural tube development)"],
+  "biomarkers": ["Homocysteine", "B12", "Folate"],
+  "diseases": ["Neural tube defect prevention (established indication)"],
+  "effects": {
+    "expected": ["Lowered homocysteine", "Neural tube defect risk reduction in pregnancy"],
+    "sideEffects": ["Agitation or irritability reported by some users specifically on methylfolate (not typical folic acid)"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Methotrexate is a folate antagonist used to treat cancer and autoimmune disease. The NIH Office of Dietary Supplements distinguishes two contexts: patients taking methotrexate for cancer should consult their oncologist before taking any folate supplement, since it could interfere with methotrexate's anticancer mechanism; but for low-dose methotrexate used in rheumatoid arthritis or psoriasis, folate supplementation is often specifically used to REDUCE gastrointestinal side effects — the correct action depends entirely on the indication and must be a prescriber's call, not a default either way.",
+    "Folate supplementation can mask the anaemia of B12 deficiency while underlying neurological damage from that deficiency continues progressing undetected — always pair folate supplementation with confirmed adequate B12 status."
+  ],
+  "evidence": {
+    "human": "Folate's role in homocysteine remethylation and neural tube defect prevention is extensively established, summarised authoritatively in the NIH Office of Dietary Supplements Health Professional Fact Sheet. The specific claim that some people tolerate methylfolate worse than folic acid (agitation, irritability) is a commonly reported clinical observation rather than a formally quantified trial finding.",
+    "animal": "Not the primary evidence base for this compound given its status as an essential vitamin with extensive human data.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a vitamin maintained via dietary intake and metabolic cycling rather than a single clearance curve.",
+    "bioavailability": "Already in its active, reduced form — does not require the MTHFR-enzyme conversion step that folic acid and other folate forms need, which is the specific pharmacological rationale for choosing it.",
+    "metabolism": "Directly usable as the methyl donor for methionine synthase without further enzymatic reduction.",
+    "elimination": "Renal, as folate metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "400–1,000 mcg/day.", "notes": "Folinic acid is a commonly used alternative for people who react poorly to methylfolate specifically." },
+  "unknowns": [],
+  "safetyNotes": "The methotrexate interaction is the single highest-stakes fact here and is genuinely bidirectional in its correct handling — never self-add or self-adjust folate around methotrexate therapy without oncology or rheumatology input, since the correct action depends on why methotrexate is being taken.",
+  "references": [
+    { "title": "Folate — Health Professional Fact Sheet (NIH Office of Dietary Supplements)", "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "folate", "methylation", "methotrexate-interaction", "otc"],
+  "lastVerified": "2026-08-05"
 }

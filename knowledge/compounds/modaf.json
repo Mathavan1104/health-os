@@ -15,5 +15,48 @@
     "iupacName": "2-benzhydrylsulfinylacetamide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Wakefulness-promoting agent",
+  "status": "prescription",
+  "researchStatus": "FDA-approved (1998) for narcolepsy, shift-work sleep disorder, and residual sleepiness in treated obstructive sleep apnoea. Off-label cognitive-enhancement use in healthy adults is common but not an approved indication.",
+  "mechanism": "The precise wake-promoting mechanism is not fully characterised even in the FDA label. Modafinil blocks the dopamine transporter (DAT), raising synaptic dopamine, but with much lower affinity for dopamine receptors than amphetamines and without the large catecholamine release amphetamines cause. It also engages orexin and histaminergic wake-promoting circuits downstream. It is a racemic 1:1 mixture of R- and S-modafinil with materially different pharmacokinetics per enantiomer.",
+  "targets": { "primary": ["Dopamine transporter (DAT)"], "secondary": ["Orexin/hypocretin system", "Histamine H1 pathway", "Norepinephrine transporter (weak)"] },
+  "receptors": [],
+  "pathways": ["Dopaminergic reuptake inhibition", "Orexinergic wake-promotion", "Histaminergic wake-promotion"],
+  "neurotransmitters": ["Dopamine", "Histamine", "Orexin", "Norepinephrine"],
+  "hormones": [],
+  "organs": ["Brain", "Liver"],
+  "biomarkers": ["Liver function tests (with chronic use)"],
+  "diseases": ["Narcolepsy", "Shift-work sleep disorder", "Obstructive sleep apnoea (residual sleepiness)"],
+  "effects": {
+    "expected": ["Increased wakefulness and alertness", "Reduced subjective fatigue"],
+    "sideEffects": ["Headache", "Nausea", "Anxiety", "Insomnia if dosed late", "Rare serious skin reactions (Stevens-Johnson syndrome)"]
+  },
+  "contraindications": ["Known hypersensitivity to modafinil/armodafinil"],
+  "interactions": [
+    "Induces CYP3A4 — reduces effectiveness of hormonal contraceptives; the FDA label recommends an additional non-hormonal method during use and for one month after stopping.",
+    "Is itself partly a CYP3A4 substrate and mixed inhibitor of CYP2C19, which can raise levels of drugs cleared by that enzyme.",
+    "Additive stimulant load with other sympathomimetics."
+  ],
+  "evidence": {
+    "human": "Multiple randomised placebo-controlled trials support efficacy for narcolepsy, shift-work sleep disorder, and OSA residual sleepiness — the basis for FDA approval. Off-label cognitive-enhancement effects in healthy, well-rested adults are much smaller than the sleep-deprivation literature implies, per the FDA label's own characterisation of the mechanism as incompletely understood.",
+    "animal": "Preclinical work established the DAT-blocking and orexin/histamine-circuit mechanisms cited in the label.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Effective elimination half-life ~15 hours after multiple dosing; the R-enantiomer's half-life (~10–14h) is roughly 3x longer than the S-enantiomer's (~3–4h) because they are cleared by different routes.",
+    "bioavailability": "Well absorbed orally; exact absolute bioavailability not established in the label because an IV reference formulation does not exist.",
+    "metabolism": "Primarily hepatic, via amide hydrolysis and CYP3A4-mediated oxidation; the two enantiomers are metabolised by different pathways, which is why their half-lives diverge.",
+    "elimination": "Predominantly renal, mostly as metabolites; less than 10% excreted unchanged."
+  },
+  "dosing": { "rangesFromLiterature": "100–200 mg once daily, taken in the morning (FDA label).", "notes": "Armodafinil (the pure R-enantiomer) is dosed lower (150–250 mg) because of its longer half-life." },
+  "unknowns": ["Long-term effects of chronic off-label cognitive use in healthy, rested adults", "The full downstream mechanism of wake promotion, which the FDA label itself states is not precisely known"],
+  "safetyNotes": "Real dependence potential exists despite modafinil's reputation as 'non-addictive' — it does not remove the underlying need for sleep, only masks sleepiness. Any rash warrants stopping immediately given the Stevens-Johnson syndrome signal in post-marketing data.",
+  "references": [
+    { "title": "PROVIGIL (modafinil) Tablets — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020717s037s038lbl.pdf", "type": "regulatory_label" },
+    { "title": "PROVIGIL (modafinil) — DailyMed label", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5053c113-69df-4ade-a186-02bc054c23d1", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["stimulant", "wakefulness", "narcolepsy", "cyp3a4", "dopamine"],
+  "lastVerified": "2026-08-05"
 }

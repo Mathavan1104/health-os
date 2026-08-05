@@ -15,5 +15,47 @@
     "iupacName": "2-[(2E,6E,10E,14E,18E,22E,26E,30E,34E)-3,7,11,15,19,23,27,31,35,39-decamethyltetraconta-2,6,10,14,18,22,26,30,34,38-decaenyl]-5,6-dimethoxy-3-methylbenzene-1,4-diol",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Lipid-soluble quinone (mitochondrial electron carrier)",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; studied clinically, particularly for statin-associated muscle symptoms and heart failure, but with mixed trial results specifically for the statin-myopathy indication (see evidence below).",
+  "mechanism": "Serves as an electron carrier in mitochondrial complexes I–III of the electron transport chain, essential for cellular ATP production, and also functions as a lipid-phase antioxidant. Statins inhibit HMG-CoA reductase, which is the same mevalonate pathway that produces endogenous CoQ10 — so statin therapy mechanistically reduces the body's own CoQ10 production, which is the biological rationale (though not proven clinical cause) behind the hypothesis that CoQ10 depletion contributes to statin-associated muscle symptoms.",
+  "targets": { "primary": ["Mitochondrial electron transport chain (complexes I–III)"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Mitochondrial electron transport", "Mevalonate pathway (shared with statin mechanism)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Heart", "Liver (endogenous synthesis site)"],
+  "biomarkers": [],
+  "diseases": ["Statin-associated muscle symptoms (studied, mixed results)", "Heart failure (studied)"],
+  "effects": {
+    "expected": ["Support for mitochondrial ATP production; possible reduction in statin-associated muscle pain in some trials"],
+    "sideEffects": ["Generally well tolerated"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "May modestly reduce warfarin's anticoagulant effect, plausibly related to CoQ10's structural similarity to vitamin K.",
+    "Mildly lowers blood pressure — an additive consideration with antihypertensive medication."
+  ],
+  "evidence": {
+    "human": "The evidence for CoQ10 specifically treating statin-associated muscle symptoms is genuinely mixed and should be presented honestly as such. A systematic review found a significant reduction in muscle symptoms (pain intensity) in four trials but no significant change in three others — a real split in trial results, not a uniformly positive picture. The overall clinical conclusion in recent reviews is that there is insufficient evidence to prove CoQ10 deficiency is the etiologic cause of statin-associated muscle symptoms, and routine use cannot be formally recommended — but there is enough trial evidence and clinical experience that many clinicians still consider a trial of 200–400 mg/day (preferably ubiquinol) reasonable for patients who develop statin-related muscle symptoms, since the biological rationale is sound even where the outcome trials are inconsistent.",
+    "animal": "Not the primary evidence base for this compound given the substantial human clinical trial literature.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a single regulatory-label standard.",
+    "bioavailability": "Ubiquinol (the reduced, active form) is reported to be better absorbed than ubiquinone (the oxidised form) in comparative bioavailability studies.",
+    "metabolism": "Interconverts between oxidised (ubiquinone) and reduced (ubiquinol) forms as part of its electron-carrier function.",
+    "elimination": "Biliary/faecal, consistent with other lipid-soluble compounds."
+  },
+  "dosing": { "rangesFromLiterature": "100–300 mg/day (ubiquinol form generally preferred for absorption).", "notes": "" },
+  "unknowns": ["Whether CoQ10 depletion is truly the causal mechanism behind statin-associated muscle symptoms in the patients who improve on supplementation, versus a placebo or other effect, remains scientifically unresolved given the mixed trial results."],
+  "safetyNotes": "The honest clinical position is 'plausible mechanism, genuinely mixed trial evidence' for its best-known use case (statin myopathy) — this is a case where being upfront about inconsistent results serves the reader better than either dismissing or overselling the supplement.",
+  "references": [
+    { "title": "The Role of Coenzyme Q10 in Statin-Associated Myopathy: A Systematic Review (JACC)", "url": "https://www.jacc.org/doi/10.1016/j.jacc.2007.02.049", "type": "systematic_review" },
+    { "title": "Effects of coenzyme Q10 supplementation on myopathy in statin-treated patients: a systematic review and meta-analysis (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12554813/", "type": "meta_analysis" }
+  ],
+  "confidence": "medium",
+  "tags": ["mitochondrial", "statin-myopathy", "antioxidant", "contested-evidence", "otc"],
+  "lastVerified": "2026-08-05"
 }

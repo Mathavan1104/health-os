@@ -14,5 +14,46 @@
     "iupacName": "(1S,3Z)-3-[(2E)-2-[(1R,3aS,7aR)-7a-methyl-1-[(2R)-6-methylheptan-2-yl]-2,3,3a,5,6,7-hexahydro-1H-inden-4-ylidene]ethylidene]-4-methylidenecyclohexan-1-ol",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Secosteroid prohormone",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; also available as a higher-dose prescription product for deficiency correction in some countries. One of the best-established micronutrients in clinical medicine.",
+  "mechanism": "A prohormone requiring two sequential hydroxylations to become biologically active: first in the liver to 25-hydroxyvitamin D (calcifediol, the form measured to assess status), then in the kidney to 1,25-dihydroxyvitamin D (calcitriol, the active hormone). Calcitriol binds the vitamin D receptor, a nuclear receptor, and stimulates intestinal calcium and phosphate absorption through both genomic and non-genomic mechanisms; it also stimulates osteoblast RANKL expression, which increases bone resorption — a reminder that vitamin D's skeletal effects are bidirectional (both supporting mineralisation via absorption and promoting resorption via RANKL) rather than simply 'good for bones' in one direction.",
+  "targets": { "primary": ["Vitamin D receptor"], "secondary": [] },
+  "receptors": ["Vitamin D receptor (nuclear)"],
+  "pathways": ["Calcium/phosphate absorption", "RANKL-mediated bone resorption"],
+  "neurotransmitters": [],
+  "hormones": ["Calcitriol (active metabolite)", "Parathyroid hormone (regulated inversely)"],
+  "organs": ["Intestine (calcium absorption)", "Bone", "Kidney (final hydroxylation step)", "Immune system"],
+  "biomarkers": ["25(OH)D (the correct status marker)", "Calcium", "PTH"],
+  "diseases": ["Vitamin D deficiency", "Osteoporosis/osteomalacia (deficiency-related)"],
+  "effects": {
+    "expected": ["Correction of deficiency-related bone and immune dysfunction when dosed to a measured 25(OH)D level"],
+    "sideEffects": ["Hypercalcaemia with chronic excessive intake"]
+  },
+  "contraindications": ["Conditions causing endogenous calcitriol overproduction, such as sarcoidosis and other granulomatous diseases (abnormal macrophages perform unregulated 1-alpha hydroxylation)"],
+  "interactions": [
+    "Increases calcium absorption, which is relevant if also taking calcium supplements or thiazide diuretics (both raise calcium further)."
+  ],
+  "evidence": {
+    "human": "Extensive human trial and observational literature supports treating deficiency; dosing and safety thresholds have been actively revisited in recent years. A commonly cited Tolerable Upper Intake Level is 2,000 IU/day, based on evidence that higher chronic intake raises the risk of hypercalciuria, hypercalcaemia, and related complications including cardiac arrhythmias, seizures, and soft-tissue calcification — but this threshold has itself been challenged, since adverse-event risk appears to depend on dose, the specific outcome measured, treatment regimen, and possibly age, sex and baseline vitamin D status, meaning a single fixed upper limit may not be equally appropriate for everyone.",
+    "animal": "Not the primary evidence base for this compound given its extensive human clinical literature as an essential nutrient.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "25(OH)D (the circulating storage form) has a half-life of roughly 2–3 weeks; the active hormone calcitriol has a much shorter half-life (hours), consistent with its role as a tightly regulated acute signal rather than a storage form.",
+    "bioavailability": "Fat-soluble; absorption improved when taken with dietary fat.",
+    "metabolism": "Two sequential hydroxylations — hepatic (to calcifediol) then renal (to calcitriol) — with the renal step being the tightly regulated, rate-limiting one.",
+    "elimination": "Primarily biliary/faecal for inactive metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "1,000–4,000 IU/day for general supplementation; higher doses only to correct a measured deficiency, per NIH ODS-type guidance.", "notes": "Dose to a measured 25(OH)D blood level rather than a fixed number — the correct target and the correct dose to reach it both depend on baseline status, which cannot be assumed." },
+  "unknowns": ["Whether the widely used 4,000 IU/day upper limit is appropriately calibrated across all populations, given evidence it may need to vary by age, sex, and baseline status."],
+  "safetyNotes": "This is fat-soluble and cumulative — unlike water-soluble vitamins, chronic high intake genuinely accumulates toward toxicity rather than simply being excreted, which is why dosing to a lab value rather than a round supplement-bottle number matters more here than for most nutrients.",
+  "references": [
+    { "title": "Vitamin D supplementation: upper limit for safety revisited? (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897606/", "type": "review" },
+    { "title": "Cholecalciferol (vitamin D3): efficacy, safety, and implications in public health (Frontiers in Nutrition, PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12183072/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "fat-soluble", "bone-health", "well-studied", "otc"],
+  "lastVerified": "2026-08-05"
 }

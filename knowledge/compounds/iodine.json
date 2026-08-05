@@ -15,5 +15,44 @@
     "iupacName": "molecular iodine",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Essential trace mineral",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement and essential dietary mineral; this entry covers the standard nutritional dose (~150 mcg/day) — a separate, much higher milligram-range product ('Lugol's iodine, high-dose') is covered elsewhere in this database and should not be conflated with standard nutritional supplementation.",
+  "mechanism": "Substrate for thyroid hormone synthesis: transported into the thyroid gland via the sodium-iodide symporter, then organified onto tyrosyl residues of thyroglobulin by thyroid peroxidase (TPO), the first step in producing T4 and T3. This system has a built-in protective mechanism: acute exposure to a large iodine load triggers the Wolff-Chaikoff effect, a transient (roughly 10-day) suppression of TPO activity and thyroid hormone synthesis that protects against a sudden hormone surge — most people then 'escape' this suppression via reduced sodium-iodide symporter expression, resuming normal hormone synthesis. A minority of people — including those with autoimmune thyroiditis, Graves' disease previously treated with radiotherapy, and some with chronic systemic disease — fail to escape this suppression and develop iodine-induced hypothyroidism.",
+  "targets": { "primary": ["Thyroid peroxidase (organification substrate)"], "secondary": ["Sodium-iodide symporter (transport)"] },
+  "receptors": [],
+  "pathways": ["Thyroid hormone synthesis", "Wolff-Chaikoff autoregulation"],
+  "neurotransmitters": [],
+  "hormones": ["T4", "T3"],
+  "organs": ["Thyroid"],
+  "biomarkers": ["TSH", "Free T4", "TPO antibodies"],
+  "diseases": ["Iodine deficiency disorders"],
+  "effects": {
+    "expected": ["Adequate thyroid hormone synthesis substrate at RDA intake"],
+    "sideEffects": ["Both deficiency AND excess cause thyroid disease — this is a genuinely bidirectional risk, not a simple 'more is better' nutrient"]
+  },
+  "contraindications": ["Autoimmune thyroiditis or Graves' disease previously treated with radiotherapy (higher risk of failing to escape the Wolff-Chaikoff suppression) — relevant mainly at doses well above standard nutritional intake"],
+  "interactions": [],
+  "evidence": {
+    "human": "Iodine's role in thyroid hormone synthesis and the Wolff-Chaikoff protective/escape mechanism are well-established physiology, reviewed extensively in the endocrinology literature. The recommended daily intake for non-pregnant, non-lactating adults is 150 mcg/day.",
+    "animal": "Not the primary evidence base for this compound given its status as a well-characterised essential nutrient.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a mineral maintained via dynamic thyroidal uptake and turnover.",
+    "bioavailability": "Well absorbed from iodised salt, seafood, dairy, and supplement forms (potassium iodide, kelp-derived).",
+    "metabolism": "Concentrated in the thyroid via active transport (sodium-iodide symporter), then organified onto thyroglobulin.",
+    "elimination": "Primarily renal, with excretion roughly tracking intake in iodine-replete individuals — which is also why urinary iodine is used as a population-level status marker."
+  },
+  "dosing": { "rangesFromLiterature": "150 mcg/day for adults; 250 mcg/day in pregnancy.", "notes": "This entry deliberately excludes the milligram-range 'high-dose' products (100-1,000x the nutritional RDA) sold under names like 'Lugol's iodine' — those carry a materially different risk profile and are covered as a separate entry in this database rather than folded into standard nutritional dosing guidance." },
+  "unknowns": [],
+  "safetyNotes": "Both too little and too much iodine cause thyroid disease — this bidirectional risk profile is the single most important thing to understand about this nutrient, and it is why casually taking milligram-range iodine products 'just in case' is a materially different and riskier decision than meeting the standard 150 mcg/day nutritional target, especially with pre-existing thyroid autoimmunity or nodules.",
+  "references": [
+    { "title": "Risks of Iodine Excess (Endocrine Reviews, Oxford Academic)", "url": "https://academic.oup.com/edrv/article/45/6/858/7693016", "type": "review" },
+    { "title": "Consequences of excess iodine (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/24342882/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["mineral", "thyroid", "bidirectional-risk", "wolff-chaikoff", "otc"],
+  "lastVerified": "2026-08-05"
 }

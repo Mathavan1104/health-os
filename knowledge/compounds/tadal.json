@@ -14,5 +14,47 @@
     "iupacName": "(2R,8R)-2-(1,3-benzodioxol-5-yl)-6-methyl-3,6,17-triazatetracyclo[8.7.0.03,8.011,16]heptadeca-1(10),11,13,15-tetraene-4,7-dione",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Phosphodiesterase type 5 (PDE5) inhibitor",
+  "status": "prescription",
+  "researchStatus": "FDA-approved for erectile dysfunction, benign prostatic hyperplasia, and pulmonary arterial hypertension.",
+  "mechanism": "Selective inhibitor of cGMP-specific phosphodiesterase type 5 (PDE5), the enzyme that breaks down cyclic GMP in vascular and other smooth muscle. In penile erectile tissue and the bladder neck, nitric oxide triggers cGMP production; blocking its breakdown sustains smooth-muscle relaxation and blood flow. Because the effect depends on tissue cGMP accumulation triggered by NO release (i.e. still requires sexual stimulation) rather than a fixed plasma concentration threshold, tadalafil's long half-life produces a shallow, sustained plasma curve that keeps PDE5 inhibited well beyond when levels have measurably declined — the basis of its much longer duration of action than sildenafil.",
+  "targets": { "primary": ["Phosphodiesterase type 5 (PDE5)"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Nitric oxide–cGMP signalling"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Penile erectile tissue", "Bladder", "Pulmonary vasculature", "Systemic vasculature"],
+  "biomarkers": [],
+  "diseases": ["Erectile dysfunction", "Benign prostatic hyperplasia", "Pulmonary arterial hypertension"],
+  "effects": {
+    "expected": ["Improved erectile function with sexual stimulation", "Improved lower urinary tract symptoms (BPH)", "Reduced pulmonary vascular resistance"],
+    "sideEffects": ["Headache", "Flushing", "Dyspepsia", "Back pain/myalgia", "Nasal congestion"]
+  },
+  "contraindications": ["Concurrent use of any organic nitrate, in any form, including recreational amyl nitrite ('poppers')", "Severe hepatic or renal impairment (dose adjustment or avoidance)", "Recent stroke or myocardial infarction (per prescriber judgement)"],
+  "interactions": [
+    "Absolutely contraindicated with organic nitrates in any form — the combined nitric-oxide/cGMP potentiation causes severe, potentially fatal hypotension. Because of the 17.5-hour half-life, nitrates should not be given for at least 48 hours after a tadalafil dose.",
+    "Additive hypotension with alpha-blockers, other PDE5-active agents (including herbal icariin/horny goat weed products), and other vasodilators.",
+    "CYP3A4 inhibitors and inducers can raise or lower tadalafil exposure respectively."
+  ],
+  "evidence": {
+    "human": "Multiple randomised placebo-controlled trials across all three approved indications (ED, BPH, PAH) support efficacy and form the basis of FDA approval.",
+    "animal": "Preclinical pharmacology established PDE5 selectivity and the NO-cGMP mechanism.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Approximately 17.5 hours — roughly 4x longer than sildenafil's ~4 hours.",
+    "bioavailability": "Absolute oral bioavailability has not been definitively established; absorption is not significantly affected by food.",
+    "metabolism": "Hepatic, primarily via CYP3A4.",
+    "elimination": "Mostly as inactive metabolites, excreted in faeces (via biliary route) with a smaller fraction renal."
+  },
+  "dosing": { "rangesFromLiterature": "2.5–5 mg daily (continuous dosing) or 10–20 mg as needed before sexual activity (FDA label).", "notes": "Onset roughly 30–60 minutes; daily dosing reaches steady state in about 5 days." },
+  "unknowns": ["Long-term effects of daily low-dose use in healthy men without erectile dysfunction are not well characterised in controlled trials."],
+  "safetyNotes": "The nitrate interaction is the single highest-stakes fact about this drug — it has caused deaths through preventable co-administration. Sudden vision or hearing loss, or an erection lasting beyond 4 hours (priapism), are medical emergencies.",
+  "references": [
+    { "title": "CIALIS (tadalafil) tablets — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021368s030lbl.pdf", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["pde5", "vasodilator", "erectile-dysfunction", "nitrate-contraindicated"],
+  "lastVerified": "2026-08-05"
 }

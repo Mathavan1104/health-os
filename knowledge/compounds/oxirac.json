@@ -12,5 +12,43 @@
     "iupacName": "2-(4-hydroxy-2-oxopyrrolidin-1-yl)acetamide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Racetam nootropic",
+  "status": "research_chemical",
+  "researchStatus": "Not approved in the US or UK. Was studied and used clinically in some European countries in the 1980s–90s. WADA verification: not found on the current WADA prohibited-substance list (unlike phenylpiracetam, verified separately in this database) — searches specifically checking its anti-doping status returned no listing.",
+  "mechanism": "Positive allosteric modulator of AMPA receptors — the fast glutamate receptors responsible for rapid excitatory synaptic transmission — reported to facilitate calcium influx and increase AMPA receptor binding site availability, which is proposed to support synaptic plasticity. More stimulating in subjective reports than piracetam, its parent racetam.",
+  "targets": { "primary": ["AMPA receptor (positive allosteric modulation)"], "secondary": [] },
+  "receptors": ["AMPA receptor"],
+  "pathways": ["Glutamatergic signalling"],
+  "neurotransmitters": ["Glutamate", "Acetylcholine (via increased choline uptake, proposed)"],
+  "hormones": [],
+  "organs": ["Brain", "Kidney (renal clearance)"],
+  "biomarkers": [],
+  "diseases": ["Dementia of Alzheimer type and multi-infarct dementia (older European trial literature)", "Post-stroke cognitive impairment (negative trial)"],
+  "effects": {
+    "expected": ["Modest improvement in cognitive test scores in some 1980s–90s dementia trials"],
+    "sideEffects": ["Choline-depletion headaches (commonly reported, proposed mechanism-related)"]
+  },
+  "contraindications": ["Renal impairment (renally cleared, dose reduction warranted)"],
+  "interactions": [],
+  "evidence": {
+    "human": "Two preliminary trials in a combined 118 dementia patients (400–2400 mg/day) reported improved subjective cognitive ratings. A larger double-blind placebo-controlled trial in dementia of Alzheimer type and multi-infarct dementia found statistically significant improvement versus placebo on several standardised cognitive measures (Mini Mental State Examination, Rey's 15 Words Test, and others). However, a more recent large placebo-controlled trial found oxiracetam no better than placebo for preventing post-stroke cognitive impairment — a genuinely mixed picture across different populations and endpoints, and the positive trials are dated (early 1990s) with methodology that would be considered dated by modern standards.",
+    "animal": "Preclinical work established the AMPA receptor modulation mechanism.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a modern regulatory-label standard; renally cleared.",
+    "bioavailability": "Reported as well absorbed orally in the older clinical literature.",
+    "metabolism": "Minimal hepatic metabolism reported; primarily renally cleared unchanged.",
+    "elimination": "Renal — dose reduction warranted in kidney impairment."
+  },
+  "dosing": { "rangesFromLiterature": "800–2,400 mg/day divided, based on the dosing used in the dementia trials described above.", "notes": "The honest summary is 'plausible mechanism, dated and mixed modern evidence' rather than a clearly established modern therapeutic." },
+  "unknowns": ["No modern, well-powered trial in healthy adults exists.", "Whether the positive 1990s dementia-trial results would replicate under contemporary trial standards is untested."],
+  "safetyNotes": "Choline-depletion headaches are the most commonly reported adverse effect and are usually addressed by adding a choline source, per user and clinical reports.",
+  "references": [
+    { "title": "Clinical studies with oxiracetam in patients with dementia of Alzheimer type and multi-infarct dementia of mild to moderate degree (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/1603291/", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["racetam", "ampa", "nootropic", "not-fda-approved", "mixed-evidence"],
+  "lastVerified": "2026-08-05"
 }

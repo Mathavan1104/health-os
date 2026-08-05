@@ -14,5 +14,46 @@
     "iupacName": "magnesium bis(2-aminoacetate)",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Chelated mineral (magnesium bound to two glycine molecules)",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; a well-absorbed magnesium salt with a plausible dual mechanism for sleep support.",
+  "mechanism": "Magnesium acts as a voltage-dependent physical blocker of the NMDA receptor channel pore at resting membrane potential, calming excitatory neural signalling and requiring depolarisation to relieve the block — a well-characterised electrophysiological mechanism dating to 1980s NMDA receptor research. The glycine component carried by this particular salt has its own independent sleep-supporting action: glycine promotes peripheral vasodilation, which lowers core body temperature, one of the strongest physiological triggers for sleep onset, and also acts at NMDA receptors in the suprachiasmatic nucleus (the brain's circadian master clock).",
+  "targets": { "primary": ["NMDA receptor (voltage-dependent channel block)"], "secondary": ["Glycine receptor (via the glycine component)"] },
+  "receptors": ["NMDA receptor"],
+  "pathways": ["Glutamatergic signalling (dampened)", "Thermoregulatory sleep onset (via glycine)"],
+  "neurotransmitters": ["Glutamate (antagonised)"],
+  "hormones": [],
+  "organs": ["Brain", "Kidney (excess accumulates in impairment)"],
+  "biomarkers": ["RBC magnesium (a better marker of status than serum magnesium)"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Modest improvement in self-reported sleep quality (Insomnia Severity Index) in a 2025 randomised trial"],
+    "sideEffects": ["Generally well tolerated; loose stools less common with glycinate than with citrate or oxide forms"]
+  },
+  "contraindications": ["Significant renal impairment (magnesium accumulates and clearance is reduced)"],
+  "interactions": [
+    "Binds and reduces absorption of thyroid hormone, tetracycline and quinolone antibiotics, bisphosphonates, and iron — separate dosing by 2–4 hours."
+  ],
+  "evidence": {
+    "human": "A 2025 randomised, double-blind, placebo-controlled trial (Schuster et al., Nature and Science of Sleep) enrolled 155 adults aged 18–65 with self-reported poor sleep, comparing 250 mg elemental magnesium (as bisglycinate, with 1,523 mg glycine) daily against placebo. The magnesium bisglycinate group showed a significantly greater reduction in Insomnia Severity Index scores than placebo (−3.9 vs −2.3, p=0.049), with most improvement occurring within the first 14 days — but the authors themselves characterised this as 'a modest benefit' (Cohen's d = 0.2, a small effect size). This is genuine RCT evidence for a real but modest effect, not a dramatic one.",
+    "animal": "The NMDA voltage-dependent magnesium block mechanism is well established in decades of electrophysiological research, independent of this specific salt form.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a mineral maintained in dynamic equilibrium across body compartments.",
+    "bioavailability": "Chelated glycinate form absorbs in the range of roughly 40–80%, substantially better than magnesium oxide, which is poorly absorbed by comparison — glycinate is grouped among the better-absorbed magnesium salts.",
+    "metabolism": "Not applicable in the drug-metabolism sense; an essential mineral cofactor.",
+    "elimination": "Renal, with reabsorption regulated to maintain homeostasis; excess accumulates when renal function is impaired."
+  },
+  "dosing": { "rangesFromLiterature": "200–400 mg elemental magnesium/day, consistent with the dose used in the 2025 sleep RCT.", "notes": "Separate from thyroid hormone and the antibiotic/mineral-sensitive drugs listed in interactions by several hours." },
+  "unknowns": ["Whether the sleep benefit is durable beyond the trial's observation window, and how it compares head-to-head against other magnesium salts or glycine alone, given the compound delivers both an NMDA-blocking mineral and a separately sleep-active amino acid."],
+  "safetyNotes": "One of the better-tolerated magnesium forms for regular use; the main practical caution is the same mineral-chelation interaction shared by all magnesium salts, not something specific to the glycinate form.",
+  "references": [
+    { "title": "Magnesium Bisglycinate Supplementation in Healthy Adults Reporting Poor Sleep: A Randomized, Placebo-Controlled Trial (PMC, Nature and Science of Sleep 2025)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12412596/", "type": "primary_study" },
+    { "title": "Fast and Slow Voltage-Dependent Dynamics of Magnesium Block in the NMDA Receptor (Journal of Neuroscience)", "url": "https://www.jneurosci.org/content/24/27/6171", "type": "primary_study" }
+  ],
+  "confidence": "high",
+  "tags": ["mineral", "nmda", "sleep", "chelated", "otc"],
+  "lastVerified": "2026-08-05"
 }

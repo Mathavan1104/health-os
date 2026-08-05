@@ -15,5 +15,49 @@
     "iupacName": "(2S)-2-amino-3-[4-(4-hydroxy-3,5-diiodophenoxy)-3,5-diiodophenyl]propanoic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Thyroid hormone replacement (synthetic T4)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved, first-line standard of care for hypothyroidism of any cause, including post-thyroidectomy and post-radioactive-iodine.",
+  "mechanism": "Synthetic form of the endogenous prohormone thyroxine (T4). T4 itself has limited direct nuclear-receptor activity; most of its physiological effect comes after peripheral deiodination to the active hormone T3, which diffuses into the cell nucleus and binds thyroid hormone receptors bound to DNA, activating transcription and mRNA/protein synthesis across essentially every tissue. The long half-life of T4 (~7.5 days) provides a steady, buffered supply of substrate for local T3 conversion, which is why once-daily dosing produces stable serum levels despite T3's own much shorter half-life.",
+  "targets": { "primary": ["Thyroid hormone receptor (via peripheral T3 conversion)"], "secondary": ["Deiodinase enzymes (convert T4 to active T3)"] },
+  "receptors": ["Thyroid hormone receptor"],
+  "pathways": ["Thyroid hormone signalling", "Deiodination (T4 to T3)"],
+  "neurotransmitters": [],
+  "hormones": ["Thyroxine (T4)", "Triiodothyronine (T3, via conversion)", "TSH (suppressed via negative feedback)"],
+  "organs": ["Thyroid axis (replacing thyroid function)", "Heart", "Bone", "Brain"],
+  "biomarkers": ["TSH", "Free T4", "Free T3"],
+  "diseases": ["Hypothyroidism", "Post-thyroidectomy hormone replacement", "Post-radioactive-iodine hormone replacement", "TSH suppression therapy (thyroid cancer)"],
+  "effects": {
+    "expected": ["Normalisation of metabolic rate, energy, cognition, and cardiovascular function in hypothyroidism"],
+    "sideEffects": ["Symptoms of over-replacement (palpitations, heat intolerance, anxiety, weight loss) if dosed too high"]
+  },
+  "contraindications": ["Untreated adrenal insufficiency (can precipitate adrenal crisis)", "Uncorrected thyrotoxicosis"],
+  "interactions": [
+    "Absorption is substantially reduced by calcium, iron, magnesium, and other divalent-mineral supplements, and by high-fibre meals, coffee, and some soy products — the practical fix is fasted dosing separated by several hours from anything else.",
+    "Absorption is decreased in malabsorption syndromes and increased by fasting.",
+    "Many drugs alter T4 pharmacokinetics via effects on absorption, protein binding, or hepatic clearance."
+  ],
+  "evidence": {
+    "human": "Decades of clinical use and controlled trials establish levothyroxine as the standard of care for hypothyroidism; pharmacokinetic parameters (absorption, half-life, protein binding) are well characterised in the FDA label and pharmacology literature.",
+    "animal": "Not applicable in the same sense as a novel compound — levothyroxine is a synthetic version of an endogenous human hormone.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Approximately 7.5 days in euthyroid patients; shorter (3–4 days) in hyperthyroidism and longer (9–10 days) in hypothyroidism, because thyroid status itself affects T4 clearance.",
+    "bioavailability": "40–80% oral absorption from the GI tract, mostly from the jejunum and upper ileum; peak plasma levels around 3 hours post-dose in hypothyroid patients.",
+    "metabolism": "Peripheral deiodination to T3 (the active hormone) and to inactive reverse-T3; also conjugated and partly excreted via bile.",
+    "elimination": "Renal and biliary/faecal; more than 99% of circulating hormone is protein-bound (thyroxine-binding globulin, transthyretin, albumin)."
+  },
+  "dosing": { "rangesFromLiterature": "Individualised, titrated to TSH and clinical response (FDA label) — there is no fixed 'typical' dose independent of body weight and residual thyroid function.", "notes": "Taken fasted, first thing in the morning, at least 30–60 minutes before food, coffee, or other medications for consistent absorption." },
+  "unknowns": [],
+  "safetyNotes": "The narrow therapeutic index means consistency of timing and separation from interfering substances matters as much as the dose itself — an unexplained TSH swing is often an absorption problem, not a dose problem.",
+  "references": [
+    { "title": "Levothyroxine sodium tablets — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021301s027lbl.pdf", "type": "regulatory_label" },
+    { "title": "Administration and Pharmacokinetics of Levothyroxine — 70 Years of Levothyroxine (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK585644/", "type": "review" },
+    { "title": "Levothyroxine — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK539808/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["thyroid", "hormone-replacement", "t4", "narrow-therapeutic-index"],
+  "lastVerified": "2026-08-05"
 }

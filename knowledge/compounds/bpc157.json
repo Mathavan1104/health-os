@@ -14,5 +14,44 @@
     "iupacName": "(4S)-4-[(2-aminoacetyl)amino]-5-[(2S)-2-[(2S)-2-[(2S)-2-[[2-[[(2S)-6-amino-1-[(2S)-2-[[(2S)-1-[[(2S)-3-carboxy-1-[[(2S)-3-carboxy-1-[[(2S)-1-[[2-[[(2S)-1-[[(1S)-1-carboxy-2-methylpropyl]amino]-4-methyl-1-oxopentan-2-yl]amino]-2-oxoethyl]amino]-1-oxopropan-2-yl]amino]-1-oxopropan-2-yl]amino]-1-oxopropan-2-yl]amino]-1-oxopropan-2-yl]carbamoyl]pyrrolidin-1-yl]-1-oxohexan-2-yl]amino]-2-oxoethyl]carbamoyl]pyrrolidine-1-carbonyl]pyrrolidine-1-carbonyl]pyrrolidin-1-yl]-5-oxopentanoic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Synthetic partial-sequence peptide (pentadecapeptide)",
+  "status": "research_chemical",
+  "researchStatus": "Not FDA-approved for any indication and has no completed human clinical trials. Its US compounding-pharmacy regulatory status has genuinely changed over time and is more nuanced than a simple ban/allow: the FDA placed it in Category 2 of the 503A bulk drug substances list (significant safety concerns) in 2023; in April 2026 the FDA removed it from Category 2 following withdrawal of its nomination, but did NOT move it to Category 1 (the permitted-for-compounding list), leaving it in a regulatory grey zone with no FDA approval and no USP/NF monograph. Separately, on 23–24 July 2026 the FDA's Pharmacy Compounding Advisory Committee voted 8-6 (one abstention) to recommend adding BPC-157 to the list compounding pharmacies may use — that vote is non-binding and still requires FDA sign-off, and does not make it an FDA-approved drug.",
+  "mechanism": "A synthetic peptide derived from a partial sequence of a naturally occurring gastric juice protein. In rodent models it accelerates tendon, ligament and gut healing, apparently via VEGFR2-mediated angiogenesis and growth-factor signalling promoting cell migration to injury sites.",
+  "targets": { "primary": ["VEGFR2 (proposed)"], "secondary": [] },
+  "receptors": ["VEGFR2"],
+  "pathways": ["Angiogenesis", "Growth-factor-mediated tissue repair"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Tendon", "Ligament", "Gut/gastric mucosa"],
+  "biomarkers": [],
+  "diseases": [],
+  "effects": {
+    "expected": ["Accelerated tendon, ligament and gut healing in rodent models"],
+    "sideEffects": ["Unknown in humans — no controlled human trials exist"]
+  },
+  "contraindications": ["No established human dose or safety profile exists"],
+  "interactions": [],
+  "evidence": {
+    "human": "No completed human clinical trials exist. Everything sold as BPC-157 online is an unregulated research chemical with no purity, sterility or dose verification.",
+    "animal": "Rodent studies report accelerated tendon, ligament and gastrointestinal healing via proposed VEGFR2-mediated angiogenic and growth-factor mechanisms.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Unknown in humans.",
+    "bioavailability": "Unknown in humans; reported protocols are typically injectable, raising sterility considerations on top of the pharmacological unknowns.",
+    "metabolism": "Unknown in humans.",
+    "elimination": "Unknown in humans."
+  },
+  "dosing": { "rangesFromLiterature": "No established human dose exists — protocols circulating online are extrapolated from rodent studies.", "notes": "Regulatory grey-zone status (see researchStatus) does not equate to safety or efficacy having been established." },
+  "unknowns": ["Human dose, pharmacokinetics, and safety are entirely uncharacterised.", "Whether the angiogenic mechanism carries any theoretical risk in someone with an existing undiagnosed tumour.", "Whether the July 2026 PCAC vote will ultimately result in FDA sign-off for compounding-pharmacy use."],
+  "safetyNotes": "WADA-prohibited. The volume of online enthusiasm for this compound is not evidence of safety or efficacy in humans — treat the regulatory history above as 'still not approved, status actively evolving' rather than as any kind of clearance.",
+  "references": [
+    { "title": "FDA Briefing Document — Pharmacy Compounding Advisory Committee (PCAC) Meeting, July 2026", "url": "https://www.fda.gov/media/193343/download", "type": "regulatory_label" },
+    { "title": "FDA panel backs compounded BPC-157, KPV peptides in win for RFK Jr. (STAT News)", "url": "https://www.statnews.com/2026/07/23/fda-panel-okays-peptides-compound-pharmacies-bpc-157-kpv/", "type": "news_or_advocacy" }
+  ],
+  "confidence": "low",
+  "tags": ["peptide", "research-chemical", "no-human-data", "regulatory-grey-zone", "wada-banned"],
+  "lastVerified": "2026-08-05"
 }

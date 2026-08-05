@@ -14,5 +14,47 @@
     "iupacName": "3,5-dimethyladamantan-1-amine",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "NMDA receptor antagonist",
+  "status": "prescription",
+  "researchStatus": "FDA-approved for moderate-to-severe Alzheimer's disease. Off-label interest in blunting stimulant/psychedelic tolerance and in OCD is not an approved indication and has thin controlled human evidence.",
+  "mechanism": "Low-to-moderate affinity, uncompetitive (open-channel), voltage-dependent NMDA receptor antagonist that binds preferentially inside the NMDA receptor-operated cation channel, at the same magnesium-binding site the channel normally uses. This lets it block pathological, low-level tonic glutamate signalling associated with neurodegeneration while leaving the large synaptic glutamate transients needed for normal signalling largely intact — the reason it is tolerated at doses where a non-selective NMDA blocker like ketamine would not be.",
+  "targets": { "primary": ["NMDA receptor (glutamate-gated ion channel)"], "secondary": [] },
+  "receptors": ["NMDA receptor"],
+  "pathways": ["Glutamatergic signalling"],
+  "neurotransmitters": ["Glutamate"],
+  "hormones": [],
+  "organs": ["Brain", "Kidney"],
+  "biomarkers": ["Creatinine/eGFR (renal clearance)"],
+  "diseases": ["Moderate-to-severe Alzheimer's disease"],
+  "effects": {
+    "expected": ["Modest slowing of cognitive/functional decline in moderate-severe Alzheimer's"],
+    "sideEffects": ["Dizziness", "Confusion", "Headache", "Constipation"]
+  },
+  "contraindications": ["Severe renal impairment requires dose reduction"],
+  "interactions": [
+    "Alkalinising agents (carbonic anhydrase inhibitors, sodium bicarbonate) reduce renal clearance and raise memantine levels, since it is excreted predominantly unchanged and its clearance is pH-dependent.",
+    "Hepatic CYP450 enzymes play essentially no role in its metabolism, so classic CYP-mediated drug interactions are not a major concern for memantine itself."
+  ],
+  "evidence": {
+    "human": "Multiple randomised placebo-controlled trials in moderate-to-severe Alzheimer's disease support a modest benefit on cognition and function, the basis for FDA approval. Off-label use to blunt stimulant or psychedelic tolerance is popular in online communities but is not supported by controlled human trials — blunting a drug's subjective effect is not established as equivalent to blunting its harm.",
+    "animal": "Preclinical work established the open-channel NMDA blockade mechanism and its selectivity for pathological over physiological glutamate signalling.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Terminal elimination half-life approximately 60–80 hours.",
+    "bioavailability": "Well absorbed orally; peak plasma levels around 3–7 hours after dosing; pharmacokinetics are linear over the therapeutic dose range.",
+    "metabolism": "About 48% is excreted unchanged in urine; the remainder is converted to three polar metabolites (N-glucuronide conjugate, 6-hydroxy memantine, 1-nitroso-deaminated memantine) with minimal NMDA-antagonist activity of their own. Hepatic CYP450 enzymes are not significantly involved.",
+    "elimination": "Predominantly renal; dose reduction required in severe renal impairment."
+  },
+  "dosing": { "rangesFromLiterature": "5–20 mg/day, titrated upward over about 4 weeks (FDA label); clinical effect is assessed at 8–12 weeks.", "notes": "Renally cleared — reduce the dose in significant kidney impairment." },
+  "unknowns": ["Whether off-label tolerance-blunting use in stimulant or psychedelic users produces any net harm-reduction benefit in humans — no controlled trials address this directly."],
+  "safetyNotes": "Generally well tolerated at approved doses; the main practical hazard is under-dosing in renal impairment leading to accumulation, or conversely assuming off-label tolerance-blunting claims are as well-supported as the Alzheimer's indication, which they are not.",
+  "references": [
+    { "title": "NAMENDA (memantine hydrochloride) — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021487s025lbl.pdf", "type": "regulatory_label" },
+    { "title": "Pharmacodynamics of Memantine: An Update (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2645549/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["nmda", "alzheimers", "neuroprotective", "glutamate"],
+  "lastVerified": "2026-08-05"
 }

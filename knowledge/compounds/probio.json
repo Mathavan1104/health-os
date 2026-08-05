@@ -7,6 +7,47 @@
   "libraryRef": "probio",
   "identifiers": {
     "unavailable": true,
-    "reason": "No PubChem CID found for this name or its aliases — likely a peptide mixture, biologic, or category label rather than a single defined chemical entity."
-  }
+    "reason": "No PubChem CID found for this name or its aliases — correctly so. 'Probiotics' is a category of live microorganisms, not a single chemical entity, so it has no molecular formula, SMILES, or CID by design. This entry documents strains, not a molecule."
+  },
+  "class": "Category: live microorganism supplements (not a single pharmacological agent)",
+  "status": "otc",
+  "researchStatus": "Widely available OTC category; evidence quality and applicability are entirely strain-specific — this is the single most important honest fact about this entry.",
+  "mechanism": "Not applicable as a single mechanism — this is a category of organisms, not a molecule. Mechanisms vary by strain and include transient gut colonisation, competitive exclusion of pathogens, modulation of gut barrier integrity, and immune/mucosal signalling. Effects that are well-demonstrated for one strain (e.g. Lactobacillus rhamnosus GG or Saccharomyces boulardii) do not automatically apply to a different strain, even within the same species — this is the core reason 'probiotic' as a category label carries little independent evidential weight.",
+  "targets": { "primary": [], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Gut microbiota modulation", "Immune/mucosal barrier signalling"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Gastrointestinal tract", "Immune system"],
+  "biomarkers": [],
+  "diseases": ["Antibiotic-associated diarrhoea (strain-specific)", "Clostridium difficile-associated diarrhoea prevention (strain-specific)"],
+  "effects": {
+    "expected": ["Strain-specific — see evidence.human for the two best-evidenced strains"],
+    "sideEffects": ["Rare bacteraemia/fungaemia in severely immunosuppressed patients, those with central lines, or critically ill patients"]
+  },
+  "contraindications": ["Severe immunosuppression, central venous lines, or critical illness (rare but real bacteraemia/fungaemia risk reports)"],
+  "interactions": [
+    "Antibiotics can kill the probiotic organisms themselves — separate dosing by a few hours from antibiotic doses."
+  ],
+  "evidence": {
+    "human": "The strongest, most strain-specific evidence in this space concerns antibiotic-associated diarrhoea (AAD). A Cochrane systematic review (Goldenberg et al.) found probiotics produce a moderate reduction in AAD duration, and specifically identified Lactobacillus rhamnosus (most commonly the GG strain) or Saccharomyces boulardii, at 5–40 billion CFU/day, as most appropriate for AAD prevention in children on antibiotics. Pooled data across six L. rhamnosus trials (n=686) found a statistically significant protective effect: 8% of the L. rhamnosus group developed diarrhoea versus 22% of controls. Multiple subsequent systematic reviews and meta-analyses have confirmed strain-specific efficacy specifically for Saccharomyces boulardii CNCM I-745 and Lactobacillus rhamnosus GG in both treating and preventing antibiotic-associated diarrhoea, in children and adults. Outside these two well-characterised strains and this specific indication, generalising 'probiotics work for X' is not well supported by the current evidence base — the honest position is strain-and-indication-specific, not category-wide.",
+    "animal": "Not the primary evidence base for this category given the volume of available human strain-specific trial data.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not applicable — these are living organisms with transient colonisation dynamics, not a pharmacokinetic compound with a clearance curve.",
+    "bioavailability": "Not applicable in the conventional sense; survival through gastric acid and colonisation persistence vary substantially by strain and formulation.",
+    "metabolism": "Not applicable.",
+    "elimination": "Not applicable — organisms are shed rather than metabolically cleared."
+  },
+  "dosing": { "rangesFromLiterature": "Strain-specific; 5–40 billion CFU/day for the AAD-prevention indication using L. rhamnosus GG or S. boulardii specifically.", "notes": "Match the strain to the indication — a product labelled simply 'probiotic' without a specified strain and CFU count carries little of the evidential weight described above." },
+  "unknowns": ["Efficacy and appropriate dosing for indications beyond antibiotic-associated diarrhoea are far less well characterised on a strain-specific basis."],
+  "safetyNotes": "The single most important honest point for this entire entry: 'probiotic' as a category means very little on its own. The real evidence attaches to specific strains (Lactobacillus rhamnosus GG, Saccharomyces boulardii CNCM I-745) for specific indications (antibiotic-associated diarrhoea), not to the category as a whole.",
+  "references": [
+    { "title": "Probiotics for the prevention of pediatric antibiotic-associated diarrhea (Cochrane Database of Systematic Reviews, Goldenberg et al.)", "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004827.pub4/references", "type": "systematic_review" },
+    { "title": "Can the Evidence-Based Use of Probiotics (Notably Saccharomyces boulardii CNCM I-745 and Lactobacillus rhamnosus GG) Mitigate the Clinical Effects of Antibiotic-Associated Dysbiosis? (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10879266/", "type": "review" }
+  ],
+  "confidence": "medium",
+  "tags": ["gut-microbiome", "strain-specific", "not-a-single-compound", "otc"],
+  "lastVerified": "2026-08-05"
 }

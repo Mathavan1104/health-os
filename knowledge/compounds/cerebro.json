@@ -5,6 +5,45 @@
   "libraryRef": "cerebro",
   "identifiers": {
     "unavailable": true,
-    "reason": "No PubChem CID found for this name or its aliases — likely a peptide mixture, biologic, or category label rather than a single defined chemical entity."
-  }
+    "reason": "No PubChem CID found for this name or its aliases — this is a peptide mixture/biologic (an enzymatic hydrolysate of porcine brain protein), not a single defined chemical entity, so it has no single CID by design."
+  },
+  "class": "Peptide mixture / neurotrophic-factor-mimetic biologic",
+  "status": "prescription",
+  "researchStatus": "Approved and used clinically in parts of Europe, Asia and Latin America for stroke recovery, traumatic brain injury, and vascular dementia. NOT centrally approved in the US, UK, or EU. Given by injection in courses under medical supervision where approved.",
+  "mechanism": "A standardised enzymatic hydrolysate of porcine brain protein, containing a defined mixture of low-molecular-weight peptides and free amino acids. It is proposed to act as a neurotrophic-factor mimetic, though — being a complex biological mixture rather than a single molecule with one target — its exact mechanism is inherently harder to pin down than a small-molecule drug's.",
+  "targets": { "primary": [], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Proposed neurotrophic signalling (mechanism not resolved to a single target given the mixture composition)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": ["Acute ischaemic stroke", "Traumatic brain injury", "Vascular dementia"],
+  "effects": {
+    "expected": ["Modest improvement in neurological recovery scores (NIHSS) in some trial pools"],
+    "sideEffects": ["Injection-site reactions", "Rare anaphylaxis risk (animal-derived biological product)"]
+  },
+  "contraindications": ["Known hypersensitivity to the product (animal-derived protein source)"],
+  "interactions": [],
+  "evidence": {
+    "human": "The evidence base is genuinely mixed and worth stating honestly rather than picking one side. The Cochrane systematic review (Ziganshina et al., most recent update 2020) did not find convincing evidence of clinical benefit on death or dependence in acute ischaemic stroke and noted a possible excess of non-serious adverse events. In contrast, more recent meta-analyses of randomised controlled trials — including a 2025 systematic review/meta-analysis of 14 RCTs (2,884 patients) — found a statistically significant improvement in neurological recovery on the NIHSS scale, with a non-significant trend toward better functional independence and no significant difference in serious adverse events, mortality, or haemorrhagic transformation. Trial quality and regional concentration of the positive studies have been criticised.",
+    "animal": "Preclinical work supports a neurotrophic-factor-mimetic rationale for the mixture's components.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not meaningfully characterised as a single value, given the product is a mixture of many peptides and amino acids rather than one molecule.",
+    "bioavailability": "Given by intravenous or intramuscular injection in approved clinical use; not an oral product.",
+    "metabolism": "Not characterised as a single pathway given the mixture composition.",
+    "elimination": "Not characterised as a single pathway given the mixture composition."
+  },
+  "dosing": { "rangesFromLiterature": "Given as courses of daily infusions over roughly 2–4 weeks in approved clinical use.", "notes": "Self-administration outside medical supervision adds real sterility and anaphylaxis risk on top of the efficacy uncertainty, since this is an animal-derived biological product given by injection." },
+  "unknowns": ["Whether the more favourable recent meta-analytic results will be confirmed by further high-quality, geographically diverse trials, or will converge back toward the more skeptical Cochrane conclusion."],
+  "safetyNotes": "Whether this compound works at all remains genuinely contested in the literature — this record deliberately presents both the negative Cochrane conclusion and the more recent positive meta-analyses rather than picking a side, because an honest reader deserves to see that the evidence base itself is unsettled, not resolved in either direction.",
+  "references": [
+    { "title": "Cerebrolysin for acute ischaemic stroke (Cochrane Database of Systematic Reviews, Ziganshina et al. 2020)", "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007026.pub6/full", "type": "systematic_review" },
+    { "title": "Safety and Efficacy of Cerebrolysin for Neurorecovery After Acute Ischemic Stroke: A Systematic Review and Meta-Analysis of 14 Randomized Controlled Trials (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12465088/", "type": "meta_analysis" }
+  ],
+  "confidence": "medium",
+  "tags": ["peptide-mixture", "biologic", "stroke", "not-us-eu-approved", "contested-evidence"],
+  "lastVerified": "2026-08-05"
 }

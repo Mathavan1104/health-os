@@ -12,5 +12,47 @@
     "iupacName": "16,17-dimethoxy-5,7-dioxa-13-azoniapentacyclo[11.8.0.02,10.04,8.015,20]henicosa-1(13),2,4(8),9,14,16,18,20-octaene",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Isoquinoline alkaloid",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; not an approved drug, but with a genuinely substantial randomised-trial evidence base for glucose lowering — see verification note below.",
+  "mechanism": "Activates AMP-activated protein kinase (AMPK), a master regulator of cellular energy metabolism, which reduces hepatic gluconeogenesis; also alters gut microbiota composition and upregulates hepatic LDL receptor expression, contributing to its lipid-lowering effect alongside its glucose-lowering effect.",
+  "targets": { "primary": ["AMPK (activation)"], "secondary": ["LDL receptor (upregulation)", "CYP3A4 (inhibition)", "P-glycoprotein (inhibition)"] },
+  "receptors": [],
+  "pathways": ["AMPK signalling", "Hepatic gluconeogenesis (reduced)", "Gut microbiota modulation"],
+  "neurotransmitters": [],
+  "hormones": ["Insulin (sensitivity improved)"],
+  "organs": ["Liver", "Gut (microbiota)", "Pancreas (indirect, via glucose handling)"],
+  "biomarkers": ["HbA1c", "Fasting glucose", "Lipids", "Liver function tests"],
+  "diseases": ["Type 2 diabetes (glucose control, studied extensively)"],
+  "effects": {
+    "expected": ["Meaningful reduction in fasting glucose, HbA1c, and post-prandial glucose"],
+    "sideEffects": ["GI upset (common)"]
+  },
+  "contraindications": ["Pregnancy", "Infants (kernicterus risk)"],
+  "interactions": [
+    "Strong CYP3A4 and P-glycoprotein inhibition raises levels of statins, ciclosporin, and many other drugs cleared by those pathways.",
+    "Additive hypoglycaemia risk with diabetes medication — this is a real, drug-level pharmacological effect, not a mild supplement interaction."
+  ],
+  "evidence": {
+    "human": "VERIFICATION RESULT: the claim that berberine's glucose-lowering effect size approaches metformin's is fair, not overstated folklore, based on multiple independent sources. A head-to-head randomised trial of 116 type 2 diabetes patients (berberine vs metformin, both 500mg three times daily, 13 weeks) found fasting blood glucose dropped by approximately 26% in both groups. A meta-analysis pooling 28 RCTs (Liang et al. 2019) found berberine reduced HbA1c, fasting glucose, and post-prandial glucose comparably to oral hypoglycaemics including metformin. A further systematic review and meta-analysis of 37 studies (3,048 patients) found berberine reduced fasting plasma glucose, HbA1c, and 2-hour plasma glucose by clinically meaningful amounts. The key caveat is not effect size but regulatory standing: metformin is FDA-approved with standardised dosing and decades of safety data, while berberine remains an unregulated supplement with variable product quality and dosing across manufacturers — the pharmacological comparison is fair, but the regulatory/quality-control comparison is not equivalent.",
+    "animal": "Preclinical work established the AMPK-activation mechanism and its downstream metabolic effects.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a single regulatory-label standard.",
+    "bioavailability": "Poor oral bioavailability is well documented in the pharmacology literature, though this does not appear to prevent the clinical effects seen in trials — likely due in part to gut-microbiota-mediated local effects that do not require high systemic absorption.",
+    "metabolism": "Hepatic; berberine itself is a strong CYP3A4 inhibitor.",
+    "elimination": "Biliary/faecal, with a renal component."
+  },
+  "dosing": { "rangesFromLiterature": "500 mg two to three times daily, matching the dosing used in the comparative trials against metformin.", "notes": "Real drug-level effects mean real drug-level risks — this is not a mild supplement despite its OTC availability." },
+  "unknowns": [],
+  "safetyNotes": "This compound has a genuinely strong RCT evidence base for its primary effect, which makes its drug-level interaction profile (CYP3A4/P-gp inhibition, additive hypoglycaemia) something to take seriously rather than dismiss as 'just a supplement' — the pharmacology is closer to a drug than to a typical botanical.",
+  "references": [
+    { "title": "Glucose-lowering effect of berberine on type 2 diabetes: A systematic review and meta-analysis (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9709280/", "type": "meta_analysis" },
+    { "title": "Berberine and Metformin in the Treatment of Type 2 Diabetes Mellitus: A Systemic Review and Meta-Analysis of Randomized Clinical Trials", "url": "https://www.scirp.org/journal/paperinformation?paperid=113351", "type": "meta_analysis" }
+  ],
+  "confidence": "high",
+  "tags": ["ampk", "glucose-lowering", "cyp3a4-inhibitor", "drug-level-effect", "otc"],
+  "lastVerified": "2026-08-05"
 }

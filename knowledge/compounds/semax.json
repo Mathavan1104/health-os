@@ -12,5 +12,43 @@
     "iupacName": "(2S)-1-[2-[[(2S)-1-[(2S)-2-[[(2S)-2-[[(2S)-2-[[(2S)-2-amino-4-methylsulfanylbutanoyl]amino]-4-carboxybutanoyl]amino]-3-(1H-imidazol-5-yl)propanoyl]amino]-3-phenylpropanoyl]pyrrolidine-2-carbonyl]amino]acetyl]pyrrolidine-2-carboxylic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Synthetic ACTH(4-10) analogue heptapeptide",
+  "status": "prescription",
+  "researchStatus": "Approved and on the Russian List of Vital & Essential Drugs for ischaemic stroke recovery and cognitive impairment, developed at the Institute of Molecular Genetics of the Russian Academy of Sciences in the early 1980s. Not approved by the FDA, EMA, or any Western regulator; outside Russia and post-Soviet states it is sold only as an unregulated research chemical, typically intranasal.",
+  "mechanism": "A heptapeptide analogue of ACTH(4-10), engineered to retain neurotrophic/neuroprotective activity of the parent ACTH fragment while lacking meaningful hormonal (corticotropic) activity. It upregulates BDNF gene expression in the hippocampus and prefrontal cortex and engages downstream TrkB, MAPK/ERK and PI3K/Akt signalling associated with neuronal survival and synaptic plasticity, and also modulates dopaminergic and serotonergic neurotransmission.",
+  "targets": { "primary": ["BDNF/TrkB signalling axis"], "secondary": ["MAPK/ERK pathway", "PI3K/Akt pathway"] },
+  "receptors": ["TrkB"],
+  "pathways": ["BDNF signalling", "MAPK/ERK", "PI3K/Akt"],
+  "neurotransmitters": ["Dopamine", "Serotonin"],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": ["Plasma BDNF"],
+  "diseases": ["Ischaemic stroke (Russian-approved indication)", "Cognitive impairment (Russian-approved indication)"],
+  "effects": {
+    "expected": ["Raised plasma BDNF and improved functional/motor recovery scores in the Russian stroke-rehabilitation trial literature"],
+    "sideEffects": ["Not well characterised outside the Russian trial literature"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "A 2018 Russian clinical study (110 ischaemic stroke patients, published in Zh Nevrol Psikhiatr Im S S Korsakova) found that semax raised plasma BDNF levels, which remained elevated throughout the observation period, and was associated with faster functional recovery and improved Barthel index scores, particularly when combined with early rehabilitation. This is real published clinical data, but it comes from a single research tradition (Russian-language, non-randomized in at least this trial) with essentially no independent replication outside Russia and post-Soviet states — a genuinely different evidentiary position than a compound with an international multi-centre RCT base.",
+    "animal": "Preclinical rodent work established the BDNF-upregulation and neuroprotective mechanisms cited above.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to Western regulatory-label standard; reported as short, which is the pharmacological rationale for intranasal (rather than oral) administration in the protocols used.",
+    "bioavailability": "Administered intranasally in essentially all reported protocols, bypassing oral degradation of the peptide.",
+    "metabolism": "Not established to Western regulatory-label standard.",
+    "elimination": "Not established to Western regulatory-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "The 2018 stroke trial used 6000 mcg/day for two 10-day courses with a 20-day interval — a Russian clinical protocol, not a Western-regulator-reviewed dose.", "notes": "Sold outside Russia only as an unregulated research chemical; sterility and purity are unverified in that market." },
+  "unknowns": ["Whether the Russian trial results replicate outside that research tradition and patient population.", "Long-term safety with repeated or chronic intranasal use."],
+  "safetyNotes": "The clinical evidence, while real, is harder for a Western reader to independently assess than an internationally replicated trial base — treat the stroke-recovery findings as promising but narrowly sourced rather than as settled.",
+  "references": [
+    { "title": "The efficacy of semax in the treatment of patients at different stages of ischemic stroke (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/29798983/", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["peptide", "bdnf", "russian-approved", "stroke-recovery", "not-fda-approved"],
+  "lastVerified": "2026-08-05"
 }

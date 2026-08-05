@@ -15,5 +15,43 @@
     "iupacName": "2-[2-methyl-4-[[4-methyl-2-[4-(trifluoromethyl)phenyl]-1,3-thiazol-5-yl]methylsulfanyl]phenoxy]acetic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "PPARδ agonist",
+  "status": "discontinued",
+  "researchStatus": "Development was terminated by GlaxoSmithKline in 2007 after long-term rodent carcinogenicity studies. Never approved for human use anywhere, and not marketed as a pharmaceutical. Sold illicitly as a 'research chemical' or mislabelled 'SARM' (it is not a SARM — it does not act on the androgen receptor).",
+  "mechanism": "Agonist of peroxisome proliferator-activated receptor delta (PPARδ), a nuclear receptor that shifts skeletal muscle metabolism toward fatty-acid oxidation and increases expression of genes associated with type I (oxidative) muscle fibres and mitochondrial biogenesis. The rodent endurance-performance results from this mechanism are large and reproducible — the carcinogenicity findings that ended development are a separate, unrelated safety signal, not a failure of the endurance effect.",
+  "targets": { "primary": ["PPARδ (PPAR-delta / NR1C2)"], "secondary": [] },
+  "receptors": ["PPARδ"],
+  "pathways": ["Fatty acid oxidation", "Mitochondrial biogenesis", "PGC-1α signalling (downstream)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Liver", "Stomach", "Skin", "Bladder", "Thyroid", "Tongue", "Testes (rodent tumour sites)"],
+  "biomarkers": ["Liver function tests"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Increased fatty-acid oxidation and endurance capacity in animal models"],
+    "sideEffects": ["Unknown in humans — no human safety data exists"]
+  },
+  "contraindications": ["No safe human dose has ever been established — the compound was never cleared for any human use"],
+  "interactions": [],
+  "evidence": {
+    "human": "None. There is no completed or ongoing ethical human trial, and there never will be one given the carcinogenicity findings — absence of human data is not reassurance, it is the direct consequence of the compound being too dangerous to test in people.",
+    "animal": "GlaxoSmithKline's two-year rodent carcinogenicity studies (Han Wistar rats, and a mouse study) found tumours at multiple organ sites — liver, stomach, skin, bladder, thyroid, tongue, and testes — across both species tested, at doses in the 5–40 mg/kg/day range. Notably, these pivotal safety findings exist mainly as conference abstracts rather than full peer-reviewed papers, which is itself a limitation worth being honest about, though they were authoritative enough that GSK halted the entire programme and WADA issued a public athlete warning citing carcinogenicity.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to any regulatory standard in humans.",
+    "bioavailability": "Not established to any regulatory standard in humans.",
+    "metabolism": "Not established to any regulatory standard in humans.",
+    "elimination": "Not established to any regulatory standard in humans."
+  },
+  "dosing": { "rangesFromLiterature": "No safe or established human dose exists.", "notes": "Doses circulating in online forums are extrapolated from rodent endurance studies, not derived from any human safety data." },
+  "unknowns": ["Every human pharmacokinetic and safety parameter is unknown.", "Whether the carcinogenicity signal in rodents predicts human risk at any dose is unresolved and untestable."],
+  "safetyNotes": "This is treated as the single highest-risk entry in this knowledge base: a compound whose own manufacturer terminated development specifically because of multi-organ carcinogenicity in two rodent species, with no dose ever established as safe and no human trial that could ethically establish one. WADA has issued a direct public warning to athletes.",
+  "references": [
+    { "title": "What Should Tested Athletes Know About GW1516? — USADA", "url": "https://www.usada.org/spirit-of-sport/education/what-should-athletes-know-gw1516/", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["pparδ", "discontinued", "carcinogen", "wada-banned", "no-human-data"],
+  "lastVerified": "2026-08-05"
 }

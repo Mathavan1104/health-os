@@ -14,5 +14,46 @@
     "iupacName": "2-[(2E,6E,10E,14E,18E,22E)-3,7,11,15,19,23,27-heptamethyloctacosa-2,6,10,14,18,22,26-heptaenyl]-3-methylnaphthalene-1,4-dione",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Fat-soluble vitamin (menaquinone form)",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement, often paired with vitamin D3.",
+  "mechanism": "Cofactor for the enzyme gamma-glutamyl carboxylase, which activates vitamin K-dependent proteins by carboxylation. Two of the most studied targets are osteocalcin, which — once carboxylated — binds calcium into the bone mineral matrix, and matrix Gla protein (MGP), considered the most potent known inhibitor of vascular calcification once activated. MK-7 specifically has a much longer half-life (2–3 days) than the MK-4 menaquinone form (1–2 hours), giving more sustained activation of these extrahepatic proteins from a given dose.",
+  "targets": { "primary": ["Gamma-glutamyl carboxylase (cofactor)"], "secondary": ["Osteocalcin (carboxylation substrate)", "Matrix Gla protein (carboxylation substrate)"] },
+  "receptors": [],
+  "pathways": ["Vitamin K-dependent protein carboxylation", "Bone mineralisation", "Vascular calcification inhibition"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone", "Vasculature", "Liver (site of coagulation-factor carboxylation, primarily K1-driven)"],
+  "biomarkers": ["INR (if on warfarin)"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Improved carboxylation status of osteocalcin and MGP", "Some evidence for bone quality/strength benefit"],
+    "sideEffects": ["Well tolerated; primary concern is the warfarin interaction, not direct toxicity"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Vitamin K directly opposes warfarin, which works by inhibiting the vitamin K cycle needed for hepatic clotting-factor carboxylation. This app treats it as a hard-stop caution given individual variability in response and the seriousness of INR destabilisation. Worth noting honestly: some pharmacological analyses argue that standard supplemental MK-7 doses (100–200 mcg/day) have a smaller effect on warfarin specifically than K1 does, because warfarin's target pathway (hepatic clotting-factor carboxylation) depends primarily on K1, while MK-7 preferentially activates the extrahepatic proteins (osteocalcin, MGP) described above. This nuance does not change the practical guidance — never start, stop, or change K2 intake on warfarin without medical supervision and INR rechecks — but it is a real pharmacological distinction worth understanding rather than treating K1 and K2 as pharmacologically identical for this purpose."
+  ],
+  "evidence": {
+    "human": "Human trial and observational literature supports a role in bone quality/strength markers and vascular calcification biology, reviewed in recent nutraceutical literature. The warfarin-interaction magnitude specifically for MK-7 (versus K1) is an area of genuine ongoing pharmacological discussion rather than settled consensus.",
+    "animal": "Preclinical work established the carboxylation-dependent mechanisms for osteocalcin and MGP.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Approximately 2–3 days for MK-7, substantially longer than MK-4's 1–2 hours — this longer half-life is what allows once-daily dosing to sustain more continuous activation of osteocalcin and MGP.",
+    "bioavailability": "Fat-soluble; absorption improved when taken with dietary fat.",
+    "metabolism": "Not established to a single regulatory-label standard.",
+    "elimination": "Biliary/faecal, consistent with other fat-soluble vitamins."
+  },
+  "dosing": { "rangesFromLiterature": "90–200 mcg/day.", "notes": "Consistency of intake matters as much as the amount if on warfarin — erratic dosing is harder for an anticoagulation clinic to manage around than a stable, disclosed daily intake." },
+  "unknowns": ["The precise clinical magnitude of the MK-7-specific warfarin interaction, relative to K1, is not fully resolved in the literature — treat the cautious default as the safe assumption pending individual monitoring."],
+  "safetyNotes": "This app's interaction engine treats vitamin K plus warfarin as a hard-stop critical interaction regardless of the K1-vs-K2 pharmacological nuance discussed above — that conservative default is the correct one for a screening tool, since individual variability in response is real and the consequence of getting it wrong (bleeding or clotting) is severe.",
+  "references": [
+    { "title": "MK-7 and Its Effects on Bone Quality and Strength (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7230802/", "type": "review" },
+    { "title": "Molecular Pathways and Roles for Vitamin K2-7 as a Health-Beneficial Nutraceutical: Challenges and Opportunities (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9237441/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "fat-soluble", "bone-health", "warfarin-interaction", "otc"],
+  "lastVerified": "2026-08-05"
 }

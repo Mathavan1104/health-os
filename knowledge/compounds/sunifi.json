@@ -14,5 +14,43 @@
     "iupacName": "1-(4-benzoylpiperazin-1-yl)propan-1-one",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Piperazine-derivative ampakine-like nootropic",
+  "status": "research_chemical",
+  "researchStatus": "Preclinical only. Never tested in humans and not approved by any regulator anywhere.",
+  "mechanism": "Structurally related to the ampakine class. In rat hippocampal-slice studies, sunifiram (DM-235, alongside its analogue unifiram/DM-232) reversed kynurenic-acid-induced antagonism of NMDA-mediated neurotransmitter release, an effect abolished by the AMPA-receptor antagonist NBQX — indicating AMPA-receptor activation is required for its antiamnesic effect. Separately, in mouse hippocampal slices it enhanced long-term potentiation at very low (10–100 nM) concentrations, with a bell-shaped dose-response curve peaking around 10 nM — potency that also means dosing errors matter more than with less potent nootropics.",
+  "targets": { "primary": ["AMPA receptor (required for antiamnesic effect)"], "secondary": ["NMDA receptor (glycine-binding site, proposed positive allosteric co-agonism)"] },
+  "receptors": ["AMPA receptor", "NMDA receptor"],
+  "pathways": ["Glutamatergic signalling", "Long-term potentiation"],
+  "neurotransmitters": ["Glutamate"],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": [],
+  "effects": {
+    "expected": ["Antiamnesic and LTP-enhancing effects in rodent hippocampal models"],
+    "sideEffects": ["Overstimulation, headache, and jaw clenching reported anecdotally at higher experimental doses — not from controlled human trials, since none exist"]
+  },
+  "contraindications": ["No established human dose or safety profile exists"],
+  "interactions": [],
+  "evidence": {
+    "human": "None. Sunifiram has never been tested in humans; its long-term toxicity and general safety in people is entirely unknown.",
+    "animal": "Rodent hippocampal-slice studies support an AMPA-receptor-dependent antiamnesic mechanism and demonstrate LTP enhancement at nanomolar concentrations; animal studies reportedly show a wide therapeutic index in that species, which does not establish a human safety margin.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Unknown in humans.",
+    "bioavailability": "Unknown in humans.",
+    "metabolism": "Unknown in humans.",
+    "elimination": "Unknown in humans."
+  },
+  "dosing": { "rangesFromLiterature": "No established human dose exists.", "notes": "The compound's nanomolar rodent potency and bell-shaped dose-response curve are specific reasons milligram dosing errors could matter more here than for less potent nootropics — this is not a generic caution." },
+  "unknowns": ["Human dose, safety, pharmacokinetics and efficacy are all completely unknown."],
+  "safetyNotes": "Glutamatergic potentiation carries a theoretical excitotoxicity and seizure risk that has never been tested against in a human trial — treat any online dosing guidance as unverified extrapolation, not established practice.",
+  "references": [
+    { "title": "AMPA-receptor activation is involved in the antiamnesic effect of DM 232 (unifiram) and DM 235 (sunifiram) (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/14600801/", "type": "primary_study" }
+  ],
+  "confidence": "low",
+  "tags": ["ampakine", "research-chemical", "ampa", "no-human-data"],
+  "lastVerified": "2026-08-05"
 }

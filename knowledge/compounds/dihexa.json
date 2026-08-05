@@ -14,5 +14,44 @@
     "iupacName": "(2S,3S)-N-(6-amino-6-oxohexyl)-2-[[(2S)-2-(hexanoylamino)-3-(4-hydroxyphenyl)propanoyl]amino]-3-methylpentanamide",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Angiotensin IV-derived peptide (HGF/c-Met potentiator)",
+  "status": "research_chemical",
+  "researchStatus": "Preclinical only. No human trials of any kind have been conducted. Developed at Washington State University as an orally active, metabolically stabilised angiotensin IV analogue. Sold exclusively as an unregulated research chemical.",
+  "mechanism": "A stabilised analogue of angiotensin IV that potentiates hepatocyte growth factor (HGF) signalling through the c-Met receptor tyrosine kinase — rather than acting on classical angiotensin receptors. In rodent models this potentiation of HGF/c-Met signalling drove hippocampal spinogenesis and synaptogenesis, and the procognitive effect in a water-maze learning task was blocked by an HGF antagonist, which is the evidence the original authors used to argue the synaptogenic and procognitive effects share this one mechanism.",
+  "targets": { "primary": ["c-Met receptor (via HGF potentiation)"], "secondary": ["Hepatocyte growth factor (HGF)"] },
+  "receptors": ["c-Met"],
+  "pathways": ["HGF/c-Met signalling", "Synaptogenesis"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": [],
+  "effects": {
+    "expected": ["Improved spatial learning and memory in rodent models (Morris water maze, radial arm maze)"],
+    "sideEffects": ["Unknown in humans — no human data exists"]
+  },
+  "contraindications": ["No established human dose or safety profile exists at all"],
+  "interactions": [],
+  "evidence": {
+    "human": "None. Zero human trials of any kind have been conducted.",
+    "animal": "Rodent studies (scopolamine-induced and age-related cognitive deficit models) reported improved spatial learning at very low doses with oral bioavailability and blood-brain-barrier penetration. IMPORTANT INTEGRITY CAVEAT: the foundational 2013 paper describing dihexa's oral cognitive effects (McCoy et al., J Pharmacol Exp Ther) received a formal Notice of Concern in 2021 and, as of the most recent check, has not been retracted — but two related papers from the same research group covering the same angiotensin IV/HGF/c-Met synaptogenesis work (a 2012 paper and a 2014 paper) WERE formally retracted in April 2025. This materially weakens confidence in the evidence base this compound's entire reputation rests on, and is not something typically mentioned in commercial 'research chemical' marketing.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Unknown in humans.",
+    "bioavailability": "Reported orally bioavailable and blood-brain-barrier penetrant in rodent studies; no human pharmacokinetic data exists.",
+    "metabolism": "Unknown in humans.",
+    "elimination": "Unknown in humans."
+  },
+  "dosing": { "rangesFromLiterature": "No established human dose exists.", "notes": "Any dosing information circulating online is extrapolated from rodent studies, not derived from human data." },
+  "unknowns": ["Human dose, bioavailability, brain penetration, and safety are all completely uncharacterised.", "Whether c-Met potentiation carries oncogenic risk in humans — c-Met is a pathway heavily implicated in cancer biology, which is the specific, mechanistic reason for caution here rather than a generic disclaimer.", "Whether the underlying foundational research will be further corrected or retracted, given the Notice of Concern and the retraction of closely related papers from the same lab."],
+  "safetyNotes": "Beyond the complete absence of human safety data, the research-integrity history of the foundational studies is itself a safety-relevant fact: this is not simply 'unstudied in humans', it is 'built on animal research that is now under a cloud, with sibling papers already retracted'. Anyone considering this compound should weigh that history alongside the oncogenic-signalling concern from the c-Met mechanism itself.",
+  "references": [
+    { "title": "Evaluation of Metabolically Stabilized Angiotensin IV Analogs as Procognitive/Antidementia Agents (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/23055539/", "type": "primary_study" },
+    { "title": "Notice of Concern: McCoy AT et al. (2013), J Pharmacol Exp Ther (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/34551989/", "type": "regulatory_label" }
+  ],
+  "confidence": "low",
+  "tags": ["peptide", "research-chemical", "c-met", "no-human-data", "research-integrity-concern"],
+  "lastVerified": "2026-08-05"
 }

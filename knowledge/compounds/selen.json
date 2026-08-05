@@ -14,5 +14,44 @@
     "iupacName": "selenium",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Essential trace mineral",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement; an essential nutrient with well-characterised RDA and upper-limit guidance.",
+  "mechanism": "Incorporated as selenocysteine into 25 known human selenoproteins, including glutathione peroxidases (which reduce hydrogen peroxide and lipid hydroperoxides to water and alcohols, protecting membranes and DNA from oxidative damage) and three of the four known iodothyronine deiodinase enzymes, which convert the primary thyroid hormone T4 into its more active form T3 — making selenium status directly relevant to thyroid hormone activation, not just antioxidant defence.",
+  "targets": { "primary": ["Glutathione peroxidase (cofactor)"], "secondary": ["Iodothyronine deiodinases (T4-to-T3 conversion)"] },
+  "receptors": [],
+  "pathways": ["Antioxidant defence (glutathione peroxidase system)", "Thyroid hormone activation (deiodination)"],
+  "neurotransmitters": [],
+  "hormones": ["Triiodothyronine (T3, via deiodinase activity)"],
+  "organs": ["Thyroid", "Liver", "Immune system"],
+  "biomarkers": ["Selenium (blood level)"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Supports T4-to-T3 conversion and antioxidant defence at adequate intake"],
+    "sideEffects": ["Selenosis with chronic excess intake: hair and nail loss, garlic-odour breath, peripheral neuropathy; extreme cases can involve liver cirrhosis or pulmonary oedema"]
+  },
+  "contraindications": [],
+  "interactions": [],
+  "evidence": {
+    "human": "Selenium's role as a glutathione peroxidase and deiodinase cofactor is well established in nutritional biochemistry, with an official RDA (~55 mcg/day for adults) and Tolerable Upper Intake Level set by NIH's Office of Dietary Supplements.",
+    "animal": "Not the primary evidence base for this compound given its status as a well-characterised essential nutrient.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a trace mineral maintained via selenoprotein turnover rather than a single plasma clearance curve.",
+    "bioavailability": "Selenomethionine and inorganic selenium forms are both absorbed and rapidly metabolised to a common intermediate used for selenocysteine synthesis.",
+    "metabolism": "Converted to selenocysteine, the selenium-containing amino acid incorporated into selenoproteins.",
+    "elimination": "Renal, with some biliary excretion."
+  },
+  "dosing": { "rangesFromLiterature": "55–200 mcg/day (RDA and commonly used supplemental range).", "notes": "The Tolerable Upper Intake Level is 400 mcg/day — a genuinely narrow safety margin for a nutrient sold in widely varying doses, and food sources like Brazil nuts vary enormously in selenium content per nut, making it easy to exceed the limit unintentionally from diet alone." },
+  "unknowns": [],
+  "safetyNotes": "This has one of the narrower safety windows among essential-mineral supplements in this database — the gap between the RDA (~55 mcg) and the upper limit (400 mcg) is not large relative to how much food-source selenium content can vary, particularly from Brazil nuts.",
+  "references": [
+    { "title": "Selenium — Health Professional Fact Sheet (NIH Office of Dietary Supplements)", "url": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/", "type": "regulatory_label" },
+    { "title": "Selenium — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK557551/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["mineral", "thyroid", "antioxidant", "narrow-safety-window", "otc"],
+  "lastVerified": "2026-08-05"
 }

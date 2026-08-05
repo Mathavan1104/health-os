@@ -12,5 +12,43 @@
     "iupacName": "2-amino-2-methyl-N-[(2R)-1-(1-methylsulfonylspiro[2H-indole-3,4'-piperidine]-1'-yl)-1-oxo-3-phenylmethoxypropan-2-yl]propanamide;methanesulfonic acid",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Orally active, non-peptide ghrelin receptor agonist (growth hormone secretagogue)",
+  "status": "discontinued",
+  "researchStatus": "Never approved for any human indication despite reaching Phase II development under Merck. Development was effectively ended after a pivotal elderly hip-fracture trial was stopped early on a cardiac safety signal. Sold today only as an unregulated research chemical.",
+  "mechanism": "Orally active, non-peptide agonist of the ghrelin receptor (GHS-R), which produces sustained, non-pulsatile increases in growth hormone and IGF-1 — unlike the natural pulsatile pattern of physiological GH secretion. Ghrelin receptor agonism also directly drives appetite, which is the mechanistic basis for the drug's reliable effect on hunger and weight.",
+  "targets": { "primary": ["Ghrelin receptor (GHS-R)"], "secondary": [] },
+  "receptors": ["Ghrelin receptor (GHS-R)"],
+  "pathways": ["GH/IGF-1 axis", "Appetite regulation"],
+  "neurotransmitters": [],
+  "hormones": ["Growth hormone", "IGF-1", "Ghrelin (receptor agonism)"],
+  "organs": ["Pituitary (GH release)", "Liver (IGF-1 production)", "Heart"],
+  "biomarkers": ["IGF-1", "Fasting glucose", "HbA1c", "Fasting insulin"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Sustained elevation of GH and IGF-1", "Increased appetite"],
+    "sideEffects": ["Water retention", "Lethargy", "Joint aches", "Reduced insulin sensitivity/raised fasting glucose", "Congestive heart failure signal in a specific elderly trial population"]
+  },
+  "contraindications": ["Elderly patients, or anyone with cardiac risk factors, given the CHF signal in the pivotal hip-fracture trial"],
+  "interactions": [],
+  "evidence": {
+    "human": "The key pivotal human trial (Adunsky et al., a multicentre randomised placebo-controlled Phase IIb study of 123 elderly hip-fracture patients over 24 weeks) was STOPPED EARLY because of a congestive heart failure safety signal: 4 of the ibutamoren-treated patients (6.5%) developed CHF versus 1 (1.7%) on placebo, though the ibutamoren group also had higher baseline blood pressure, which may partly explain the imbalance. Despite reliably raising IGF-1, the trial found no parallel improvement in most functional performance measures — i.e. it did not clearly work for its intended purpose even setting the safety signal aside. This combination of an unfavourable safety profile and a lack of demonstrated functional benefit is what led Merck to discontinue development.",
+    "animal": "Preclinical work established ghrelin-receptor agonism as the mechanism for sustained GH/IGF-1 elevation.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to FDA-label standard given the drug was never approved; orally active with once-daily dosing used in the pivotal trial.",
+    "bioavailability": "Orally bioavailable — this was the core value proposition versus injectable GH secretagogues.",
+    "metabolism": "Not established to FDA-label standard.",
+    "elimination": "Not established to FDA-label standard."
+  },
+  "dosing": { "rangesFromLiterature": "No approved human dose exists; the pivotal Adunsky trial used 25 mg/day. Online user protocols commonly cite 10–25 mg/day.", "notes": "The trial dose (25 mg/day) is the same dose associated with the CHF signal — there is no established lower 'safe' dose from controlled human data." },
+  "unknowns": ["Long-term cancer and cardiovascular risk from chronic non-pulsatile IGF-1 elevation in healthy (non-elderly, non-hip-fracture) adults is unquantified — the one pivotal human trial was in a specific high-risk elderly population, and its results may not generalise cleanly to younger healthy users, in either direction."],
+  "safetyNotes": "This is one of the few research chemicals in this database with an actual controlled human trial — and that trial was stopped early for a cardiac safety signal while also failing to show functional benefit. That is a materially worse evidence picture than simply 'no human data', and is often lost in online marketing of this compound. WADA-prohibited.",
+  "references": [
+    { "title": "MK-0677 (ibutamoren mesylate) for the treatment of patients recovering from hip fracture: a multicenter, randomized, placebo-controlled phase IIb study (ScienceDirect)", "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167494310002530", "type": "primary_study" }
+  ],
+  "confidence": "medium",
+  "tags": ["ghrelin-agonist", "growth-hormone", "igf-1", "discontinued", "cardiac-safety-signal", "wada-banned"],
+  "lastVerified": "2026-08-05"
 }

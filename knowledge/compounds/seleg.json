@@ -15,5 +15,49 @@
     "iupacName": "(2R)-N-methyl-1-phenyl-N-prop-2-ynylpropan-2-amine",
     "source": "PubChem PUG REST",
     "fetchedAt": "2026-08-04"
-  }
+  },
+  "class": "Monoamine oxidase-B (MAO-B) inhibitor",
+  "status": "prescription",
+  "researchStatus": "Oral form FDA-approved as an adjunct in Parkinson's disease; transdermal patch (Emsam) approved for major depressive disorder. Rodent lifespan-extension findings have never been tested in a human longevity trial.",
+  "mechanism": "Irreversible inhibitor of monoamine oxidase-B, which is selective for MAO-B (and so preserves brain dopamine and phenylethylamine) at low oral doses (~10 mg/day) or at the lowest transdermal patch strength. As dose or systemic exposure rises — including with higher-strength patches — selectivity is lost and MAO-A is inhibited too, at which point the drug behaves like a classic non-selective MAOI with the accompanying dietary tyramine and serotonergic interaction risks. Oral selegiline undergoes substantial first-pass hepatic metabolism to desmethylselegiline, L-amphetamine and L-methamphetamine; the transdermal route bypasses much of this first-pass metabolism, which is why the patch produces less MAO-A inhibition in the gut wall and permits fewer dietary restrictions at the lowest dose per its FDA label.",
+  "targets": { "primary": ["Monoamine oxidase-B (MAO-B)"], "secondary": ["Monoamine oxidase-A (MAO-A, dose-dependent)", "Dopamine reuptake transporter"] },
+  "receptors": [],
+  "pathways": ["Dopaminergic signalling", "Monoamine oxidase metabolism"],
+  "neurotransmitters": ["Dopamine", "Serotonin (via MAO-A at higher exposure)", "Norepinephrine (via MAO-A at higher exposure)"],
+  "hormones": [],
+  "organs": ["Brain", "Liver", "Gut (MAO-A in gut wall governs tyramine handling)"],
+  "biomarkers": [],
+  "diseases": ["Parkinson's disease", "Major depressive disorder (transdermal)"],
+  "effects": {
+    "expected": ["Reduced motor symptom fluctuation as a Parkinson's adjunct", "Antidepressant effect (transdermal)"],
+    "sideEffects": ["Insomnia", "Nausea", "Dizziness", "Amphetamine-metabolite effects (e.g. can cause a positive amphetamine result on some drug screens)"]
+  },
+  "contraindications": ["Concurrent use with SSRIs, SNRIs, tricyclic antidepressants, meperidine, tramadol, dextromethorphan, or St John's Wort — serotonin syndrome risk", "High-tyramine diet at doses/formulations where MAO-A inhibition is significant"],
+  "interactions": [
+    "Above roughly 10 mg/day orally, or with higher-strength transdermal patches, tyramine-containing foods (aged cheese, cured meats, tap beer) can precipitate a hypertensive crisis.",
+    "Any serotonergic drug or supplement (SSRIs, SNRIs, tramadol, meperidine, dextromethorphan, 5-HTP, St John's Wort) risks serotonin syndrome once MAO-A is meaningfully inhibited.",
+    "Amphetamine metabolites can cause insomnia and can be misread on urine drug screens."
+  ],
+  "evidence": {
+    "human": "Randomised controlled trials support efficacy as a Parkinson's disease adjunct (oral) and for major depressive disorder (transdermal), the basis for FDA approval of both formulations. No human trial has tested the rodent longevity findings.",
+    "animal": "Rodent studies (Knoll and colleagues) reported extended lifespan with low-dose selegiline, which is the origin of its longevity-supplement reputation, but this has not been replicated in a controlled human trial.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "MAO-B inhibition is irreversible — enzymatic activity is restored only as new enzyme is synthesised, so pharmacodynamic effects persist roughly 2 weeks after stopping regardless of the parent drug's plasma half-life.",
+    "bioavailability": "Oral selegiline undergoes extensive first-pass hepatic metabolism, limiting systemic bioavailability of the parent compound; the transdermal patch bypasses much of this first-pass effect.",
+    "metabolism": "Hepatic, to desmethylselegiline, L-amphetamine and L-methamphetamine.",
+    "elimination": "Renal, predominantly as metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "Oral: 5–10 mg/day is MAO-B selective; above ~10 mg oral selectivity is lost. Transdermal (Emsam): available in multiple patch strengths, with the lowest strength permitting fewer dietary restrictions per the FDA label.", "notes": "Selectivity is dose- and exposure-dependent, not absolute — 'selective, so safe' is an oversimplification the FDA label itself qualifies." },
+  "unknowns": ["Whether the rodent lifespan-extension findings translate to humans — no human longevity trial exists."],
+  "safetyNotes": "The single most important practical point is that MAO-B selectivity is not a fixed property of the drug but a function of dose/route — treat any dose above the lowest oral or patch strength as carrying full non-selective-MAOI interaction risk.",
+  "references": [
+    { "title": "EMSAM (selegiline transdermal system) — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/021336s011lbl.pdf", "type": "regulatory_label" },
+    { "title": "Clinical pharmacokinetics and pharmacodynamics of selegiline: an update (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/9260033/", "type": "review" },
+    { "title": "Evidence that formulations of the selective MAO-B inhibitor selegiline, which bypass first-pass metabolism, also inhibit MAO-A in the human brain (Neuropsychopharmacology)", "url": "https://www.nature.com/articles/npp2014214", "type": "primary_study" }
+  ],
+  "confidence": "high",
+  "tags": ["maoi", "parkinsons", "dopamine", "serotonin-syndrome-risk"],
+  "lastVerified": "2026-08-05"
 }
