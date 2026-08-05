@@ -1,0 +1,18 @@
+{
+  "id": "dihexa",
+  "name": "Dihexa",
+  "aliases": [
+    "N-hexanoic-Tyr-Ile-(6) aminohexanoic amide"
+  ],
+  "libraryRef": "dihexa",
+  "identifiers": {
+    "pubchemCID": 129010512,
+    "molecularFormula": "C27H44N4O5",
+    "molecularWeight": "504.7",
+    "smiles": "CCCCCC(=O)N[C@@H](CC1=CC=C(C=C1)O)C(=O)N[C@@H]([C@@H](C)CC)C(=O)NCCCCCC(=O)N",
+    "inchiKey": "XEUVNVNAVKZSPT-JTJYXVOQSA-N",
+    "iupacName": "(2S,3S)-N-(6-amino-6-oxohexyl)-2-[[(2S)-2-(hexanoylamino)-3-(4-hydroxyphenyl)propanoyl]amino]-3-methylpentanamide",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "modaf",
+  "name": "Modafinil",
+  "aliases": [
+    "Provigil",
+    "armodafinil"
+  ],
+  "libraryRef": "modaf",
+  "identifiers": {
+    "pubchemCID": 4236,
+    "molecularFormula": "C15H15NO2S",
+    "molecularWeight": "273.4",
+    "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC(=O)N",
+    "inchiKey": "YFGHCGITMMYXAQ-UHFFFAOYSA-N",
+    "iupacName": "2-benzhydrylsulfinylacetamide",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

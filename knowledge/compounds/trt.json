@@ -1,0 +1,16 @@
+{
+  "id": "trt",
+  "name": "Testosterone (TRT)",
+  "aliases": [],
+  "libraryRef": "trt",
+  "identifiers": {
+    "pubchemCID": 6013,
+    "molecularFormula": "C19H28O2",
+    "molecularWeight": "288.4",
+    "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=CC(=O)CC[C@]34C",
+    "inchiKey": "MUMGGOZAMZWBJJ-DYKIIFRCSA-N",
+    "iupacName": "(8R,9S,10R,13S,14S,17S)-17-hydroxy-10,13-dimethyl-1,2,6,7,8,9,11,12,14,15,16,17-dodecahydrocyclopenta[a]phenanthren-3-one",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

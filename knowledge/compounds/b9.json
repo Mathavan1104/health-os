@@ -1,0 +1,18 @@
+{
+  "id": "b9",
+  "name": "Methylfolate (B9)",
+  "aliases": [
+    "L-5-MTHF"
+  ],
+  "libraryRef": "b9",
+  "identifiers": {
+    "pubchemCID": 135489578,
+    "molecularFormula": "C20H21N7O6",
+    "molecularWeight": "455.4",
+    "smiles": "COC(=O)CC[C@@H](C(=O)O)NC(=O)C1=CC=C(C=C1)NCC2=CN=C3C(=N2)C(=O)NC(=N3)N",
+    "inchiKey": "BNZPKFAGFVCCMO-ZDUSSCGKSA-N",
+    "iupacName": "(2S)-2-[[4-[(2-amino-4-oxo-3H-pteridin-6-yl)methylamino]benzoyl]amino]-5-methoxy-5-oxopentanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

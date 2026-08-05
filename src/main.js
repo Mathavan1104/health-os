@@ -82,6 +82,9 @@ import {
   bars, confBadge, explainBlock, renderEngines, rewindTo, renderCausal, renderDecide,
   mcSchedule, mcRun, mcPaint, renderMC, renderHypo, renderCouncil, renderDiscover, jvAsk2
 } from './ui/views/engines.js';
+import { renderKnowledgeBase, kbOpen, kbBack, kbSetQuery, kbShowShared } from './ui/views/knowledge-base.js';
+import { loadKnowledgeBase, kbCount, kbHas } from './data/knowledge-base.js';
+import { renderBodyExplorer, bxSelect } from './ui/views/body-explorer.js';
 
 /* ── every identifier a generated onclick=/oninput=/onchange="" string can
    reach; the browser resolves these against the global object at click
@@ -116,7 +119,9 @@ Object.assign(window, {
   CONCEPTS, semanticSearch, completeness, contradictions, questionsFor, researchGaps,
   crossRefs, libNotes, setLibNote, personalRefs, discoveries, jvAsk2,
   renderEngines, renderCausal, renderDecide, renderMC, renderHypo, renderCouncil,
-  renderDiscover, bars, explainBlock
+  renderDiscover, bars, explainBlock,
+  renderKnowledgeBase, kbOpen, kbBack, kbSetQuery, kbShowShared, kbHas,
+  renderBodyExplorer, bxSelect
 });
 
 /* ── DOM wiring — everything that used to be scattered `$('#id').onclick=`
@@ -171,7 +176,8 @@ function seedViews(){
    ['know','Knowledge Graph','book'],['cog','Cognitive Battery','target'],['labs','Biomarkers','drop'],
    ['viz','Insights','chart'],['work','Work','chart'],['ach','Achievements','shield'],
    ['lib','Library','book'],['proto','Protocols','checks'],['set','Data & settings','settings'],
-   ['methodology','Methodology','book'],
+   ['methodology','Methodology','book'],['kb','Knowledge base','grid'],
+   ['body3d','Body explorer','body'],
    ['engines','Engines','grid'],['causal','Causal Inference','chart'],['decide','Decision Engine','target'],
    ['mc','Simulation','flask'],['hypo','Hypotheses','sparkles'],['council','Specialist Council','shield'],
    ['discover','Active Knowledge','sparkles']
@@ -198,6 +204,13 @@ function boot(){
   jvChips();
   bootSequence();
   setInterval(adaptTheme, 15 * 60 * 1000);
+
+  // Deep knowledge base is a sibling file, loaded lazily and optionally —
+  // the whole app works without it, so a failure here is never fatal.
+  loadKnowledgeBase().then(ok => {
+    const el = $('#n-kb'); if (el) el.textContent = ok ? kbCount() : '—';
+    if (ok && UI.curView === 'kb') render();
+  });
 
   if (!S.seen.welcome) {
     S.seen.welcome = 1; save();

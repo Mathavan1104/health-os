@@ -1,0 +1,19 @@
+{
+  "id": "iodine",
+  "name": "Iodine",
+  "aliases": [
+    "potassium iodide",
+    "kelp"
+  ],
+  "libraryRef": "iodine",
+  "identifiers": {
+    "pubchemCID": 807,
+    "molecularFormula": "I2",
+    "molecularWeight": "253.8089",
+    "smiles": "II",
+    "inchiKey": "PNDPGZBMCMUPRI-UHFFFAOYSA-N",
+    "iupacName": "molecular iodine",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

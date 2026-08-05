@@ -1,0 +1,16 @@
+{
+  "id": "enclo",
+  "name": "Enclomiphene",
+  "aliases": [],
+  "libraryRef": "enclo",
+  "identifiers": {
+    "pubchemCID": 1548953,
+    "molecularFormula": "C26H28ClNO",
+    "molecularWeight": "406.0",
+    "smiles": "CCN(CC)CCOC1=CC=C(C=C1)/C(=C(\\C2=CC=CC=C2)/Cl)/C3=CC=CC=C3",
+    "inchiKey": "GKIRPKYJQBWNGO-OCEACIFDSA-N",
+    "iupacName": "2-[4-[(E)-2-chloro-1,2-diphenylethenyl]phenoxy]-N,N-diethylethanamine",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

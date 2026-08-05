@@ -37,6 +37,7 @@
       <button data-v="council"><span data-ico="shield"></span>Specialist council</button>
       <button data-v="engines"><span data-ico="grid"></span>Engines</button>
       <div class="navsec">Systems</div>
+      <button data-v="body3d"><span data-ico="body"></span>Body explorer</button>
       <button data-v="brain"><span data-ico="body"></span>Brain network</button>
       <button data-v="sys"><span data-ico="body"></span>Body systems</button>
       <button data-v="smap"><span data-ico="grid"></span>Systems map</button>
@@ -48,6 +49,7 @@
       <button data-v="ach"><span data-ico="shield"></span>Achievements</button>
       <div class="navsec">Reference</div>
       <button data-v="lib"><span data-ico="book"></span>Library<span class="cnt" id="n-lib">0</span></button>
+      <button data-v="kb"><span data-ico="grid"></span>Knowledge base<span class="cnt" id="n-kb">0</span></button>
       <button data-v="proto"><span data-ico="checks"></span>Protocols</button>
       <button data-v="set"><span data-ico="settings"></span>Data &amp; settings</button>
       <button data-v="methodology"><span data-ico="book"></span>Methodology</button>
@@ -311,6 +313,18 @@
     <section data-p="discover" hidden>
       <div class="head"><div><h2>Active Knowledge</h2><p id="dscCount"></p></div></div>
       <div class="panel hoverable"><div id="dscList"></div></div>
+    </section>
+
+    <!-- ============ BODY EXPLORER (WebGL) ============ -->
+    <section data-p="body3d" hidden>
+      <div class="head"><div><h2>Body explorer</h2><p>A real-time model of where your stack acts. Organ brightness is how many of your active compounds hit that system; a pulsing organ has a high or critical interaction flag landing on it. Drag to orbit, scroll to zoom, click an organ to focus.</p></div></div>
+      <div id="bodyExplorer"></div>
+    </section>
+
+    <!-- ============ KNOWLEDGE BASE ============ -->
+    <section data-p="kb" hidden>
+      <div class="head"><div><h2>Knowledge base</h2><p>Deep, cited compound records with an automatically derived knowledge graph. Chemical identifiers come straight from the PubChem API; every reference was verified during authoring. Stored in a separate file so the database can grow without bloating the app.</p></div></div>
+      <div id="kbBody"></div>
     </section>
 
     <!-- ============ METHODOLOGY ============ -->

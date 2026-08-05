@@ -1,0 +1,19 @@
+{
+  "id": "seleg",
+  "name": "Selegiline",
+  "aliases": [
+    "L-deprenyl",
+    "Emsam patch"
+  ],
+  "libraryRef": "seleg",
+  "identifiers": {
+    "pubchemCID": 26757,
+    "molecularFormula": "C13H17N",
+    "molecularWeight": "187.28",
+    "smiles": "C[C@H](CC1=CC=CC=C1)N(C)CC#C",
+    "inchiKey": "MEZLKOACVSPNER-GFCCVEGCSA-N",
+    "iupacName": "(2R)-N-methyl-1-phenyl-N-prop-2-ynylpropan-2-amine",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

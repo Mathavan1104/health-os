@@ -1,0 +1,18 @@
+{
+  "id": "sulbut",
+  "name": "Sulbutiamine",
+  "aliases": [
+    "Arcalion"
+  ],
+  "libraryRef": "sulbut",
+  "identifiers": {
+    "pubchemCID": 3002120,
+    "molecularFormula": "C32H46N8O6S2",
+    "molecularWeight": "702.9",
+    "smiles": "CC1=NC=C(C(=N1)N)CN(/C(=C(/SS/C(=C(/N(C=O)CC2=CN=C(N=C2N)C)\\C)/CCOC(=O)C(C)C)\\CCOC(=O)C(C)C)/C)C=O",
+    "inchiKey": "CKHJPWQVLKHBIH-GPAWKIAZSA-N",
+    "iupacName": "[(E)-4-[(4-amino-2-methylpyrimidin-5-yl)methyl-formylamino]-3-[[(E)-2-[(4-amino-2-methylpyrimidin-5-yl)methyl-formylamino]-5-(2-methylpropanoyloxy)pent-2-en-3-yl]disulfanyl]pent-3-enyl] 2-methylpropanoate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

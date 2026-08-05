@@ -7,11 +7,17 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/postbuild.mjs",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "kb:build": "node scripts/build-knowledge-db.mjs",
+    "kb:fetch-ids": "node scripts/fetch-pubchem.mjs",
+    "kb:seed": "node scripts/seed-pilot.mjs"
   },
   "devDependencies": {
     "eslint": "^9.15.0",
     "vite": "^5.4.11",
     "vite-plugin-singlefile": "^2.1.0"
+  },
+  "dependencies": {
+    "three": "^0.185.1"
   }
 }

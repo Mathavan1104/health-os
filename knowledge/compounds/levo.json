@@ -1,0 +1,19 @@
+{
+  "id": "levo",
+  "name": "Levothyroxine",
+  "aliases": [
+    "Synthroid",
+    "T4"
+  ],
+  "libraryRef": "levo",
+  "identifiers": {
+    "pubchemCID": 5819,
+    "molecularFormula": "C15H11I4NO4",
+    "molecularWeight": "776.87",
+    "smiles": "C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)O)N",
+    "inchiKey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+    "iupacName": "(2S)-2-amino-3-[4-(4-hydroxy-3,5-diiodophenoxy)-3,5-diiodophenyl]propanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

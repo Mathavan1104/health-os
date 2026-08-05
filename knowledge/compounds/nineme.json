@@ -1,0 +1,18 @@
+{
+  "id": "nineme",
+  "name": "9-Me-BC",
+  "aliases": [
+    "9-methyl-β-carboline"
+  ],
+  "libraryRef": "nineme",
+  "identifiers": {
+    "pubchemCID": 164979,
+    "molecularFormula": "C12H10N2",
+    "molecularWeight": "182.22",
+    "smiles": "CN1C2=CC=CC=C2C3=C1C=NC=C3",
+    "inchiKey": "MABOIYXDALNSES-UHFFFAOYSA-N",
+    "iupacName": "9-methylpyrido[3,4-b]indole",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

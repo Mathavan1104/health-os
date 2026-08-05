@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://healthos.local/schema/compound.schema.json",
+  "title": "Compound",
+  "description": "One entry in the Health OS deep knowledge base. This is a factual/evidence layer that sits alongside — and cross-references by id — the shorter personal-stack entries in src/data/library.js. Every field that carries a specific numeric or clinical claim (dosing, half-life, interactions, contraindications) must be traceable to something in `references`; if nothing verifiable was found, say so in the text rather than leaving a plausible-looking guess.",
+  "type": "object",
+  "required": ["id", "name", "class", "status", "mechanism", "evidence", "references", "confidence", "lastVerified"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$", "description": "Matches the `i` id in src/data/library.js when this compound already exists there — the cross-reference key between the personal-stack layer and this knowledge layer." },
+    "name": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string" }, "description": "Brand names, INN/USAN names, common research-chemical codes." },
+    "identifiers": {
+      "type": "object",
+      "description": "Structural/chemical identifiers. Populated by scripts/fetch-pubchem.mjs from the live PubChem PUG REST API — never hand-typed — so this block is either real data with its source, or an honest 'unavailable' flag (peptide mixtures, biologics, and category labels like 'Probiotics' have no single PubChem CID).",
+      "oneOf": [
+        {
+          "required": ["pubchemCID", "source"],
+          "properties": {
+            "pubchemCID": { "type": "integer" },
+            "molecularFormula": { "type": "string" },
+            "molecularWeight": { "type": "string" },
+            "smiles": { "type": "string" },
+            "inchiKey": { "type": "string" },
+            "iupacName": { "type": "string" },
+            "source": { "const": "PubChem PUG REST" },
+            "fetchedAt": { "type": "string" }
+          }
+        },
+        {
+          "required": ["unavailable", "reason"],
+          "properties": {
+            "unavailable": { "const": true },
+            "reason": { "type": "string" }
+          }
+        }
+      ]
+    },
+    "class": { "type": "string", "description": "Drug/compound class, e.g. 'Racetam nootropic', 'Synthetic peptide (BPC-157 analogue)', 'PPARδ agonist'." },
+    "status": { "type": "string", "enum": ["prescription", "otc", "research_chemical", "natural_compound", "discontinued", "investigational"] },
+    "researchStatus": { "type": "string", "description": "Plain-language: approved / in trials / preclinical only / abandoned and why." },
+    "mechanism": { "type": "string", "description": "Short — a few sentences, not a monograph." },
+    "targets": {
+      "type": "object",
+      "properties": {
+        "primary": { "type": "array", "items": { "type": "string" } },
+        "secondary": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "receptors": { "type": "array", "items": { "type": "string" }, "description": "Subset of targets that are specifically receptors — used to type knowledge-graph nodes." },
+    "pathways": { "type": "array", "items": { "type": "string" } },
+    "neurotransmitters": { "type": "array", "items": { "type": "string" } },
+    "hormones": { "type": "array", "items": { "type": "string" } },
+    "organs": { "type": "array", "items": { "type": "string" } },
+    "biomarkers": { "type": "array", "items": { "type": "string" }, "description": "Labs worth monitoring for this compound — mirrors the `lab` field already used in library.js where present." },
+    "diseases": { "type": "array", "items": { "type": "string" }, "description": "Conditions studied, treated, or relevant as a contraindication — context belongs in the surrounding text, not encoded here." },
+    "effects": {
+      "type": "object",
+      "properties": {
+        "expected": { "type": "array", "items": { "type": "string" } },
+        "sideEffects": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "contraindications": { "type": "array", "items": { "type": "string" } },
+    "interactions": { "type": "array", "items": { "type": "string" }, "description": "Plain-language notable interactions; the authoritative machine-checkable rules live in src/data/rules.js — this is a human-readable summary, not a duplicate rule engine." },
+    "evidence": {
+      "type": "object",
+      "required": ["human", "animal", "level"],
+      "properties": {
+        "human": { "type": "string", "description": "Honest summary. 'No controlled human trials identified' is a complete, valid answer." },
+        "animal": { "type": "string" },
+        "level": { "type": "string", "enum": ["rct", "meta_analysis", "systematic_review", "clinical_guideline", "observational", "animal_only", "cell_only", "case_reports", "theoretical"], "description": "Highest tier actually supported, per this project's evidence hierarchy (CLAUDE.md): RCT > meta-analysis > systematic review > guideline > observational > animal > cell > anecdote/theoretical." }
+      }
+    },
+    "pharmacokinetics": {
+      "type": "object",
+      "properties": {
+        "halfLife": { "type": "string" },
+        "bioavailability": { "type": "string" },
+        "metabolism": { "type": "string" },
+        "elimination": { "type": "string" }
+      }
+    },
+    "dosing": {
+      "type": "object",
+      "properties": {
+        "rangesFromLiterature": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "unknowns": { "type": "array", "items": { "type": "string" } },
+    "safetyNotes": { "type": "string" },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "url", "type"],
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "type": { "type": "string", "enum": ["primary_study", "review", "meta_analysis", "regulatory_label", "clinical_guideline", "database", "case_report", "news_or_advocacy"] }
+        }
+      },
+      "description": "Every URL here must be one actually returned by a real search/fetch during authoring. Never invent a plausible-looking citation. Fewer real references beats a padded list."
+    },
+    "libraryRef": { "type": "string", "description": "id in src/data/library.js this cross-references, if any." },
+    "confidence": { "type": "string", "enum": ["low", "medium", "high"], "description": "Overall confidence given evidence depth and reference quality — not a claim of clinical validation." },
+    "tags": { "type": "array", "items": { "type": "string" }, "description": "Free-form search tags, in addition to the controlled-vocabulary fields above." },
+    "lastVerified": { "type": "string", "format": "date" }
+  }
+}

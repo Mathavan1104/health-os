@@ -1,0 +1,18 @@
+{
+  "id": "meldon",
+  "name": "Meldonium",
+  "aliases": [
+    "Mildronate"
+  ],
+  "libraryRef": "meldon",
+  "identifiers": {
+    "pubchemCID": 123868,
+    "molecularFormula": "C6H14N2O2",
+    "molecularWeight": "146.19",
+    "smiles": "C[N+](C)(C)NCCC(=O)[O-]",
+    "inchiKey": "PVBQYTCFVWZSJK-UHFFFAOYSA-N",
+    "iupacName": "3-[(trimethylazaniumyl)amino]propanoate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

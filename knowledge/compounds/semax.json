@@ -1,0 +1,16 @@
+{
+  "id": "semax",
+  "name": "Semax",
+  "aliases": [],
+  "libraryRef": "semax",
+  "identifiers": {
+    "pubchemCID": 9811102,
+    "molecularFormula": "C37H51N9O10S",
+    "molecularWeight": "813.9",
+    "smiles": "CSCC[C@@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC1=CN=CN1)C(=O)N[C@@H](CC2=CC=CC=C2)C(=O)N3CCC[C@H]3C(=O)NCC(=O)N4CCC[C@H]4C(=O)O)N",
+    "inchiKey": "AFEHBIGDWIGTEH-AQRCPPRCSA-N",
+    "iupacName": "(2S)-1-[2-[[(2S)-1-[(2S)-2-[[(2S)-2-[[(2S)-2-[[(2S)-2-amino-4-methylsulfanylbutanoyl]amino]-4-carboxybutanoyl]amino]-3-(1H-imidazol-5-yl)propanoyl]amino]-3-phenylpropanoyl]pyrrolidine-2-carbonyl]amino]acetyl]pyrrolidine-2-carboxylic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

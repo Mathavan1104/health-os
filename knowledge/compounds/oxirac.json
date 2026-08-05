@@ -1,0 +1,16 @@
+{
+  "id": "oxirac",
+  "name": "Oxiracetam",
+  "aliases": [],
+  "libraryRef": "oxirac",
+  "identifiers": {
+    "pubchemCID": 4626,
+    "molecularFormula": "C6H10N2O3",
+    "molecularWeight": "158.16",
+    "smiles": "C1C(CN(C1=O)CC(=O)N)O",
+    "inchiKey": "IHLAQQPQKRMGSS-UHFFFAOYSA-N",
+    "iupacName": "2-(4-hydroxy-2-oxopyrrolidin-1-yl)acetamide",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

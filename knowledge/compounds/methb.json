@@ -1,0 +1,16 @@
+{
+  "id": "methb",
+  "name": "Methylene blue",
+  "aliases": [],
+  "libraryRef": "methb",
+  "identifiers": {
+    "pubchemCID": 6099,
+    "molecularFormula": "C16H18ClN3S",
+    "molecularWeight": "319.9",
+    "smiles": "CN(C)C1=CC2=C(C=C1)N=C3C=CC(=[N+](C)C)C=C3S2.[Cl-]",
+    "inchiKey": "CXKWCBBOMKCUKX-UHFFFAOYSA-M",
+    "iupacName": "[7-(dimethylamino)phenothiazin-3-ylidene]-dimethylazanium chloride",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

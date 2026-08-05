@@ -1,0 +1,16 @@
+{
+  "id": "mk677",
+  "name": "MK-677 (Ibutamoren)",
+  "aliases": [],
+  "libraryRef": "mk677",
+  "identifiers": {
+    "pubchemCID": 6450830,
+    "molecularFormula": "C28H40N4O8S2",
+    "molecularWeight": "624.8",
+    "smiles": "CC(C)(C(=O)N[C@H](COCC1=CC=CC=C1)C(=O)N2CCC3(CC2)CN(C4=CC=CC=C34)S(=O)(=O)C)N.CS(=O)(=O)O",
+    "inchiKey": "DUGMCDWNXXFHDE-VZYDHVRKSA-N",
+    "iupacName": "2-amino-2-methyl-N-[(2R)-1-(1-methylsulfonylspiro[2H-indole-3,4'-piperidine]-1'-yl)-1-oxo-3-phenylmethoxypropan-2-yl]propanamide;methanesulfonic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "coq10",
+  "name": "CoQ10 / Ubiquinol",
+  "aliases": [
+    "ubiquinone",
+    "ubiquinol"
+  ],
+  "libraryRef": "coq10",
+  "identifiers": {
+    "pubchemCID": 9962735,
+    "molecularFormula": "C59H92O4",
+    "molecularWeight": "865.4",
+    "smiles": "CC1=C(C(=C(C(=C1O)OC)OC)O)C/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CCC=C(C)C",
+    "inchiKey": "QNTNKSLOFHEFPK-UPTCCGCDSA-N",
+    "iupacName": "2-[(2E,6E,10E,14E,18E,22E,26E,30E,34E)-3,7,11,15,19,23,27,31,35,39-decamethyltetraconta-2,6,10,14,18,22,26,30,34,38-decaenyl]-5,6-dimethoxy-3-methylbenzene-1,4-diol",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

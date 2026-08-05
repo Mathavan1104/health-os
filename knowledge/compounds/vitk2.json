@@ -1,0 +1,18 @@
+{
+  "id": "vitk2",
+  "name": "Vitamin K2 (MK-7)",
+  "aliases": [
+    "menaquinone-7"
+  ],
+  "libraryRef": "vitk2",
+  "identifiers": {
+    "pubchemCID": 5287554,
+    "molecularFormula": "C46H64O2",
+    "molecularWeight": "649.0",
+    "smiles": "CC1=C(C(=O)C2=CC=CC=C2C1=O)C/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CCC=C(C)C",
+    "inchiKey": "RAKQPZMEYJZGPI-LJWNYQGCSA-N",
+    "iupacName": "2-[(2E,6E,10E,14E,18E,22E)-3,7,11,15,19,23,27-heptamethyloctacosa-2,6,10,14,18,22,26-heptaenyl]-3-methylnaphthalene-1,4-dione",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

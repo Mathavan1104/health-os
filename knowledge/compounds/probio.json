@@ -1,0 +1,12 @@
+{
+  "id": "probio",
+  "name": "Probiotics",
+  "aliases": [
+    "multi-strain"
+  ],
+  "libraryRef": "probio",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "No PubChem CID found for this name or its aliases — likely a peptide mixture, biologic, or category label rather than a single defined chemical entity."
+  }
+}

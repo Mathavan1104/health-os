@@ -1,0 +1,18 @@
+{
+  "id": "phenylp",
+  "name": "Phenylpiracetam",
+  "aliases": [
+    "phenotropil"
+  ],
+  "libraryRef": "phenylp",
+  "identifiers": {
+    "pubchemCID": 132441,
+    "molecularFormula": "C12H14N2O2",
+    "molecularWeight": "218.25",
+    "smiles": "C1C(CN(C1=O)CC(=O)N)C2=CC=CC=C2",
+    "inchiKey": "LYONXVJRBWWGQO-UHFFFAOYSA-N",
+    "iupacName": "2-(2-oxo-4-phenylpyrrolidin-1-yl)acetamide",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

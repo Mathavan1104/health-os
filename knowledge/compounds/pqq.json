@@ -1,0 +1,18 @@
+{
+  "id": "pqq",
+  "name": "PQQ",
+  "aliases": [
+    "pyrroloquinoline quinone"
+  ],
+  "libraryRef": "pqq",
+  "identifiers": {
+    "pubchemCID": 1024,
+    "molecularFormula": "C14H6N2O8",
+    "molecularWeight": "330.21",
+    "smiles": "C1=C(C2=C(C(=O)C(=O)C3=C2NC(=C3)C(=O)O)N=C1C(=O)O)C(=O)O",
+    "inchiKey": "MMXZSJMASHPLLR-UHFFFAOYSA-N",
+    "iupacName": "4,5-dioxo-1H-pyrrolo[2,3-f]quinoline-2,7,9-tricarboxylic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

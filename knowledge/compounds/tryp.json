@@ -1,0 +1,16 @@
+{
+  "id": "tryp",
+  "name": "L-tryptophan",
+  "aliases": [],
+  "libraryRef": "tryp",
+  "identifiers": {
+    "pubchemCID": 6305,
+    "molecularFormula": "C11H12N2O2",
+    "molecularWeight": "204.22",
+    "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+    "inchiKey": "QIVBCDIJIAJPQS-VIFPVBQESA-N",
+    "iupacName": "(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

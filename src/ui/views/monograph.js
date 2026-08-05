@@ -17,6 +17,7 @@ import { modal, closeModal, openEdit } from './editor-labs-journal.js';
 import { pgxRelevant } from '../../engine/pgx.js';
 import { previewIx, ixCard } from './today.js';
 import { bars } from './engines.js';
+import { kbGet, EVIDENCE_LABEL } from '../../data/knowledge-base.js';
 
 export function openMono(id){
   UI.monoId=id;UI.monoTab='overview';renderMono()}
@@ -42,7 +43,8 @@ export function renderMono(){
       bars(c.dims)+
       (c.gaps.length?'<div class="hint" style="margin-top:10px">Weakest dimensions: '+esc(c.gaps.join(', '))+'.</div>':'')+
       '<div class="disc" style="margin-top:16px"><b>Cautions.</b> '+esc(x.w)+'</div>'+
-      pgxNoteHtml(x);
+      pgxNoteHtml(x)+
+      kbLinkHtml(x);
   } else if(UI.monoTab==='mech'){
     body='<p class="xwhy">'+esc(x.m)+'</p>';
     const nodes=xr.pathways;
@@ -148,5 +150,20 @@ function pgxNoteHtml(x){
     '<b style="color:var(--violet)">Your genetics.</b> ' +
     rel.map(m => 'You\'ve recorded yourself as a ' + esc(m.statusLabel).toLowerCase() + ' for ' + esc(m.enzyme) +
       ', which ' + esc(m.tagLabel).toLowerCase() + '. See the caution above for what that means — this just tells you it is worth reading closely.').join(' ') +
+    '</div>';
+}
+
+/** Cross-link into the deep knowledge base when a cited record exists for
+ *  this compound. Absent when the sibling knowledge file isn't loaded or
+ *  this compound hasn't been researched yet — the monograph never implies
+ *  depth that isn't there. */
+function kbLinkHtml(x){
+  const rec = kbGet(x.i);
+  if (!rec) return '';
+  const refs = (rec.references || []).length;
+  return '<div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap">' +
+    '<button class="btn sm" onclick="closeModal();go(\'kb\');kbOpen(\'' + esc(x.i) + '\')">' + ico('grid') + 'Full knowledge record</button>' +
+    (rec.evidence && rec.evidence.level ? '<span class="tag">' + esc(EVIDENCE_LABEL[rec.evidence.level] || rec.evidence.level) + '</span>' : '') +
+    (refs ? '<span class="tag">' + refs + ' cited reference' + (refs === 1 ? '' : 's') + '</span>' : '') +
     '</div>';
 }

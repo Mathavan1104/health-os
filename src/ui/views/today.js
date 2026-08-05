@@ -24,6 +24,9 @@ import { renderMission, renderEnergy, renderRec, renderBrain, renderSysmap, rend
   renderSim, renderTwin, renderCog, renderWork, renderAch } from './mission-energy.js';
 import { renderEngines, renderCausal, renderDecide, renderMC, renderHypo, renderCouncil, renderDiscover } from './engines.js';
 import { renderMethodology } from './methodology.js';
+import { renderKnowledgeBase } from './knowledge-base.js';
+import { kbCount } from '../../data/knowledge-base.js';
+import { renderBodyExplorer, bodyExplorerVisibility } from './body-explorer.js';
 
 export function go(v){UI.curView=v;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   const cb=$('#crumbNow'),vv=VIEWS.find(x=>x[0]===v); if(cb&&vv)cb.textContent=vv[1];
@@ -39,6 +42,7 @@ export function render(){
   $('#n-today').textContent=dosesFor(UI.viewDate).length;
   const nix=$('#n-ix');nix.textContent=f.length;
   nix.classList.toggle('alert',f.some(x=>x.s==='crit'||x.s==='high'));
+  const nkb=$('#n-kb');if(nkb&&kbCount())nkb.textContent=kbCount();
   if(UI.curView==='today')renderToday(f);
   if(UI.curView==='stack')renderStack();
   if(UI.curView==='ix')renderIx(f);
@@ -71,6 +75,10 @@ export function render(){
     if(UI.curView==='council')renderCouncil();
     if(UI.curView==='discover')renderDiscover();
     if(UI.curView==='methodology')renderMethodology();
+    if(UI.curView==='kb')renderKnowledgeBase();
+    if(UI.curView==='body3d')renderBodyExplorer();
+    // a hidden WebGL canvas must never keep rendering — pause on leave
+    bodyExplorerVisibility(UI.curView==='body3d');
   }catch(e){console.error('engine view',e)}
   try{
     if(UI.curView==='mission'||UI.curView==='today')renderRail();

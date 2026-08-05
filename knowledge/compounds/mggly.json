@@ -1,0 +1,18 @@
+{
+  "id": "mggly",
+  "name": "Magnesium glycinate",
+  "aliases": [
+    "magnesium bisglycinate"
+  ],
+  "libraryRef": "mggly",
+  "identifiers": {
+    "pubchemCID": 84645,
+    "molecularFormula": "C4H8MgN2O4",
+    "molecularWeight": "172.42",
+    "smiles": "C(C(=O)[O-])N.C(C(=O)[O-])N.[Mg+2]",
+    "inchiKey": "AACACXATQSKRQG-UHFFFAOYSA-L",
+    "iupacName": "magnesium bis(2-aminoacetate)",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zincarn",
+  "name": "Zinc L-carnosine",
+  "aliases": [
+    "polaprezinc"
+  ],
+  "libraryRef": "zincarn",
+  "identifiers": {
+    "pubchemCID": 9817450,
+    "molecularFormula": "C9H12N4O3Zn",
+    "molecularWeight": "289.6",
+    "smiles": "C1=C(N=C[N-]1)C[C@@H](C(=O)[O-])NC(=O)CCN.[Zn+2]",
+    "inchiKey": "IGXZLYMCFZHNKW-FJXQXJEOSA-L",
+    "iupacName": "zinc (2S)-2-(3-aminopropanoylamino)-3-imidazol-1-id-4-ylpropanoate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

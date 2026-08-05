@@ -1,0 +1,18 @@
+{
+  "id": "noopept",
+  "name": "Noopept",
+  "aliases": [
+    "omberacetam"
+  ],
+  "libraryRef": "noopept",
+  "identifiers": {
+    "pubchemCID": 180496,
+    "molecularFormula": "C17H22N2O4",
+    "molecularWeight": "318.4",
+    "smiles": "CCOC(=O)CNC(=O)[C@@H]1CCCN1C(=O)CC2=CC=CC=C2",
+    "inchiKey": "PJNSMUBMSNAEEN-AWEZNQCLSA-N",
+    "iupacName": "ethyl 2-[[(2S)-1-(2-phenylacetyl)pyrrolidine-2-carbonyl]amino]acetate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pramir",
+  "name": "Pramiracetam",
+  "aliases": [],
+  "libraryRef": "pramir",
+  "identifiers": {
+    "pubchemCID": 51712,
+    "molecularFormula": "C14H27N3O2",
+    "molecularWeight": "269.38",
+    "smiles": "CC(C)N(CCNC(=O)CN1CCCC1=O)C(C)C",
+    "inchiKey": "ZULJGOSFKWFVRX-UHFFFAOYSA-N",
+    "iupacName": "N-[2-[di(propan-2-yl)amino]ethyl]-2-(2-oxopyrrolidin-1-yl)acetamide",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

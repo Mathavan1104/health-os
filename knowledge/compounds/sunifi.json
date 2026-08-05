@@ -1,0 +1,18 @@
+{
+  "id": "sunifi",
+  "name": "Sunifiram",
+  "aliases": [
+    "DM-235"
+  ],
+  "libraryRef": "sunifi",
+  "identifiers": {
+    "pubchemCID": 4223812,
+    "molecularFormula": "C14H18N2O2",
+    "molecularWeight": "246.30",
+    "smiles": "CCC(=O)N1CCN(CC1)C(=O)C2=CC=CC=C2",
+    "inchiKey": "DGOWDUFJCINDGI-UHFFFAOYSA-N",
+    "iupacName": "1-(4-benzoylpiperazin-1-yl)propan-1-one",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

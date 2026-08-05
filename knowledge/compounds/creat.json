@@ -1,0 +1,16 @@
+{
+  "id": "creat",
+  "name": "Creatine monohydrate",
+  "aliases": [],
+  "libraryRef": "creat",
+  "identifiers": {
+    "pubchemCID": 80116,
+    "molecularFormula": "C4H11N3O3",
+    "molecularWeight": "149.15",
+    "smiles": "CN(CC(=O)O)C(=N)N.O",
+    "inchiKey": "MEJYXFHCRXAUIL-UHFFFAOYSA-N",
+    "iupacName": "2-[carbamimidoyl(methyl)amino]acetic acid;hydrate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

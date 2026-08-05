@@ -1,0 +1,18 @@
+{
+  "id": "liothy",
+  "name": "Liothyronine (T3)",
+  "aliases": [
+    "Cytomel"
+  ],
+  "libraryRef": "liothy",
+  "identifiers": {
+    "pubchemCID": 5920,
+    "molecularFormula": "C15H12I3NO4",
+    "molecularWeight": "650.97",
+    "smiles": "C1=CC(=C(C=C1OC2=C(C=C(C=C2I)C[C@@H](C(=O)O)N)I)I)O",
+    "inchiKey": "AUYYCJSJGJYCDS-LBPRGKRZSA-N",
+    "iupacName": "(2S)-2-amino-3-[4-(4-hydroxy-3-iodophenoxy)-3,5-diiodophenyl]propanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

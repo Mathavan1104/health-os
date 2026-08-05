@@ -3,3 +3,6 @@ dist/
 .eslint-report.json
 .onhandlers*.txt
 .notexposed.txt
+# transient verification artifacts (smoke tests + screenshots)
+.smoke-*.mjs
+.shot-*.png

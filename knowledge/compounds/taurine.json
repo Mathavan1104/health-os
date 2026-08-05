@@ -1,0 +1,16 @@
+{
+  "id": "taurine",
+  "name": "Taurine",
+  "aliases": [],
+  "libraryRef": "taurine",
+  "identifiers": {
+    "pubchemCID": 1123,
+    "molecularFormula": "C2H7NO3S",
+    "molecularWeight": "125.15",
+    "smiles": "C(CS(=O)(=O)O)N",
+    "inchiKey": "XOAAWQZATWQOTB-UHFFFAOYSA-N",
+    "iupacName": "2-aminoethanesulfonic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

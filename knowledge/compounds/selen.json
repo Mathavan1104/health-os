@@ -1,0 +1,18 @@
+{
+  "id": "selen",
+  "name": "Selenium",
+  "aliases": [
+    "selenomethionine"
+  ],
+  "libraryRef": "selen",
+  "identifiers": {
+    "pubchemCID": 6326970,
+    "molecularFormula": "Se",
+    "molecularWeight": "78.97",
+    "smiles": "[Se]",
+    "inchiKey": "BUGBHKTXTAQXES-UHFFFAOYSA-N",
+    "iupacName": "selenium",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}

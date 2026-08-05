@@ -1,0 +1,18 @@
+{
+  "id": "vitd",
+  "name": "Vitamin D3",
+  "aliases": [
+    "cholecalciferol"
+  ],
+  "libraryRef": "vitd",
+  "identifiers": {
+    "pubchemCID": 5280795,
+    "molecularFormula": "C27H44O",
+    "molecularWeight": "384.6",
+    "smiles": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]\\2[C@@]1(CCC/C2=C\\C=C/3\\C[C@H](CCC3=C)O)C",
+    "inchiKey": "QYSXJUFSXHHAJI-YRZJJWOYSA-N",
+    "iupacName": "(1S,3Z)-3-[(2E)-2-[(1R,3aS,7aR)-7a-methyl-1-[(2R)-6-methylheptan-2-yl]-2,3,3a,5,6,7-hexahydro-1H-inden-4-ylidene]ethylidene]-4-methylidenecyclohexan-1-ol",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-04"
+  }
+}
