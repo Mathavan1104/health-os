@@ -24,7 +24,7 @@ import { renderMission, renderEnergy, renderRec, renderBrain, renderSysmap, rend
   renderSim, renderTwin, renderCog, renderWork, renderAch } from './mission-energy.js';
 import { renderEngines, renderCausal, renderDecide, renderMC, renderHypo, renderCouncil, renderDiscover } from './engines.js';
 import { renderMethodology } from './methodology.js';
-import { renderKnowledgeBase } from './knowledge-base.js';
+import { renderKnowledgeBase, kbViewHidden } from './knowledge-base.js';
 import { kbCount } from '../../data/knowledge-base.js';
 import { renderBodyExplorer, bodyExplorerVisibility } from './body-explorer.js';
 
@@ -76,6 +76,7 @@ export function render(){
     if(UI.curView==='discover')renderDiscover();
     if(UI.curView==='methodology')renderMethodology();
     if(UI.curView==='kb')renderKnowledgeBase();
+    else kbViewHidden();
     if(UI.curView==='body3d')renderBodyExplorer();
     // a hidden WebGL canvas must never keep rendering — pause on leave
     bodyExplorerVisibility(UI.curView==='body3d');

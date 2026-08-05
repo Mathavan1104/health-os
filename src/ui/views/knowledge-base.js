@@ -8,12 +8,17 @@
    ========================================================================== */
 import { UI, esc, $, libOf } from '../../state/store.js';
 import { ico } from '../icons.js';
-import { loadKnowledgeBase, kbState, kbSearch, kbGet, kbCount, kbStats, kbGraphFor,
+import { loadKnowledgeBase, kbState, kbSearch, kbGet, kbCount, kbStats, kbGraphFor, kbGraph,
   kbSharing, EVIDENCE_LABEL, EVIDENCE_RANK, STATUS_LABEL } from '../../data/knowledge-base.js';
 import { modal, closeModal } from './editor-labs-journal.js';
+import { createGraphEngine } from '../graph-engine.js';
+import { RMQ } from '../fx.js';
 
 UI.kbQuery = UI.kbQuery || '';
 UI.kbSel = UI.kbSel || null;
+UI.kbView = UI.kbView || 'list';
+
+let graphEngine = null, graphCanvas = null;
 
 const EXAMPLES = [
   'PPARδ agonist', 'BDNF', 'CYP3A4', 'executive function',
@@ -52,44 +57,110 @@ export function renderKnowledgeBase(){
     return;
   }
 
-  if (UI.kbSel){ renderKbDetail(UI.kbSel); return; }
+  if (UI.kbSel){ stopGraph(); renderKbDetail(UI.kbSel); return; }
 
   const s = kbStats();
-  const results = kbSearch(UI.kbQuery);
-  const sorted = results.slice().sort((a, b) =>
-    (EVIDENCE_RANK[b.evidence?.level] ?? 0) - (EVIDENCE_RANK[a.evidence?.level] ?? 0) ||
-    a.name.localeCompare(b.name));
 
   host.innerHTML =
     '<div class="panel hoverable" style="margin-bottom:16px">' +
-    '<div class="row" style="gap:8px;flex-wrap:wrap">' +
+    '<div class="row" style="gap:8px;flex-wrap:wrap;align-items:center">' +
       '<span class="tag acc">' + s.compounds + ' compounds</span>' +
       '<span class="tag">' + s.nodes + ' graph nodes</span>' +
       '<span class="tag">' + s.edges + ' relationships</span>' +
       Object.entries(s.byType || {}).filter(([k]) => k !== 'compound')
         .sort((a, b) => b[1] - a[1]).slice(0, 6)
         .map(([k, v]) => '<span class="tag">' + v + ' ' + esc(k) + (v === 1 ? '' : 's') + '</span>').join('') +
+      '<span class="sp"></span>' +
+      '<div class="pills" style="margin:0">' +
+        '<span class="pill' + (UI.kbView === 'list' ? ' on' : '') + '" onclick="kbSetView(\'list\')">' + ico('book') + ' List</span>' +
+        '<span class="pill' + (UI.kbView === 'graph' ? ' on' : '') + '" onclick="kbSetView(\'graph\')">' + ico('grid') + ' Living graph</span>' +
+      '</div>' +
     '</div>' +
+    (UI.kbView === 'list' ?
     '<div class="field" style="margin-top:14px"><label>Search the knowledge base</label>' +
       '<input type="text" id="kbSearchIn" placeholder="a target, pathway, receptor, neurotransmitter, disease, or plain English" value="' + esc(UI.kbQuery) + '"></div>' +
     '<div class="pills">' + EXAMPLES.map(e =>
       '<span class="pill' + (UI.kbQuery === e ? ' on' : '') + '" onclick="kbSetQuery(\'' + esc(e).replace(/'/g, "\\'") + '\')">' + esc(e) + '</span>').join('') +
       (UI.kbQuery ? '<span class="pill" onclick="kbSetQuery(\'\')">clear</span>' : '') +
     '</div>' +
-    '<div class="hint">Matching runs across every structured field — targets, receptors, pathways, neurotransmitters, hormones, organs, diseases and tags — so a mechanism query finds compounds whose name never mentions it. Filler words are ignored, so “show every PPARδ agonist” and “PPARδ” behave the same.</div>' +
+    '<div class="hint">Matching runs across every structured field — targets, receptors, pathways, neurotransmitters, hormones, organs, diseases and tags — so a mechanism query finds compounds whose name never mentions it. Filler words are ignored, so “show every PPARδ agonist” and “PPARδ” behave the same.</div>'
+    : '<div class="hint" style="margin-top:12px">Every node and edge below is derived automatically from the structured records — nothing is hand-placed. Drag to reposition, scroll to zoom, click a node to focus it and see what it connects to.</div>') +
     '</div>' +
 
-    '<div class="panel hoverable">' +
+    (UI.kbView === 'graph' ? renderGraphStage() : renderListPanel());
+
+  if (UI.kbView === 'list'){
+    const input = $('#kbSearchIn');
+    if (input){
+      input.oninput = e => { UI.kbQuery = e.target.value; renderKnowledgeBase();
+        const el = $('#kbSearchIn'); if (el){ el.focus(); el.setSelectionRange(el.value.length, el.value.length); } };
+    }
+  } else {
+    mountGraph();
+  }
+}
+
+function renderListPanel(){
+  const results = kbSearch(UI.kbQuery);
+  const sorted = results.slice().sort((a, b) =>
+    (EVIDENCE_RANK[b.evidence?.level] ?? 0) - (EVIDENCE_RANK[a.evidence?.level] ?? 0) ||
+    a.name.localeCompare(b.name));
+  return '<div class="panel hoverable">' +
     '<h3>' + (UI.kbQuery ? sorted.length + ' match' + (sorted.length === 1 ? '' : 'es') : 'All compounds') + '</h3>' +
     (sorted.length ? sorted.map(c => kbRow(c)).join('')
       : '<div class="empty" style="padding:24px"><b>Nothing matches that</b>Try a broader term, or one of the examples above.</div>') +
     '</div>';
+}
 
-  const input = $('#kbSearchIn');
-  if (input){
-    input.oninput = e => { UI.kbQuery = e.target.value; renderKnowledgeBase();
-      const el = $('#kbSearchIn'); if (el){ el.focus(); el.setSelectionRange(el.value.length, el.value.length); } };
+/* ------------------------------------------------------------ living graph -- */
+function renderGraphStage(){
+  return '<div class="gx">' +
+    '<div class="gxStage"><canvas id="gxCanvas"></canvas>' +
+      '<div class="gxLegend">' +
+        ['compound', 'target', 'receptor', 'pathway', 'neurotransmitter', 'hormone', 'organ', 'biomarker', 'disease']
+          .map(t => '<span class="gxLg gxLg-' + t + '">' + t + '</span>').join('') +
+      '</div>' +
+      '<button class="btn sm gxReset" onclick="kbGraphReset()">' + ico('target') + 'Reset view</button>' +
+    '</div>' +
+    '<div class="gxSide" id="gxSide"><div class="hint" style="padding:16px">Click any node to see what it connects to. Compound nodes glow brighter with stronger evidence.</div></div>' +
+    '</div>';
+}
+
+function mountGraph(){
+  graphCanvas = $('#gxCanvas'); if (!graphCanvas) return;
+  if (!graphEngine){
+    graphEngine = createGraphEngine(graphCanvas, {
+      reducedMotion: RMQ.matches,
+      onSelect: node => renderGraphSide(node),
+      onHover: () => {}
+    });
   }
+  graphEngine.setData(kbGraph());
+  graphEngine.start();
+}
+function stopGraph(){ if (graphEngine) graphEngine.stop(); }
+
+function renderGraphSide(node){
+  const side = $('#gxSide'); if (!side) return;
+  if (!node){ side.innerHTML = '<div class="hint" style="padding:16px">Click any node to see what it connects to. Compound nodes glow brighter with stronger evidence.</div>'; return; }
+  if (node.type === 'compound'){
+    const c = kbGet(node.id.replace('compound_', ''));
+    if (!c){ side.innerHTML = ''; return; }
+    side.innerHTML = '<div class="panel hoverable"><h3>' + esc(c.name) + '</h3>' +
+      '<div class="row" style="gap:6px;flex-wrap:wrap;margin-bottom:10px">' +
+      (c.status ? '<span class="tag">' + esc(STATUS_LABEL[c.status] || c.status) + '</span>' : '') +
+      evidencePill(c.evidence?.level) + '</div>' +
+      '<p style="font-size:12px;color:var(--ink-2);line-height:1.6">' + esc((c.mechanism || '').slice(0, 220)) + '</p>' +
+      '<button class="btn sm pri" onclick="kbOpen(\'' + esc(c.id) + '\')">Open full record</button></div>';
+    return;
+  }
+  const shared = kbSharing(node.id);
+  side.innerHTML = '<div class="panel hoverable"><h3>' + esc(node.label) + '</h3>' +
+    '<div class="hint" style="margin-bottom:10px">' + esc(node.type) + '</div>' +
+    (shared.length ? shared.map(c => '<div class="drv" style="cursor:pointer" onclick="kbGraphFocusCompound(\'' + esc(c.id) + '\')">' +
+      '<span><b style="color:var(--ink)">' + esc(c.name) + '</b></span><span class="sp"></span>' + evidencePill(c.evidence?.level) + '</div>').join('')
+      : '<div class="hint">No compounds connect to this node.</div>') +
+    '</div>';
 }
 
 function kbRow(c){
@@ -228,9 +299,19 @@ function kbGraphBlock(c, g){
 }
 
 /* ------------------------------------------------------------- handlers -- */
-export function kbOpen(id){ UI.kbSel = id; renderKnowledgeBase(); window.scrollTo(0, 0); }
+export function kbOpen(id){ stopGraph(); UI.kbSel = id; renderKnowledgeBase(); window.scrollTo(0, 0); }
 export function kbBack(){ UI.kbSel = null; renderKnowledgeBase(); window.scrollTo(0, 0); }
 export function kbSetQuery(q){ UI.kbQuery = q; UI.kbSel = null; renderKnowledgeBase(); }
+export function kbSetView(v){ UI.kbView = v; renderKnowledgeBase(); }
+export function kbGraphReset(){ if (graphEngine){ graphEngine.resetView(); renderGraphSide(null); } }
+export function kbGraphFocusCompound(id){
+  if (!graphEngine) return;
+  graphEngine.focusOn('compound_' + id);
+  renderGraphSide({ type: 'compound', id: 'compound_' + id });
+}
+/** Called by the view dispatcher when navigating away from 'kb' entirely —
+ *  a hidden canvas must never keep simulating or rendering. */
+export function kbViewHidden(){ stopGraph(); }
 
 export function kbShowShared(nodeId, label){
   const list = kbSharing(nodeId);

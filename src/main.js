@@ -82,7 +82,8 @@ import {
   bars, confBadge, explainBlock, renderEngines, rewindTo, renderCausal, renderDecide,
   mcSchedule, mcRun, mcPaint, renderMC, renderHypo, renderCouncil, renderDiscover, jvAsk2
 } from './ui/views/engines.js';
-import { renderKnowledgeBase, kbOpen, kbBack, kbSetQuery, kbShowShared } from './ui/views/knowledge-base.js';
+import { renderKnowledgeBase, kbOpen, kbBack, kbSetQuery, kbShowShared,
+  kbSetView, kbGraphReset, kbGraphFocusCompound } from './ui/views/knowledge-base.js';
 import { loadKnowledgeBase, kbCount, kbHas } from './data/knowledge-base.js';
 import { renderBodyExplorer, bxSelect } from './ui/views/body-explorer.js';
 
@@ -121,6 +122,7 @@ Object.assign(window, {
   renderEngines, renderCausal, renderDecide, renderMC, renderHypo, renderCouncil,
   renderDiscover, bars, explainBlock,
   renderKnowledgeBase, kbOpen, kbBack, kbSetQuery, kbShowShared, kbHas,
+  kbSetView, kbGraphReset, kbGraphFocusCompound,
   renderBodyExplorer, bxSelect
 });
 

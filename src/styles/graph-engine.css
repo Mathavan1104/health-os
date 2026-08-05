@@ -1,0 +1,34 @@
+/* ==========================================================================
+   LIVING KNOWLEDGE GRAPH — stage chrome
+   ========================================================================== */
+.gx{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+@media(max-width:1100px){.gx{grid-template-columns:1fr}}
+
+.gxStage{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  background:radial-gradient(120% 90% at 50% 0%,#0d141d 0%,#070a0f 60%);
+  box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.03);
+  height:clamp(460px,72vh,820px)}
+.gxStage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+
+.gxLegend{position:absolute;left:14px;top:12px;z-index:2;display:flex;flex-wrap:wrap;gap:5px;max-width:70%;pointer-events:none}
+.gxLg{font-size:10px;letter-spacing:.02em;color:var(--ink-3);background:rgba(10,16,23,.72);
+  backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);border:1px solid var(--line);
+  border-radius:999px;padding:3px 8px 3px 6px;display:flex;align-items:center;gap:5px}
+.gxLg::before{content:'';width:7px;height:7px;border-radius:50%;display:inline-block}
+.gxLg-compound::before{background:#00e5b0}
+.gxLg-target::before{background:#60a5fa}
+.gxLg-receptor::before{background:#f472b6}
+.gxLg-pathway::before{background:#fbbf24}
+.gxLg-neurotransmitter::before{background:#a78bfa}
+.gxLg-hormone::before{background:#fb923c}
+.gxLg-organ::before{background:#f43f5e}
+.gxLg-biomarker::before{background:#2dd4bf}
+.gxLg-disease::before{background:#94a3b8}
+
+.gxReset{position:absolute;left:14px;bottom:14px;z-index:2}
+.gxSide .drv{cursor:pointer}
+
+@media(max-width:560px){
+  .gxStage{height:clamp(340px,52vh,520px)}
+  .gxLegend{max-width:90%}
+}
