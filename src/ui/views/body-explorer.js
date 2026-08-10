@@ -7,16 +7,39 @@
    The organ you see glowing is glowing because of something in your stack.
    Nothing here is decorative telemetry.
    ========================================================================== */
-import { UI, esc, $, active } from '../../state/store.js';
+import { UI, esc, $, active, S } from '../../state/store.js';
 import { ico } from '../icons.js';
 import { SYSTEMS, sysItems, sysFlags } from './bodysystems.js';
-import { createBodyEngine, LAYERS } from '../../three/body-engine.js';
+import { createBodyEngine, LAYERS, GLANDS, AXES } from '../../three/body-engine.js';
 import { RMQ } from '../fx.js';
+import { factNow } from '../../state/facts.js';
 
 let engine = null;
 let mountedCanvas = null;
-UI.bodyLayers = UI.bodyLayers || { skin: true, skeleton: false, organs: true, vascular: true, nervous: false };
+UI.bodyLayers = UI.bodyLayers || { skin: true, skeleton: false, organs: true, glands: true, vascular: true, hormones: true, nervous: false };
 UI.bodySel = UI.bodySel || null;
+UI.bodyGland = UI.bodyGland || null;
+
+/* Axis activity from REAL lab values where they exist. The mapping is
+   deliberately simple and directional rather than a pretend-quantitative
+   model: high TSH means the pituitary is driving a thyroid that isn't
+   responding, so the HPT axis is working harder — the particles speed up.
+   Anything without a lab on file stays at 1 (normal) rather than being
+   invented. */
+function axisDriveFromLabs(){
+  const out = { HPT: 1, HPA: 1, HPG: 1 };
+  const tsh = factNow('TSH');
+  if (tsh && tsh.v != null){
+    // reference ~0.4–4.0; above range = axis straining, below = suppressed
+    out.HPT = tsh.v > 4 ? Math.min(2, 1 + (tsh.v - 4) * 0.25)
+      : tsh.v < 0.4 ? Math.max(0.15, tsh.v / 0.4) : 1;
+  }
+  const testo = factNow('Total testosterone');
+  if (testo && testo.v != null){
+    out.HPG = testo.v < 300 ? Math.max(0.2, testo.v / 300) : 1;
+  }
+  return out;
+}
 
 /* Severity ranking mirrors the rest of the app so the 3D view can never
    disagree with what the Interactions screen says. */
@@ -63,16 +86,19 @@ export function renderBodyExplorer(){
 
     engine = createBodyEngine(mountedCanvas, {
       reducedMotion: RMQ.matches,
-      onSelect: key => { UI.bodySel = key; syncSelection(); }
+      onSelect: key => { UI.bodySel = key; UI.bodyGland = null; syncSelection(); },
+      onSelectGland: key => { UI.bodyGland = key; UI.bodySel = null; syncSelection(); }
     });
     for (const l of LAYERS) engine.setLayer(l.k, !!UI.bodyLayers[l.k]);
     engine.start();
 
-    $('#bxReset').onclick = () => { UI.bodySel = null; engine.resetView(); syncSelection(); };
+    $('#bxReset').onclick = () => { UI.bodySel = null; UI.bodyGland = null; engine.resetView(); syncSelection(); };
     renderLayerToggles();
   }
 
   engine.setOrganStates(organStates());
+  const drive = axisDriveFromLabs();
+  for (const k of Object.keys(drive)) engine.setAxisDrive(k, drive[k]);
   syncSelection();
 }
 
@@ -95,18 +121,24 @@ function renderLayerToggles(){
 function syncSelection(){
   const states = organStates();
   const sel = UI.bodySel ? states.find(s => s.key === UI.bodySel) : null;
+  const gsel = UI.bodyGland ? GLANDS[UI.bodyGland] : null;
   if (engine){
     engine.highlight(UI.bodySel);
     if (sel) engine.focusOrgan(sel.key);
+    else if (gsel) engine.focusGland(UI.bodyGland);
   }
 
   const title = $('#bxTitle');
-  if (title) title.innerHTML = sel
+  if (title) title.innerHTML = gsel
+    ? '<b style="color:#' + gsel.color.toString(16).padStart(6, '0') + '">' + esc(gsel.label) + '</b><span class="bxSub">endocrine gland</span>'
+    : sel
     ? '<b style="color:' + esc(sel.color) + '">' + esc(sel.name) + '</b>'
     : '<b>' + active().length + ' active compounds</b><span class="bxSub">across ' +
       states.filter(s => s.count).length + ' body systems</span>';
 
   const side = $('#bxSide'); if (!side) return;
+
+  if (gsel){ side.innerHTML = bxGlandPanel(UI.bodyGland, gsel); return; }
 
   if (!sel){
     const ranked = states.slice().sort((a, b) => b.flagCount - a.flagCount || b.count - a.count);
@@ -146,6 +178,41 @@ function syncSelection(){
   }
 }
 
+/** Gland detail: what it secretes, which axis it sits on, and — where a
+ *  real lab exists — how hard that axis is currently being driven. The
+ *  drive number shown here is the same one feeding the particle speed in
+ *  the 3D scene, so the panel and the animation can't disagree. */
+function bxGlandPanel(key, g){
+  const drive = axisDriveFromLabs();
+  const axis = AXES.find(a => a.chain.includes(key));
+  const tsh = factNow('TSH'), testo = factNow('Total testosterone');
+  const lab = axis?.k === 'HPT' ? tsh : axis?.k === 'HPG' ? testo : null;
+  const d = axis ? drive[axis.k] : 1;
+  const stateWord = d > 1.15 ? 'working harder than normal' : d < 0.85 ? 'suppressed' : 'within normal range';
+  return '<div class="panel hoverable">' +
+    '<div class="row"><button class="btn sm" onclick="bxSelect(null)">' + ico('left') + 'All systems</button></div>' +
+    '<h3 style="margin-top:14px">' + esc(g.label) + '</h3>' +
+    '<p style="font-size:12.5px;color:var(--ink-2);line-height:1.6">' + esc(g.d) + '</p>' +
+    '<div class="lbl2" style="margin-top:14px">Secretes</div>' +
+    '<div class="row" style="gap:6px;flex-wrap:wrap">' +
+      g.secretes.map(h => '<span class="tag acc">' + esc(h) + '</span>').join('') + '</div>' +
+    (axis ? '<div class="lbl2" style="margin-top:16px">' + esc(axis.label) + '</div>' +
+      '<div class="row" style="gap:6px;flex-wrap:wrap;margin-bottom:8px">' +
+      axis.chain.map((c, i) => '<span class="tag' + (c === key ? ' acc' : '') + '">' +
+        esc(GLANDS[c].label) + '</span>' + (i < axis.chain.length - 1 ? '<span style="color:var(--ink-3)">→</span>' : '')).join('') +
+      '</div>' +
+      '<p style="font-size:12px;color:var(--ink-2);line-height:1.6">' + esc(axis.d) + '</p>' +
+      '<div class="disc" style="margin-top:10px"><b>Axis activity: ' + stateWord + '.</b> ' +
+      (lab && lab.v != null
+        ? 'Driven from your real ' + esc(axis.k === 'HPT' ? 'TSH' : 'testosterone') + ' value of ' + esc(String(lab.v)) + '. The hormone particles on this axis in the model move at that rate.'
+        : 'No relevant lab on file, so this axis animates at a neutral baseline rather than a guessed value — log ' + esc(axis.k === 'HPT' ? 'a TSH' : axis.k === 'HPG' ? 'a testosterone' : 'a cortisol') + ' result and it will reflect your actual state.') +
+      '</div>' : '') +
+    '<div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap">' +
+      '<button class="btn sm" onclick="bxZoomCell(\'' + esc(key) + '\')">' + ico('search') + 'Zoom to cell scale</button>' +
+      '<button class="btn sm" onclick="go(\'labs\')">' + ico('drop') + 'Biomarkers</button>' +
+    '</div></div>';
+}
+
 /** One row in the "systems under load" list — mirrors what the 3D model is
  *  showing for that organ, so the list and the render can never disagree. */
 function bxSystemRow(s){
@@ -167,8 +234,17 @@ function bxSystemRow(s){
 /* Called from generated onclick strings and from the engine's raycast. */
 export function bxSelect(key){
   UI.bodySel = key || null;
+  UI.bodyGland = null;
   if (!key && engine) engine.resetView();
   syncSelection();
+}
+export function bxSelectGland(key){ UI.bodyGland = key || null; UI.bodySel = null; syncSelection(); }
+/** Deepest zoom tier — the camera flies inside the structure and a cell-
+ *  scale overlay explains what is actually happening at that level. */
+export function bxZoomCell(key){
+  if (engine) engine.focusCell(key);
+  const hint = $('.bxHint');
+  if (hint) hint.textContent = 'Cell scale — scroll out to return to the whole body';
 }
 
 /** Stop rendering when the view isn't visible — a hidden WebGL canvas

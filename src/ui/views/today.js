@@ -27,6 +27,7 @@ import { renderMethodology } from './methodology.js';
 import { renderKnowledgeBase, kbViewHidden } from './knowledge-base.js';
 import { kbCount } from '../../data/knowledge-base.js';
 import { renderBodyExplorer, bodyExplorerVisibility } from './body-explorer.js';
+import { renderSimulations, stopSims } from './simulations.js';
 
 export function go(v){UI.curView=v;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   const cb=$('#crumbNow'),vv=VIEWS.find(x=>x[0]===v); if(cb&&vv)cb.textContent=vv[1];
@@ -78,6 +79,7 @@ export function render(){
     if(UI.curView==='kb')renderKnowledgeBase();
     else kbViewHidden();
     if(UI.curView==='body3d')renderBodyExplorer();
+    if(UI.curView==='sims')renderSimulations(); else stopSims();
     // a hidden WebGL canvas must never keep rendering — pause on leave
     bodyExplorerVisibility(UI.curView==='body3d');
   }catch(e){console.error('engine view',e)}

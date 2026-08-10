@@ -27,16 +27,26 @@ import {
   BufferGeometry, BufferAttribute, Points, PointsMaterial, AdditiveBlending,
   CatmullRomCurve3, TubeGeometry, DoubleSide, BackSide, MathUtils, Clock
 } from 'three';
+/* Postprocessing — bloom is what turns flat emissive organs into something
+   that reads as volumetric glow. These live in three/examples/jsm and are
+   bundled by Vite like any other module, so the single-file build is
+   unaffected. */
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 
 /* ── layer registry ─────────────────────────────────────────────────────
    Each anatomical layer is an independently toggleable Group, which is what
    makes "peel the body apart" work without rebuilding the scene. */
 export const LAYERS = [
-  { k: 'skin',     n: 'Skin',            d: 'Translucent outer surface' },
-  { k: 'skeleton', n: 'Skeleton',        d: 'Skull, spine, ribcage, pelvis' },
-  { k: 'organs',   n: 'Organs & glands', d: 'Driven by your stack' },
-  { k: 'vascular', n: 'Circulation',     d: 'Transport paths and flow' },
-  { k: 'nervous',  n: 'Nervous system',  d: 'Central signalling' }
+  { k: 'skin',     n: 'Skin',           d: 'Translucent outer surface' },
+  { k: 'skeleton', n: 'Skeleton',       d: 'Skull, spine, ribcage, pelvis' },
+  { k: 'organs',   n: 'Organs',         d: 'Driven by your stack' },
+  { k: 'glands',   n: 'Glands',         d: 'Endocrine sources — hypothalamus to gonads' },
+  { k: 'vascular', n: 'Circulation',    d: 'Transport paths and flow' },
+  { k: 'hormones', n: 'Hormone flow',   d: 'Live secretion and feedback loops' },
+  { k: 'nervous',  n: 'Nervous system', d: 'Central signalling' }
 ];
 
 const TISSUE = 0x6f8299;
@@ -215,6 +225,46 @@ const ORGANS = {
       return g; } }
 };
 
+/* ── endocrine gland system ─────────────────────────────────────────────
+   Glands are modelled separately from the SYSTEMS-derived organs above
+   because they are *sources* in the hormone-transport simulation, not just
+   targets of compound load. Each has a secretion colour and a list of the
+   hormones it releases, which the particle system reads directly. Positions
+   are anatomical against the same landmarks as ORGANS. */
+export const GLANDS = {
+  hypothalamus: { label: 'Hypothalamus', pos: [0, 7.22, -0.05], r: 0.085, color: 0xc084fc,
+    secretes: ['TRH', 'CRH', 'GnRH'], d: 'Master regulator — releases the releasing-hormones that drive the pituitary.' },
+  pituitary: { label: 'Pituitary', pos: [0, 7.02, 0.02], r: 0.075, color: 0x818cf8,
+    secretes: ['TSH', 'ACTH', 'LH', 'FSH', 'GH'], d: 'Relays hypothalamic signals into the tropic hormones that drive peripheral glands.' },
+  pineal: { label: 'Pineal', pos: [0, 7.18, -0.30], r: 0.06, color: 0x60a5fa,
+    secretes: ['Melatonin'], d: 'Secretes melatonin on a circadian schedule, signalling biological night.' },
+  thyroidG: { label: 'Thyroid', pos: [0, 6.52, 0.20], r: 0.10, color: 0xfbbf24,
+    secretes: ['T4', 'T3'], d: 'Produces T4 and T3, setting metabolic rate across essentially every tissue.' },
+  parathyroid: { label: 'Parathyroids', pos: [0, 6.60, 0.10], r: 0.038, color: 0xfcd34d,
+    secretes: ['PTH'], d: 'Four small glands behind the thyroid controlling calcium via parathyroid hormone.' },
+  adrenal: { label: 'Adrenals', pos: [0, 3.72, -0.22], r: 0.09, color: 0xfb7185,
+    secretes: ['Cortisol', 'Aldosterone', 'DHEA'], d: 'Sit atop each kidney; cortisol output is the downstream end of the HPA axis.' },
+  pancreasG: { label: 'Pancreas (islets)', pos: [-0.06, 3.66, 0.02], r: 0.075, color: 0x34d399,
+    secretes: ['Insulin', 'Glucagon'], d: 'Islet cells release insulin and glucagon, holding blood glucose in range.' },
+  gonad: { label: 'Gonads', pos: [0, 1.58, 0.10], r: 0.085, color: 0xf472b6,
+    secretes: ['Testosterone', 'Estradiol'], d: 'Sex-steroid production, driven by pituitary LH/FSH.' }
+};
+
+/* Endocrine axes: the feedback loops the spec asks to animate in real time.
+   `stim` edges travel downward (a gland driving the next), `feedback` edges
+   travel back up and are what makes it a *loop* rather than a chain. */
+export const AXES = [
+  { k: 'HPT', label: 'HPT axis (thyroid)', color: 0xfbbf24,
+    chain: ['hypothalamus', 'pituitary', 'thyroidG'], marker: 'TSH',
+    d: 'Hypothalamus releases TRH, driving pituitary TSH, driving thyroid T4/T3. Rising T4/T3 feeds back to suppress both — which is why TSH runs high when thyroid output is low.' },
+  { k: 'HPA', label: 'HPA axis (stress)', color: 0xfb7185,
+    chain: ['hypothalamus', 'pituitary', 'adrenal'], marker: 'Cortisol',
+    d: 'CRH drives ACTH drives cortisol. Cortisol then suppresses both upstream glands — the loop that chronic stress blunts.' },
+  { k: 'HPG', label: 'HPG axis (gonadal)', color: 0xf472b6,
+    chain: ['hypothalamus', 'pituitary', 'gonad'], marker: 'Testosterone',
+    d: 'GnRH drives LH/FSH drives testosterone/estradiol, which feed back to suppress GnRH. Exogenous testosterone suppresses this loop; enclomiphene deliberately blocks the feedback to raise it.' }
+];
+
 /* ── engine ─────────────────────────────────────────────────────────────── */
 
 export function createBodyEngine(canvas, opts){
@@ -229,6 +279,17 @@ export function createBodyEngine(canvas, opts){
 
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
   renderer.setClearColor(0x070a0f, 1);
+
+  /* Bloom chain. Threshold is set high (0.72) so only genuinely emissive
+     things — loaded organs, hormone particles, the energy core — bleed
+     light, rather than the whole body turning into a haze. Disabled
+     entirely under reduced-motion, where the composer is skipped and we
+     render straight through. */
+  const composer = new EffectComposer(renderer);
+  composer.addPass(new RenderPass(scene, camera));
+  const bloom = new UnrealBloomPass(new Vector2(1, 1), 0.72, 0.55, 0.72);
+  composer.addPass(bloom);
+  composer.addPass(new OutputPass());
 
   /* lighting: cool key + warm rim reads as clinical-but-alive */
   scene.add(new HemisphereLight(0x9fd4ff, 0x0a1018, 0.55));
@@ -261,6 +322,43 @@ export function createBodyEngine(canvas, opts){
     g.userData = { organKey: k, label: def.label, focus: def.focus, baseY: def.pos[1] };
     layerGroups.organs.add(g);
     organs[k] = { group: g, mat, def, state: null, pulse: 0 };
+  }
+
+  /* ── glands ────────────────────────────────────────────────────────────
+     Their own layer so the endocrine system can be isolated from the bulk
+     organs. Each gland is emissive in its secretion colour, which the bloom
+     pass then blooms — the visual language is "this thing is a source". */
+  const glands = {};
+  for (const [k, def] of Object.entries(GLANDS)){
+    const mat = new MeshStandardMaterial({
+      color: new Color(def.color).multiplyScalar(0.5),
+      emissive: new Color(def.color), emissiveIntensity: 0.9,
+      roughness: 0.35, metalness: 0.1
+    });
+    const g = new Group();
+    if (k === 'parathyroid'){
+      // four small glands, anatomically posterior to the thyroid lobes
+      for (const [dx, dy] of [[-0.13, 0.07], [0.13, 0.07], [-0.13, -0.07], [0.13, -0.07]]){
+        const m = new Mesh(new SphereGeometry(def.r, 8, 6), mat);
+        m.position.set(dx, dy, -0.07); g.add(m);
+      }
+    } else if (k === 'adrenal'){
+      for (const s of [-1, 1]){
+        const m = new Mesh(new SphereGeometry(def.r, 12, 9), mat);
+        m.position.set(s * 0.46, 0, 0); m.scale.set(1.2, 0.7, 1); g.add(m);
+      }
+    } else if (k === 'gonad'){
+      for (const s of [-1, 1]){
+        const m = new Mesh(new SphereGeometry(def.r, 12, 9), mat);
+        m.position.set(s * 0.17, 0, 0); g.add(m);
+      }
+    } else {
+      g.add(new Mesh(new SphereGeometry(def.r, 14, 10), mat));
+    }
+    g.position.set(def.pos[0], def.pos[1], def.pos[2]);
+    g.userData = { glandKey: k, label: def.label, focus: 1.3 };
+    layerGroups.glands.add(g);
+    glands[k] = { group: g, mat, def, active: 0 };
   }
 
   /* vascular transport paths: heart -> each organ, as real curves that the
@@ -325,6 +423,65 @@ export function createBodyEngine(canvas, opts){
     layerGroups.vascular.add(particles);
   }
 
+  /* ── endocrine axes: geometry + live feedback animation ────────────────
+     Each axis is drawn as a descending "stimulate" chain plus an ascending
+     "feedback" return path, so the loop is visually closed rather than a
+     one-way arrow. Particles run down the stimulate legs and back up the
+     feedback leg at a rate set by axisDrive() below — which reads REAL lab
+     values, so a suppressed axis visibly slows down. */
+  const axisCurves = [];
+  {
+    const axisMatFor = c => new MeshBasicMaterial({ color: c, transparent: true, opacity: 0.22 });
+    for (const ax of AXES){
+      const pts = ax.chain.map(g => new Vector3(...GLANDS[g].pos));
+      for (let i = 0; i < pts.length - 1; i++){
+        const a = pts[i], b = pts[i + 1];
+        const mid = a.clone().lerp(b, 0.5); mid.x += 0.30; mid.z += 0.16;
+        const curve = new CatmullRomCurve3([a.clone(), mid, b.clone()]);
+        layerGroups.hormones.add(new Mesh(new TubeGeometry(curve, 20, 0.016, 6, false), axisMatFor(ax.color)));
+        axisCurves.push({ axis: ax.k, curve, dir: 'stim', color: ax.color });
+      }
+      // feedback leg: peripheral gland back up to the hypothalamus, bowed
+      // the opposite way so it reads as a distinct return path
+      const top = new Vector3(...GLANDS[ax.chain[0]].pos);
+      const bottom = new Vector3(...GLANDS[ax.chain[ax.chain.length - 1]].pos);
+      const fbMid = bottom.clone().lerp(top, 0.5); fbMid.x -= 0.42; fbMid.z -= 0.22;
+      const fb = new CatmullRomCurve3([bottom.clone(), fbMid, top.clone()]);
+      layerGroups.hormones.add(new Mesh(new TubeGeometry(fb, 26, 0.011, 6, false),
+        new MeshBasicMaterial({ color: ax.color, transparent: true, opacity: 0.13 })));
+      axisCurves.push({ axis: ax.k, curve: fb, dir: 'feedback', color: ax.color });
+    }
+  }
+
+  /* Hormone particles ride the axis curves. Separate cloud from the
+     vascular one because they carry per-axis colour and their speed is
+     driven by lab data rather than being decorative. */
+  const HORMONE_N = reduced ? 0 : 260;
+  let hormoneParticles = null, hState = [];
+  if (HORMONE_N && axisCurves.length){
+    const pos = new Float32Array(HORMONE_N * 3), col = new Float32Array(HORMONE_N * 3);
+    for (let i = 0; i < HORMONE_N; i++){
+      const seg = axisCurves[i % axisCurves.length];
+      hState.push({ seg, t: (i * 0.211) % 1, speed: 0.12 + (i % 5) * 0.03 });
+      const c = new Color(seg.color);
+      col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b;
+    }
+    const geo = new BufferGeometry();
+    geo.setAttribute('position', new BufferAttribute(pos, 3));
+    geo.setAttribute('color', new BufferAttribute(col, 3));
+    hormoneParticles = new Points(geo, new PointsMaterial({
+      size: 0.07, vertexColors: true, transparent: true, opacity: 0.95,
+      blending: AdditiveBlending, depthWrite: false, sizeAttenuation: true
+    }));
+    layerGroups.hormones.add(hormoneParticles);
+  }
+
+  /* axisDrive: 0..1 activity multiplier per axis, set from real data by the
+     view. Defaults to 1 (normal) when nothing is known, so an unpopulated
+     app still animates rather than sitting dead. */
+  const axisDrive = { HPT: 1, HPA: 1, HPG: 1 };
+  function setAxisDrive(k, v){ if (k in axisDrive) axisDrive[k] = Math.max(0.05, Math.min(2, v)); }
+
   /* ── camera flight ───────────────────────────────────────────────────
      The camera never jumps. A flight is a cubic-eased interpolation of both
      position and look-at target; orbit input applies on top once it lands. */
@@ -344,6 +501,20 @@ export function createBodyEngine(canvas, opts){
     const o = organs[key]; if (!o) return;
     const p = new Vector3(...o.def.pos);
     flyTo(p, o.def.focus, 1150);
+  }
+  function focusGland(key){
+    const g = glands[key]; if (!g) return;
+    flyTo(new Vector3(...g.def.pos), 1.15, 1100);
+  }
+  /** Deepest zoom tier — flies the camera right into an organ/gland so the
+   *  cell-scale overlay the view draws on top has something to sit against.
+   *  This is the "keep zooming past the organ" step the body-explorer
+   *  ladder needs; the cellular detail itself is 2D overlay, not geometry,
+   *  because modelling real ultrastructure procedurally would be inventing
+   *  anatomy rather than showing it. */
+  function focusCell(key){
+    const src = organs[key] || glands[key]; if (!src) return;
+    flyTo(new Vector3(...src.def.pos), 0.42, 1250);
   }
   function resetView(){ flyTo(new Vector3(0, 4.3, 0), 14.5, 1300); }
 
@@ -368,6 +539,18 @@ export function createBodyEngine(canvas, opts){
     ndc.x = ((e.clientX - r.left) / r.width) * 2 - 1;
     ndc.y = -((e.clientY - r.top) / r.height) * 2 + 1;
     ray.setFromCamera(ndc, camera);
+    // glands first: they're small and sit inside/near larger organs, so
+    // testing them first stops the thyroid lobe swallowing every click
+    // meant for the parathyroids behind it
+    const gHits = ray.intersectObjects(layerGroups.glands.children, true);
+    if (gHits.length && layerGroups.glands.visible){
+      let o = gHits[0].object;
+      while (o && !o.userData.glandKey) o = o.parent;
+      if (o && o.userData.glandKey){
+        if (opts.onSelectGland) opts.onSelectGland(o.userData.glandKey);
+        return;
+      }
+    }
     const hits = ray.intersectObjects(layerGroups.organs.children, true);
     if (hits.length){
       let o = hits[0].object;
@@ -422,6 +605,8 @@ export function createBodyEngine(canvas, opts){
     renderer.setPixelRatio(dpr);
     if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)){
       renderer.setSize(w, h, false);
+      composer.setSize(w, h);
+      bloom.setSize(w, h);
       camera.aspect = w / h; camera.updateProjectionMatrix();
     }
   }
@@ -473,8 +658,34 @@ export function createBodyEngine(canvas, opts){
         }
         particles.geometry.attributes.position.needsUpdate = true;
       }
+
+      /* glands breathe at their own rate, brighter when their axis is
+         driving harder — a suppressed axis visibly dims its glands */
+      for (const [k, gl] of Object.entries(glands)){
+        const ax = AXES.find(a => a.chain.includes(k));
+        const drive = ax ? axisDrive[ax.k] : 1;
+        gl.mat.emissiveIntensity = (0.55 + Math.sin(t * (1.2 + drive) + gl.def.pos[1]) * 0.25) * (0.5 + drive * 0.75);
+      }
+
+      /* hormone particles: speed scales with that axis's real drive, so a
+         suppressed HPT axis literally moves slower than a normal one */
+      if (hormoneParticles){
+        const arr = hormoneParticles.geometry.attributes.position.array;
+        const v = new Vector3();
+        for (let i = 0; i < hState.length; i++){
+          const s = hState[i];
+          const drive = axisDrive[s.seg.axis] ?? 1;
+          s.t += dt * s.speed * drive;
+          if (s.t > 1) s.t -= 1;
+          // feedback legs run in reverse — that's what closes the loop visually
+          s.seg.curve.getPoint(s.seg.dir === 'feedback' ? 1 - s.t : s.t, v);
+          arr[i * 3] = v.x; arr[i * 3 + 1] = v.y; arr[i * 3 + 2] = v.z;
+        }
+        hormoneParticles.geometry.attributes.position.needsUpdate = true;
+      }
     }
-    renderer.render(scene, camera);
+    if (reduced) renderer.render(scene, camera);
+    else composer.render();
   }
 
   function start(){ if (running) return; running = true; clock.getDelta(); frame(); }
@@ -492,9 +703,11 @@ export function createBodyEngine(canvas, opts){
       if (o.geometry) o.geometry.dispose();
       if (o.material){ (Array.isArray(o.material) ? o.material : [o.material]).forEach(m => m.dispose()); }
     });
+    composer.dispose();
     renderer.dispose();
   }
 
-  return { start, stop, dispose, setOrganStates, setLayer, focusOrgan, resetView,
-    highlight, organKeys: Object.keys(organs), camState };
+  return { start, stop, dispose, setOrganStates, setLayer, focusOrgan, focusGland,
+    focusCell, resetView, highlight, setAxisDrive,
+    organKeys: Object.keys(organs), glandKeys: Object.keys(glands), camState };
 }
