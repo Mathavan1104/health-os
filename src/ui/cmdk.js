@@ -38,7 +38,7 @@ export function cmdFilter(q){
    {ic:'printer',nm:'Print stack sheet',ds:'For your pharmacist',run:printSheet},
    {ic:'down',nm:'Export backup',ds:'JSON to disk',run:exportJSON},
    {ic:'shield',nm:'Check two compounds',ds:'Screen any pair',run:()=>{$('#btnCheckPair').click()}},
-   {ic:S.profile.theme==='light'?'moon':'sun',nm:'Switch theme',ds:S.profile.theme==='light'?'Go dark':'Go light',run:toggleTheme}
+   {ic:'sparkles',nm:'Switch theme',ds:'Cycle clash / dark / light',run:toggleTheme}
   ].filter(a=>hit(a.nm)||hit(a.ds));
   acts.forEach(a=>rows.push({g:'Actions',...a}));
   cmdRows=rows;

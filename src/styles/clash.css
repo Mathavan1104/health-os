@@ -1,0 +1,311 @@
+/* ==========================================================================
+   CLASH THEME — components
+   Tokens alone cannot express this look. What makes a game UI read as a game
+   UI is not the palette but the CONSTRUCTION: every surface is a physical
+   object with a thick carved outline, a lit top edge, a shadowed bottom
+   edge, and a hard drop shadow beneath it that makes it sit above the world
+   rather than float in it.
+
+   Everything here is scoped under html[data-theme=clash], so dark and light
+   are completely untouched — the whole redesign reverts by changing one
+   attribute.
+
+   No external assets: the app ships as a double-click HTML file, so every
+   texture below is a CSS gradient rather than an image.
+   ========================================================================== */
+
+/* ── the world behind the UI ──────────────────────────────────────────── */
+html[data-theme=clash] body{
+  background:
+    radial-gradient(120% 80% at 50% 0%, var(--sky-1) 0%, var(--sky-2) 55%, transparent 100%),
+    linear-gradient(180deg, var(--sky-2) 0%, var(--sky-2) 38%, var(--grass-1) 62%, var(--grass-2) 100%);
+  background-attachment:fixed;
+  color:var(--ink);
+}
+
+/* Chunky rounded display type with a carved dark edge. No webfont is
+   available (single-file distribution), so this leans on whichever rounded
+   face the OS has and falls back to the system sans. */
+html[data-theme=clash]{
+  --sans:"Arial Rounded MT Bold","SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Nunito,Roboto,sans-serif;
+}
+html[data-theme=clash] h1,
+html[data-theme=clash] h2,
+html[data-theme=clash] h3{
+  letter-spacing:-.01em;
+  font-weight:800;
+}
+
+/* ── the shared "carved object" recipe ────────────────────────────────────
+   3px wood outline, an inset light line along the top (the lit bevel), an
+   inset dark line along the bottom, and a hard offset drop shadow. Every
+   panel, button, tag and input below is a variation on this. */
+html[data-theme=clash] .card,
+html[data-theme=clash] .panel,
+html[data-theme=clash] .mod,
+html[data-theme=clash] .stat,
+html[data-theme=clash] .modal,
+html[data-theme=clash] .sheet{
+  background:linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+  border:3px solid var(--wood);
+  border-radius:var(--r-lg);
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.65),
+    inset 0 -3px 0 0 rgba(107,68,35,.22),
+    0 5px 0 0 var(--wood-dark),
+    0 14px 24px -10px rgba(20,10,0,.5);
+  color:var(--ink);
+}
+
+/* Panel headings become carved banner strips — the ribbon/plaque motif is
+   doing a lot of the work in making this read as a game UI. */
+html[data-theme=clash] .panel h3,
+html[data-theme=clash] .card h3{
+  background:linear-gradient(180deg, var(--wood-light) 0%, var(--wood) 60%, var(--wood-dark) 100%);
+  color:#ffe9bd;
+  margin:-2px -2px 12px;
+  padding:9px 14px;
+  border-radius:calc(var(--r-lg) - 5px) calc(var(--r-lg) - 5px) 10px 10px;
+  border-bottom:3px solid var(--wood-dark);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.22);
+  text-shadow:0 2px 0 rgba(0,0,0,.45);
+  letter-spacing:.04em;
+}
+html[data-theme=clash] .panel h3 svg,
+html[data-theme=clash] .card h3 svg{stroke:var(--gold-1)}
+
+/* ── buttons: the gold plaque ─────────────────────────────────────────── */
+html[data-theme=clash] .btn{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 55%, var(--gold-3) 100%);
+  color:#4a2d14;
+  border:3px solid var(--wood);
+  border-radius:var(--r-sm);
+  font-weight:800;
+  letter-spacing:.01em;
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.7),
+    inset 0 -3px 0 0 rgba(120,72,4,.4),
+    0 4px 0 0 var(--wood-dark),
+    0 8px 14px -6px rgba(20,10,0,.5);
+  transition:transform .08s var(--ease), box-shadow .08s var(--ease), filter .15s;
+}
+html[data-theme=clash] .btn:hover{filter:brightness(1.07)}
+/* Press = the object physically travels down onto its own shadow. This is
+   the single most recognisable interaction in this genre. */
+html[data-theme=clash] .btn:active{
+  transform:translateY(4px);
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.5),
+    inset 0 -2px 0 0 rgba(120,72,4,.4),
+    0 0 0 0 var(--wood-dark),
+    0 2px 6px -3px rgba(20,10,0,.5);
+}
+html[data-theme=clash] .btn svg{stroke:#4a2d14}
+
+/* Secondary / quiet buttons become carved stone rather than gold, so the
+   gold keeps meaning "primary action". */
+html[data-theme=clash] .btn.sm,
+html[data-theme=clash] .btn.ghost{
+  background:linear-gradient(180deg,#efe0bb 0%,#d9c294 100%);
+  color:var(--ink);
+  text-shadow:0 1px 0 rgba(255,255,255,.6);
+}
+html[data-theme=clash] .btn.sm svg,
+html[data-theme=clash] .btn.ghost svg{stroke:var(--wood)}
+
+/* ── pills, tags and counters: gem/resource chips ─────────────────────── */
+html[data-theme=clash] .pill,
+html[data-theme=clash] .tag,
+html[data-theme=clash] .cnt{
+  background:linear-gradient(180deg,#fff6dd 0%,#e8d3a4 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-full);
+  color:var(--ink);
+  font-weight:800;
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 2px 0 0 var(--wood-dark);
+  text-shadow:0 1px 0 rgba(255,255,255,.5);
+}
+html[data-theme=clash] .pill.on,
+html[data-theme=clash] .tag.acc{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  color:#4a2d14;
+}
+/* Count badges read as the resource counters they functionally are. */
+html[data-theme=clash] .cnt{
+  min-width:22px;text-align:center;padding:1px 7px;
+}
+html[data-theme=clash] .cnt.alert{
+  background:linear-gradient(180deg,#ff7b6b 0%, var(--crit) 100%);
+  color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.4);
+}
+
+/* ── navigation: carved wooden sidebar ────────────────────────────────── */
+html[data-theme=clash] .side,
+html[data-theme=clash] .sidebar{
+  background:linear-gradient(180deg,#7a5130 0%,#5c3a1d 100%);
+  border-right:4px solid var(--wood-dark);
+  box-shadow:inset -3px 0 0 rgba(0,0,0,.18), 6px 0 18px -8px rgba(0,0,0,.6);
+}
+html[data-theme=clash] .nav button{
+  color:#f0dcb4;
+  border-radius:var(--r-sm);
+  font-weight:700;
+  text-shadow:0 1px 0 rgba(0,0,0,.45);
+}
+html[data-theme=clash] .nav button:hover{background:rgba(255,255,255,.09)}
+html[data-theme=clash] .nav button.on{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  color:#4a2d14;
+  border:2px solid var(--wood-dark);
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 3px 0 0 rgba(0,0,0,.28);
+}
+html[data-theme=clash] .nav button.on svg{stroke:#4a2d14}
+/* Section labels: the default --ink-3 is a mid brown that vanishes against
+   the wood sidebar. Measured at ~2:1 against the panel; this lifts it. */
+html[data-theme=clash] .navsec{color:#e3c795;letter-spacing:.13em}
+/* The brand plaque reads as the clan badge. */
+html[data-theme=clash] .brand h1{color:#ffe9bd;text-shadow:0 2px 0 rgba(0,0,0,.45)}
+html[data-theme=clash] .brand .sub{color:#c9a76c}
+html[data-theme=clash] .brand .logo{
+  border:3px solid var(--wood-dark);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.5), 0 3px 0 var(--wood-dark);
+}
+
+/* ── inputs: sunken carved slots ──────────────────────────────────────── */
+html[data-theme=clash] input,
+html[data-theme=clash] select,
+html[data-theme=clash] textarea{
+  background:linear-gradient(180deg,#e2cb9c 0%,#f0e0ba 100%);
+  border:3px solid var(--wood);
+  border-radius:var(--r-sm);
+  color:var(--ink);
+  font-weight:600;
+  box-shadow:inset 0 3px 5px -2px rgba(74,45,20,.45);
+}
+html[data-theme=clash] input::placeholder,
+html[data-theme=clash] textarea::placeholder{color:#a58a5e}
+
+/* ── page titles sit on the sky, not on a panel ───────────────────────────
+   Headings outside any card have no parchment behind them, so the default
+   dark ink lands on blue sky and goes muddy. The genre answer is also the
+   accessible one: light fill with a hard dark outline, which stays legible
+   over whatever it happens to sit on. */
+html[data-theme=clash] .head h2{
+  color:#fff8e6;
+  text-shadow:
+    -2px -2px 0 var(--wood-dark), 2px -2px 0 var(--wood-dark),
+    -2px  2px 0 var(--wood-dark), 2px  2px 0 var(--wood-dark),
+     0 4px 0 rgba(0,0,0,.35);
+  letter-spacing:-.01em;
+}
+html[data-theme=clash] .head p{
+  color:#f2e6cb;
+  text-shadow:0 2px 0 rgba(0,0,0,.45);
+}
+
+/* ── severity: loud, not cute ─────────────────────────────────────────────
+   The one place this theme deliberately breaks character. A critical drug
+   interaction must not look like a quest reward.
+
+   The generic .pill/.tag recipe above had swallowed .sev entirely, turning
+   every severity badge the same parchment-and-wood as a neutral chip — so
+   MODERATE, HIGH and CRITICAL became visually identical. That is a safety
+   regression, not a cosmetic one, and it is why these rules restate the
+   colour rather than inheriting it. */
+html[data-theme=clash] .sev{
+  border:2px solid var(--wood-dark);
+  border-radius:var(--r-full);
+  font-weight:800;
+  color:#fff;
+  text-shadow:0 1px 0 rgba(0,0,0,.45);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.35), 0 2px 0 0 rgba(0,0,0,.35);
+}
+html[data-theme=clash] .sev svg{stroke:#fff}
+html[data-theme=clash] .sev.crit{background:linear-gradient(180deg,#ff6b7d 0%, #c4132a 100%)}
+html[data-theme=clash] .sev.high{background:linear-gradient(180deg,#ffa04d 0%, #d2540e 100%)}
+html[data-theme=clash] .sev.mod {background:linear-gradient(180deg,#ffd166 0%, #d99406 100%);color:#4a2d14;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+html[data-theme=clash] .sev.mod svg{stroke:#4a2d14}
+html[data-theme=clash] .sev.low {background:linear-gradient(180deg,#8fd6f5 0%, #2e86c1 100%)}
+
+/* The card itself keeps a coloured left edge so severity is readable even
+   before the badge is. */
+html[data-theme=clash] .ix.crit{border-left:10px solid var(--crit)}
+html[data-theme=clash] .ix.high{border-left:10px solid var(--high)}
+html[data-theme=clash] .ix.mod {border-left:10px solid var(--warn)}
+html[data-theme=clash] .ix.low {border-left:10px solid var(--info)}
+
+html[data-theme=clash] .flag.crit,
+html[data-theme=clash] .sev.crit{
+  background:linear-gradient(180deg,#ffe3e6 0%,#ffc9cf 100%);
+  border-color:var(--crit);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 5px 0 0 #8f1c2a, 0 12px 20px -8px rgba(90,0,10,.5);
+}
+html[data-theme=clash] .flag.high,
+html[data-theme=clash] .sev.high{
+  background:linear-gradient(180deg,#ffe9d6 0%,#ffd2ac 100%);
+  border-color:var(--high);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 5px 0 0 #9c3f0d, 0 12px 20px -8px rgba(90,30,0,.45);
+}
+
+/* ── tables and lists ─────────────────────────────────────────────────── */
+html[data-theme=clash] table th{
+  background:linear-gradient(180deg, var(--wood-light), var(--wood));
+  color:#ffe9bd;
+  text-shadow:0 1px 0 rgba(0,0,0,.4);
+  border-color:var(--wood-dark);
+}
+html[data-theme=clash] table td{border-color:rgba(107,68,35,.28)}
+html[data-theme=clash] tbody tr:nth-child(even){background:rgba(107,68,35,.05)}
+
+/* ── progress / meters become filled gauges ───────────────────────────── */
+html[data-theme=clash] .track{
+  background:linear-gradient(180deg,#c2a370 0%,#d9c096 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-full);
+  box-shadow:inset 0 2px 4px -1px rgba(74,45,20,.5);
+  overflow:hidden;
+}
+html[data-theme=clash] .track > i{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 60%, var(--gold-3) 100%);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.55);
+}
+
+/* ── header bar ───────────────────────────────────────────────────────── */
+html[data-theme=clash] .top,
+html[data-theme=clash] .topbar,
+html[data-theme=clash] header{
+  background:linear-gradient(180deg,#8f5f33 0%,#6b4423 100%);
+  border-bottom:4px solid var(--wood-dark);
+  color:#ffe9bd;
+  box-shadow:0 4px 14px -6px rgba(0,0,0,.6);
+}
+html[data-theme=clash] .top a,
+html[data-theme=clash] .top .crumb,
+html[data-theme=clash] header .crumb{color:#ffe9bd}
+
+/* Reduced motion: the press-travel is motion, so drop it. */
+@media (prefers-reduced-motion:reduce){
+  html[data-theme=clash] .btn:active{transform:none}
+}
+
+/* ── the safety disclaimer ────────────────────────────────────────────────
+   .disc sits directly on the sky and inherited a translucent treatment, so
+   it rendered blue-on-blue and became the least readable text on a screen
+   whose entire purpose is a safety caveat. Given as a carved warning
+   plaque instead: opaque, high contrast, and visually louder than the
+   decorative furniture around it. */
+html[data-theme=clash] .disc{
+  background:linear-gradient(180deg,#fff2cf 0%,#ffe3a3 100%);
+  border:3px solid var(--warn);
+  border-left:10px solid var(--high);
+  border-radius:var(--r-md);
+  color:#4a2d14;
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.7),
+    0 5px 0 0 #9c6b0d,
+    0 12px 20px -8px rgba(60,35,0,.45);
+}
+html[data-theme=clash] .disc b{color:#8f1c2a}
+html[data-theme=clash] .disc svg{stroke:var(--high)}

@@ -86,3 +86,48 @@ h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.022em}
    surrounding text. Specificity is 0,1,0, below every context rule such as
    `.btn svg` (0,1,1), so nothing already sized is affected. */
 .ic{width:1em;height:1em;flex:none}
+
+/* ==========================================================================
+   CLASH THEME — tokens
+   A warm, chunky, game-UI palette: parchment panels, deep wood outlines,
+   gold trim, over a grass-and-sky field. Deliberately built as a THEME
+   rather than a rewrite, so dark/light survive untouched and the whole look
+   is one attribute away from reverting.
+
+   One deliberate departure from the reference: the danger states stay loud
+   and saturated rather than becoming friendly game reds. This app renders
+   critical interaction warnings, and a warning that reads as decorative is
+   worse than an ugly one.
+   ========================================================================== */
+html[data-theme=clash]{
+  /* world behind the UI — sky over grass */
+  --bg:#2e7fb8; --bg-2:#256a9c;
+  --sky-1:#63c7f0; --sky-2:#2e86c1; --grass-1:#7dc242; --grass-2:#4e9a2f;
+
+  /* parchment / carved stone panels */
+  --panel:#f3e3bd; --panel-2:#e8d3a4; --sunk:#d8bf8c;
+  --s1:rgba(90,58,30,.05); --s2:rgba(90,58,30,.09); --s3:rgba(90,58,30,.14);
+
+  /* wood outlines — the single most characteristic feature of this look */
+  --wood:#6b4423; --wood-dark:#4a2d14; --wood-light:#8f5f33;
+  --line:#6b4423; --line-2:#4a2d14;
+
+  /* ink */
+  --ink:#3d2812; --ink-2:#6b4f2c; --ink-3:#96794d;
+
+  /* gold trim + gem accents */
+  --brand:#ffb327; --brand-2:#4fb8ff; --brand-3:#b06ee8;
+  --gold-1:#ffd76e; --gold-2:#f5a623; --gold-3:#c97d0a;
+  --grad:linear-gradient(180deg,#ffd76e 0%,#f5a623 55%,#c97d0a 100%);
+  --grad-soft:linear-gradient(180deg,rgba(255,215,110,.25),rgba(201,125,10,.18));
+
+  --ok:#4e9a2f; --info:#2e86c1; --warn:#e8a317;
+  /* danger stays loud on purpose — see the note above */
+  --high:#e8621a; --crit:#d92d3f; --violet:#8b4fc4;
+
+  /* chunky geometry */
+  --r-xs:10px; --r-sm:14px; --r-md:18px; --r-lg:22px; --r-xl:28px;
+
+  --shadow:0 6px 0 0 var(--wood-dark),0 12px 22px -8px rgba(20,10,0,.55);
+  --glow:.22; --grain:.06;
+}

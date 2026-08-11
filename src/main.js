@@ -200,7 +200,7 @@ function boot(){
 
   hydrateIcons();
   hydrateIco2();
-  document.documentElement.setAttribute('data-theme', S.profile.theme || 'dark');
+  document.documentElement.setAttribute('data-theme', S.profile.theme || 'clash');
   $('#themeBtn').innerHTML = ico((S.profile.theme || 'dark') === 'dark' ? 'moon' : 'sun');
   if (!/Mac|iPhone|iPad/.test(navigator.platform || '')) $('#kHint').textContent = 'Ctrl K';
 
