@@ -1,0 +1,55 @@
+{
+  "id": "nsaid",
+  "name": "NSAIDs",
+  "aliases": ["ibuprofen", "naproxen", "diclofenac"],
+  "libraryRef": "nsaid",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (ibuprofen, naproxen, diclofenac, celecoxib and others), not a single chemical entity, so no single PubChem CID applies."
+  },
+  "class": "Cyclooxygenase (COX) inhibitor — non-steroidal anti-inflammatory",
+  "status": "otc",
+  "researchStatus": "Widely available both OTC and on prescription. The efficacy question is settled; the meaningful clinical work is in risk stratification between agents, which differ substantially.",
+  "mechanism": "Inhibits cyclooxygenase enzymes, which convert arachidonic acid into prostaglandins, prostacyclin and thromboxane. COX-1 is constitutive and governs platelet aggregation, gastric mucosal protection, and — critically — afferent arteriole vasodilation in the kidney. COX-2 is largely inducible during inflammation. Most traditional NSAIDs reversibly inhibit both; celecoxib was designed as COX-2 selective specifically to spare the gastric COX-1 effects.",
+  "targets": { "primary": ["COX-1", "COX-2"], "secondary": [] },
+  "receptors": [],
+  "pathways": ["Prostaglandin synthesis", "Thromboxane/prostacyclin balance", "Renal afferent arteriole autoregulation"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Stomach", "Kidney", "Cardiovascular system", "Platelets"],
+  "biomarkers": ["Creatinine/eGFR", "Haemoglobin (occult GI blood loss)", "Blood pressure", "Lithium level if co-prescribed"],
+  "diseases": ["Pain", "Inflammatory conditions", "Fever"],
+  "effects": {
+    "expected": ["Analgesia, anti-inflammatory effect, antipyresis"],
+    "sideEffects": ["GI bleeding and ulceration", "Acute kidney injury", "Raised blood pressure", "Cardiovascular events (agent-dependent)"]
+  },
+  "contraindications": ["Active GI bleeding or peptic ulcer", "Significant chronic kidney disease", "Established cardiovascular disease (agent-dependent)", "Third trimester of pregnancy"],
+  "interactions": [
+    "THE TRIPLE WHAMMY: NSAID + renin-angiotensin system inhibitor (ACE inhibitor or ARB) + diuretic is a recognised cause of acute kidney injury. Mechanistically, the diuretic drops volume, the RAS inhibitor removes efferent arteriole constriction, and the NSAID removes afferent arteriole vasodilation — so all three compensatory mechanisms for maintaining glomerular filtration are disabled at once. A systematic review and meta-analysis confirms the association, and the risk is concentrated EARLY: monitoring for AKI within the first two weeks of the combination is the practical recommendation.",
+    "GI BLEEDING risk is additive with aspirin, anticoagulants, SSRIs, corticosteroids, and antiplatelet supplements (fish oil, ginkgo, garlic, vitamin E).",
+    "Raises lithium levels — lithium has a narrow therapeutic index, so this combination needs level monitoring.",
+    "Reduces the antihypertensive effect of several drug classes."
+  ],
+  "evidence": {
+    "human": "Large systematic reviews and meta-analyses characterise both the GI and cardiovascular risk, and — importantly — show they differ substantially BETWEEN agents rather than being a uniform class effect. For GI bleeding, a systematic review and meta-analysis found celecoxib carried the lowest risk, ibuprofen the lowest among non-selective agents, and ketorolac by far the highest. For cardiovascular risk, pooled data indicate celecoxib and naproxen sit at the lower end while diclofenac and higher-dose ibuprofen sit higher, with an estimated excess of roughly 7–9 non-fatal and 2 fatal cardiovascular events per 1000 patients per year in the higher-risk groups. Both GI and cardiovascular risk begin from the first day of use rather than accruing only with chronic exposure.",
+    "animal": "Preclinical work established the COX-1/COX-2 distinction and their differing tissue roles.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Varies widely by agent — ibuprofen is short-acting, naproxen considerably longer, which affects both dosing frequency and duration of risk exposure.",
+    "bioavailability": "Generally good oral absorption; agent-specific.",
+    "metabolism": "Hepatic, agent-dependent (several are CYP2C9 substrates).",
+    "elimination": "Predominantly renal, as metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "As prescribed or per OTC label; lowest effective dose for the shortest necessary duration is the standard risk-minimising principle.", "notes": "Agent choice is a genuine risk decision, not interchangeable: the GI-safest and the cardiovascular-safest options are not the same drug, so the right choice depends on which risk dominates for a given person." },
+  "unknowns": ["Precisely how much of the between-agent cardiovascular difference is driven by COX-2 selectivity versus other agent-specific properties remains debated."],
+  "safetyNotes": "The triple whammy is the most preventable serious harm in this entry, and it is easy to assemble accidentally — an OTC ibuprofen added to a routine blood-pressure regimen is enough. The early-onset timing (first two weeks) is what makes it worth flagging proactively rather than at the next routine review.",
+  "references": [
+    { "title": "Nonsteroidal Anti-Inflammatory Drugs Toxicity — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK526006/", "type": "review" },
+    { "title": "Acute kidney injury and morbi-mortality associated with 'triple whammy' combination: Systematic review and meta-analysis (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12569550/", "type": "meta_analysis" },
+    { "title": "Nonsteroidal Anti-Inflammatory Drugs and Risk of Gastrointestinal Bleeding: A Systematic Review and Meta-Analysis (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/40915652/", "type": "meta_analysis" }
+  ],
+  "confidence": "high",
+  "tags": ["nsaid", "cox-inhibitor", "gi-bleeding", "triple-whammy", "renal-risk", "drug-class"],
+  "lastVerified": "2026-08-11"
+}

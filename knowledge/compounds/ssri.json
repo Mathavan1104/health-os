@@ -1,0 +1,55 @@
+{
+  "id": "ssri",
+  "name": "SSRI antidepressants",
+  "aliases": ["sertraline", "fluoxetine", "escitalopram", "citalopram", "paroxetine"],
+  "libraryRef": "ssri",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (sertraline, fluoxetine, escitalopram, citalopram, paroxetine and others), not a single chemical entity, so no single PubChem CID applies."
+  },
+  "class": "Selective serotonin reuptake inhibitor (antidepressant)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved and first-line for depression and several anxiety disorders. One of the most extensively studied drug classes in psychiatry.",
+  "mechanism": "Selectively blocks the presynaptic serotonin transporter (SERT), reducing reuptake of serotonin from the synaptic cleft and raising synaptic serotonin availability. The therapeutic effect takes weeks despite reuptake blockade occurring within hours, which is why the clinical response is generally attributed to downstream receptor adaptation and neuroplastic change rather than the acute serotonin rise itself.",
+  "targets": { "primary": ["Serotonin transporter (SERT)"], "secondary": ["CYP2D6 (paroxetine and fluoxetine are strong inhibitors of it, not substrates)"] },
+  "receptors": ["Serotonin receptors (downstream adaptation)"],
+  "pathways": ["Serotonergic neurotransmission"],
+  "neurotransmitters": ["Serotonin"],
+  "hormones": [],
+  "organs": ["Brain", "Platelets (SERT is also expressed on platelets — the basis of the bleeding effect)"],
+  "biomarkers": ["Sodium (hyponatraemia risk, particularly in older adults early in treatment)"],
+  "diseases": ["Major depressive disorder", "Generalised anxiety disorder", "OCD", "PTSD", "Panic disorder"],
+  "effects": {
+    "expected": ["Improvement in depressive and anxiety symptoms over weeks"],
+    "sideEffects": ["Nausea", "Sexual dysfunction", "Emotional blunting", "Hyponatraemia (especially older adults)", "Impaired platelet function"]
+  },
+  "contraindications": ["Concurrent MAO inhibitor use — serotonin syndrome risk"],
+  "interactions": [
+    "SEROTONIN SYNDROME: adding any serotonergic agent — 5-HTP, tryptophan, St John's Wort, SAMe, tramadol, triptans, linezolid, or methylene blue — raises the risk. Methylene blue in particular is a potent MAO-A inhibitor and carries an FDA warning about exactly this combination.",
+    "BLEEDING: SSRIs deplete platelet serotonin and impair platelet function. Combined with NSAIDs, aspirin, fish oil, ginkgo, garlic or vitamin E, bleeding risk compounds.",
+    "Paroxetine and fluoxetine are STRONG CYP2D6 inhibitors, raising levels of CYP2D6 substrates including metoprolol, many antipsychotics, and tamoxifen (where it can reduce activation of the prodrug).",
+    "Hyponatraemia risk is additive with thiazide diuretics and carbamazepine."
+  ],
+  "evidence": {
+    "human": "Extensive randomised controlled trial evidence supports efficacy across depression and anxiety disorders, forming the basis of first-line guideline recommendations worldwide. Discontinuation syndrome is well documented: symptoms include dizziness, lethargy, sleep disturbance, sensory and gastrointestinal symptoms, typically emerging within 1–7 days of stopping. Its severity tracks inversely with half-life — paroxetine generates the most reports, while fluoxetine (half-life 4–6 days) generates the fewest, because its long half-life produces a self-tapering effect. Recent mechanistic work suggests brain serotonin levels may actually rebound ABOVE baseline after discontinuation, notably in hippocampus, which complicates the simple 'serotonin deficit on withdrawal' explanation.",
+    "animal": "Rodent work established SERT blockade and has more recently characterised the rebound activation of 5-HT neurons following discontinuation.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Varies substantially by agent — fluoxetine is the outlier at roughly 4–6 days (plus a long-lived active metabolite), while most others are considerably shorter. This difference is clinically meaningful for both discontinuation symptoms and washout before starting an MAOI.",
+    "bioavailability": "Well absorbed orally; agent-specific.",
+    "metabolism": "Hepatic, via various CYP enzymes depending on the agent. Several members are themselves potent CYP inhibitors.",
+    "elimination": "Predominantly renal, as metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "As prescribed — individualised per agent and indication.", "notes": "Never stop abruptly. Tapering rate and treatment duration are the key predictors of discontinuation symptoms, so a taper should be planned with the prescriber rather than improvised." },
+  "unknowns": ["The precise mechanism translating acute reuptake blockade into a therapeutic response weeks later remains incompletely settled.", "The relative contribution of serotonin rebound versus receptor adaptation to discontinuation symptoms is still being characterised."],
+  "safetyNotes": "The two interactions that matter most for anyone using supplements alongside an SSRI are serotonin syndrome (from stacking serotonergic agents) and compounded bleeding risk (from stacking antiplatelet supplements). Both are mechanistic, predictable, and frequently overlooked because the added agent is 'just a supplement'.",
+  "references": [
+    { "title": "Selective Serotonin Reuptake Inhibitor Antidepressant Treatment Discontinuation Syndrome: A Review of the Clinical Evidence and the Possible Mechanisms Involved (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3627130/", "type": "review" },
+    { "title": "Selective Serotonin Reuptake Inhibitor Toxicity — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK534815/", "type": "review" },
+    { "title": "Rebound activation of 5-HT neurons following SSRI discontinuation (Neuropsychopharmacology / PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11319583/", "type": "primary_study" }
+  ],
+  "confidence": "high",
+  "tags": ["antidepressant", "serotonin", "serotonin-syndrome-risk", "bleeding-risk", "cyp2d6-inhibitor", "drug-class"],
+  "lastVerified": "2026-08-11"
+}

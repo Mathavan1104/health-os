@@ -1,0 +1,74 @@
+{
+  "id": "omega3",
+  "name": "Omega-3 (EPA/DHA)",
+  "aliases": [
+    "fish oil",
+    "marine omega-3 fatty acids",
+    "eicosapentaenoic acid (EPA)",
+    "docosahexaenoic acid (DHA)"
+  ],
+  "libraryRef": "omega3",
+  "identifiers": {
+    "pubchemCID": 5282847,
+    "molecularFormula": "C20H30O2",
+    "molecularWeight": "302.5",
+    "smiles": "CC/C=C/C/C=C/C/C=C/C/C=C/C/C=C/CCCC(=O)O",
+    "inchiKey": "JAZBEHYOTPTENJ-RCHUDCCISA-N",
+    "iupacName": "(5E,8E,11E,14E,17E)-icosa-5,8,11,14,17-pentaenoic acid",
+    "source": "PubChem PUG REST (EPA, CID 5282847; the co-administered DHA component is a separate entry, CID 445580, C22H32O2, MW 328.5, InChIKey MBMBGCFOFBJSGT-KUBAVDMBSA-N — this record covers a two-component supplement that has no single CID)",
+    "fetchedAt": "2026-08-05"
+  },
+  "class": "Long-chain marine omega-3 polyunsaturated fatty acids",
+  "status": "otc",
+  "researchStatus": "Sold OTC as fish or algal oil; purified high-dose ethyl esters are also prescription drugs for severe hypertriglyceridaemia. An important structural point about this record: 'omega-3' as sold is not one molecule but a mixture of two — EPA and DHA — in varying ratios, with separate PubChem entries and, as the atrial-fibrillation and bleeding data below show, measurably different risk profiles at high dose. A great deal of published evidence attributed to 'omega-3' is in fact evidence about high-dose purified EPA specifically, and the two should not be read interchangeably.",
+  "mechanism": "Incorporates into membrane phospholipids, changing membrane composition and displacing arachidonic acid so that fewer pro-inflammatory arachidonate-derived eicosanoids are produced. EPA and DHA are also the substrates for the specialised pro-resolving mediators (resolvins, protectins) that actively terminate inflammation rather than merely suppressing it. Separately, they reduce hepatic triglyceride output, which is the basis of the approved hypertriglyceridaemia indication.",
+  "targets": {
+    "primary": ["Membrane phospholipid incorporation", "Eicosanoid and specialised pro-resolving mediator synthesis"],
+    "secondary": ["Arachidonic acid displacement", "Platelet function", "Hepatic triglyceride secretion"]
+  },
+  "receptors": [],
+  "pathways": ["Eicosanoid signalling", "Resolvin/protectin (specialised pro-resolving mediator) synthesis", "Hepatic triglyceride metabolism"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Atrial myocardium (the site of the atrial-fibrillation signal)", "Liver", "Brain", "Vascular endothelium", "Platelets"],
+  "biomarkers": ["Triglycerides", "Omega-3 index"],
+  "diseases": ["Hypertriglyceridaemia", "Atrial fibrillation (as a dose-dependent adverse signal, not an indication)", "Cardiovascular disease"],
+  "effects": {
+    "expected": ["Triglyceride lowering", "Shift of eicosanoid production away from pro-inflammatory arachidonate-derived species"],
+    "sideEffects": ["Fishy aftertaste, reflux and GI upset", "Prolonged bleeding time at high doses", "Increased incidence of atrial fibrillation at high doses (see evidence.human)"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Additive bleeding risk with anticoagulants, antiplatelets and NSAIDs — the effect on measured bleeding time is the mechanistic basis, though the trial-level picture for clinical bleeding events is more reassuring than that mechanism suggests (see evidence.human).",
+    "Mild blood-pressure-lowering effect is additive with antihypertensive medication.",
+    "High-dose use should be discussed with a surgeon before elective procedures."
+  ],
+  "evidence": {
+    "human": "Two large meta-analyses of randomised cardiovascular-outcome trials define the safety picture here, and they point in different directions for the two most-cited risks — which is why both belong in the record. On atrial fibrillation the signal is real: Gencer et al. (Circulation, 2021) pooled 7 trials and 81,210 patients over a mean 4.9 years of follow-up and found marine omega-3 supplementation was associated with an increased risk of AF (HR 1.25, 95% CI 1.07–1.46, P=0.013), with a clear dose relationship — HR 1.12 (1.03–1.22) at ≤1 g/day versus HR 1.49 (1.04–2.15) above 1 g/day, and an HR of 1.11 (1.06–1.15) per additional 1 g of daily dose. A 2025 updated meta-analysis of 34 trials and 114,326 individuals refined this further: the statistically significant increase was confined to high-cardiovascular-risk patients taking more than 1,500 mg/day (pooled OR 1.48, 95% CI 1.21–1.81; absolute risk difference 0.8%), while the high-risk/low-dose, low-risk/high-dose and low-risk/low-dose strata all showed no significant increase — note this last analysis is a preprint deposited in PMC, not yet a peer-reviewed journal publication, and should be weighted accordingly. On bleeding, the trial evidence is more reassuring than the widespread caution implies: Javaid et al. (Journal of the American Heart Association, 2024) pooled 11 randomised trials and 120,643 patients and found no difference in bleeding events between omega-3 and control (rate ratio 1.09, 95% CI 0.91–1.31, P=0.34), although a subgroup receiving high-dose purified EPA did show roughly a 50% relative increase in bleeding, an absolute increase of 0.6%. The honest synthesis is that the laboratory finding (prolonged bleeding time) and the clinical finding (bleeding events) are not the same endpoint, and only the former is reliably demonstrated at supplement doses.",
+    "animal": "Not the primary evidence base for this compound given the size of the randomised human cardiovascular-outcome trial literature.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for fatty acids that accumulate in membrane phospholipid pools over weeks to months; the omega-3 index (red-cell membrane EPA+DHA content) is the meaningful exposure measure rather than a plasma half-life.",
+    "bioavailability": "Absorption is improved when taken with a fat-containing meal, which is why the personal-stack entry specifies 'with fat'.",
+    "metabolism": "Incorporated into membrane phospholipids, beta-oxidised for energy, or enzymatically converted to eicosanoids and specialised pro-resolving mediators.",
+    "elimination": "Standard fatty acid catabolism."
+  },
+  "dosing": {
+    "rangesFromLiterature": "1–2 g combined EPA+DHA/day in typical supplement use. The doses that generated the atrial-fibrillation signal were higher — above 1 g/day in the Gencer analysis and above 1,500 mg/day in the 2025 stratified analysis.",
+    "notes": "Check for oxidation — a rancid smell means the oil has degraded. The dose-response findings above make the practical rule unusually clear: staying at or below roughly 1 g/day of combined EPA+DHA sits in the stratum where no significant AF or bleeding excess was demonstrated."
+  },
+  "unknowns": [
+    "Whether the atrial-fibrillation excess is driven specifically by EPA, by DHA, or by total dose is not settled — the trials that produced the strongest signals used high-dose purified EPA, which confounds dose with molecular species.",
+    "Whether the AF risk applies to low-cardiovascular-risk supplement users at all, given the 2025 stratified analysis found no significant increase in that group."
+  ],
+  "safetyNotes": "The most important correction this record makes to the common framing: the bleeding worry is largely a laboratory-endpoint worry, and the pooled randomised evidence found no overall excess of actual bleeding events — whereas the atrial-fibrillation risk, which gets far less attention, is the one that a large meta-analysis of randomised trials did confirm, dose-dependently. If one of these two should change behaviour, it is the dose ceiling, not the bleeding fear.",
+  "references": [
+    { "title": "Effect of Long-Term Marine ω-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis (Gencer et al., Circulation 2021)", "url": "https://pubmed.ncbi.nlm.nih.gov/34612056/", "type": "meta_analysis" },
+    { "title": "Bleeding Risk in Patients Receiving Omega-3 Polyunsaturated Fatty Acids: A Systematic Review and Meta-Analysis of Randomized Clinical Trials (Javaid et al., JAHA 2024)", "url": "https://pubmed.ncbi.nlm.nih.gov/38742535/", "type": "meta_analysis" },
+    { "title": "Effects of Omega-3 Fatty Acid Treatment on Risk for Atrial Fibrillation: An Updated Meta-Analysis of 34 Trials including 114,326 Individuals (preprint deposited in PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12723971/", "type": "meta_analysis" }
+  ],
+  "confidence": "high",
+  "tags": ["fatty-acid", "cardiovascular", "triglycerides", "atrial-fibrillation-risk", "bleeding-risk", "two-component", "otc"],
+  "lastVerified": "2026-08-05"
+}

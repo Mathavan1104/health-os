@@ -1,0 +1,85 @@
+{
+  "id": "iron",
+  "name": "Iron",
+  "aliases": [
+    "ferrous bisglycinate",
+    "ferrous sulfate",
+    "ferrous fumarate"
+  ],
+  "libraryRef": "iron",
+  "identifiers": {
+    "pubchemCID": 23925,
+    "molecularFormula": "Fe",
+    "molecularWeight": "55.84",
+    "smiles": "[Fe]",
+    "inchiKey": "XEEYBQQBJWHFJM-UHFFFAOYSA-N",
+    "iupacName": "iron",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-05"
+  },
+  "class": "Essential trace mineral",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement and an essential nutrient, but the only supplement in this mineral group whose sensible use is gated on a lab result rather than on symptoms.",
+  "mechanism": "Essential for haemoglobin, myoglobin and multiple oxidoreductases — the load-bearing atom of oxygen transport. Absorption is governed by hepcidin, a hepatic peptide that binds and internalises the intestinal iron exporter ferroportin: an oral iron dose raises hepcidin for the following day, so a second dose taken within that window is absorbed worse than the first. This single feedback loop explains why 'more, more often' is counterproductive and why alternate-day single doses out-absorb daily divided ones. The same chemistry that makes iron useful makes overload dangerous — unbound iron drives Fenton-type reactive oxygen species generation, producing oxidative injury in the organs that store it.",
+  "targets": {
+    "primary": ["Haemoglobin and myoglobin (haem iron)"],
+    "secondary": ["Hepcidin–ferroportin absorption feedback loop", "Iron-dependent oxidoreductases"]
+  },
+  "receptors": [],
+  "pathways": [
+    "Erythropoiesis",
+    "Hepcidin–ferroportin iron regulation",
+    "Divalent cation absorption competition (gut)",
+    "Reactive oxygen species generation (Fenton chemistry, in overload)"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone marrow", "Liver", "Heart", "Pancreas", "Gastrointestinal tract"],
+  "biomarkers": ["Ferritin", "Transferrin saturation", "CBC", "Hepcidin"],
+  "diseases": ["Iron-deficiency anaemia", "Iron overload / haemochromatosis", "Acute iron poisoning"],
+  "effects": {
+    "expected": ["Correction of iron-deficiency anaemia where deficiency has actually been demonstrated on labs"],
+    "sideEffects": [
+      "Gastrointestinal intolerance — nausea, constipation, dark stools; the usual reason people abandon treatment",
+      "Cumulative tissue loading with unnecessary long-term use",
+      "Reduced absorption of levothyroxine, quinolones and tetracyclines taken at the same time"
+    ]
+  },
+  "contraindications": [
+    "Iron overload states — hereditary haemochromatosis or transfusional overload — where supplementation adds to a burden the body has no route to excrete",
+    "Supplementation without a ferritin result. Fatigue is not a diagnosis; iron given to a replete person is all risk and no benefit."
+  ],
+  "interactions": [
+    "Blocks absorption of levothyroxine — see the `levo` record in this database, where the practical fix is the same one: fasted dosing separated by several hours from any divalent mineral.",
+    "Blocks absorption of quinolone and tetracycline antibiotics.",
+    "Calcium interferes with iron absorption; NIH ODS advises taking calcium and iron supplements at different times of day. Cross-reference the `calcium` record here.",
+    "Nothing about these interactions is specific to one iron salt — they follow the elemental iron."
+  ],
+  "evidence": {
+    "human": "Iron's role in oxygen transport and the clinical picture of deficiency anaemia are settled medicine. The dosing question has real randomised evidence: Stoffel et al. (Lancet Haematology, 2017) ran two open-label randomised controlled trials in iron-depleted women and found cumulative fractional iron absorption of 21.8% with alternate-day dosing versus 16.3% with consecutive-day dosing (p=0.0013), and cumulative total absorption of 175.3 mg versus 131.0 mg (p=0.0010). Serum hepcidin was higher in the consecutive-day group over the first 14 days (p=0.0031), which is the mechanistic explanation rather than a separate finding. The authors concluded alternate-day single doses optimise absorption, while noting the result needed confirming in patients with established iron-deficiency anaemia. On the harm side, StatPearls' 'Iron Overload and Toxicity' documents iron as a leading cause of fatal paediatric poisonings involving vitamins and supplements in the US, with 2,036 exposures in children aged 5 or younger in 2015 Poison Control data alone, and describes therapeutic phlebotomy — every 1 to 2 weeks until ferritin falls to roughly 50 µg/L — as the cornerstone of treating chronic overload.",
+    "animal": "Not the primary evidence base; the human clinical and toxicological literature is far richer than any animal model here.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful framing: the body has no regulated route to excrete iron, so what matters is total accumulated stores, not a clearance curve.",
+    "bioavailability": "Fractional absorption is low and falls further as the dose rises and as hepcidin climbs; it improves on an empty stomach and worsens with tea, coffee, calcium and phytates. Bisglycinate is generally better tolerated than sulfate at matched elemental doses.",
+    "metabolism": "Not applicable in the drug-metabolism sense; transported bound to transferrin and stored as ferritin and haemosiderin.",
+    "elimination": "There is no regulated excretory pathway. Losses occur only through bleeding, menstruation, and shed cells — which is precisely why overload is cumulative and why phlebotomy, not time, is the treatment."
+  },
+  "dosing": {
+    "rangesFromLiterature": "18–65 mg elemental iron/day covers the common products: multivitamin/mineral supplements with iron typically supply 18 mg (100% of the US Daily Value), while iron-only supplements frequently supply 65 mg (360% of the DV).",
+    "notes": "Take as a single morning dose on alternate days rather than split across the day, per the 2017 randomised trials — this absorbs more total iron than daily divided dosing, not less, and it also reduces the gastrointestinal load. Separate from levothyroxine, calcium, and quinolone/tetracycline antibiotics."
+  },
+  "unknowns": [
+    "The alternate-day absorption advantage was demonstrated in iron-depleted women using isotopic absorption as the endpoint; how reliably it converts into faster correction of haemoglobin and ferritin across other populations was flagged as needing confirmation by the trial authors themselves."
+  ],
+  "safetyNotes": "Two things separate iron from every other mineral in this database. First, never supplement without a ferritin result: there is no excretory route, so unnecessary iron accumulates and the resulting organ damage — liver cirrhosis and hepatocellular carcinoma, restrictive cardiomyopathy, pancreatic fibrosis and diabetes — is not reversed by stopping, only by phlebotomy. Second, acute overdose is a leading cause of fatal paediatric poisoning from vitamins and supplements in the US, and adult-strength preparations are exactly what children get into. Keep it out of reach, in child-resistant packaging, and treat any suspected paediatric ingestion as an emergency rather than something to watch.",
+  "references": [
+    { "title": "Iron — Health Professional Fact Sheet (NIH Office of Dietary Supplements)", "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/", "type": "regulatory_label" },
+    { "title": "Iron absorption from oral iron supplements given on consecutive versus alternate days and as single morning doses versus twice-daily split dosing in iron-depleted women: two open-label, randomised controlled trials (Lancet Haematology, 2017)", "url": "https://pubmed.ncbi.nlm.nih.gov/29032957/", "type": "primary_study" },
+    { "title": "Iron Overload and Toxicity — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK526131/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["mineral", "iron", "test-before-supplementing", "hepcidin", "overload-risk", "paediatric-poisoning", "otc"],
+  "lastVerified": "2026-08-05"
+}

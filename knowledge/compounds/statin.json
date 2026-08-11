@@ -1,0 +1,55 @@
+{
+  "id": "statin",
+  "name": "Statins",
+  "aliases": ["atorvastatin", "rosuvastatin", "simvastatin"],
+  "libraryRef": "statin",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (atorvastatin, rosuvastatin, simvastatin, pravastatin, pitavastatin and others), not a single chemical entity, so no single PubChem CID applies."
+  },
+  "class": "HMG-CoA reductase inhibitor (lipid-lowering)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved and among the most extensively evidenced drug classes in cardiovascular medicine, with large outcome trials supporting mortality benefit in appropriate populations.",
+  "mechanism": "Inhibits HMG-CoA reductase, the rate-limiting enzyme of the mevalonate pathway, lowering hepatic cholesterol synthesis and upregulating LDL receptors, which clears LDL from circulation. The same mevalonate pathway also produces coenzyme Q10 — which is the mechanistic basis for the CoQ10-depletion hypothesis behind statin-associated muscle symptoms (see the separate coq10 record, where the trial evidence on supplementing it is genuinely mixed).",
+  "targets": { "primary": ["HMG-CoA reductase"], "secondary": ["LDL receptor (upregulated indirectly)"] },
+  "receptors": ["LDL receptor"],
+  "pathways": ["Mevalonate pathway", "Cholesterol biosynthesis", "CoQ10 biosynthesis (reduced as a side effect)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver", "Skeletal muscle (site of the main adverse effect)"],
+  "biomarkers": ["LDL cholesterol", "Liver enzymes", "Creatine kinase (if muscle symptoms occur)", "HbA1c (small diabetes-risk signal)"],
+  "diseases": ["Hyperlipidaemia", "Cardiovascular risk reduction (primary and secondary prevention)"],
+  "effects": {
+    "expected": ["Substantial LDL reduction", "Reduced cardiovascular events in appropriate populations"],
+    "sideEffects": ["Muscle symptoms (myalgia through to rhabdomyolysis)", "Elevated liver enzymes", "Small increase in new-onset diabetes", "Acute kidney injury (secondary to rhabdomyolysis)"]
+  },
+  "contraindications": ["Active liver disease", "Pregnancy"],
+  "interactions": [
+    "THE KEY DISTINCTION IN THIS CLASS: simvastatin, lovastatin and atorvastatin are metabolised by CYP3A4, whereas pravastatin, rosuvastatin and pitavastatin are NOT CYP substrates — so CYP3A4 inhibitors and inducers do not meaningfully affect the latter group. This single fact determines most statin interaction risk and is why switching agent is often the cleanest fix.",
+    "CYP3A4 inhibitors (clarithromycin, azole antifungals, grapefruit, berberine, high-dose quercetin) raise levels of the CYP3A4-metabolised statins and with them myopathy and rhabdomyolysis risk. Clarithromycin plus simvastatin is a documented fatal combination and is flagged critical elsewhere in this app.",
+    "Gemfibrozil increases muscle toxicity risk including rhabdomyolysis — a well-established interaction distinct from the CYP mechanism.",
+    "OATP1B1 and P-gp transporter inhibition also raises statin exposure, which is how some interactions bypass the CYP route entirely.",
+    "High-dose niacin adds myopathy risk. Red yeast rice contains monacolin K, which IS lovastatin — stacking it on a prescribed statin is duplicate therapy, not a complementary supplement."
+  ],
+  "evidence": {
+    "human": "Large randomised outcome trials establish cardiovascular benefit, and the pharmacology of the class — including the CYP-dependent versus CYP-independent split — is well characterised in the drug-interaction literature. Reported toxicities include myopathy, rhabdomyolysis, elevated liver enzymes, acute kidney injury and a modest diabetes signal.",
+    "animal": "Not the primary evidence base given the scale of the human trial literature.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Varies by agent; atorvastatin and rosuvastatin are longer-acting than simvastatin, which is one reason dose timing matters less for them.",
+    "bioavailability": "Generally low and agent-specific due to extensive first-pass metabolism. Hydrophilic statins (pravastatin, rosuvastatin) depend on active transporter uptake into hepatocytes rather than passive diffusion, which is why OATP transporter inhibition matters for them.",
+    "metabolism": "Split by agent: CYP3A4 for simvastatin/lovastatin/atorvastatin; minimal CYP involvement for pravastatin/rosuvastatin/pitavastatin.",
+    "elimination": "Predominantly biliary/faecal, with a renal component."
+  },
+  "dosing": { "rangesFromLiterature": "As prescribed — intensity is matched to cardiovascular risk rather than to a single target dose.", "notes": "Unexplained muscle pain, weakness or cola-coloured urine warrants same-day medical attention; that combination can indicate rhabdomyolysis." },
+  "unknowns": ["Whether CoQ10 depletion is genuinely causal in statin-associated muscle symptoms remains unresolved — the supplementation trials are mixed (see the coq10 record)."],
+  "safetyNotes": "If an interaction problem arises, the CYP3A4-versus-not distinction usually offers a clean solution: switching to rosuvastatin or pravastatin removes the entire CYP3A4 interaction surface rather than requiring the interacting agent to be stopped.",
+  "references": [
+    { "title": "Statin Medications — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK430940/", "type": "review" },
+    { "title": "HMG-CoA Reductase Inhibitors (Statins) and their Drug Interactions Involving CYP Enzymes, P-glycoprotein and OATP Transporters — An Overview (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/33459228/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["statin", "lipid-lowering", "cyp3a4", "rhabdomyolysis-risk", "mevalonate", "drug-class"],
+  "lastVerified": "2026-08-11"
+}

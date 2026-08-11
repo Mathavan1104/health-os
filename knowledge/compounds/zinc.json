@@ -1,0 +1,84 @@
+{
+  "id": "zinc",
+  "name": "Zinc",
+  "aliases": [
+    "zinc picolinate",
+    "zinc bisglycinate",
+    "zinc gluconate"
+  ],
+  "libraryRef": "zinc",
+  "identifiers": {
+    "pubchemCID": 23994,
+    "molecularFormula": "Zn",
+    "molecularWeight": "65.4",
+    "smiles": "[Zn]",
+    "inchiKey": "HCHKCACWOHOZIP-UHFFFAOYSA-N",
+    "iupacName": "zinc",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-05"
+  },
+  "class": "Essential trace mineral",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement and an essential nutrient with an established RDA and Tolerable Upper Intake Level. The open question is never whether zinc is essential — it is how much, for how long, and what it displaces.",
+  "mechanism": "Structural and catalytic cofactor for over 300 enzymes and for hundreds of zinc-finger transcription factors, which is why deficiency shows up simultaneously in immunity, wound healing, taste and growth rather than in one organ. The dominant safety mechanism is a mirror image of the benefit: high luminal zinc induces metallothionein in intestinal enterocytes, and metallothionein binds copper in preference to zinc, trapping it inside cells that are then shed into the gut lumen. Copper is therefore lost, not merely out-competed at a transporter — which is why the effect is progressive with dose and duration rather than idiosyncratic, and why it does not announce itself early.",
+  "targets": {
+    "primary": ["Zinc-dependent metalloenzymes (structural and catalytic cofactor)"],
+    "secondary": ["Zinc-finger transcription factors", "Enterocyte metallothionein (induced, sequestering copper)"]
+  },
+  "receptors": [],
+  "pathways": [
+    "Zinc-finger transcriptional regulation",
+    "Copper absorption and metallothionein handling",
+    "Divalent cation absorption competition (gut)",
+    "Immune function and wound healing"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Immune system", "Skin (wound healing)", "Bone marrow", "Spinal cord (site of copper-deficiency myelopathy)"],
+  "biomarkers": ["Zinc", "Copper", "Ceruloplasmin"],
+  "diseases": ["Zinc deficiency", "Copper deficiency myelopathy", "Anaemia"],
+  "effects": {
+    "expected": [
+      "Correction of deficiency-related immune impairment and impaired wound healing",
+      "Testosterone support only where a genuine deficiency exists — repletion of a deficit, not an effect to expect in someone already zinc-replete"
+    ],
+    "sideEffects": [
+      "Nausea and gastric upset, worse on an empty stomach",
+      "Copper deficiency on chronic high intake, presenting as anaemia, leukopenia and myeloneuropathy",
+      "Reduced absorption of quinolone and tetracycline antibiotics"
+    ]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Blocks absorption of quinolone and tetracycline antibiotics — separate dosing.",
+    "Directly antagonises copper absorption. The countermeasure carried in this app's library entry is roughly 1 mg copper per 15 mg zinc, or cycling rather than continuous daily use; see the `copper` record in this database.",
+    "Counts alongside zinc from every other source. Zinc L-carnosine (`zincarn` here) delivers roughly 16–34 mg elemental zinc at its usual 75–150 mg dose, and that adds to the total driving copper depletion even though its intended action is local and gastric."
+  ],
+  "evidence": {
+    "human": "Zinc's role as a cofactor and its deficiency syndrome are settled nutritional biochemistry with a formal RDA and Tolerable Upper Intake Level; NIH's Office of Dietary Supplements puts the adult UL at 40 mg/day from all sources combined, and notes that excess zinc causes copper deficiency presenting as loss of coordination, numbness and weakness in the arms, legs and feet. The harm end is better characterised than most supplement risks: a 2024 systematic review in The Spine Journal pooled 198 published cases of copper deficiency myelopathy and found excess zinc — most often from denture cream — was the second most common cause at roughly 20% of cases. Its prognosis data are the reason this record treats the risk as serious rather than theoretical: only 47 of 198 cases (24%) reported any neurological improvement and only 10 (5.1%) recovered to baseline, even with copper repletion. A 2024 review in Molecules separately noted that EFSA sets a lower upper level of 25 mg/day and argued that figure is the more defensible one.",
+    "animal": "Not the primary evidence base for this compound given its status as a well-characterised essential nutrient with a documented human deficiency and toxicity syndrome.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the standard framing for a mineral held in homeostatic equilibrium across body compartments rather than cleared on a single plasma curve.",
+    "bioavailability": "Fractional absorption falls as the dose rises and is reduced by phytate-rich meals. Picolinate and bisglycinate are chelated forms marketed as better absorbed, but the copper-antagonism risk tracks total elemental zinc regardless of which salt delivers it.",
+    "metabolism": "Not applicable in the drug-metabolism sense; bound by metallothionein and albumin and distributed into zinc-dependent proteins.",
+    "elimination": "Predominantly faecal, via pancreatic and intestinal secretion and shed enterocytes, with a smaller renal fraction."
+  },
+  "dosing": {
+    "rangesFromLiterature": "8–15 mg/day for maintenance; short courses up to 40 mg/day, which is the US adult Tolerable Upper Intake Level rather than a target.",
+    "notes": "The 40 mg/day upper limit counts zinc from everything — food, supplements, lozenges, and zinc-containing gastric products — not just the bottle in front of you. The safe ceiling is genuinely disputed between regulators (US 40 mg/day, EFSA 25 mg/day), so 40 mg is the permissive end of a contested range, not a consensus number."
+  },
+  "unknowns": [
+    "How long a 'short course' can run before copper status is measurably affected in a given individual. The effect is known to be dose- and duration-dependent, but no source located here gives a reliable per-person timeline — which is why serial copper and ceruloplasmin are more useful than any rule of thumb."
+  ],
+  "safetyNotes": "The distinctive risk here is not acute toxicity but a slow, silent one: chronic intake above roughly 40 mg/day induces copper deficiency, and the resulting myeloneuropathy is frequently permanent. In the pooled case literature only about a quarter of patients improved neurologically at all and roughly one in twenty returned to baseline, even after copper was replaced. That asymmetry — cheap to prevent, largely irreversible once established — is the entire argument for pairing long-term zinc with copper or cycling it, and for counting zinc L-carnosine and lozenges toward the daily total.",
+  "references": [
+    { "title": "Zinc — Health Professional Fact Sheet (NIH Office of Dietary Supplements)", "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/", "type": "regulatory_label" },
+    { "title": "Copper deficiency myelopathy mimicking cervical spondylitic myelopathy: a systematic review of the literature with case report (The Spine Journal, 2024)", "url": "https://pubmed.ncbi.nlm.nih.gov/38909910/", "type": "review" },
+    { "title": "Zinc Toxicity: Understanding the Limits (Molecules, 2024)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11243279/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["mineral", "zinc", "copper-antagonist", "immune", "myelopathy-risk", "otc"],
+  "lastVerified": "2026-08-05"
+}

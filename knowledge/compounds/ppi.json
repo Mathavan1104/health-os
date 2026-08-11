@@ -1,0 +1,54 @@
+{
+  "id": "ppi",
+  "name": "Proton pump inhibitors",
+  "aliases": ["omeprazole", "esomeprazole", "pantoprazole"],
+  "libraryRef": "ppi",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (omeprazole, esomeprazole, pantoprazole, lansoprazole and others), not a single chemical entity, so no single PubChem CID applies."
+  },
+  "class": "Gastric H+/K+ ATPase inhibitor (acid suppressant)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved, also available OTC in lower doses. Effective and heavily used; the active research question is not whether they work but whether long-term use is as benign as the prescribing pattern implies.",
+  "mechanism": "Irreversibly inhibits the gastric H+/K+ ATPase (the proton pump) in parietal cells, the final common step of acid secretion. Because inhibition is irreversible, acid output only recovers as new pumps are synthesised — which is why the effect long outlasts the plasma half-life and why abrupt cessation can cause rebound acid hypersecretion.",
+  "targets": { "primary": ["Gastric H+/K+ ATPase"], "secondary": ["CYP2C19 (omeprazole/esomeprazole inhibit it — the basis of the clopidogrel interaction)"] },
+  "receptors": [],
+  "pathways": ["Gastric acid secretion"],
+  "neurotransmitters": [],
+  "hormones": ["Gastrin (rises secondary to acid suppression)"],
+  "organs": ["Stomach", "Small intestine (absorption effects)"],
+  "biomarkers": ["Vitamin B12", "Magnesium", "Iron/ferritin"],
+  "diseases": ["Gastro-oesophageal reflux disease", "Peptic ulcer disease", "NSAID gastroprotection", "Zollinger-Ellison syndrome"],
+  "effects": {
+    "expected": ["Marked and sustained reduction in gastric acid; symptom relief and ulcer healing"],
+    "sideEffects": ["B12, magnesium, calcium and iron malabsorption with long-term use", "Increased enteric/respiratory/urinary infection risk", "Hypergastrinaemia"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "CLOPIDOGREL: clopidogrel is a prodrug requiring CYP2C19 activation. Omeprazole and esomeprazole inhibit CYP2C19 and can reduce its antiplatelet effect, with evidence linking the combination to major adverse cardiac events. Pantoprazole and famotidine are the usual alternatives — this is a switchable problem rather than a reason to stop either drug.",
+    "LEVOTHYROXINE absorption depends on gastric acid; long-term PPI use can lower it enough to shift TSH. Recheck thyroid function about 6–8 weeks after starting or stopping a PPI.",
+    "NUTRIENT MALABSORPTION: hypochlorhydria impairs conversion of ferric to ferrous iron and the release of protein-bound B12 from food, driving iron-deficiency anaemia and B12 deficiency over time. Magnesium and calcium absorption are also reduced.",
+    "Any compound or supplement whose absorption depends on an acidic stomach is affected."
+  ],
+  "evidence": {
+    "human": "Efficacy for acid-related disease is well established. The long-term risk literature is largely observational and worth reading with that caveat, but it is consistent across several outcomes: a Kaiser Permanente study found long-term use (two years or more) significantly increased B12 deficiency risk, particularly at high doses, and B12 deficiency has also been documented specifically in Zollinger-Ellison patients on prolonged acid suppression. Reviews additionally associate chronic use with enteric, respiratory and urinary infections, and note that sustained hypergastrinaemia may mediate gastric polyps and carcinoids.",
+    "animal": "Not the primary evidence base for this class.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short in plasma (on the order of 1–2 hours for most agents), but pharmacodynamic effect lasts far longer because pump inhibition is irreversible — a case where half-life badly under-describes duration of action.",
+    "bioavailability": "Acid-labile, so products are enteric-coated; best taken before a meal so the pumps being inhibited are active.",
+    "metabolism": "Hepatic, substantially via CYP2C19 — and CYP2C19 genotype meaningfully affects exposure for some agents.",
+    "elimination": "Renal and biliary, as metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "As prescribed; OTC strengths are lower and intended for short courses.", "notes": "If on one long-term, checking B12 and magnesium periodically is reasonable. Deprescribing is an active clinical topic — many people remain on PPIs long after the original indication has resolved, and stopping abruptly can cause rebound symptoms that are mistaken for the original disease returning." },
+  "unknowns": ["How much of the observational long-term risk signal reflects causation versus confounding by indication remains genuinely debated — people on chronic PPIs differ systematically from those who are not."],
+  "safetyNotes": "The clopidogrel interaction is the highest-stakes one and has a clean fix (switch to pantoprazole). The nutrient-absorption effects are slow and silent, which is precisely why they warrant periodic checking rather than waiting for symptoms.",
+  "references": [
+    { "title": "Long-term use of proton pump inhibitors as a risk factor for various adverse manifestations (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/32718584/", "type": "review" },
+    { "title": "Long-Term Proton Pump Inhibitor–Acid Suppressive Treatment Can Cause Vitamin B12 Deficiency in Zollinger–Ellison Syndrome Patients (PMC)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11242121/", "type": "primary_study" }
+  ],
+  "confidence": "high",
+  "tags": ["acid-suppression", "cyp2c19", "b12-depletion", "clopidogrel-interaction", "drug-class"],
+  "lastVerified": "2026-08-11"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "vita",
+  "name": "Vitamin A (retinol)",
+  "aliases": [
+    "retinol",
+    "retinyl palmitate",
+    "preformed vitamin A"
+  ],
+  "libraryRef": "vita",
+  "identifiers": {
+    "pubchemCID": 445354,
+    "molecularFormula": "C20H30O",
+    "molecularWeight": "286.5",
+    "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=C/C=C/C(=C/CO)/C)/C",
+    "inchiKey": "FPIPGXGPPPQFEQ-OVSJKPMPSA-N",
+    "iupacName": "(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-05"
+  },
+  "class": "Fat-soluble vitamin (preformed retinoid)",
+  "status": "otc",
+  "researchStatus": "Widely available OTC as preformed retinol/retinyl palmitate and as provitamin beta-carotene. Unusual among vitamins in that the supplement and the prescription drug class (isotretinoin, acitretin) share the same receptor pharmacology — which is exactly why they stack toxicologically.",
+  "mechanism": "Retinol is a precursor, not the active molecule. Oxidised to retinal for the visual cycle (regenerating rhodopsin in the retina) and, irreversibly, to retinoic acid — the transcriptionally active metabolite that binds the nuclear retinoic acid receptors (RAR) and retinoid X receptors (RXR) to control epithelial differentiation, immune-cell maturation, and embryonic patterning. Because the active signal is a nuclear-receptor ligand controlling developmental gene programmes, excess does not merely 'do more of a good thing' — it dysregulates differentiation itself, which is the shared root of both the teratogenicity and the tissue toxicity below.",
+  "targets": { "primary": ["Retinoic acid receptor (RAR)", "Retinoid X receptor (RXR)"], "secondary": ["Rhodopsin (via retinal)"] },
+  "receptors": ["Retinoic acid receptor (RAR, nuclear)", "Retinoid X receptor (RXR, nuclear)"],
+  "pathways": ["Retinoid-regulated gene transcription", "Visual cycle (11-cis-retinal/rhodopsin)", "Epithelial differentiation", "Osteoclast-mediated bone resorption (in excess)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver (storage in hepatic stellate cells)", "Retina", "Skin and epithelium", "Bone", "Immune system"],
+  "biomarkers": ["LFTs"],
+  "diseases": ["Vitamin A deficiency (night blindness, xerophthalmia)", "Hypervitaminosis A", "Idiopathic intracranial hypertension (pseudotumor cerebri)"],
+  "effects": {
+    "expected": ["Correction of deficiency-related night blindness and epithelial/immune dysfunction"],
+    "sideEffects": ["Dry itchy skin, hair loss, bone and joint pain, fatigue, anorexia with chronic excess", "Headache, vision change, nausea and vomiting from raised intracranial pressure", "Hepatic stellate cell hypertrophy progressing to perisinusoidal fibrosis and cirrhosis with cumulative exposure", "Increased bone resorption with decreased bone formation, and elevated fracture risk"]
+  },
+  "contraindications": ["Pregnancy, or possible pregnancy, at intakes of preformed retinol above the RDA — StatPearls states no safe threshold for oral retinoid exposure during pregnancy has been established", "Concurrent systemic retinoid therapy (isotretinoin, acitretin, etretinate)"],
+  "interactions": [
+    "Isotretinoin and acitretin are pharmacological retinoids acting on the same RAR/RXR receptors as vitamin A's active metabolite, so supplemental preformed retinol is additive with them rather than independent. This app treats vitamin A plus isotretinoin as a critical retinoid-toxicity interaction, and that is the correct default — the toxicity syndromes (intracranial hypertension, hepatic injury, teratogenicity, mucocutaneous drying) are the same syndrome from two sources, not two separate risks.",
+    "Beta-carotene is a distinct proposition: per the NIH ODS fact sheet it is not known to be teratogenic or to cause reproductive toxicity, because conversion to retinol is regulated. That makes it the safer form when supplementing without a measured deficiency — though it is not a blanket safety claim, since beta-carotene has its own separate literature in smokers.",
+    "Chronic alcohol use and pre-existing liver disease matter here because the liver is both the storage organ and the primary site of toxicity."
+  ],
+  "evidence": {
+    "human": "The essentiality and the toxicology are both well established. The Food and Nutrition Board set a Tolerable Upper Intake Level for preformed vitamin A of 3,000 mcg RAE/day for adults, and — notably — chose teratogenicity as the critical effect on which to base it, with liver abnormalities as a supporting basis. This UL applies to women of child-bearing age, pregnant and lactating women, and post-menopausal women alike. StatPearls describes chronic toxicity as typically arising from prolonged intake of supratherapeutic doses, generally 25,000 to 50,000 IU per day over months, while noting lower doses may cause toxicity in susceptible individuals; acute toxicity may follow a single ingestion of 25,000 IU/kg or more. The gap between the 3,000 mcg UL and a 900 mcg RDA is narrow by supplement standards — this is a vitamin where a 'high potency' multivitamin plus a standalone product plus liver in the diet can genuinely reach the toxic range.",
+    "animal": "Not the primary evidence base — the human toxicology, including case series of intracranial hypertension and hepatic fibrosis, is what drives the safety thresholds here.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the useful framing: vitamin A is stored in hepatic stellate cells and accumulates over months, which is why toxicity is a cumulative-exposure phenomenon rather than a per-dose one.",
+    "bioavailability": "Fat-soluble; absorption improved when taken with dietary fat.",
+    "metabolism": "Retinol is oxidised to retinal (reversibly) and then to retinoic acid (irreversibly); hepatic storage as retinyl esters.",
+    "elimination": "Biliary/faecal for metabolites; storage, not excretion, dominates the short-term picture."
+  },
+  "dosing": { "rangesFromLiterature": "700–900 mcg RAE/day; Tolerable Upper Intake Level 3,000 mcg RAE/day for preformed vitamin A in adults.", "notes": "Count preformed retinol from every source — multivitamins, standalone products, fortified foods, and liver — against the same 3,000 mcg ceiling. Prefer beta-carotene when supplementing without a documented deficiency." },
+  "unknowns": [
+    "Individual susceptibility to chronic toxicity varies: StatPearls notes lower doses than the usual 25,000–50,000 IU/day range may cause toxicity in susceptible individuals, and the determinants of that susceptibility are not well defined.",
+    "The mechanism of retinoid-associated intracranial hypertension remains unclear; proposed pathways involve altered cerebrospinal fluid dynamics."
+  ],
+  "safetyNotes": "This is the entry in this batch where 'more is worse' is unambiguously true. Three things separate it from the other fat-soluble vitamins here: the teratogenicity is severe enough that it was chosen as the basis for the regulatory upper limit rather than as a footnote to it; the liver injury is structural (stellate cell hypertrophy to fibrosis to cirrhosis) rather than merely biochemical; and the effect is additive with prescription retinoids that patients may not think of as 'the same drug'. Anyone on isotretinoin or acitretin should treat supplemental preformed vitamin A as contraindicated rather than merely cautioned.",
+  "references": [
+    { "title": "Vitamin A and Carotenoids — Health Professional Fact Sheet (NIH Office of Dietary Supplements)", "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/", "type": "regulatory_label" },
+    { "title": "Vitamin A Toxicity (StatPearls, NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK532916/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "fat-soluble", "retinoid", "teratogen", "hepatotoxicity", "isotretinoin-interaction", "otc"],
+  "lastVerified": "2026-08-05"
+}

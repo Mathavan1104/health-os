@@ -1,0 +1,72 @@
+{
+  "id": "snri",
+  "name": "SNRI antidepressants",
+  "aliases": [
+    "Serotonin-norepinephrine reuptake inhibitors",
+    "venlafaxine",
+    "desvenlafaxine",
+    "duloxetine",
+    "Effexor XR",
+    "Cymbalta"
+  ],
+  "libraryRef": "snri",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (venlafaxine and its active metabolite desvenlafaxine, duloxetine, and related agents), not a single chemical entity, so no single PubChem CID applies. Each member has its own CID; what this record documents is the shared dual-reuptake mechanism."
+  },
+  "class": "Serotonin-norepinephrine reuptake inhibitor (SNRI) antidepressant class",
+  "status": "prescription",
+  "researchStatus": "FDA-approved. Venlafaxine (Effexor XR) is approved for major depressive disorder and anxiety-spectrum indications; duloxetine (Cymbalta) additionally holds pain indications — diabetic peripheral neuropathic pain, fibromyalgia and chronic musculoskeletal pain — which is the main clinical reason to choose an SNRI over an SSRI.",
+  "mechanism": "Inhibition of both the serotonin transporter (SERT) and the noradrenaline transporter (NET), raising synaptic serotonin and noradrenaline. The noradrenergic component is what distinguishes the class from SSRIs, and it is also the source of the class's characteristic dose-related blood-pressure signal: the Effexor XR label records dose-related increases in systolic and diastolic blood pressure and cases of sustained hypertension in controlled trials. Serotonin/noradrenaline potency ratios differ between members and are dose-dependent for venlafaxine, which is comparatively serotonin-weighted at low doses.",
+  "targets": { "primary": ["Serotonin transporter (SERT/SLC6A4)", "Norepinephrine transporter (NET/SLC6A2)"], "secondary": ["CYP2D6 (moderate inhibition — duloxetine)", "Platelet serotonin uptake"] },
+  "receptors": [],
+  "pathways": ["Serotonergic signalling", "Noradrenergic signalling", "Serotonin reuptake inhibition", "Descending pain inhibition", "Platelet aggregation (serotonin-dependent)"],
+  "neurotransmitters": ["Serotonin", "Norepinephrine"],
+  "hormones": ["Antidiuretic hormone (SIADH as an adverse effect)"],
+  "organs": ["Brain", "Liver", "Platelets", "Cardiovascular system", "Kidney (sodium handling)"],
+  "biomarkers": ["Blood pressure (before starting and periodically thereafter — explicit label instruction for both venlafaxine and duloxetine)", "Serum sodium (hyponatremia/SIADH)", "Liver function tests (duloxetine hepatotoxicity)", "INR if on warfarin"],
+  "diseases": ["Major depressive disorder", "Generalised anxiety disorder", "Social anxiety disorder", "Panic disorder", "Diabetic peripheral neuropathic pain (duloxetine)", "Fibromyalgia (duloxetine)", "Chronic musculoskeletal pain (duloxetine)"],
+  "effects": {
+    "expected": ["Antidepressant and anxiolytic effect over weeks", "Neuropathic and chronic pain relief (duloxetine)"],
+    "sideEffects": ["Dose-related blood pressure elevation", "Nausea", "Sexual dysfunction", "Sweating", "Insomnia", "Hyponatremia via SIADH", "Increased bleeding tendency", "Severe discontinuation syndrome, most notably with venlafaxine", "Orthostatic hypotension, falls and syncope (duloxetine)", "Hepatotoxicity (duloxetine)"]
+  },
+  "contraindications": [
+    "Concurrent MAOI, or within 14 days of stopping an MAOI — including linezolid and intravenous methylene blue (both the Effexor XR and Cymbalta labels)",
+    "Duloxetine: avoid in patients with substantial alcohol use or evidence of chronic liver disease, per the Cymbalta label",
+    "Uncontrolled pre-existing hypertension should be controlled before starting (Effexor XR label)"
+  ],
+  "interactions": [
+    "MAO inhibitors: serotonin syndrome risk, and the washout intervals are asymmetric and member-specific. Effexor XR requires at least 14 days after an MAOI before starting, and at least 7 days after stopping Effexor XR before starting an MAOI. Cymbalta requires 14 days after an MAOI before starting, and at least 5 days after stopping Cymbalta before an MAOI. These are label numbers, not rules of thumb — do not substitute one for the other.",
+    "Additive serotonergic load with SSRIs, triptans, tramadol, lithium, buspirone, St John's Wort, 5-HTP/L-tryptophan and dextromethorphan raises serotonin syndrome risk.",
+    "Bleeding: as with SSRIs, interference with platelet serotonin uptake increases bleeding risk, and concomitant NSAIDs, aspirin, anticoagulants or antiplatelet agents potentiate it. The Cymbalta label specifically instructs careful monitoring of patients on warfarin when duloxetine is started or stopped.",
+    "Blood pressure: the noradrenergic effect is additive with stimulants, sympathomimetic decongestants and any pressor supplement (tyrosine, yohimbine, high-dose caffeine). This is the main way an SNRI differs from an SSRI in a supplement stack.",
+    "Duloxetine specifically: potent CYP1A2 inhibitors should be avoided, potent CYP2D6 inhibitors can raise duloxetine exposure, and duloxetine is itself a moderate CYP2D6 inhibitor.",
+    "Hyponatremia risk is additive with diuretics and volume depletion."
+  ],
+  "evidence": {
+    "human": "Randomised placebo-controlled trials support FDA approval for depression and anxiety indications for venlafaxine, and for depression, anxiety and three distinct chronic-pain indications for duloxetine. The safety statements in this record are taken directly from the two FDA labels rather than inferred: elevated blood pressure, serotonin syndrome, increased bleeding risk, hyponatremia, discontinuation syndrome, activation of mania, seizures and angle-closure glaucoma appear as Warnings and Precautions in both; hepatotoxicity (including hepatic failure, sometimes fatal) and orthostatic hypotension with falls and syncope are duloxetine-specific warnings. What is not established is that SNRIs are more effective antidepressants than SSRIs — the clear differentiator in approved indications is duloxetine's pain labelling, not superior antidepressant efficacy.",
+    "animal": "Preclinical work established dual SERT/NET blockade and the descending-pain-inhibition rationale for the neuropathic pain indications; it is not the load-bearing evidence here.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short for the parent drug in the venlafaxine case: the Effexor XR label reports an apparent elimination half-life of 5 ± 2 hours for venlafaxine and 11 ± 2 hours for its active metabolite O-desmethylvenlafaxine. That short half-life is the pharmacological reason venlafaxine's discontinuation syndrome is the most severe in this class.",
+    "bioavailability": "Orally active; both members are given in extended-release or delayed-release formulations to smooth peak exposure.",
+    "metabolism": "Hepatic. Venlafaxine is converted to the active metabolite O-desmethylvenlafaxine (desvenlafaxine, itself a marketed drug). Duloxetine is metabolised by CYP1A2 and CYP2D6, which is why potent inhibitors of either matter.",
+    "elimination": "Renal, largely as metabolites. Duloxetine exposure roughly doubles in end-stage renal disease and rises several-fold in moderate hepatic impairment."
+  },
+  "dosing": { "rangesFromLiterature": "Member- and indication-specific. Effexor XR: typical starting dose 75 mg/day (37.5 mg/day for 4–7 days first in some patients), increased in increments of up to 75 mg/day at intervals of not less than 4 days, to a maximum of 225 mg/day per the label.", "notes": "Blood pressure should be measured before starting and monitored during treatment — this is an explicit label instruction, not a general precaution. Venlafaxine must be tapered; abrupt cessation reliably produces a severe discontinuation syndrome." },
+  "unknowns": [
+    "Whether the noradrenergic component confers any antidepressant advantage over an SSRI in an average patient — not demonstrated, despite the mechanistic story.",
+    "The precise dose at which venlafaxine's noradrenergic effect becomes clinically dominant is described qualitatively rather than defined by a validated threshold.",
+    "Mechanism of duloxetine hepatotoxicity, and who is susceptible, is not characterised beyond the alcohol/chronic-liver-disease risk factors named on the label."
+  ],
+  "safetyNotes": "Everything true of SSRIs — serotonin syndrome, bleeding, hyponatremia, no abrupt stopping — plus two additions: a dose-related rise in blood pressure that stacks with any other pressor agent, and, for venlafaxine specifically, the worst discontinuation syndrome in the antidepressant classes because of its 5-hour parent half-life. Duloxetine adds a hepatotoxicity warning that makes it a poor pairing with heavy alcohol use.",
+  "references": [
+    { "title": "EFFEXOR XR (venlafaxine hydrochloride) extended-release capsules — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020699s112lbl.pdf", "type": "regulatory_label" },
+    { "title": "CYMBALTA (duloxetine) delayed-release capsules — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/021427s052lbl.pdf", "type": "regulatory_label" },
+    { "title": "Selective Serotonin Reuptake Inhibitors — StatPearls, NCBI Bookshelf (class context for the shared serotonergic adverse-effect profile)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK554406/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["antidepressant", "serotonin", "norepinephrine", "serotonin-syndrome-risk", "blood-pressure", "discontinuation-syndrome", "drug-class"],
+  "lastVerified": "2026-08-05"
+}

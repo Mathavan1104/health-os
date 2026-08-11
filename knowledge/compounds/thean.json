@@ -1,0 +1,69 @@
+{
+  "id": "thean",
+  "name": "L-theanine",
+  "aliases": [
+    "N-ethyl-L-glutamine"
+  ],
+  "libraryRef": "thean",
+  "identifiers": {
+    "pubchemCID": 439378,
+    "molecularFormula": "C7H14N2O3",
+    "molecularWeight": "174.20",
+    "smiles": "CCNC(=O)CC[C@@H](C(=O)O)N",
+    "inchiKey": "DATAGRPVKZEWHA-YFKPBYRVSA-N",
+    "iupacName": "(2S)-2-amino-5-(ethylamino)-5-oxopentanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-05"
+  },
+  "class": "Non-protein amino acid (glutamine/glutamate analogue) found in tea",
+  "status": "otc",
+  "researchStatus": "Widely available OTC supplement and a natural constituent of Camellia sinensis. Not a prescription drug. The controlled human research is real but small-scale, and most of it studies theanine alongside caffeine rather than alone.",
+  "mechanism": "A structural analogue of glutamate and glutamine that crosses the blood-brain barrier and modulates glutamate/GABA balance. Its most reproducible objective signature in human work is a change in cortical alpha-band oscillatory activity — the electroencephalographic correlate of relaxed but alert attention — which is the mechanistic bridge between the subjective 'calm focus' description and measurable task performance.",
+  "targets": {
+    "primary": ["Glutamatergic signalling (glutamate/glutamine analogue)"],
+    "secondary": ["GABAergic tone", "Cortical alpha-band oscillatory activity"]
+  },
+  "receptors": [],
+  "pathways": ["Glutamate/GABA balance", "Cortical alpha-band oscillatory activity"],
+  "neurotransmitters": ["Glutamate", "GABA"],
+  "hormones": [],
+  "organs": ["Brain"],
+  "biomarkers": [],
+  "diseases": [],
+  "effects": {
+    "expected": ["Improved attention and target discriminability when combined with caffeine", "Subjectively calmer alertness; smoother caffeine response"],
+    "sideEffects": ["Very well tolerated. One trial in the systematic review below reported higher headache ratings for theanine alone, which decreased when it was combined with caffeine"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Additive with sedatives and with blood-pressure-lowering drugs.",
+    "The interaction that matters most is not a risk but a benefit: the human evidence supports the caffeine pairing considerably better than it supports theanine on its own."
+  ],
+  "evidence": {
+    "human": "The evidence here is genuinely about a combination, not about theanine in isolation, and stating it that way is the honest reading. Kelly et al. (Journal of Nutrition, 2008) tested 100 mg L-theanine and 50 mg caffeine, alone and together, against placebo across four days of testing while subjects performed a cued visuospatial attention task with simultaneous EEG. The combined treatment increased both hit rate and target discriminability (d′) relative to placebo; caffeine alone increased d′ but not hit rate; and L-theanine alone produced no behavioural effect. The combination also lowered overall tonic alpha power, which the authors interpreted as a more generalised deployment of attentional resources to the visual modality. A 2021 systematic review in Cureus covering five clinical trials reached a compatible conclusion: the pairing improved short-term sustained attention and overall cognition, improved inhibitory control in children with ADHD, and outperformed caffeine alone under psychological stress in adults aged 50–69 — notably, each substance individually sometimes worsened inhibitory control while the combination did not. The authors described the combination as a safe and effective cognitive enhancer while acknowledging the small trial base. So: real randomised human data, consistently favouring the pairing, but on a small number of small studies.",
+    "animal": "Not the primary evidence base for this compound given the availability of controlled human EEG and cognitive-task data.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a regulatory-label standard in the sources reviewed for this record.",
+    "bioavailability": "Orally absorbed and crosses the blood-brain barrier, which is the basis for its central effects.",
+    "metabolism": "Hydrolysed to glutamate and ethylamine.",
+    "elimination": "Renal."
+  },
+  "dosing": {
+    "rangesFromLiterature": "100–400 mg in typical supplement use. The controlled trial described above used 100 mg with 50 mg caffeine — roughly a 2:1 theanine-to-caffeine ratio, which is a lower absolute dose than most commercial products deliver.",
+    "notes": "Timing is 'as needed' rather than scheduled, since the studied effects are acute rather than accumulating."
+  },
+  "unknowns": [
+    "Whether theanine alone does anything measurable for attention — in the best-controlled trial reviewed here it did not, and the benefit appeared only in combination with caffeine.",
+    "Whether the commonly used 200–400 mg doses outperform the 100 mg dose that carries the actual trial evidence."
+  ],
+  "safetyNotes": "One of the lowest-risk entries in this database. The main thing worth getting right is expectation-setting rather than safety: buy it as a caffeine modifier, which is what the controlled evidence supports, not as a standalone nootropic.",
+  "references": [
+    { "title": "L-theanine and caffeine in combination affect human cognition as evidenced by oscillatory alpha-band activity and attention task performance (Kelly et al., Journal of Nutrition 2008)", "url": "https://pubmed.ncbi.nlm.nih.gov/18641209/", "type": "primary_study" },
+    { "title": "The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review (Cureus 2021)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794723/", "type": "review" }
+  ],
+  "confidence": "medium",
+  "tags": ["amino-acid", "gaba", "glutamate", "attention", "caffeine-pairing", "otc"],
+  "lastVerified": "2026-08-05"
+}

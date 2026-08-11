@@ -1,0 +1,78 @@
+{
+  "id": "maoi",
+  "name": "MAO inhibitors",
+  "aliases": [
+    "Monoamine oxidase inhibitors",
+    "phenelzine",
+    "tranylcypromine",
+    "isocarboxazid",
+    "selegiline",
+    "moclobemide",
+    "Nardil",
+    "Parnate",
+    "Emsam"
+  ],
+  "libraryRef": "maoi",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (phenelzine, tranylcypromine, isocarboxazid, selegiline, rasagiline, safinamide, moclobemide), not a single chemical entity, so no single PubChem CID applies. Selegiline is documented as an individual molecule with its own PubChem data in the `seleg` record; this entry deliberately covers the class-level pharmacology and interaction rules rather than repeating it."
+  },
+  "class": "Monoamine oxidase inhibitor (MAOI) class — non-selective irreversible, selective MAO-B, and reversible MAO-A (RIMA) subtypes",
+  "status": "prescription",
+  "researchStatus": "Approved but third-line in most depression guidelines, largely because of the dietary and drug-interaction burden rather than lack of efficacy. Phenelzine and tranylcypromine are FDA-approved for depression; selegiline is approved orally for Parkinson's disease and transdermally (Emsam) for major depressive disorder; moclobemide is a reversible MAO-A inhibitor marketed in several countries but not FDA-approved in the US.",
+  "mechanism": "Inhibition of monoamine oxidase, the enzyme that oxidatively deaminates monoamines. The class splits along two axes that determine essentially all of its clinical behaviour. Isoform: MAO-A is found mainly in placenta, gut and liver and metabolises serotonin and noradrenaline; MAO-B is found mainly in brain, liver and platelets; dopamine and tyramine are substrates for both (StatPearls). Reversibility: tranylcypromine, phenelzine, isocarboxazid and selegiline inhibit irreversibly, so enzyme activity returns only as new enzyme is synthesised — which is why washout is measured in weeks, not in plasma half-lives — whereas moclobemide is a reversible MAO-A inhibitor and can be displaced by competing substrate. Selegiline is MAO-B selective only at low dose/exposure and loses that selectivity as exposure rises; see the `seleg` record for the dose- and route-dependence in detail.",
+  "targets": { "primary": ["Monoamine oxidase-A (MAO-A)", "Monoamine oxidase-B (MAO-B)"], "secondary": ["Gut-wall MAO-A (governs dietary tyramine handling)"] },
+  "receptors": [],
+  "pathways": ["Monoamine oxidase metabolism", "Serotonergic signalling", "Noradrenergic signalling", "Dopaminergic signalling"],
+  "neurotransmitters": ["Serotonin", "Norepinephrine", "Dopamine", "Phenylethylamine"],
+  "hormones": [],
+  "organs": ["Brain", "Liver", "Gut", "Platelets", "Cardiovascular system"],
+  "biomarkers": ["Blood pressure (hypertensive-crisis surveillance)"],
+  "diseases": ["Treatment-resistant major depressive disorder", "Atypical depression", "Parkinson's disease (MAO-B selective agents)"],
+  "effects": {
+    "expected": ["Antidepressant effect, including in patients who have failed other classes", "Reduced motor fluctuation in Parkinson's disease (MAO-B selective agents)"],
+    "sideEffects": ["Orthostatic hypotension", "Insomnia", "Weight gain (phenelzine)", "Sexual dysfunction", "Hypertensive crisis on tyramine or sympathomimetic exposure", "Serotonin syndrome when combined with serotonergic agents"]
+  },
+  "contraindications": [
+    "Any serotonergic agent — the NARDIL label names dexfenfluramine, fluoxetine, fluvoxamine, paroxetine, sertraline, citalopram and venlafaxine explicitly, and states that concomitant use with serotonergic agents is contraindicated after reports of hyperthermia, rigidity, myoclonic movements and death",
+    "Meperidine (pethidine); tramadol, dextromethorphan and methadone are likewise contraindicated per StatPearls",
+    "Sympathomimetics — the NARDIL label names amphetamines, cocaine, methylphenidate, dopamine, epinephrine and norepinephrine, and the related compounds methyldopa, L-dopa, L-tryptophan, L-tyrosine and phenylalanine",
+    "Bupropion (at least 14 days must elapse after stopping the MAOI)",
+    "Guanethidine",
+    "Elective surgery under general anaesthesia — NARDIL should be discontinued at least 10 days beforehand, and patients should not be given cocaine or local anaesthetic containing sympathomimetic vasoconstrictors"
+  ],
+  "interactions": [
+    "Serotonin syndrome is the highest-stakes interaction in this library, and the mechanism is why: an MAOI removes the enzymatic route by which serotonin is degraded, so a second serotonergic drug that raises serotonin release or blocks its reuptake has no metabolic brake behind it. This is qualitatively different from stacking two reuptake inhibitors, which is why the app's interaction engine treats MAOI + serotonergic as critical rather than merely high.",
+    "Washout after an irreversible MAOI is dictated by enzyme resynthesis, not by drug clearance. The NARDIL label requires at least 14 days between stopping an MAO inhibitor and starting a serotonin reuptake inhibitor, and vice versa — with fluoxetine as the exception, requiring at least five weeks after stopping fluoxetine before starting the MAOI because of its long-lived active metabolite. StatPearls gives the same at-least-14-day figure for transitioning off an MAOI.",
+    "Tyramine and hypertensive crisis ('the cheese reaction'): once gut-wall MAO-A is inhibited, dietary tyramine escapes first-pass degradation, enters the circulation and displaces noradrenaline from sympathetic nerve terminals. StatPearls notes doses of dietary tyramine as low as 10 mg can raise blood pressure in a patient on an MAOI, and that a high tyramine load can, rarely, trigger cerebral haemorrhage. The NARDIL label's food list includes aged cheeses, pickled herring, beer, wine, liver, yeast extract, dry sausage (Genoa salami, hard salami, pepperoni, Lebanon bologna), fava bean pods and yogurt, and notes that excessive caffeine and chocolate may also cause hypertensive reactions.",
+    "The dietary and drug restrictions do not end with the last dose. The NARDIL label instructs patients to avoid the listed foods, beverages and medications while taking the drug and for two weeks after discontinuing it.",
+    "Buspirone should not be combined — several cases of elevated blood pressure have been reported in patients on MAOIs subsequently given buspirone.",
+    "Selegiline is the partial exception within the class and only at low exposure; treat any dose above the lowest oral or transdermal strength as carrying full non-selective-MAOI interaction risk (see `seleg`). Moclobemide, being reversible and MAO-A selective, carries a lower but non-zero tyramine risk — 'lower' is not 'absent'.",
+    "Linezolid and intravenous methylene blue are MAO inhibitors and are the usual way a patient encounters an unintended MAOI, since neither is prescribed as a psychiatric drug."
+  ],
+  "evidence": {
+    "human": "Efficacy in depression rests on randomised controlled trial evidence supporting FDA approval of phenelzine and tranylcypromine, and of transdermal selegiline for major depressive disorder. The interaction and dietary-restriction claims in this record are label-level and guideline-level rather than inferential — they come from the NARDIL prescribing information and the StatPearls MAOI review. The hypertensive-crisis and serotonin-syndrome risks are established from decades of case reports and pharmacovigilance, which is the appropriate evidence type for rare catastrophic events; nobody has run, or will run, a randomised trial of MAOI plus SSRI.",
+    "animal": "Preclinical work characterised the MAO-A/MAO-B isoform distribution and substrate specificity that the entire interaction profile follows from.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "For the irreversible members, the plasma half-life of the parent drug is close to irrelevant — what matters is the rate of MAO resynthesis, which is why the practical duration of effect and the required washout are roughly two weeks regardless of how quickly the drug itself clears. Moclobemide, being reversible, behaves conventionally.",
+    "bioavailability": "Orally active. Transdermal selegiline bypasses much of the first-pass metabolism that governs gut-wall MAO-A inhibition, which is why its dietary restrictions differ by patch strength.",
+    "metabolism": "Hepatic; phenelzine is a hydrazine derivative, tranylcypromine is not. Selegiline is metabolised to L-amphetamine and L-methamphetamine (see `seleg`).",
+    "elimination": "Renal, as metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "Member-specific; NARDIL tablets contain phenelzine sulfate equivalent to 15 mg of phenelzine base. Specific titration schedules are not reproduced here because they are prescriber-managed and vary by member.", "notes": "The dose question is far less important than the washout question. Any change involving an MAOI — starting, stopping, or switching to or from anything serotonergic — is a timed procedure with a specified interval, and getting that interval wrong is the failure mode that kills people." },
+  "unknowns": [
+    "How much residual tyramine risk moclobemide and low-dose transdermal selegiline actually carry in ordinary dietary conditions is described qualitatively rather than quantified across the diet range.",
+    "Whether MAOIs are genuinely more effective in atypical or treatment-resistant depression than modern comparators, or whether their reputation rests on older trial designs, is not settled by head-to-head modern RCTs."
+  ],
+  "safetyNotes": "This is the highest-consequence interaction profile in this library, and the honest default is that every new drug, supplement, and even several foods need explicit clearance before being added. Two failure modes dominate: serotonin syndrome from any serotonergic addition, and hypertensive crisis from tyramine or any sympathomimetic — including over-the-counter decongestants and ADHD stimulants. Both restrictions persist for about two weeks after the last dose of an irreversible MAOI, because the constraint is enzyme resynthesis rather than drug clearance. Note also that linezolid and intravenous methylene blue are MAOIs that a patient would not think of as psychiatric drugs.",
+  "references": [
+    { "title": "NARDIL (phenelzine sulfate) tablets — FDA prescribing information", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf", "type": "regulatory_label" },
+    { "title": "Monoamine Oxidase Inhibitors (MAOIs) — StatPearls, NCBI Bookshelf", "url": "https://www.ncbi.nlm.nih.gov/books/NBK539848/", "type": "review" },
+    { "title": "ZOLOFT (sertraline hydrochloride) — FDA prescribing information (source of the reciprocal 14-day MAOI washout requirement from the SSRI side)", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/019839s74s86s87_20990s35s44s45lbl.pdf", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["maoi", "serotonin-syndrome-risk", "hypertensive-crisis", "tyramine", "washout", "drug-class", "highest-risk"],
+  "lastVerified": "2026-08-05"
+}

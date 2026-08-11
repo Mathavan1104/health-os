@@ -1,0 +1,75 @@
+{
+  "id": "nmn",
+  "name": "NMN",
+  "aliases": [
+    "nicotinamide mononucleotide",
+    "beta-nicotinamide mononucleotide",
+    "β-NMN"
+  ],
+  "libraryRef": "nmn",
+  "identifiers": {
+    "pubchemCID": 14180,
+    "molecularFormula": "C11H15N2O8P",
+    "molecularWeight": "334.22",
+    "smiles": "C1=CC(=C[N+](=C1)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)[O-])O)O)O)C(=O)N",
+    "inchiKey": "DAYLJWODMCOQEW-TURQNECASA-N",
+    "iupacName": "[(2R,3S,4R,5R)-5-(3-carbamoylpyridin-1-ium-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl hydrogen phosphate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-10"
+  },
+  "class": "NAD+ precursor (nicotinamide nucleotide)",
+  "status": "otc",
+  "researchStatus": "Sold as a dietary supplement; not an approved drug for any indication. Its US regulatory status was genuinely contested for three years and that contest is worth stating accurately rather than in slogan form. FDA announced in November 2022 that NMN was excluded from the dietary-supplement definition because it had previously been authorised for investigation as a drug (the 'drug preclusion' clause). In two letters dated 29 September 2025 the agency reversed that position, concluding under the 'race to market' provision that there was evidence NMN had been marketed as a dietary supplement in the US before drug investigation was authorised — so NMN is not excluded from the definition of a dietary supplement. That reversal is real, but it is narrower than 'NMN is now approved': NMN remains a New Dietary Ingredient, so individual companies still owe premarket New Dietary Ingredient Notifications, and legal commentary notes residual regulatory risk. In the EU the position is different and unchanged in substance: a Commission Implementing Decision of 31 March 2022 terminated the novel-food authorisation procedure for β-nicotinamide mononucleotide without adding it to the Union list, so it is not an authorised novel food there. The library-layer summary of this was checked against both the regulatory reporting and the European Commission's own novel-food decisions page and is accurate.",
+  "mechanism": "A phosphorylated nicotinamide nucleoside that sits one enzymatic step from NAD+ in the salvage pathway: NMN is converted to NAD+ by nicotinamide mononucleotide adenylyltransferases (NMNATs). NAD+ is the obligate substrate for sirtuins and PARPs and the central redox cofactor of oxidative metabolism, and tissue NAD+ is widely reported to decline with age — which is the entire rationale for supplementing a precursor. The step the marketing skips is that raising a substrate concentration does not by itself demonstrate that the downstream enzymes were rate-limited by it, and that is precisely the gap the human outcome trials have so far failed to close.",
+  "targets": {
+    "primary": ["NMNAT1/2/3 (substrate)"],
+    "secondary": ["Sirtuins (SIRT1–7, via NAD+ availability)", "PARP enzymes (via NAD+ availability)"]
+  },
+  "receptors": [],
+  "pathways": ["NAD+ salvage pathway", "Sirtuin signalling", "Mitochondrial energy metabolism"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Liver", "Cardiovascular system"],
+  "biomarkers": ["Whole-blood NAD+"],
+  "diseases": [],
+  "effects": {
+    "expected": ["Reliable, dose-related elevation of blood NAD+ and NAD+ metabolites", "No consistent improvement in muscle mass, grip strength, glycaemic or lipid measures in pooled trial data"],
+    "sideEffects": ["Well tolerated in the trials pooled to date; adverse events reported were mild and none severe"]
+  },
+  "contraindications": [],
+  "interactions": [
+    "Consumes methyl groups during clearance of the nicotinamide it ultimately yields — the rationale behind the common practice of pairing NAD+ precursors with a methyl donor such as TMG. This pairing is mechanistically motivated rather than demonstrated to be necessary by trial data.",
+    "Theoretical concern about supplying NAD+ to an existing malignancy, since proliferating tumour cells are NAD+-avid. This is a mechanistic caution, not an observed clinical harm — worth raising with oncology rather than deciding alone."
+  ],
+  "evidence": {
+    "human": "This is one of the widest gaps between marketing and evidence in the whole database, and it is a specific gap rather than a general absence: the biomarker works and the outcomes do not follow. NMN reliably raises blood NAD+ in randomised trials — that part is not in dispute. What has not been shown is that this produces clinical benefit. A systematic review of 10 randomised controlled trials in 437 participants (mean age 58.0 years) examining physical performance found non-significantly improved performance parameters overall: grip strength moved from a pre-intervention mean of 29.9 kg to 30.5 kg with no statistically significant change, and skeletal muscle mass was essentially unchanged at 7.4 kg/m² before and after, with only scattered dose-related signals in walking and ventilatory measures at the higher (600–900 mg) doses. A systematic review with meta-analysis of randomised trials on glucose and lipid metabolism (12 studies, 513 participants) confirmed NMN elevates blood NAD+ but found most clinically relevant outcomes not significantly different from control, and its authors stated directly that an exaggeration of the benefits of NMN supplementation may exist in the field. A 2025 systematic review and meta-analysis in Journal of Cachexia, Sarcopenia and Muscle covering 10 RCTs of NMN and NR in adults over 60 concluded that current evidence does not support NMN and NR supplementation for preserving muscle mass and function in that group. The honest summary is: a real, replicated, dose-dependent biomarker effect, and no established clinical outcome benefit. Safety in trials to date has been good.",
+    "animal": "The rodent literature on NAD+ decline with age and on NMN reversing aspects of metabolic and vascular ageing is what generated the interest in the first place; it has not been recapitulated as clinical benefit in the human trials above.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established to a regulatory-label standard.",
+    "bioavailability": "Orally absorbed with a measurable rise in blood NAD+ within weeks; whether intact NMN or its degradation product nicotinamide riboside/nicotinamide is the species actually taken up by tissues is still debated and was not resolved to a citable standard during authoring.",
+    "metabolism": "Converted to NAD+ by NMNAT enzymes; the nicotinamide arising downstream is cleared largely by methylation.",
+    "elimination": "Not established to a regulatory-label standard."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials pooled in the systematic reviews above used roughly 150–1,200 mg/day; oral dosing up to 900 mg/day was reported as safe and well tolerated.",
+    "notes": "Where dose-related signals appeared at all, they were at the upper end (600–900 mg/day) — which is also the expensive end, and the signals were on secondary rather than primary outcomes."
+  },
+  "unknowns": [
+    "Whether raising blood NAD+ raises NAD+ in the tissues that matter, and whether those tissues were NAD+-limited to begin with.",
+    "Whether any clinical outcome — muscle function, metabolic health, biological age — improves durably. Current pooled data say no, but the trials are short (weeks to a few months) and mostly small.",
+    "Whether intact NMN is the absorbed species or whether it is degraded and re-synthesised, which determines whether NMN offers anything over cheaper precursors."
+  ],
+  "safetyNotes": "The safety record in trials is reassuring; the problem with NMN is not risk, it is cost relative to demonstrated benefit. Read any 'clinically proven' claim carefully: the proven part is the NAD+ number in the blood, not an outcome anyone would notice. Note also that the September 2025 FDA reversal is about lawful marketability, not efficacy — a regulatory permission is not evidence of benefit, and the two are routinely conflated in supplement copy.",
+  "references": [
+    { "title": "Improved Physical Performance Parameters in Patients Taking Nicotinamide Mononucleotide (NMN): A Systematic Review of Randomized Control Trials (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11365583/", "type": "systematic_review" },
+    { "title": "Efficacy of oral nicotinamide mononucleotide supplementation on glucose and lipid metabolism for adults: a systematic review with meta-analysis on randomized controlled trials (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/39116016/", "type": "meta_analysis" },
+    { "title": "The Effect of Nicotinamide Mononucleotide and Riboside on Skeletal Muscle Mass and Function: A Systematic Review and Meta-Analysis (PMC)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12022230/", "type": "meta_analysis" },
+    { "title": "FDA Declares Nicotinamide Mononucleotide Is a Dietary Supplement (Venable LLP, October 2025)", "url": "https://www.venable.com/insights/publications/2025/10/fda-declares-nicotinamide-mononucleotide-is", "type": "news_or_advocacy" },
+    { "title": "Novel food — Decisions terminating the procedure (European Commission, DG SANTE)", "url": "https://food.ec.europa.eu/food-safety/novel-food/decisions-terminating-procedure_en", "type": "regulatory_label" }
+  ],
+  "confidence": "medium",
+  "tags": ["nad-precursor", "longevity", "biomarker-only", "hype-gap", "contested-regulation", "otc"],
+  "lastVerified": "2026-08-05"
+}

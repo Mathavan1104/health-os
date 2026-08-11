@@ -1,0 +1,70 @@
+{
+  "id": "immsup",
+  "name": "Immunosuppressants",
+  "aliases": [
+    "tacrolimus",
+    "ciclosporin",
+    "cyclosporine",
+    "mycophenolate mofetil",
+    "methotrexate",
+    "azathioprine"
+  ],
+  "libraryRef": "immsup",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class spanning several unrelated chemical families (calcineurin inhibitors tacrolimus and ciclosporin, the antimetabolite mycophenolate, the antifolate methotrexate, and the purine analogue azathioprine), not a single chemical entity, so no single PubChem CID applies."
+  },
+  "class": "Immunosuppressants — calcineurin inhibitors, antimetabolites and antifolates",
+  "status": "prescription",
+  "researchStatus": "All approved and standard of care: calcineurin inhibitors and mycophenolate as transplant maintenance immunosuppression, methotrexate as an anchor drug in rheumatoid arthritis and psoriasis (and separately at far higher doses in oncology), azathioprine in autoimmune disease and transplant.",
+  "mechanism": "Three distinct mechanisms grouped under one clinical heading. Calcineurin inhibitors (tacrolimus, ciclosporin) bind immunophilins — FK-binding protein and cyclophilin respectively — and the resulting complex inhibits calcineurin, blocking transcription of IL-2 and other cytokine genes and so preventing T-cell activation and proliferation. Mycophenolate inhibits inosine monophosphate dehydrogenase, selectively starving lymphocytes of de novo purine synthesis. Methotrexate inhibits dihydrofolate reductase and downstream folate-dependent enzymes; at the low weekly doses used in rheumatology its anti-inflammatory effect is thought to involve adenosine release more than pure antifolate cytotoxicity. Azathioprine is a purine analogue whose active metabolites suppress lymphocyte proliferation.",
+  "targets": { "primary": ["Calcineurin (tacrolimus, ciclosporin)", "Inosine monophosphate dehydrogenase (mycophenolate)", "Dihydrofolate reductase (methotrexate)"], "secondary": ["FK-binding protein / cyclophilin (immunophilin binding)", "IL-2 gene transcription", "Xanthine oxidase pathway (azathioprine metabolite clearance)"] },
+  "receptors": [],
+  "pathways": ["Calcineurin–NFAT signalling", "De novo purine synthesis", "One-carbon/folate metabolism", "CYP3A4 and P-glycoprotein drug disposition"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Immune system (T lymphocytes)", "Kidney (calcineurin-inhibitor nephrotoxicity)", "Liver", "Bone marrow"],
+  "biomarkers": ["Drug trough levels", "Creatinine/eGFR", "LFTs", "CBC", "Magnesium and potassium (calcineurin inhibitors)"],
+  "diseases": ["Solid organ transplantation", "Rheumatoid arthritis", "Psoriasis", "Inflammatory bowel disease", "Systemic autoimmune disease"],
+  "effects": {
+    "expected": ["Suppression of T-cell-mediated immunity sufficient to prevent graft rejection or control autoimmune disease"],
+    "sideEffects": ["Nephrotoxicity (calcineurin inhibitors — acute creatinine rise may be reversible, chronic damage may not)", "Hepatotoxicity", "Myelosuppression", "Increased infection and malignancy risk", "Methotrexate: transaminase elevation, gastrointestinal intolerance, mucositis", "Tacrolimus: hyperglycaemia, tremor, electrolyte disturbance"]
+  },
+  "contraindications": ["Live attenuated vaccines during immunosuppressive therapy", "Pregnancy (methotrexate and mycophenolate are teratogenic)", "Azathioprine with allopurinol at unadjusted doses"],
+  "interactions": [
+    "ST JOHN'S WORT — CRITICAL, DOCUMENTED TRANSPLANT REJECTION. St John's Wort induces intestinal P-glycoprotein/MDR1 and both intestinal and hepatic CYP3A4, the exact disposition pathways that calcineurin inhibitors depend on. Case series in transplant recipients document consistently subtherapeutic ciclosporin concentrations during self-medication with St John's Wort, with acute rejection in an affected patient and return to therapeutic levels after stopping the herb (rated 'probable' on the Naranjo scale). This is not a theoretical interaction and it is the single most dangerous supplement combination in this record.",
+    "ALLOPURINOL + AZATHIOPRINE — CRITICAL. Allopurinol inhibits xanthine oxidase, the enzyme that clears azathioprine's active metabolite. Levels rise substantially and can cause profound, sometimes fatal bone marrow suppression. Safe co-prescription requires a large azathioprine dose reduction with close blood-count monitoring, or avoiding one of the two — a prescriber decision, never a self-adjustment.",
+    "METHOTREXATE + FOLATE — GENUINELY BIDIRECTIONAL, DEPENDS ON THE INDICATION. For low-dose weekly methotrexate in rheumatoid arthritis, a Cochrane review of six trials (up to 624 participants) found folic or folinic acid supplementation reduced abnormal serum transaminases by roughly 73% relative risk and gastrointestinal side effects by roughly 22%, without a statistically significant loss of methotrexate efficacy — here folate is part of standard therapy, not an interference. For high-dose methotrexate in oncology the calculus is different and folate supplementation could oppose the intended antineoplastic mechanism, so it must be an oncologist's call. This is the same distinction already recorded in the methylfolate entry, and it is the reason 'is folate safe with methotrexate?' has no single answer.",
+    "GRAPEFRUIT: patients on ciclosporin or tacrolimus should avoid grapefruit and grapefruit juice, which inhibit CYP3A4 and raise blood levels toward toxicity. Berberine is flagged in the app for the same mechanistic reason.",
+    "OTHER CYP3A4/P-gp MODULATORS: azole antifungals, macrolides and diltiazem raise calcineurin-inhibitor concentrations; phenytoin, carbamazepine and rifampin lower them. Given a narrow therapeutic index, either direction is clinically consequential.",
+    "IMMUNOSTIMULANT BOTANICALS (echinacea, ashwagandha, reishi, cordyceps): oppose the therapeutic intent of immunosuppression.",
+    "PROTON PUMP INHIBITORS: the omeprazole label notes PPIs may elevate and prolong serum methotrexate levels, primarily at high dose — a cross-link worth knowing if both entries apply."
+  ],
+  "evidence": {
+    "human": "Efficacy for graft survival and autoimmune disease control is established across decades of randomised and registry evidence, and therapeutic drug monitoring for calcineurin inhibitors is routine standard of care. The specific interaction claims here rest on different tiers and should not be flattened together: the methotrexate-folate question is answered by a Cochrane systematic review and meta-analysis of randomised trials; the St John's Wort rejection risk rests on human pharmacokinetic induction studies plus case reports and case series, which is weaker evidence in form but entirely convincing in mechanism and consequence; the allopurinol-azathioprine interaction is carried as a regulatory safety communication.",
+    "animal": "Not the primary evidence base for a class this well characterised in humans.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "No single value applies across this class — verify per agent. What matters practically is that the calcineurin inhibitors have a narrow therapeutic index and are dosed to measured whole-blood trough concentrations rather than to a fixed mg amount.",
+    "bioavailability": "Variable and formulation-sensitive for the calcineurin inhibitors; P-glycoprotein in the gut wall is a major determinant, which is why P-gp inducers and inhibitors move levels so much.",
+    "metabolism": "Tacrolimus and ciclosporin undergo extensive CYP3A4 metabolism and are P-glycoprotein substrates. Azathioprine's active metabolite is cleared via xanthine oxidase (the allopurinol interaction) with TPMT and NUDT15 genotype also governing toxicity risk.",
+    "elimination": "Agent-specific; renal function matters both as an elimination route and as a toxicity target for calcineurin inhibitors."
+  },
+  "dosing": { "rangesFromLiterature": "Not meaningfully expressible as a class range. Calcineurin inhibitors are dosed to target trough concentrations that are deliberately lowered as post-transplant time increases, to limit cumulative nephrotoxicity.", "notes": "Trough samples are drawn shortly before the next dose; consistency of timing and of formulation is part of the therapy, not an optional refinement." },
+  "unknowns": [
+    "Whether many commonly used botanicals affect calcineurin-inhibitor levels at all is simply untested — absence of a documented interaction here is absence of data, not evidence of safety.",
+    "Optimal long-term calcineurin-inhibitor exposure that balances rejection risk against chronic nephrotoxicity remains an active clinical question."
+  ],
+  "safetyNotes": "Treat this class as having extreme interaction sensitivity. The failure modes are asymmetric and severe in both directions: too little drug means graft rejection, too much means nephrotoxicity or marrow failure. Nothing — supplement, herb, juice or OTC medicine — should be added without the transplant or rheumatology team checking it first. Note that azathioprine also has its own separate entry in the personal-stack library.",
+  "references": [
+    { "title": "Calcineurin Inhibitors — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK558995/", "type": "review" },
+    { "title": "St John's Wort induces intestinal P-glycoprotein/MDR1 and intestinal and hepatic CYP3A4 (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/11180019/", "type": "primary_study" },
+    { "title": "St John's wort: a hidden risk for transplant patients (Progress in Transplantation, 2001 — PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/11871046/", "type": "case_report" },
+    { "title": "Folic acid and folinic acid for reducing side effects in patients receiving methotrexate for rheumatoid arthritis (Cochrane Database Syst Rev — PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/24737913/", "type": "meta_analysis" },
+    { "title": "Allopurinol: life-threatening interaction with azathioprine/mercaptopurine (Medsafe NZ Prescriber Update)", "url": "https://www.medsafe.govt.nz/profs/PUArticles/September2020/Allopurinol-life-threatening-interaction-azathioprine-mercaptopurine.html", "type": "regulatory_label" }
+  ],
+  "confidence": "high",
+  "tags": ["drug-class", "transplant", "calcineurin-inhibitor", "narrow-therapeutic-index", "cyp3a4", "p-glycoprotein", "st-johns-wort-critical", "methotrexate-folate", "prescription"],
+  "lastVerified": "2026-08-05"
+}

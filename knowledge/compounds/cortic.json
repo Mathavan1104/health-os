@@ -1,0 +1,67 @@
+{
+  "id": "cortic",
+  "name": "Corticosteroids (systemic glucocorticoids)",
+  "aliases": [
+    "prednisone",
+    "prednisolone",
+    "dexamethasone",
+    "methylprednisolone",
+    "hydrocortisone"
+  ],
+  "libraryRef": "cortic",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "This entry covers a drug class (prednisone, prednisolone, dexamethasone, methylprednisolone, hydrocortisone), not a single chemical entity, so no single PubChem CID applies."
+  },
+  "class": "Systemic glucocorticoids (glucocorticoid receptor agonists)",
+  "status": "prescription",
+  "researchStatus": "Approved and in continuous clinical use for decades across essentially every inflammatory and autoimmune specialty; also used as replacement therapy in adrenal insufficiency, where the framing is entirely different from the anti-inflammatory use described here.",
+  "mechanism": "Agonists at the cytosolic glucocorticoid receptor. The activated receptor complex translocates to the nucleus and both transactivates anti-inflammatory genes and, more importantly for the therapeutic effect, transrepresses pro-inflammatory transcription factors such as NF-κB and AP-1 — suppressing cytokine, chemokine and adhesion-molecule expression broadly rather than targeting one mediator. The same receptor drives the metabolic effects (gluconeogenesis, protein catabolism, altered fat distribution) and, via negative feedback on the hypothalamic-pituitary-adrenal axis, the suppression of endogenous cortisol production that makes abrupt withdrawal dangerous.",
+  "targets": { "primary": ["Glucocorticoid receptor (NR3C1)"], "secondary": ["NF-κB (transrepression)", "AP-1 (transrepression)", "Mineralocorticoid receptor (variable cross-reactivity by agent)"] },
+  "receptors": ["Glucocorticoid receptor", "Mineralocorticoid receptor (agent-dependent)"],
+  "pathways": ["NF-κB inflammatory signalling", "HPA axis negative feedback", "Hepatic gluconeogenesis", "Bone remodelling (osteoblast suppression)"],
+  "neurotransmitters": [],
+  "hormones": ["Cortisol (endogenous production suppressed)", "ACTH (suppressed)"],
+  "organs": ["Adrenal cortex (functional atrophy)", "Bone", "Pancreas/liver (glucose metabolism)", "Stomach (GI mucosal risk with NSAIDs)", "Immune system"],
+  "biomarkers": ["Glucose", "HbA1c", "Bone density (DEXA)", "Potassium", "Blood pressure"],
+  "diseases": ["Autoimmune and inflammatory disease (broad)", "Asthma and COPD exacerbations", "Transplant rejection prophylaxis", "Adrenal insufficiency (replacement dosing — a distinct use)"],
+  "effects": {
+    "expected": ["Rapid, broad suppression of inflammation and immune activation"],
+    "sideEffects": ["Hyperglycaemia", "Bone loss and fragility fracture", "HPA axis suppression / functional adrenal atrophy", "Hypertension and fluid retention", "Weight gain and altered fat distribution", "Insomnia, mood lability, and at higher doses psychiatric effects including psychosis", "Increased infection risk", "Cataracts, glaucoma, skin fragility, delayed wound healing"]
+  },
+  "contraindications": ["Systemic fungal infection", "Live attenuated vaccines during immunosuppressive dosing", "Abrupt discontinuation after prolonged therapy (a contraindicated action rather than a patient state)"],
+  "interactions": [
+    "NEVER STOP ABRUPTLY AFTER PROLONGED USE. Chronic glucocorticoid exposure suppresses the HPA axis and causes functional adrenal atrophy; the adrenal gland cannot immediately resume cortisol output. StatPearls notes that courses shorter than roughly 14–21 days generally do not require a taper, while longer courses need gradual tapering over roughly two months — with the honest caveat that no universally accepted optimal taper regimen exists. Withdrawal from a suppressed axis can precipitate adrenal crisis.",
+    "BONE: bone loss is one of the most reliable harms of chronic use — up to 40% of long-term users develop bone loss leading to fracture, with trabecular loss occurring as early as 6–12 months. The American College of Rheumatology's glucocorticoid-induced osteoporosis guideline addresses adults on long-term (≥3 months) treatment and recommends calcium and vitamin D for all, plus an antifracture agent (oral bisphosphonate preferred) at moderate-to-high fracture risk. This is the one place where a supplement (calcium + vitamin D) is part of the guideline rather than an interaction risk.",
+    "GLUCOSE: glucocorticoids cause a dose-dependent rise in fasting glucose with a larger postprandial effect, and worsen control in existing diabetes — they work directly against the metabolic aims of berberine, and against any glucose-lowering regimen.",
+    "NSAIDs AND ASPIRIN: additive gastrointestinal bleeding risk, consistent with the warnings already carried on those entries.",
+    "IMMUNOSTIMULANT BOTANICALS (echinacea, ashwagandha, reishi, cordyceps): work against the therapeutic intent of immunosuppressive dosing. This is a mechanistic opposition rather than a documented pharmacokinetic interaction.",
+    "CYP3A4: most systemic glucocorticoids are CYP3A4 substrates, so strong inhibitors (including grapefruit, some antifungals) raise exposure and strong inducers (St John's Wort, rifampin) lower it.",
+    "POTASSIUM: agents with mineralocorticoid activity promote potassium loss, which compounds with thiazide and loop diuretics."
+  ],
+  "evidence": {
+    "human": "Efficacy across inflammatory and autoimmune indications is long-established clinical practice supported by trials in each specialty. The adverse-effect profile is unusually well characterised and dose-stratified: StatPearls summarises thresholds such as prednisone ≥40 mg/day being considered high-dose, doses under 10 mg/day carrying minimal infection risk, and a roughly linear rise in infection risk with dose and duration. Skeletal harm is formalised in a GRADE-based clinical guideline (ACR 2017, updated 2022), which is the strongest evidence tier represented here for a harm rather than a benefit.",
+    "animal": "Not the primary evidence base; the glucocorticoid receptor mechanism was characterised long before the modern clinical trial literature and is not in dispute.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Varies substantially by agent, and biological (anti-inflammatory) duration exceeds plasma half-life — dexamethasone is long-acting and essentially free of mineralocorticoid effect, while hydrocortisone is short-acting with substantial mineralocorticoid activity. No single half-life applies to the class; verify per agent.",
+    "bioavailability": "Well absorbed orally for the common agents; prednisone is a prodrug requiring hepatic conversion to prednisolone, which matters in significant liver disease.",
+    "metabolism": "Hepatic, largely CYP3A4 for the synthetic agents.",
+    "elimination": "Renal excretion of metabolites."
+  },
+  "dosing": { "rangesFromLiterature": "Entirely indication- and agent-specific; the class does not have a meaningful single dose range. StatPearls uses prednisone ≥40 mg daily as the 'high-dose' threshold and describes several adverse effects as emerging above roughly 5–10 mg daily.", "notes": "Dosed in the morning to align with the endogenous cortisol rhythm and limit insomnia, and taken with food for gastric tolerance — matching the timing already recorded in the personal-stack entry." },
+  "unknowns": [
+    "There is no universally accepted optimal tapering regimen after prolonged therapy, which is stated explicitly in the StatPearls review rather than being an inference.",
+    "Individual susceptibility to HPA suppression at a given dose and duration is not reliably predictable without testing."
+  ],
+  "safetyNotes": "Two facts dominate this record. First, abrupt cessation after prolonged use can precipitate adrenal crisis — this is the reason a corticosteroid is never simply stopped, and it is not negotiable. Second, essentially every chronic harm (bone, glucose, infection, cataract, psychiatric) scales with cumulative dose and duration, so the clinically meaningful lever is exposure minimisation, negotiated with the prescriber, not supplement-based mitigation. Immunosuppressive dosing also makes live vaccines unsafe.",
+  "references": [
+    { "title": "Corticosteroid Adverse Effects — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK531462/", "type": "review" },
+    { "title": "Prednisone — StatPearls (NCBI Bookshelf)", "url": "https://www.ncbi.nlm.nih.gov/books/NBK534809/", "type": "review" },
+    { "title": "2017 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis (Buckley et al., Arthritis Rheumatol — PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/28585373/", "type": "clinical_guideline" }
+  ],
+  "confidence": "high",
+  "tags": ["drug-class", "glucocorticoid", "hpa-suppression", "bone-loss", "hyperglycaemia", "never-stop-abruptly", "prescription"],
+  "lastVerified": "2026-08-05"
+}

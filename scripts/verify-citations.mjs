@@ -32,7 +32,24 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
  *  non-browser agents even for pages that are perfectly real. Treat a 403 as
  *  INCONCLUSIVE rather than dead — deleting a valid citation because a
  *  publisher blocks bots would be a worse error than keeping it. */
-function classify(status){
+/** Hosts whose bot-protection returns a MISLEADING status for automated
+ *  requests. FDA in particular redirects blocked clients to
+ *  /apology_objects/abuse-detection-apology.html which then answers 404 —
+ *  so a naive check reports a perfectly live regulatory page as dead, and
+ *  running --fix would DELETE a valid FDA citation. Any final URL matching
+ *  these patterns is treated as inconclusive, never as dead. */
+const BOT_WALL_PATTERNS = [
+  /apology_objects/i,           // fda.gov abuse-detection redirect
+  /\/errors?\/bot/i,
+  /captcha/i,
+  /access[-_]denied/i
+];
+function isBotWall(finalUrl){
+  return !!finalUrl && BOT_WALL_PATTERNS.some(re => re.test(finalUrl));
+}
+
+function classify(status, finalUrl){
+  if (isBotWall(finalUrl)) return 'blocked';
   if (status >= 200 && status < 300) return 'ok';
   if (status === 403 || status === 401 || status === 429) return 'blocked';
   if (status >= 300 && status < 400) return 'ok';
@@ -50,7 +67,7 @@ async function check(url){
       res = await fetch(url, { method: 'GET', redirect: 'follow', signal: ctrl.signal,
         headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HealthOS-citation-check/1.0)', Range: 'bytes=0-2048' } });
     }
-    return { status: res.status, verdict: classify(res.status), finalUrl: res.url };
+    return { status: res.status, verdict: classify(res.status, res.url), finalUrl: res.url };
   } catch (e) {
     return { status: 0, verdict: e.name === 'AbortError' ? 'timeout' : 'dead', error: e.message };
   } finally { clearTimeout(timer); }
