@@ -1,0 +1,69 @@
+{
+  "id": "balan",
+  "name": "Beta-alanine",
+  "aliases": ["3-aminopropanoic acid", "CarnoSyn"],
+  "libraryRef": "balan",
+  "identifiers": {
+    "pubchemCID": 239,
+    "molecularFormula": "C3H7NO2",
+    "molecularWeight": "89.09",
+    "inchiKey": "UCMIRNVEIXFBKS-UHFFFAOYSA-N",
+    "iupacName": "3-aminopropanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Non-proteinogenic beta-amino acid; carnosine precursor",
+  "status": "otc",
+  "researchStatus": "One of the few ergogenic aids with a well-defined mechanism and a narrow, replicable effect window. Meta-analyses support benefit in high-intensity efforts lasting roughly one to four minutes, with weaker or absent effects outside that window — recent systematic reviews find no ergogenic effect on repeated sprint ability, which is consistent with the mechanism rather than a contradiction of it.",
+  "mechanism": "Beta-alanine is the RATE-LIMITING substrate for carnosine synthesis in skeletal muscle — the enzyme carnosine synthase is not saturated at normal dietary beta-alanine levels, whereas its other substrate histidine is abundant. Supplementing therefore raises muscle carnosine, and carnosine acts as an intramuscular pH buffer, resisting the acidification that accompanies glycolytic ATP production. This explains the effect window precisely: efforts too short to accumulate protons (a single sprint) and efforts fuelled aerobically (long endurance) do not depend on intracellular buffering, so nothing improves. The compound is a buffer, not a stimulant, and it does nothing acutely — muscle carnosine takes weeks to load.",
+  "targets": { "primary": ["Carnosine synthase (as rate-limiting substrate)"], "secondary": ["Intramuscular pH buffering via carnosine", "Sensory nerve endings (paraesthesia side effect)"] },
+  "receptors": ["MrgprD (implicated in the characteristic tingling)"],
+  "pathways": ["Carnosine biosynthesis", "Intracellular pH buffering", "Anaerobic glycolysis (indirectly supported)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Peripheral sensory nerves (paraesthesia)"],
+  "biomarkers": ["Muscle carnosine content (research setting, MRS)", "Time to exhaustion at high intensity", "Blood lactate at matched workloads"],
+  "diseases": ["None — used for performance rather than disease"],
+  "effects": {
+    "expected": ["Improved performance in high-intensity efforts lasting roughly 1-4 minutes", "Increased muscle carnosine after several weeks of consistent loading", "No acute effect whatsoever — the benefit is entirely from accumulated muscle content"],
+    "sideEffects": ["Paraesthesia — harmless tingling of the face, neck and hands, dose-dependent and the most common complaint", "Gastrointestinal upset at large single doses"]
+  },
+  "contraindications": ["No established contraindications; caution is warranted only where the paraesthesia would be distressing"],
+  "interactions": [
+    "SODIUM BICARBONATE IS THE MECHANISTICALLY COHERENT PAIRING, and it is a genuine case of complementary rather than duplicated action: beta-alanine buffers INTRAcellularly via carnosine while bicarbonate buffers EXTRAcellularly in blood. Trials of the combination exist and the rationale is sound, though whether the combined effect exceeds either alone is not firmly settled.",
+    "Taurine competes with beta-alanine for the same transporter (TauT), so chronic high-dose beta-alanine may reduce taurine uptake. This is well documented in animals and less clear in humans, but it is worth knowing since taurine has its own record in this library and the two are frequently stacked.",
+    "Creatine is commonly combined; the mechanisms are independent — phosphocreatine for immediate energy, carnosine for buffering — so this is additive rather than interacting. Both appear in this app's training protocol.",
+    "No known drug interactions; it is an amino acid handled by ordinary metabolism, not by hepatic drug-metabolising enzymes.",
+    "The paraesthesia is dose-dependent, so splitting the daily dose or using sustained-release forms mitigates it without changing the outcome."
+  ],
+  "evidence": {
+    "human": "Meta-analyses support improved high-intensity exercise capacity concentrated in the 1-4 minute domain. Recent systematic reviews find no ergogenic effect on repeated sprint ability, and effects in trained athletes are smaller than in untrained. Muscle carnosine loading is directly demonstrated by magnetic resonance spectroscopy.",
+    "animal": "Establishes the transporter competition with taurine and the carnosine synthesis pathway.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Plasma beta-alanine is cleared within hours, which is irrelevant to its action — what matters is muscle carnosine, which accumulates over weeks and then washes out slowly over many weeks after stopping.",
+    "bioavailability": "Well absorbed orally. Large single doses raise plasma concentration sharply, which is what triggers the paraesthesia; split or sustained-release dosing achieves the same loading with less of it.",
+    "metabolism": "Incorporated into carnosine in skeletal muscle by carnosine synthase.",
+    "elimination": "Renal for the unincorporated fraction."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Loading protocols in trials commonly use roughly 3.2-6.4 g/day for 4-12 weeks, usually split into smaller doses to limit paraesthesia. Total accumulated intake matters more than daily dose within that range.",
+    "notes": "This is a LOADING compound, not a pre-workout one — taking it before training does nothing, because the benefit comes from muscle carnosine built up over weeks. Split doses to avoid tingling. Washout after stopping is slow, so an occasional missed day is unimportant. Expect benefit only in the 1-4 minute effort window; if the training demand sits outside that, the compound has no mechanism to help."
+  },
+  "unknowns": [
+    "Whether the taurine transporter competition is clinically meaningful in humans at typical doses is unresolved.",
+    "Optimal maintenance dosing after loading is not well established.",
+    "Long-term effects of sustained elevated muscle carnosine are uncharacterised.",
+    "Whether the bicarbonate combination is genuinely additive in practice remains contested."
+  ],
+  "safetyNotes": "Very safe, with paraesthesia the only common effect and a harmless one. The practical failure modes are conceptual rather than medical: taking it as a pre-workout (it does nothing acutely), abandoning it before the loading period completes, or expecting benefit in efforts outside the 1-4 minute window where intracellular buffering is not the limiting factor.",
+  "references": [
+    { "title": "Effect of Beta-Alanine Supplementation on Maximal Intensity Exercise in Trained individuals (International Journal of Sport Nutrition and Exercise Metabolism)", "url": "https://pubmed.ncbi.nlm.nih.gov/39032921/", "type": "meta_analysis" },
+    { "title": "No ergogenic effect of beta-alanine on repeated sprint ability: a systematic review (Frontiers in Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/41971372/", "type": "systematic_review" },
+    { "title": "Beta-alanine — PubChem Compound Summary (CID 239)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/239", "type": "database" }
+  ],
+  "confidence": "high",
+  "tags": ["amino-acid", "ergogenic", "carnosine", "ph-buffer", "loading-compound", "paraesthesia", "taurine-transporter"],
+  "lastVerified": "2026-08-11"
+}

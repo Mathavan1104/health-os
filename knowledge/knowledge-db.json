@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 74,
+  "compoundCount": 79,
   "compounds": [
     {
       "id": "agpc",
@@ -100,6 +100,146 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "ala",
+      "name": "Alpha-lipoic acid",
+      "aliases": [
+        "thioctic acid",
+        "ALA",
+        "R-lipoic acid"
+      ],
+      "libraryRef": "ala",
+      "identifiers": {
+        "pubchemCID": 864,
+        "molecularFormula": "C8H14O2S2",
+        "molecularWeight": "206.3",
+        "inchiKey": "AGBQKNBQESQNJD-UHFFFAOYSA-N",
+        "iupacName": "5-(dithiolan-3-yl)pentanoic acid",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Organosulfur cofactor; amphipathic antioxidant",
+      "status": "otc",
+      "researchStatus": "Used as a prescription medicine for diabetic polyneuropathy in some countries (notably Germany) and sold as a supplement elsewhere. Randomised trials support symptomatic improvement in diabetic neuropathy, particularly intravenously; oral evidence is weaker and critical reviews have questioned how durable and clinically meaningful the effect is.",
+      "mechanism": "Endogenously it is a covalently bound cofactor for mitochondrial dehydrogenase complexes including pyruvate dehydrogenase — but that pool is protein-bound and not what a supplement affects. Supplemental free alpha-lipoic acid acts instead as an antioxidant, and it is unusual in being AMPHIPATHIC: soluble in both water and lipid, so it operates in aqueous cytosol and lipid membranes alike, unlike vitamin C (aqueous only) or vitamin E (lipid only). It also regenerates other antioxidants — vitamin C, vitamin E, glutathione — which is why it is described as a 'universal antioxidant'. It chelates metals, and it activates AMPK, which is the basis of its metabolic claims.",
+      "targets": {
+        "primary": [
+          "Reactive oxygen species (direct scavenging)",
+          "Antioxidant regeneration — vitamin C, vitamin E, glutathione"
+        ],
+        "secondary": [
+          "AMPK",
+          "Metal chelation",
+          "Mitochondrial dehydrogenase complexes (endogenous, protein-bound form)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Antioxidant defence and redox cycling",
+        "AMPK signalling",
+        "Mitochondrial energy metabolism",
+        "Glutathione recycling"
+      ],
+      "neurotransmitters": [],
+      "hormones": [
+        "Insulin (improved sensitivity reported)",
+        "Thyroid hormones (T4 to T3 conversion — see interactions)"
+      ],
+      "organs": [
+        "Peripheral nerves",
+        "Liver",
+        "Skeletal muscle",
+        "Thyroid (indirect)"
+      ],
+      "biomarkers": [
+        "Neuropathy symptom scores (TSS, NIS)",
+        "Fasting glucose and HbA1c",
+        "Oxidative stress markers",
+        "Thyroid function tests where relevant"
+      ],
+      "diseases": [
+        "Diabetic peripheral neuropathy",
+        "Insulin resistance",
+        "Metabolic syndrome (adjunct)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced neuropathic symptoms — burning, paraesthesia, numbness — in diabetic polyneuropathy",
+          "Modest improvements in insulin sensitivity and glycaemic markers",
+          "Antioxidant regeneration across both aqueous and lipid compartments"
+        ],
+        "sideEffects": [
+          "Nausea and gastrointestinal upset",
+          "Skin rash",
+          "Hypoglycaemia when combined with antidiabetic therapy",
+          "Insulin autoimmune syndrome — rare, and notably associated with certain HLA types more common in East Asian populations",
+          "Reduced thiamine status with chronic use"
+        ]
+      },
+      "contraindications": [
+        "Thiamine deficiency, including in alcohol use disorder, where it can precipitate or worsen deficiency",
+        "Caution in thyroid disease (see interactions)"
+      ],
+      "interactions": [
+        "ANTIDIABETIC AGENTS ARE THE MAIN CLINICAL INTERACTION. Alpha-lipoic acid lowers glucose independently, so combined with insulin or oral hypoglycaemics it can produce hypoglycaemia. This matters more than usual because its principal indication — diabetic neuropathy — guarantees the combination is common.",
+        "THYROID: it may inhibit peripheral conversion of T4 to T3. Given this app is built around a thyroid-centred profile, that is worth flagging specifically — someone on levothyroxine relies on that conversion, and reduced conversion could blunt their replacement without the TSH picture being obvious.",
+        "THIAMINE: chronic use is associated with reduced thiamine status, and in thiamine-deficient individuals this is a genuine hazard rather than a nutritional footnote.",
+        "It CHELATES METALS, so iron, magnesium, zinc and calcium supplements should be separated in time — another entry in this app's recurring supplement-timing theme alongside magnesium, psyllium and ciprofloxacin.",
+        "Chemotherapy and radiotherapy: as with other high-dose antioxidants, theoretical interference with treatments relying on oxidative mechanisms. Unresolved, and a supervised-only decision.",
+        "Biotin: structurally related, and very high doses may compete, though clinical relevance is unclear."
+      ],
+      "evidence": {
+        "human": "Randomised trials support symptomatic improvement in diabetic polyneuropathy, with intravenous administration better supported than oral. Critical reviews have questioned the durability and clinical significance of oral treatment effects. Meta-analyses report modest improvements in glycaemic and biochemical parameters. Evidence outside diabetes-related indications is considerably weaker.",
+        "animal": "Extensive work on antioxidant mechanisms, AMPK activation and nerve function.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short — around 30 minutes, with rapid clearance, which is one reason intravenous dosing performs better in trials than oral.",
+        "bioavailability": "Roughly 30% orally and reduced substantially by food, which is why it is taken on an empty stomach. The R-enantiomer is the biologically active form; racemic products contain both, so an R-only product at the same milligram figure delivers more active compound.",
+        "metabolism": "Hepatic beta-oxidation and methylation.",
+        "elimination": "Renal as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Neuropathy trials commonly use around 600 mg/day orally; intravenous protocols use comparable doses over shorter courses. Metabolic studies range more widely.",
+        "notes": "Take on an empty stomach — food markedly reduces absorption. Check whether a product is racemic or R-only, since the labelled milligrams are not comparable between the two. Anyone on glucose-lowering medication should be alert to hypoglycaemia, and anyone on thyroid replacement should be aware of the T4-to-T3 conversion concern. Separate from mineral supplements given the chelation."
+      },
+      "unknowns": [
+        "Whether oral dosing achieves clinically meaningful and durable benefit in neuropathy, as opposed to intravenous, remains contested.",
+        "The magnitude and clinical relevance of the T4-to-T3 conversion effect in humans is not well quantified — which matters given how often it is stacked with thyroid medication.",
+        "Whether R-only formulations are clinically superior to racemic, rather than merely more potent per milligram, is not established.",
+        "Long-term safety of chronic high-dose use is uncharacterised."
+      ],
+      "safetyNotes": "Generally well tolerated, with three things that deserve specific attention rather than a generic caution. Hypoglycaemia risk when combined with diabetes medication is real and the combination is near-universal in its main indication. The thiamine-depletion effect is dangerous specifically in people already deficient. And the possible inhibition of T4-to-T3 conversion is worth raising with a clinician if thyroid replacement is part of the picture.",
+      "references": [
+        {
+          "title": "Thioctic acid for patients with symptomatic diabetic polyneuropathy: a critical review (Treatments in Endocrinology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16026113/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Effectiveness of alpha lipoic acid supplementation on biochemical and clinical parameters (Diabetes & Metabolic Syndrome)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41619689/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Alpha-lipoic acid — PubChem Compound Summary (CID 864)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/864",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "antioxidant",
+        "amphipathic",
+        "diabetic-neuropathy",
+        "ampk",
+        "hypoglycaemia-risk",
+        "thiamine-depletion",
+        "thyroid-conversion",
+        "chelation"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "allopu",
@@ -222,6 +362,137 @@
         "hla-b5801",
         "hypersensitivity",
         "critical-interaction"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "apige",
+      "name": "Apigenin",
+      "aliases": [
+        "4',5,7-trihydroxyflavone",
+        "chamomile flavonoid"
+      ],
+      "libraryRef": "apige",
+      "identifiers": {
+        "pubchemCID": 5280443,
+        "molecularFormula": "C15H10O5",
+        "molecularWeight": "270.24",
+        "inchiKey": "KZNIFHPLKGYRTM-UHFFFAOYSA-N",
+        "iupacName": "5,7-dihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Flavone (flavonoid); benzodiazepine-site GABA-A ligand",
+      "status": "otc",
+      "researchStatus": "The receptor pharmacology is genuinely well characterised — apigenin was identified as a central benzodiazepine receptor ligand in chamomile and the binding is documented in peer-reviewed pharmacology. What is NOT established is that oral supplementation produces meaningful sedation in humans: there are essentially no randomised trials of isolated apigenin for sleep, and its bioavailability is poor. The popularity of this compound substantially outruns its human evidence.",
+      "mechanism": "Binds the benzodiazepine site of the GABA-A receptor as a LOW-AFFINITY LIGAND, and this detail matters more than the headline. Its affinity is orders of magnitude below that of a benzodiazepine drug, and its intrinsic activity is weak — reported as a partial agonist or even antagonist depending on subunit composition and assay. So describing it as 'natural benzodiazepine' is misleading in both directions: it is far too weak to act like one, and its behaviour at the site is not uniformly agonist. Separately it inhibits CYP enzymes, has antioxidant activity, and inhibits CD38 — the last being the basis of its inclusion in NAD-focused longevity stacks rather than its sleep use.",
+      "targets": {
+        "primary": [
+          "GABA-A receptor benzodiazepine site (low-affinity ligand)"
+        ],
+        "secondary": [
+          "CD38 (inhibition — NAD-sparing rationale)",
+          "CYP1A2, CYP2C9, CYP3A4 (inhibition)",
+          "Monoamine oxidase (weak)"
+        ]
+      },
+      "receptors": [
+        "GABA-A receptor"
+      ],
+      "pathways": [
+        "GABAergic neurotransmission",
+        "NAD+ metabolism (via CD38 inhibition)",
+        "Antioxidant defence"
+      ],
+      "neurotransmitters": [
+        "GABA"
+      ],
+      "hormones": [],
+      "organs": [
+        "Brain",
+        "Liver (CYP inhibition — the main interaction site)"
+      ],
+      "biomarkers": [
+        "Subjective sleep quality",
+        "Sleep latency",
+        "NAD+ levels (research setting)"
+      ],
+      "diseases": [
+        "Insomnia and anxiety (traditional use via chamomile; weak evidence for isolated apigenin)"
+      ],
+      "effects": {
+        "expected": [
+          "Mild anxiolytic or sedative effect, largely extrapolated from chamomile and receptor pharmacology rather than demonstrated for the isolated compound",
+          "CD38 inhibition supporting NAD+ availability (mechanistic, not clinically demonstrated)"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Sedation",
+          "Possible additive sedation with other GABAergic agents",
+          "Interaction risk via CYP inhibition is the more likely practical problem than any direct effect"
+        ]
+      },
+      "contraindications": [
+        "Caution in pregnancy — chamomile has traditional emmenagogue associations and safety is not established",
+        "Chamomile/Asteraceae allergy where sourced from chamomile extract"
+      ],
+      "interactions": [
+        "CYP INHIBITION IS THE MOST LIKELY REAL-WORLD EFFECT OF THIS COMPOUND. Apigenin inhibits CYP1A2, CYP2C9 and CYP3A4 in vitro, which means it could raise levels of a wide range of medications. Given its own sedative effect is weak and unproven in humans while its enzyme inhibition is well documented, the interaction potential is arguably more clinically relevant than the intended effect — an inversion worth stating plainly.",
+        "GABAergic agents — benzodiazepines, z-drugs, alcohol, ashwagandha — are theoretically additive, though apigenin's low affinity limits how much it can contribute.",
+        "It appears in this app's sleep protocol alongside magnesium glycinate, glycine and theanine. There is no pharmacokinetic conflict between them, but the combined subjective effect is what the user experiences, and apigenin is the weakest-evidenced member of that group.",
+        "Warfarin: CYP2C9 inhibition is a plausible route to raised INR, so this warrants attention rather than assumption.",
+        "CD38 inhibition is the rationale for pairing it with NMN or NR in longevity stacks — a mechanistic rationale, not a demonstrated clinical synergy, and it should be labelled as such."
+      ],
+      "evidence": {
+        "human": "Essentially no randomised controlled trials of isolated apigenin for sleep or anxiety. The human-adjacent evidence is for chamomile preparations, which contain apigenin among many constituents — attributing chamomile's effects to apigenin alone is an inference, not a finding.",
+        "animal": "Well-characterised receptor pharmacology: apigenin was identified as a central benzodiazepine receptor ligand from Matricaria chamomilla, with anxiolytic effects demonstrated in animal models and binding characterised in vitro.",
+        "level": "animal_only"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not well characterised in humans for the isolated compound.",
+        "bioavailability": "POOR — extensive first-pass glucuronidation and sulfation, plus low water solubility. This is the central problem with the sleep claim: brain concentrations achievable from an oral capsule are likely far below those producing effects in the receptor and animal studies, so the pharmacology may simply not apply to the supplement.",
+        "metabolism": "Extensive phase II conjugation; also metabolised by gut microbiota.",
+        "elimination": "Renal and faecal as conjugates."
+      },
+      "dosing": {
+        "rangesFromLiterature": "No established dose — human trials of the isolated compound for sleep are lacking. Supplement products commonly supply 50 mg, a figure that appears to derive from product convention rather than from trial evidence.",
+        "notes": "Set expectations against the actual evidence: this is a compound with excellent receptor pharmacology, poor bioavailability, and no human sleep trials. If it helps, that is a reasonable outcome to notice; it is not something the literature predicts. The more concrete consideration is CYP inhibition alongside other medications."
+      },
+      "unknowns": [
+        "Whether oral apigenin reaches brain concentrations sufficient for GABA-A effects is unresolved and is the question the whole sleep use rests on.",
+        "Whether chamomile's traditional calming effect is attributable to apigenin or to other constituents is not established.",
+        "The clinical significance of its CYP inhibition at supplemental doses is unquantified in humans.",
+        "Whether CD38 inhibition meaningfully affects NAD+ levels in people is mechanistic speculation at this stage."
+      ],
+      "safetyNotes": "Low direct risk, and the honest framing is that its best-documented pharmacological action at achievable doses may be CYP inhibition rather than sedation. That inverts the usual supplement caution: the thing to watch is not the effect you are taking it for, but its potential to raise the levels of medicines you are taking for something else. In this app's sleep protocol it sits alongside better-evidenced options — glycine and theanine both have human trials, apigenin does not.",
+      "references": [
+        {
+          "title": "Apigenin, a component of Matricaria recutita flowers, is a central benzodiazepine receptor ligand (Planta Medica)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7617761/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Anxiolytic natural and synthetic flavonoid ligands of the central benzodiazepine receptor (Pharmacology Biochemistry and Behavior)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9408191/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Pharmacological profile of apigenin, a flavonoid isolated from Matricaria chamomilla (Biochemical Pharmacology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10751547/",
+          "type": "primary_study"
+        }
+      ],
+      "confidence": "low",
+      "tags": [
+        "flavonoid",
+        "gaba-a",
+        "benzodiazepine-site",
+        "sleep",
+        "chamomile",
+        "cyp-inhibition",
+        "poor-bioavailability",
+        "cd38",
+        "weak-human-evidence"
       ],
       "lastVerified": "2026-08-11"
     },
@@ -693,6 +964,130 @@
         "chronic-dosing",
         "gi-tolerance",
         "thyroid-theoretical"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "balan",
+      "name": "Beta-alanine",
+      "aliases": [
+        "3-aminopropanoic acid",
+        "CarnoSyn"
+      ],
+      "libraryRef": "balan",
+      "identifiers": {
+        "pubchemCID": 239,
+        "molecularFormula": "C3H7NO2",
+        "molecularWeight": "89.09",
+        "inchiKey": "UCMIRNVEIXFBKS-UHFFFAOYSA-N",
+        "iupacName": "3-aminopropanoic acid",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Non-proteinogenic beta-amino acid; carnosine precursor",
+      "status": "otc",
+      "researchStatus": "One of the few ergogenic aids with a well-defined mechanism and a narrow, replicable effect window. Meta-analyses support benefit in high-intensity efforts lasting roughly one to four minutes, with weaker or absent effects outside that window — recent systematic reviews find no ergogenic effect on repeated sprint ability, which is consistent with the mechanism rather than a contradiction of it.",
+      "mechanism": "Beta-alanine is the RATE-LIMITING substrate for carnosine synthesis in skeletal muscle — the enzyme carnosine synthase is not saturated at normal dietary beta-alanine levels, whereas its other substrate histidine is abundant. Supplementing therefore raises muscle carnosine, and carnosine acts as an intramuscular pH buffer, resisting the acidification that accompanies glycolytic ATP production. This explains the effect window precisely: efforts too short to accumulate protons (a single sprint) and efforts fuelled aerobically (long endurance) do not depend on intracellular buffering, so nothing improves. The compound is a buffer, not a stimulant, and it does nothing acutely — muscle carnosine takes weeks to load.",
+      "targets": {
+        "primary": [
+          "Carnosine synthase (as rate-limiting substrate)"
+        ],
+        "secondary": [
+          "Intramuscular pH buffering via carnosine",
+          "Sensory nerve endings (paraesthesia side effect)"
+        ]
+      },
+      "receptors": [
+        "MrgprD (implicated in the characteristic tingling)"
+      ],
+      "pathways": [
+        "Carnosine biosynthesis",
+        "Intracellular pH buffering",
+        "Anaerobic glycolysis (indirectly supported)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Skeletal muscle",
+        "Peripheral sensory nerves (paraesthesia)"
+      ],
+      "biomarkers": [
+        "Muscle carnosine content (research setting, MRS)",
+        "Time to exhaustion at high intensity",
+        "Blood lactate at matched workloads"
+      ],
+      "diseases": [
+        "None — used for performance rather than disease"
+      ],
+      "effects": {
+        "expected": [
+          "Improved performance in high-intensity efforts lasting roughly 1-4 minutes",
+          "Increased muscle carnosine after several weeks of consistent loading",
+          "No acute effect whatsoever — the benefit is entirely from accumulated muscle content"
+        ],
+        "sideEffects": [
+          "Paraesthesia — harmless tingling of the face, neck and hands, dose-dependent and the most common complaint",
+          "Gastrointestinal upset at large single doses"
+        ]
+      },
+      "contraindications": [
+        "No established contraindications; caution is warranted only where the paraesthesia would be distressing"
+      ],
+      "interactions": [
+        "SODIUM BICARBONATE IS THE MECHANISTICALLY COHERENT PAIRING, and it is a genuine case of complementary rather than duplicated action: beta-alanine buffers INTRAcellularly via carnosine while bicarbonate buffers EXTRAcellularly in blood. Trials of the combination exist and the rationale is sound, though whether the combined effect exceeds either alone is not firmly settled.",
+        "Taurine competes with beta-alanine for the same transporter (TauT), so chronic high-dose beta-alanine may reduce taurine uptake. This is well documented in animals and less clear in humans, but it is worth knowing since taurine has its own record in this library and the two are frequently stacked.",
+        "Creatine is commonly combined; the mechanisms are independent — phosphocreatine for immediate energy, carnosine for buffering — so this is additive rather than interacting. Both appear in this app's training protocol.",
+        "No known drug interactions; it is an amino acid handled by ordinary metabolism, not by hepatic drug-metabolising enzymes.",
+        "The paraesthesia is dose-dependent, so splitting the daily dose or using sustained-release forms mitigates it without changing the outcome."
+      ],
+      "evidence": {
+        "human": "Meta-analyses support improved high-intensity exercise capacity concentrated in the 1-4 minute domain. Recent systematic reviews find no ergogenic effect on repeated sprint ability, and effects in trained athletes are smaller than in untrained. Muscle carnosine loading is directly demonstrated by magnetic resonance spectroscopy.",
+        "animal": "Establishes the transporter competition with taurine and the carnosine synthesis pathway.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Plasma beta-alanine is cleared within hours, which is irrelevant to its action — what matters is muscle carnosine, which accumulates over weeks and then washes out slowly over many weeks after stopping.",
+        "bioavailability": "Well absorbed orally. Large single doses raise plasma concentration sharply, which is what triggers the paraesthesia; split or sustained-release dosing achieves the same loading with less of it.",
+        "metabolism": "Incorporated into carnosine in skeletal muscle by carnosine synthase.",
+        "elimination": "Renal for the unincorporated fraction."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Loading protocols in trials commonly use roughly 3.2-6.4 g/day for 4-12 weeks, usually split into smaller doses to limit paraesthesia. Total accumulated intake matters more than daily dose within that range.",
+        "notes": "This is a LOADING compound, not a pre-workout one — taking it before training does nothing, because the benefit comes from muscle carnosine built up over weeks. Split doses to avoid tingling. Washout after stopping is slow, so an occasional missed day is unimportant. Expect benefit only in the 1-4 minute effort window; if the training demand sits outside that, the compound has no mechanism to help."
+      },
+      "unknowns": [
+        "Whether the taurine transporter competition is clinically meaningful in humans at typical doses is unresolved.",
+        "Optimal maintenance dosing after loading is not well established.",
+        "Long-term effects of sustained elevated muscle carnosine are uncharacterised.",
+        "Whether the bicarbonate combination is genuinely additive in practice remains contested."
+      ],
+      "safetyNotes": "Very safe, with paraesthesia the only common effect and a harmless one. The practical failure modes are conceptual rather than medical: taking it as a pre-workout (it does nothing acutely), abandoning it before the loading period completes, or expecting benefit in efforts outside the 1-4 minute window where intracellular buffering is not the limiting factor.",
+      "references": [
+        {
+          "title": "Effect of Beta-Alanine Supplementation on Maximal Intensity Exercise in Trained individuals (International Journal of Sport Nutrition and Exercise Metabolism)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39032921/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "No ergogenic effect of beta-alanine on repeated sprint ability: a systematic review (Frontiers in Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41971372/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Beta-alanine — PubChem Compound Summary (CID 239)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/239",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "amino-acid",
+        "ergogenic",
+        "carnosine",
+        "ph-buffer",
+        "loading-compound",
+        "paraesthesia",
+        "taurine-transporter"
       ],
       "lastVerified": "2026-08-11"
     },
@@ -1737,6 +2132,136 @@
         "membrane-synthesis",
         "stroke",
         "cholinergic-load"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "citrul",
+      "name": "L-citrulline",
+      "aliases": [
+        "citrulline",
+        "citrulline malate"
+      ],
+      "libraryRef": "citrul",
+      "identifiers": {
+        "pubchemCID": 9750,
+        "molecularFormula": "C6H13N3O3",
+        "molecularWeight": "175.19",
+        "inchiKey": "RHGKLRLOHDJJDR-BYPYZUCNSA-N",
+        "iupacName": "(2S)-2-amino-5-(carbamoylamino)pentanoic acid",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Non-proteinogenic amino acid; arginine precursor and nitric oxide substrate",
+      "status": "otc",
+      "researchStatus": "Supported for modest blood pressure and endothelial function improvements, with recent systematic reviews describing vascular effects in healthy adults as largely small. Exercise performance evidence is mixed and weaker than marketing suggests. The pharmacokinetic rationale for using it instead of arginine is, however, unusually solid.",
+      "mechanism": "The interesting fact is why citrulline beats arginine at raising arginine. Oral L-arginine is extensively degraded by arginase in the gut wall and liver during first pass, so much of a dose never reaches circulation. L-citrulline BYPASSES that entirely: it is not an arginase substrate, escapes first-pass metabolism, is taken up by the kidney and converted there to arginine — so oral citrulline raises plasma arginine MORE effectively than oral arginine itself. That arginine then serves as substrate for nitric oxide synthase, producing NO and consequent vasodilation. Citrulline malate additionally supplies malate, a citric acid cycle intermediate, which is the (weaker) rationale behind the fatigue claims.",
+      "targets": {
+        "primary": [
+          "Nitric oxide synthase (via arginine substrate supply)"
+        ],
+        "secondary": [
+          "Urea cycle",
+          "Malate — citric acid cycle intermediate, in the malate salt form"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Nitric oxide synthesis",
+        "Urea cycle",
+        "Endothelial vasodilation",
+        "Citric acid cycle (malate form)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Vascular endothelium",
+        "Kidney (site of conversion to arginine)",
+        "Skeletal muscle",
+        "Liver (urea cycle)"
+      ],
+      "biomarkers": [
+        "Blood pressure",
+        "Flow-mediated dilation",
+        "Plasma arginine and citrulline",
+        "Exercise performance measures"
+      ],
+      "diseases": [
+        "Hypertension (adjunct)",
+        "Endothelial dysfunction",
+        "Erectile dysfunction (limited evidence)"
+      ],
+      "effects": {
+        "expected": [
+          "Modest reductions in blood pressure",
+          "Improved endothelial function measures, with recent reviews describing effects in healthy adults as small",
+          "Possible reduction in muscle soreness; performance effects are inconsistent across trials"
+        ],
+        "sideEffects": [
+          "Very well tolerated",
+          "Mild gastrointestinal upset at higher doses",
+          "Notably free of the GI distress that limits high-dose arginine"
+        ]
+      },
+      "contraindications": [
+        "Caution with medications or conditions where further vasodilation or blood-pressure lowering is undesirable"
+      ],
+      "interactions": [
+        "PDE5 INHIBITORS ARE THE INTERACTION TO TAKE SERIOUSLY. Tadalafil, sildenafil and similar act on the SAME nitric oxide pathway downstream — they prevent cGMP breakdown while citrulline increases NO production upstream. Additive hypotension is a genuine mechanistic concern, and tadalafil is in this app's library, so the pairing is realistic rather than hypothetical.",
+        "NITRATES (nitroglycerin, isosorbide) are the same mechanism again and combining NO donors with an NO precursor risks significant hypotension.",
+        "Antihypertensives: additive blood-pressure reduction, usually modest but worth knowing.",
+        "Dietary nitrate (beetroot, leafy greens) reaches nitric oxide by a DIFFERENT route — the nitrate-nitrite-NO pathway rather than NOS — so the two are complementary rather than redundant, and additive on the vasodilatory outcome.",
+        "Arginine: taking both is largely redundant, since citrulline's whole advantage is that it raises arginine more efficiently than arginine does.",
+        "No CYP-mediated interactions; it is an amino acid on ordinary metabolic pathways."
+      ],
+      "evidence": {
+        "human": "Randomised trials and systematic reviews support modest blood pressure and endothelial function improvements, though recent reviews characterise the vascular effects in healthy adults as largely small. The superior plasma arginine response versus oral arginine is well demonstrated pharmacokinetically. Exercise performance findings are inconsistent, with citrulline malate trials more favourable than pure citrulline and dose/timing varying widely.",
+        "animal": "Supports the NO pathway mechanism and renal conversion; the human pharmacokinetic evidence is the decisive part.",
+        "level": "systematic_review"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Roughly an hour for citrulline itself; plasma arginine rises and remains elevated for several hours after a dose.",
+        "bioavailability": "High — and specifically higher in effect than arginine, because it avoids intestinal and hepatic arginase. This bypass is the entire pharmacological argument for the compound.",
+        "metabolism": "Converted to arginine in the kidney by argininosuccinate synthase and lyase.",
+        "elimination": "Renal."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 3-6 g/day of L-citrulline, or around 6-8 g of citrulline malate (which is part malate by weight, so the two figures are not interchangeable). Performance studies typically dose about an hour before exercise; vascular studies often use daily dosing over weeks.",
+        "notes": "Check whether a product states citrulline or citrulline malate — the malate salt delivers less citrulline per gram, and comparing label doses without accounting for that is a common error. For blood pressure the effect builds over weeks of daily use; for acute performance the pre-exercise timing is what trials used. Anyone taking tadalafil or a nitrate should treat this as pharmacologically active on the same pathway, not as an inert amino acid."
+      },
+      "unknowns": [
+        "Whether the modest vascular effects translate into meaningful long-term cardiovascular outcomes is unstudied.",
+        "How much of citrulline malate's reported benefit comes from malate rather than citrulline is not separated in most trials.",
+        "Optimal dose and timing for performance versus vascular goals are not established, and the two use cases may need different protocols.",
+        "Why performance results are so inconsistent across trials is unresolved."
+      ],
+      "safetyNotes": "Very well tolerated, and notably free of the gastrointestinal distress that limits high-dose arginine. The one interaction worth real attention is the nitric oxide pathway overlap with PDE5 inhibitors and nitrates — the effect is additive hypotension, and because citrulline is sold as a sports supplement rather than a vascular drug, that overlap is easy to overlook.",
+      "references": [
+        {
+          "title": "Vascular effects of L-citrulline supplementation in healthy adults are largely small: a systematic review (Nutrition Research)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42142423/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Effect of L-Citrulline Supplementation on Endothelial Function and Body Composition (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42280350/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "L-citrulline — PubChem Compound Summary (CID 9750)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9750",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "amino-acid",
+        "nitric-oxide",
+        "vasodilation",
+        "blood-pressure",
+        "ergogenic",
+        "pde5-interaction",
+        "arginase-bypass"
       ],
       "lastVerified": "2026-08-11"
     },
@@ -7533,6 +8058,138 @@
       "lastVerified": "2026-08-11"
     },
     {
+      "id": "tmg",
+      "name": "TMG",
+      "aliases": [
+        "trimethylglycine",
+        "betaine",
+        "betaine anhydrous",
+        "glycine betaine"
+      ],
+      "libraryRef": "tmg",
+      "identifiers": {
+        "pubchemCID": 247,
+        "molecularFormula": "C5H11NO2",
+        "molecularWeight": "117.15",
+        "inchiKey": "KWIUHFFTVRNATP-UHFFFAOYSA-N",
+        "iupacName": "2-(trimethylazaniumyl)acetate",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Methyl donor and organic osmolyte; homocysteine-lowering agent",
+      "status": "otc",
+      "researchStatus": "The homocysteine-lowering effect is well established and dose-dependent in randomised human trials, and betaine is an approved prescription treatment for homocystinuria. What is NOT established is that lowering homocysteine with it improves cardiovascular outcomes — and there is a genuine complication, since betaine also raises LDL and total cholesterol in several trials.",
+      "mechanism": "A methyl donor with three methyl groups on a glycine backbone. It supplies the methyl group for the betaine-homocysteine methyltransferase (BHMT) reaction, remethylating homocysteine back to methionine. This is the FOLATE-INDEPENDENT arm of homocysteine disposal — the parallel route uses 5-methyltetrahydrofolate and B12 — which is precisely why it matters for people with MTHFR polymorphisms or poor folate status: it routes around the impaired pathway rather than pushing harder on it. Methionine then feeds S-adenosylmethionine, the universal methyl donor for DNA, neurotransmitter and phospholipid methylation. Separately it acts as an organic osmolyte, protecting cells against osmotic and dehydration stress, which is the (weaker) basis for its performance claims.",
+      "targets": {
+        "primary": [
+          "Betaine-homocysteine methyltransferase (BHMT)"
+        ],
+        "secondary": [
+          "Cellular osmolyte balance",
+          "S-adenosylmethionine supply (downstream)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "One-carbon metabolism / methylation cycle",
+        "Homocysteine remethylation (folate-independent route)",
+        "SAM-dependent methylation",
+        "Osmotic regulation"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver (main site of BHMT activity)",
+        "Kidney",
+        "Skeletal muscle"
+      ],
+      "biomarkers": [
+        "Plasma homocysteine — the direct and reliable readout",
+        "LDL and total cholesterol (which it may RAISE)",
+        "Plasma betaine and choline",
+        "SAM/SAH ratio (research setting)"
+      ],
+      "diseases": [
+        "Homocystinuria (prescription indication)",
+        "Elevated homocysteine",
+        "Non-alcoholic fatty liver disease (investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Dose-dependent reduction in plasma homocysteine, acutely and with chronic dosing",
+          "Methyl group supply supporting SAM-dependent methylation",
+          "Possible small performance and body-composition effects, on weaker evidence"
+        ],
+        "sideEffects": [
+          "INCREASED LDL AND TOTAL CHOLESTEROL — reported consistently enough in trials to be a genuine consideration, not a footnote",
+          "Gastrointestinal upset, nausea, diarrhoea",
+          "Body odour at high doses (trimethylamine)"
+        ]
+      },
+      "contraindications": [
+        "Caution where lipid profile is already a clinical concern, given the LDL effect"
+      ],
+      "interactions": [
+        "IT IS THE FOLATE-INDEPENDENT ROUTE, WHICH IS THE WHOLE POINT OF STACKING IT. Methylfolate and methylcobalamin lower homocysteine through the methionine synthase pathway; TMG does it through BHMT. For someone with an MTHFR polymorphism or poor folate status, that means TMG works where more folate may not — the two are complementary, not redundant, and this app's library contains both methylfolate and methylcobalamin.",
+        "CHOLINE is metabolically upstream: choline is oxidised to betaine, so supplemental TMG spares choline for acetylcholine and phospholipid synthesis instead. Worth counting alongside alpha-GPC and citicoline, which also supply choline.",
+        "THE LDL EFFECT IS THE INTERACTION MOST PEOPLE MISS. Taking TMG for cardiovascular reasons while it raises LDL is a genuine tension in the evidence, and anyone on a statin or tracking lipids should measure rather than assume.",
+        "Methionine loading opposes it directly — dietary methionine raises homocysteine, TMG lowers it.",
+        "Creatine synthesis consumes SAM-derived methyl groups, so supplemental creatine reduces methylation demand and can itself lower homocysteine. Both appear in this app's protocols, and the interaction is favourable rather than adverse.",
+        "No CYP-mediated drug interactions; it moves on ordinary one-carbon metabolic pathways."
+      ],
+      "evidence": {
+        "human": "Randomised trials establish acute and dose-dependent homocysteine lowering, including at low doses, and betaine is an approved treatment for homocystinuria. Several trials also report increases in LDL and total cholesterol. Whether homocysteine lowering by any agent improves cardiovascular outcomes remains unproven, which limits the practical inference regardless of how reliably the biomarker moves.",
+        "animal": "Supports the methylation and osmolyte roles and the liver-protective effects under investigation in fatty liver disease.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Plasma betaine rises within an hour or two of a dose and declines over hours; the body also maintains an endogenous pool from choline oxidation and dietary intake.",
+        "bioavailability": "Well absorbed orally.",
+        "metabolism": "Donates a methyl group via BHMT, becoming dimethylglycine, which is further demethylated into the folate cycle.",
+        "elimination": "Renal, with active reabsorption maintaining the body pool."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials show homocysteine lowering across a wide range, with effects demonstrable even at low doses (under 1 g/day) and larger effects around 3-6 g/day. Homocystinuria treatment uses considerably higher doses. Dietary intake from beets, spinach and wheat contributes meaningfully.",
+        "notes": "If it is being taken for homocysteine, MEASURE homocysteine — it is one of the few supplements in this library with a direct, cheap, responsive biomarker, so there is no reason to guess. Given the LDL signal, check lipids too rather than assuming a cardiovascular benefit. For anyone with an MTHFR variant, this is the route that does not depend on the impaired enzyme."
+      },
+      "unknowns": [
+        "Whether lowering homocysteine improves clinical cardiovascular outcomes is unproven for every agent tested, which undercuts the main rationale for supplementing regardless of biomarker response.",
+        "Whether the LDL increase offsets any benefit from homocysteine lowering is unresolved and rarely discussed.",
+        "Optimal dose for general use, as opposed to homocystinuria, is not established.",
+        "Long-term safety of chronic gram-level dosing is uncharacterised."
+      ],
+      "safetyNotes": "Well tolerated at typical doses, and unusually accountable — homocysteine is a direct biomarker, so this is a supplement you can actually verify rather than believe in. The finding worth carrying: betaine reliably lowers homocysteine AND raises LDL in several trials. Anyone taking it for cardiovascular reasons should check both numbers, because the two effects point in opposite directions and only one of them is usually mentioned.",
+      "references": [
+        {
+          "title": "Orally administered betaine has an acute and dose-dependent effect on serum betaine and plasma homocysteine (Journal of Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16365055/",
+          "type": "rct"
+        },
+        {
+          "title": "The effect of low doses of betaine on plasma homocysteine in healthy volunteers (British Journal of Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15522136/",
+          "type": "rct"
+        },
+        {
+          "title": "Dietary and supplementary betaine: acute effects on plasma betaine and homocysteine (American Journal of Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18326594/",
+          "type": "rct"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "methyl-donor",
+        "homocysteine",
+        "one-carbon-metabolism",
+        "mthfr",
+        "bhmt",
+        "raises-ldl",
+        "osmolyte",
+        "measurable-biomarker"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "trt",
       "name": "Testosterone (TRT)",
       "aliases": [],
@@ -8477,6 +9134,121 @@
         "label": "Cognitive impairment (studied, and an approved indication in some countries)"
       },
       {
+        "id": "compound_ala",
+        "type": "compound",
+        "label": "Alpha-lipoic acid"
+      },
+      {
+        "id": "target_n_reactive_oxygen_species_direct_scavenging",
+        "type": "target",
+        "label": "Reactive oxygen species (direct scavenging)"
+      },
+      {
+        "id": "target_n_antioxidant_regeneration_vitamin_c_vitamin_e_glutathione",
+        "type": "target",
+        "label": "Antioxidant regeneration — vitamin C, vitamin E, glutathione"
+      },
+      {
+        "id": "target_n_ampk",
+        "type": "target",
+        "label": "AMPK"
+      },
+      {
+        "id": "target_n_metal_chelation",
+        "type": "target",
+        "label": "Metal chelation"
+      },
+      {
+        "id": "target_n_mitochondrial_dehydrogenase_complexes_endogenous_protein_bound_form",
+        "type": "target",
+        "label": "Mitochondrial dehydrogenase complexes (endogenous, protein-bound form)"
+      },
+      {
+        "id": "pathway_n_antioxidant_defence_and_redox_cycling",
+        "type": "pathway",
+        "label": "Antioxidant defence and redox cycling"
+      },
+      {
+        "id": "pathway_n_ampk_signalling",
+        "type": "pathway",
+        "label": "AMPK signalling"
+      },
+      {
+        "id": "pathway_n_mitochondrial_energy_metabolism",
+        "type": "pathway",
+        "label": "Mitochondrial energy metabolism"
+      },
+      {
+        "id": "pathway_n_glutathione_recycling",
+        "type": "pathway",
+        "label": "Glutathione recycling"
+      },
+      {
+        "id": "hormone_n_insulin_improved_sensitivity_reported",
+        "type": "hormone",
+        "label": "Insulin (improved sensitivity reported)"
+      },
+      {
+        "id": "hormone_n_thyroid_hormones_t4_to_t3_conversion_see_interactions",
+        "type": "hormone",
+        "label": "Thyroid hormones (T4 to T3 conversion — see interactions)"
+      },
+      {
+        "id": "organ_n_peripheral_nerves",
+        "type": "organ",
+        "label": "Peripheral nerves"
+      },
+      {
+        "id": "organ_n_liver",
+        "type": "organ",
+        "label": "Liver"
+      },
+      {
+        "id": "organ_n_skeletal_muscle",
+        "type": "organ",
+        "label": "Skeletal muscle"
+      },
+      {
+        "id": "organ_n_thyroid_indirect",
+        "type": "organ",
+        "label": "Thyroid (indirect)"
+      },
+      {
+        "id": "biomarker_n_neuropathy_symptom_scores_tss_nis",
+        "type": "biomarker",
+        "label": "Neuropathy symptom scores (TSS, NIS)"
+      },
+      {
+        "id": "biomarker_n_fasting_glucose_and_hba1c",
+        "type": "biomarker",
+        "label": "Fasting glucose and HbA1c"
+      },
+      {
+        "id": "biomarker_n_oxidative_stress_markers",
+        "type": "biomarker",
+        "label": "Oxidative stress markers"
+      },
+      {
+        "id": "biomarker_n_thyroid_function_tests_where_relevant",
+        "type": "biomarker",
+        "label": "Thyroid function tests where relevant"
+      },
+      {
+        "id": "disease_n_diabetic_peripheral_neuropathy",
+        "type": "disease",
+        "label": "Diabetic peripheral neuropathy"
+      },
+      {
+        "id": "disease_n_insulin_resistance",
+        "type": "disease",
+        "label": "Insulin resistance"
+      },
+      {
+        "id": "disease_n_metabolic_syndrome_adjunct",
+        "type": "disease",
+        "label": "Metabolic syndrome (adjunct)"
+      },
+      {
         "id": "compound_allopu",
         "type": "compound",
         "label": "Allopurinol"
@@ -8500,11 +9272,6 @@
         "id": "pathway_n_uric_acid_synthesis",
         "type": "pathway",
         "label": "Uric acid synthesis"
-      },
-      {
-        "id": "organ_n_liver",
-        "type": "organ",
-        "label": "Liver"
       },
       {
         "id": "organ_n_kidney_elimination_of_oxypurinol_and_the_site_of_urate_handling",
@@ -8562,6 +9329,81 @@
         "label": "Recurrent uric acid nephrolithiasis"
       },
       {
+        "id": "compound_apige",
+        "type": "compound",
+        "label": "Apigenin"
+      },
+      {
+        "id": "target_n_gaba_a_receptor_benzodiazepine_site_low_affinity_ligand",
+        "type": "target",
+        "label": "GABA-A receptor benzodiazepine site (low-affinity ligand)"
+      },
+      {
+        "id": "target_n_cd38_inhibition_nad_sparing_rationale",
+        "type": "target",
+        "label": "CD38 (inhibition — NAD-sparing rationale)"
+      },
+      {
+        "id": "target_n_cyp1a2_cyp2c9_cyp3a4_inhibition",
+        "type": "target",
+        "label": "CYP1A2, CYP2C9, CYP3A4 (inhibition)"
+      },
+      {
+        "id": "target_n_monoamine_oxidase_weak",
+        "type": "target",
+        "label": "Monoamine oxidase (weak)"
+      },
+      {
+        "id": "receptor_n_gaba_a_receptor",
+        "type": "receptor",
+        "label": "GABA-A receptor"
+      },
+      {
+        "id": "pathway_n_gabaergic_neurotransmission",
+        "type": "pathway",
+        "label": "GABAergic neurotransmission"
+      },
+      {
+        "id": "pathway_n_nad_metabolism_via_cd38_inhibition",
+        "type": "pathway",
+        "label": "NAD+ metabolism (via CD38 inhibition)"
+      },
+      {
+        "id": "pathway_n_antioxidant_defence",
+        "type": "pathway",
+        "label": "Antioxidant defence"
+      },
+      {
+        "id": "neurotransmitter_n_gaba",
+        "type": "neurotransmitter",
+        "label": "GABA"
+      },
+      {
+        "id": "organ_n_liver_cyp_inhibition_the_main_interaction_site",
+        "type": "organ",
+        "label": "Liver (CYP inhibition — the main interaction site)"
+      },
+      {
+        "id": "biomarker_n_subjective_sleep_quality",
+        "type": "biomarker",
+        "label": "Subjective sleep quality"
+      },
+      {
+        "id": "biomarker_n_sleep_latency",
+        "type": "biomarker",
+        "label": "Sleep latency"
+      },
+      {
+        "id": "biomarker_n_nad_levels_research_setting",
+        "type": "biomarker",
+        "label": "NAD+ levels (research setting)"
+      },
+      {
+        "id": "disease_n_insomnia_and_anxiety_traditional_use_via_chamomile_weak_evidence_for_isolated_apigenin",
+        "type": "disease",
+        "label": "Insomnia and anxiety (traditional use via chamomile; weak evidence for isolated apigenin)"
+      },
+      {
         "id": "compound_ashwa",
         "type": "compound",
         "label": "Ashwagandha"
@@ -8592,11 +9434,6 @@
         "label": "Thyroid hormone output (see interactions)"
       },
       {
-        "id": "receptor_n_gaba_a_receptor",
-        "type": "receptor",
-        "label": "GABA-A receptor"
-      },
-      {
         "id": "pathway_n_hpa_axis_regulation",
         "type": "pathway",
         "label": "HPA axis regulation"
@@ -8607,11 +9444,6 @@
         "label": "Cortisol signalling"
       },
       {
-        "id": "pathway_n_gabaergic_neurotransmission",
-        "type": "pathway",
-        "label": "GABAergic neurotransmission"
-      },
-      {
         "id": "pathway_n_inflammatory_signalling",
         "type": "pathway",
         "label": "Inflammatory signalling"
@@ -8620,11 +9452,6 @@
         "id": "pathway_n_thyroid_hormone_axis",
         "type": "pathway",
         "label": "Thyroid hormone axis"
-      },
-      {
-        "id": "neurotransmitter_n_gaba",
-        "type": "neurotransmitter",
-        "label": "GABA"
       },
       {
         "id": "hormone_n_cortisol_reduced",
@@ -8857,11 +9684,6 @@
         "label": "BDNF signalling"
       },
       {
-        "id": "pathway_n_antioxidant_defence",
-        "type": "pathway",
-        "label": "Antioxidant defence"
-      },
-      {
         "id": "neurotransmitter_n_serotonin",
         "type": "neurotransmitter",
         "label": "Serotonin"
@@ -8897,11 +9719,6 @@
         "label": "Delayed recall scores"
       },
       {
-        "id": "biomarker_n_thyroid_function_tests_where_relevant",
-        "type": "biomarker",
-        "label": "Thyroid function tests where relevant"
-      },
-      {
         "id": "disease_n_age_associated_memory_decline",
         "type": "disease",
         "label": "Age-associated memory decline"
@@ -8915,6 +9732,71 @@
         "id": "disease_n_adhd_limited_investigational",
         "type": "disease",
         "label": "ADHD (limited, investigational)"
+      },
+      {
+        "id": "compound_balan",
+        "type": "compound",
+        "label": "Beta-alanine"
+      },
+      {
+        "id": "target_n_carnosine_synthase_as_rate_limiting_substrate",
+        "type": "target",
+        "label": "Carnosine synthase (as rate-limiting substrate)"
+      },
+      {
+        "id": "target_n_intramuscular_ph_buffering_via_carnosine",
+        "type": "target",
+        "label": "Intramuscular pH buffering via carnosine"
+      },
+      {
+        "id": "target_n_sensory_nerve_endings_paraesthesia_side_effect",
+        "type": "target",
+        "label": "Sensory nerve endings (paraesthesia side effect)"
+      },
+      {
+        "id": "receptor_n_mrgprd_implicated_in_the_characteristic_tingling",
+        "type": "receptor",
+        "label": "MrgprD (implicated in the characteristic tingling)"
+      },
+      {
+        "id": "pathway_n_carnosine_biosynthesis",
+        "type": "pathway",
+        "label": "Carnosine biosynthesis"
+      },
+      {
+        "id": "pathway_n_intracellular_ph_buffering",
+        "type": "pathway",
+        "label": "Intracellular pH buffering"
+      },
+      {
+        "id": "pathway_n_anaerobic_glycolysis_indirectly_supported",
+        "type": "pathway",
+        "label": "Anaerobic glycolysis (indirectly supported)"
+      },
+      {
+        "id": "organ_n_peripheral_sensory_nerves_paraesthesia",
+        "type": "organ",
+        "label": "Peripheral sensory nerves (paraesthesia)"
+      },
+      {
+        "id": "biomarker_n_muscle_carnosine_content_research_setting_mrs",
+        "type": "biomarker",
+        "label": "Muscle carnosine content (research setting, MRS)"
+      },
+      {
+        "id": "biomarker_n_time_to_exhaustion_at_high_intensity",
+        "type": "biomarker",
+        "label": "Time to exhaustion at high intensity"
+      },
+      {
+        "id": "biomarker_n_blood_lactate_at_matched_workloads",
+        "type": "biomarker",
+        "label": "Blood lactate at matched workloads"
+      },
+      {
+        "id": "disease_n_none_used_for_performance_rather_than_disease",
+        "type": "disease",
+        "label": "None — used for performance rather than disease"
       },
       {
         "id": "compound_benzo",
@@ -8980,11 +9862,6 @@
         "id": "target_n_p_glycoprotein_inhibition",
         "type": "target",
         "label": "P-glycoprotein (inhibition)"
-      },
-      {
-        "id": "pathway_n_ampk_signalling",
-        "type": "pathway",
-        "label": "AMPK signalling"
       },
       {
         "id": "pathway_n_hepatic_gluconeogenesis_reduced",
@@ -9257,11 +10134,6 @@
         "label": "Kidney (mild diuresis)"
       },
       {
-        "id": "organ_n_skeletal_muscle",
-        "type": "organ",
-        "label": "Skeletal muscle"
-      },
-      {
         "id": "biomarker_n_resting_heart_rate",
         "type": "biomarker",
         "label": "Resting heart rate"
@@ -9447,11 +10319,6 @@
         "label": "Tendons — Achilles most characteristically"
       },
       {
-        "id": "organ_n_peripheral_nerves",
-        "type": "organ",
-        "label": "Peripheral nerves"
-      },
-      {
         "id": "organ_n_central_nervous_system",
         "type": "organ",
         "label": "Central nervous system"
@@ -9595,6 +10462,91 @@
         "id": "disease_n_glaucoma_investigational",
         "type": "disease",
         "label": "Glaucoma (investigational)"
+      },
+      {
+        "id": "compound_citrul",
+        "type": "compound",
+        "label": "L-citrulline"
+      },
+      {
+        "id": "target_n_nitric_oxide_synthase_via_arginine_substrate_supply",
+        "type": "target",
+        "label": "Nitric oxide synthase (via arginine substrate supply)"
+      },
+      {
+        "id": "target_n_urea_cycle",
+        "type": "target",
+        "label": "Urea cycle"
+      },
+      {
+        "id": "target_n_malate_citric_acid_cycle_intermediate_in_the_malate_salt_form",
+        "type": "target",
+        "label": "Malate — citric acid cycle intermediate, in the malate salt form"
+      },
+      {
+        "id": "pathway_n_nitric_oxide_synthesis",
+        "type": "pathway",
+        "label": "Nitric oxide synthesis"
+      },
+      {
+        "id": "pathway_n_urea_cycle",
+        "type": "pathway",
+        "label": "Urea cycle"
+      },
+      {
+        "id": "pathway_n_endothelial_vasodilation",
+        "type": "pathway",
+        "label": "Endothelial vasodilation"
+      },
+      {
+        "id": "pathway_n_citric_acid_cycle_malate_form",
+        "type": "pathway",
+        "label": "Citric acid cycle (malate form)"
+      },
+      {
+        "id": "organ_n_vascular_endothelium",
+        "type": "organ",
+        "label": "Vascular endothelium"
+      },
+      {
+        "id": "organ_n_kidney_site_of_conversion_to_arginine",
+        "type": "organ",
+        "label": "Kidney (site of conversion to arginine)"
+      },
+      {
+        "id": "organ_n_liver_urea_cycle",
+        "type": "organ",
+        "label": "Liver (urea cycle)"
+      },
+      {
+        "id": "biomarker_n_flow_mediated_dilation",
+        "type": "biomarker",
+        "label": "Flow-mediated dilation"
+      },
+      {
+        "id": "biomarker_n_plasma_arginine_and_citrulline",
+        "type": "biomarker",
+        "label": "Plasma arginine and citrulline"
+      },
+      {
+        "id": "biomarker_n_exercise_performance_measures",
+        "type": "biomarker",
+        "label": "Exercise performance measures"
+      },
+      {
+        "id": "disease_n_hypertension_adjunct",
+        "type": "disease",
+        "label": "Hypertension (adjunct)"
+      },
+      {
+        "id": "disease_n_endothelial_dysfunction",
+        "type": "disease",
+        "label": "Endothelial dysfunction"
+      },
+      {
+        "id": "disease_n_erectile_dysfunction_limited_evidence",
+        "type": "disease",
+        "label": "Erectile dysfunction (limited evidence)"
       },
       {
         "id": "compound_clarith",
@@ -10977,11 +11929,6 @@
         "label": "Dim light melatonin onset (DLMO)"
       },
       {
-        "id": "biomarker_n_sleep_latency",
-        "type": "biomarker",
-        "label": "Sleep latency"
-      },
-      {
         "id": "biomarker_n_sleep_efficiency",
         "type": "biomarker",
         "label": "Sleep efficiency"
@@ -11537,11 +12484,6 @@
         "label": "Sirtuin signalling"
       },
       {
-        "id": "pathway_n_mitochondrial_energy_metabolism",
-        "type": "pathway",
-        "label": "Mitochondrial energy metabolism"
-      },
-      {
         "id": "biomarker_n_whole_blood_nad",
         "type": "biomarker",
         "label": "Whole-blood NAD+"
@@ -11690,11 +12632,6 @@
         "id": "organ_n_atrial_myocardium_the_site_of_the_atrial_fibrillation_signal",
         "type": "organ",
         "label": "Atrial myocardium (the site of the atrial-fibrillation signal)"
-      },
-      {
-        "id": "organ_n_vascular_endothelium",
-        "type": "organ",
-        "label": "Vascular endothelium"
       },
       {
         "id": "biomarker_n_triglycerides",
@@ -12612,6 +13549,86 @@
         "label": "Caffeine-induced jitteriness"
       },
       {
+        "id": "compound_tmg",
+        "type": "compound",
+        "label": "TMG"
+      },
+      {
+        "id": "target_n_betaine_homocysteine_methyltransferase_bhmt",
+        "type": "target",
+        "label": "Betaine-homocysteine methyltransferase (BHMT)"
+      },
+      {
+        "id": "target_n_cellular_osmolyte_balance",
+        "type": "target",
+        "label": "Cellular osmolyte balance"
+      },
+      {
+        "id": "target_n_s_adenosylmethionine_supply_downstream",
+        "type": "target",
+        "label": "S-adenosylmethionine supply (downstream)"
+      },
+      {
+        "id": "pathway_n_one_carbon_metabolism_methylation_cycle",
+        "type": "pathway",
+        "label": "One-carbon metabolism / methylation cycle"
+      },
+      {
+        "id": "pathway_n_homocysteine_remethylation_folate_independent_route",
+        "type": "pathway",
+        "label": "Homocysteine remethylation (folate-independent route)"
+      },
+      {
+        "id": "pathway_n_sam_dependent_methylation",
+        "type": "pathway",
+        "label": "SAM-dependent methylation"
+      },
+      {
+        "id": "pathway_n_osmotic_regulation",
+        "type": "pathway",
+        "label": "Osmotic regulation"
+      },
+      {
+        "id": "organ_n_liver_main_site_of_bhmt_activity",
+        "type": "organ",
+        "label": "Liver (main site of BHMT activity)"
+      },
+      {
+        "id": "biomarker_n_plasma_homocysteine_the_direct_and_reliable_readout",
+        "type": "biomarker",
+        "label": "Plasma homocysteine — the direct and reliable readout"
+      },
+      {
+        "id": "biomarker_n_ldl_and_total_cholesterol_which_it_may_raise",
+        "type": "biomarker",
+        "label": "LDL and total cholesterol (which it may RAISE)"
+      },
+      {
+        "id": "biomarker_n_plasma_betaine_and_choline",
+        "type": "biomarker",
+        "label": "Plasma betaine and choline"
+      },
+      {
+        "id": "biomarker_n_sam_sah_ratio_research_setting",
+        "type": "biomarker",
+        "label": "SAM/SAH ratio (research setting)"
+      },
+      {
+        "id": "disease_n_homocystinuria_prescription_indication",
+        "type": "disease",
+        "label": "Homocystinuria (prescription indication)"
+      },
+      {
+        "id": "disease_n_elevated_homocysteine",
+        "type": "disease",
+        "label": "Elevated homocysteine"
+      },
+      {
+        "id": "disease_n_non_alcoholic_fatty_liver_disease_investigational",
+        "type": "disease",
+        "label": "Non-alcoholic fatty liver disease (investigational)"
+      },
+      {
         "id": "compound_trt",
         "type": "compound",
         "label": "Testosterone (TRT)"
@@ -13194,6 +14211,116 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_ala",
+        "to": "target_n_reactive_oxygen_species_direct_scavenging",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ala",
+        "to": "target_n_antioxidant_regeneration_vitamin_c_vitamin_e_glutathione",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ala",
+        "to": "target_n_ampk",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ala",
+        "to": "target_n_metal_chelation",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ala",
+        "to": "target_n_mitochondrial_dehydrogenase_complexes_endogenous_protein_bound_form",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ala",
+        "to": "pathway_n_antioxidant_defence_and_redox_cycling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ala",
+        "to": "pathway_n_ampk_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ala",
+        "to": "pathway_n_mitochondrial_energy_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ala",
+        "to": "pathway_n_glutathione_recycling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ala",
+        "to": "hormone_n_insulin_improved_sensitivity_reported",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_ala",
+        "to": "hormone_n_thyroid_hormones_t4_to_t3_conversion_see_interactions",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_ala",
+        "to": "organ_n_peripheral_nerves",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ala",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ala",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ala",
+        "to": "organ_n_thyroid_indirect",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ala",
+        "to": "biomarker_n_neuropathy_symptom_scores_tss_nis",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ala",
+        "to": "biomarker_n_fasting_glucose_and_hba1c",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ala",
+        "to": "biomarker_n_oxidative_stress_markers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ala",
+        "to": "biomarker_n_thyroid_function_tests_where_relevant",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ala",
+        "to": "disease_n_diabetic_peripheral_neuropathy",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_ala",
+        "to": "disease_n_insulin_resistance",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_ala",
+        "to": "disease_n_metabolic_syndrome_adjunct",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_allopu",
         "to": "target_n_xanthine_oxidase",
         "type": "affects_target"
@@ -13271,6 +14398,81 @@
       {
         "from": "compound_allopu",
         "to": "disease_n_recurrent_uric_acid_nephrolithiasis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_apige",
+        "to": "target_n_gaba_a_receptor_benzodiazepine_site_low_affinity_ligand",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_apige",
+        "to": "target_n_cd38_inhibition_nad_sparing_rationale",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_apige",
+        "to": "target_n_cyp1a2_cyp2c9_cyp3a4_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_apige",
+        "to": "target_n_monoamine_oxidase_weak",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_apige",
+        "to": "receptor_n_gaba_a_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_apige",
+        "to": "pathway_n_gabaergic_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_apige",
+        "to": "pathway_n_nad_metabolism_via_cd38_inhibition",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_apige",
+        "to": "pathway_n_antioxidant_defence",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_apige",
+        "to": "neurotransmitter_n_gaba",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_apige",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_apige",
+        "to": "organ_n_liver_cyp_inhibition_the_main_interaction_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_apige",
+        "to": "biomarker_n_subjective_sleep_quality",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_apige",
+        "to": "biomarker_n_sleep_latency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_apige",
+        "to": "biomarker_n_nad_levels_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_apige",
+        "to": "disease_n_insomnia_and_anxiety_traditional_use_via_chamomile_weak_evidence_for_isolated_apigenin",
         "type": "affects_disease"
       },
       {
@@ -13636,6 +14838,71 @@
       {
         "from": "compound_bacopa",
         "to": "disease_n_adhd_limited_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_balan",
+        "to": "target_n_carnosine_synthase_as_rate_limiting_substrate",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_balan",
+        "to": "target_n_intramuscular_ph_buffering_via_carnosine",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_balan",
+        "to": "target_n_sensory_nerve_endings_paraesthesia_side_effect",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_balan",
+        "to": "receptor_n_mrgprd_implicated_in_the_characteristic_tingling",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_balan",
+        "to": "pathway_n_carnosine_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_balan",
+        "to": "pathway_n_intracellular_ph_buffering",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_balan",
+        "to": "pathway_n_anaerobic_glycolysis_indirectly_supported",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_balan",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_balan",
+        "to": "organ_n_peripheral_sensory_nerves_paraesthesia",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_balan",
+        "to": "biomarker_n_muscle_carnosine_content_research_setting_mrs",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_balan",
+        "to": "biomarker_n_time_to_exhaustion_at_high_intensity",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_balan",
+        "to": "biomarker_n_blood_lactate_at_matched_workloads",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_balan",
+        "to": "disease_n_none_used_for_performance_rather_than_disease",
         "type": "affects_disease"
       },
       {
@@ -14351,6 +15618,96 @@
       {
         "from": "compound_citicol",
         "to": "disease_n_glaucoma_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "target_n_nitric_oxide_synthase_via_arginine_substrate_supply",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "target_n_urea_cycle",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "target_n_malate_citric_acid_cycle_intermediate_in_the_malate_salt_form",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "pathway_n_nitric_oxide_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "pathway_n_urea_cycle",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "pathway_n_endothelial_vasodilation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "pathway_n_citric_acid_cycle_malate_form",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "organ_n_vascular_endothelium",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "organ_n_kidney_site_of_conversion_to_arginine",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "organ_n_liver_urea_cycle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "biomarker_n_blood_pressure",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "biomarker_n_flow_mediated_dilation",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "biomarker_n_plasma_arginine_and_citrulline",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "biomarker_n_exercise_performance_measures",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "disease_n_hypertension_adjunct",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "disease_n_endothelial_dysfunction",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citrul",
+        "to": "disease_n_erectile_dysfunction_limited_evidence",
         "type": "affects_disease"
       },
       {
@@ -17959,6 +19316,91 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_tmg",
+        "to": "target_n_betaine_homocysteine_methyltransferase_bhmt",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "target_n_cellular_osmolyte_balance",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "target_n_s_adenosylmethionine_supply_downstream",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "pathway_n_one_carbon_metabolism_methylation_cycle",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "pathway_n_homocysteine_remethylation_folate_independent_route",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "pathway_n_sam_dependent_methylation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "pathway_n_osmotic_regulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "organ_n_liver_main_site_of_bhmt_activity",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "organ_n_kidney",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "biomarker_n_plasma_homocysteine_the_direct_and_reliable_readout",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "biomarker_n_ldl_and_total_cholesterol_which_it_may_raise",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "biomarker_n_plasma_betaine_and_choline",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "biomarker_n_sam_sah_ratio_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "disease_n_homocystinuria_prescription_indication",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "disease_n_elevated_homocysteine",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_tmg",
+        "to": "disease_n_non_alcoholic_fatty_liver_disease_investigational",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_trt",
         "to": "target_n_androgen_receptor",
         "type": "affects_target"
@@ -18564,6 +20006,11 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_apige",
+        "to": "compound_ashwa",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_ashwa",
         "to": "compound_curcu",
         "type": "related_compound"
@@ -18627,9 +20074,19 @@
       "haystack": "alpha-gpc | l-alpha glycerylphosphorylcholine | choline donor (phospholipid-derived) | choline | cholinergic | tmao | contested-evidence | otc | acetylcholine synthesis pathway (choline substrate supply) | cholinergic signalling | trimethylamine n-oxide (tmao) production, via gut microbial metabolism of the choline moiety | acetylcholine | cognitive impairment (studied, and an approved indication in some countries)"
     },
     {
+      "id": "ala",
+      "name": "Alpha-lipoic acid",
+      "haystack": "alpha-lipoic acid | thioctic acid | ala | r-lipoic acid | organosulfur cofactor; amphipathic antioxidant | antioxidant | amphipathic | diabetic-neuropathy | ampk | hypoglycaemia-risk | thiamine-depletion | thyroid-conversion | chelation | reactive oxygen species (direct scavenging) | antioxidant regeneration — vitamin c, vitamin e, glutathione | ampk | metal chelation | mitochondrial dehydrogenase complexes (endogenous, protein-bound form) | antioxidant defence and redox cycling | ampk signalling | mitochondrial energy metabolism | glutathione recycling | insulin (improved sensitivity reported) | thyroid hormones (t4 to t3 conversion — see interactions) | diabetic peripheral neuropathy | insulin resistance | metabolic syndrome (adjunct)"
+    },
+    {
       "id": "allopu",
       "name": "Allopurinol",
       "haystack": "allopurinol | zyloprim | aloprim | xanthine oxidase inhibitor (urate-lowering) | gout | urate-lowering | xanthine-oxidase | thiopurine-interaction | hla-b5801 | hypersensitivity | critical-interaction | xanthine oxidase | purine salvage pathway (indirect) | purine catabolism | uric acid synthesis | gout | tumour lysis syndrome prophylaxis | recurrent uric acid nephrolithiasis"
+    },
+    {
+      "id": "apige",
+      "name": "Apigenin",
+      "haystack": "apigenin | 4',5,7-trihydroxyflavone | chamomile flavonoid | flavone (flavonoid); benzodiazepine-site gaba-a ligand | flavonoid | gaba-a | benzodiazepine-site | sleep | chamomile | cyp-inhibition | poor-bioavailability | cd38 | weak-human-evidence | gaba-a receptor benzodiazepine site (low-affinity ligand) | cd38 (inhibition — nad-sparing rationale) | cyp1a2, cyp2c9, cyp3a4 (inhibition) | monoamine oxidase (weak) | gaba-a receptor | gabaergic neurotransmission | nad+ metabolism (via cd38 inhibition) | antioxidant defence | gaba | insomnia and anxiety (traditional use via chamomile; weak evidence for isolated apigenin)"
     },
     {
       "id": "ashwa",
@@ -18650,6 +20107,11 @@
       "id": "bacopa",
       "name": "Bacopa monnieri",
       "haystack": "bacopa monnieri | brahmi | water hyssop | cdri 08 | bacomind | nootropic botanical (plantaginaceae whole-plant extract); bacoside-containing | nootropic | botanical | memory | cholinergic | acetylcholinesterase | chronic-dosing | gi-tolerance | thyroid-theoretical | acetylcholinesterase (inhibition) | hippocampal synaptic plasticity | bdnf signalling | serotonergic (5-ht) signalling | antioxidant defence in neural tissue | muscarinic acetylcholine receptors (indirect, via cholinesterase inhibition) | 5-ht receptors | cholinergic neurotransmission | hippocampal synaptic plasticity and dendritic arborisation | bdnf signalling | antioxidant defence | acetylcholine | serotonin | gaba | thyroid hormones (t4 increase reported in animal work — see interactions) | age-associated memory decline | anxiety (secondary evidence) | adhd (limited, investigational)"
+    },
+    {
+      "id": "balan",
+      "name": "Beta-alanine",
+      "haystack": "beta-alanine | 3-aminopropanoic acid | carnosyn | non-proteinogenic beta-amino acid; carnosine precursor | amino-acid | ergogenic | carnosine | ph-buffer | loading-compound | paraesthesia | taurine-transporter | carnosine synthase (as rate-limiting substrate) | intramuscular ph buffering via carnosine | sensory nerve endings (paraesthesia side effect) | mrgprd (implicated in the characteristic tingling) | carnosine biosynthesis | intracellular ph buffering | anaerobic glycolysis (indirectly supported) | none — used for performance rather than disease"
     },
     {
       "id": "benzo",
@@ -18695,6 +20157,11 @@
       "id": "citicol",
       "name": "Citicoline",
       "haystack": "citicoline | cdp-choline | cytidine 5'-diphosphocholine | cognizin | cholinergic precursor and membrane phospholipid intermediate (nucleotide) | nootropic | cholinergic | choline-donor | kennedy-pathway | membrane-synthesis | stroke | cholinergic-load | kennedy pathway (phosphatidylcholine synthesis) | acetylcholine synthesis (as choline donor) | uridine-dependent pyrimidine metabolism | dopaminergic signalling (reported, less well characterised) | nicotinic and muscarinic acetylcholine receptors (indirect, via acetylcholine availability) | kennedy pathway / phosphatidylcholine biosynthesis | cholinergic neurotransmission | neuronal membrane repair | pyrimidine metabolism | acetylcholine | dopamine (reported) | ischaemic stroke (mixed evidence) | vascular cognitive impairment | age-associated memory impairment | glaucoma (investigational)"
+    },
+    {
+      "id": "citrul",
+      "name": "L-citrulline",
+      "haystack": "l-citrulline | citrulline | citrulline malate | non-proteinogenic amino acid; arginine precursor and nitric oxide substrate | amino-acid | nitric-oxide | vasodilation | blood-pressure | ergogenic | pde5-interaction | arginase-bypass | nitric oxide synthase (via arginine substrate supply) | urea cycle | malate — citric acid cycle intermediate, in the malate salt form | nitric oxide synthesis | urea cycle | endothelial vasodilation | citric acid cycle (malate form) | hypertension (adjunct) | endothelial dysfunction | erectile dysfunction (limited evidence)"
     },
     {
       "id": "clarith",
@@ -18950,6 +20417,11 @@
       "id": "thean",
       "name": "L-theanine",
       "haystack": "l-theanine | theanine | n-ethyl-l-glutamine | suntheanine | non-protein amino acid (glutamine analogue); anxiolytic without sedation | amino-acid | anxiolytic | glutamate | alpha-waves | caffeine-synergy | acute-acting | tea | ionotropic glutamate receptors (weak antagonism) | glutamine transporters | ampa and kainate receptors | alpha-wave cortical activity | nmda receptor (weak) | ampa receptor | kainate receptor | glutamatergic neurotransmission | gabaergic tone (indirect) | cortical alpha oscillation | glutamate (antagonised) | gaba | dopamine | serotonin | cortisol (attenuated acute stress response in some trials) | acute stress and situational anxiety | caffeine-induced jitteriness"
+    },
+    {
+      "id": "tmg",
+      "name": "TMG",
+      "haystack": "tmg | trimethylglycine | betaine | betaine anhydrous | glycine betaine | methyl donor and organic osmolyte; homocysteine-lowering agent | methyl-donor | homocysteine | one-carbon-metabolism | mthfr | bhmt | raises-ldl | osmolyte | measurable-biomarker | betaine-homocysteine methyltransferase (bhmt) | cellular osmolyte balance | s-adenosylmethionine supply (downstream) | one-carbon metabolism / methylation cycle | homocysteine remethylation (folate-independent route) | sam-dependent methylation | osmotic regulation | homocystinuria (prescription indication) | elevated homocysteine | non-alcoholic fatty liver disease (investigational)"
     },
     {
       "id": "trt",

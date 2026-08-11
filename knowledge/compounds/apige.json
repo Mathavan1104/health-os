@@ -1,0 +1,69 @@
+{
+  "id": "apige",
+  "name": "Apigenin",
+  "aliases": ["4',5,7-trihydroxyflavone", "chamomile flavonoid"],
+  "libraryRef": "apige",
+  "identifiers": {
+    "pubchemCID": 5280443,
+    "molecularFormula": "C15H10O5",
+    "molecularWeight": "270.24",
+    "inchiKey": "KZNIFHPLKGYRTM-UHFFFAOYSA-N",
+    "iupacName": "5,7-dihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Flavone (flavonoid); benzodiazepine-site GABA-A ligand",
+  "status": "otc",
+  "researchStatus": "The receptor pharmacology is genuinely well characterised — apigenin was identified as a central benzodiazepine receptor ligand in chamomile and the binding is documented in peer-reviewed pharmacology. What is NOT established is that oral supplementation produces meaningful sedation in humans: there are essentially no randomised trials of isolated apigenin for sleep, and its bioavailability is poor. The popularity of this compound substantially outruns its human evidence.",
+  "mechanism": "Binds the benzodiazepine site of the GABA-A receptor as a LOW-AFFINITY LIGAND, and this detail matters more than the headline. Its affinity is orders of magnitude below that of a benzodiazepine drug, and its intrinsic activity is weak — reported as a partial agonist or even antagonist depending on subunit composition and assay. So describing it as 'natural benzodiazepine' is misleading in both directions: it is far too weak to act like one, and its behaviour at the site is not uniformly agonist. Separately it inhibits CYP enzymes, has antioxidant activity, and inhibits CD38 — the last being the basis of its inclusion in NAD-focused longevity stacks rather than its sleep use.",
+  "targets": { "primary": ["GABA-A receptor benzodiazepine site (low-affinity ligand)"], "secondary": ["CD38 (inhibition — NAD-sparing rationale)", "CYP1A2, CYP2C9, CYP3A4 (inhibition)", "Monoamine oxidase (weak)"] },
+  "receptors": ["GABA-A receptor"],
+  "pathways": ["GABAergic neurotransmission", "NAD+ metabolism (via CD38 inhibition)", "Antioxidant defence"],
+  "neurotransmitters": ["GABA"],
+  "hormones": [],
+  "organs": ["Brain", "Liver (CYP inhibition — the main interaction site)"],
+  "biomarkers": ["Subjective sleep quality", "Sleep latency", "NAD+ levels (research setting)"],
+  "diseases": ["Insomnia and anxiety (traditional use via chamomile; weak evidence for isolated apigenin)"],
+  "effects": {
+    "expected": ["Mild anxiolytic or sedative effect, largely extrapolated from chamomile and receptor pharmacology rather than demonstrated for the isolated compound", "CD38 inhibition supporting NAD+ availability (mechanistic, not clinically demonstrated)"],
+    "sideEffects": ["Generally well tolerated", "Sedation", "Possible additive sedation with other GABAergic agents", "Interaction risk via CYP inhibition is the more likely practical problem than any direct effect"]
+  },
+  "contraindications": ["Caution in pregnancy — chamomile has traditional emmenagogue associations and safety is not established", "Chamomile/Asteraceae allergy where sourced from chamomile extract"],
+  "interactions": [
+    "CYP INHIBITION IS THE MOST LIKELY REAL-WORLD EFFECT OF THIS COMPOUND. Apigenin inhibits CYP1A2, CYP2C9 and CYP3A4 in vitro, which means it could raise levels of a wide range of medications. Given its own sedative effect is weak and unproven in humans while its enzyme inhibition is well documented, the interaction potential is arguably more clinically relevant than the intended effect — an inversion worth stating plainly.",
+    "GABAergic agents — benzodiazepines, z-drugs, alcohol, ashwagandha — are theoretically additive, though apigenin's low affinity limits how much it can contribute.",
+    "It appears in this app's sleep protocol alongside magnesium glycinate, glycine and theanine. There is no pharmacokinetic conflict between them, but the combined subjective effect is what the user experiences, and apigenin is the weakest-evidenced member of that group.",
+    "Warfarin: CYP2C9 inhibition is a plausible route to raised INR, so this warrants attention rather than assumption.",
+    "CD38 inhibition is the rationale for pairing it with NMN or NR in longevity stacks — a mechanistic rationale, not a demonstrated clinical synergy, and it should be labelled as such."
+  ],
+  "evidence": {
+    "human": "Essentially no randomised controlled trials of isolated apigenin for sleep or anxiety. The human-adjacent evidence is for chamomile preparations, which contain apigenin among many constituents — attributing chamomile's effects to apigenin alone is an inference, not a finding.",
+    "animal": "Well-characterised receptor pharmacology: apigenin was identified as a central benzodiazepine receptor ligand from Matricaria chamomilla, with anxiolytic effects demonstrated in animal models and binding characterised in vitro.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised in humans for the isolated compound.",
+    "bioavailability": "POOR — extensive first-pass glucuronidation and sulfation, plus low water solubility. This is the central problem with the sleep claim: brain concentrations achievable from an oral capsule are likely far below those producing effects in the receptor and animal studies, so the pharmacology may simply not apply to the supplement.",
+    "metabolism": "Extensive phase II conjugation; also metabolised by gut microbiota.",
+    "elimination": "Renal and faecal as conjugates."
+  },
+  "dosing": {
+    "rangesFromLiterature": "No established dose — human trials of the isolated compound for sleep are lacking. Supplement products commonly supply 50 mg, a figure that appears to derive from product convention rather than from trial evidence.",
+    "notes": "Set expectations against the actual evidence: this is a compound with excellent receptor pharmacology, poor bioavailability, and no human sleep trials. If it helps, that is a reasonable outcome to notice; it is not something the literature predicts. The more concrete consideration is CYP inhibition alongside other medications."
+  },
+  "unknowns": [
+    "Whether oral apigenin reaches brain concentrations sufficient for GABA-A effects is unresolved and is the question the whole sleep use rests on.",
+    "Whether chamomile's traditional calming effect is attributable to apigenin or to other constituents is not established.",
+    "The clinical significance of its CYP inhibition at supplemental doses is unquantified in humans.",
+    "Whether CD38 inhibition meaningfully affects NAD+ levels in people is mechanistic speculation at this stage."
+  ],
+  "safetyNotes": "Low direct risk, and the honest framing is that its best-documented pharmacological action at achievable doses may be CYP inhibition rather than sedation. That inverts the usual supplement caution: the thing to watch is not the effect you are taking it for, but its potential to raise the levels of medicines you are taking for something else. In this app's sleep protocol it sits alongside better-evidenced options — glycine and theanine both have human trials, apigenin does not.",
+  "references": [
+    { "title": "Apigenin, a component of Matricaria recutita flowers, is a central benzodiazepine receptor ligand (Planta Medica)", "url": "https://pubmed.ncbi.nlm.nih.gov/7617761/", "type": "primary_study" },
+    { "title": "Anxiolytic natural and synthetic flavonoid ligands of the central benzodiazepine receptor (Pharmacology Biochemistry and Behavior)", "url": "https://pubmed.ncbi.nlm.nih.gov/9408191/", "type": "primary_study" },
+    { "title": "Pharmacological profile of apigenin, a flavonoid isolated from Matricaria chamomilla (Biochemical Pharmacology)", "url": "https://pubmed.ncbi.nlm.nih.gov/10751547/", "type": "primary_study" }
+  ],
+  "confidence": "low",
+  "tags": ["flavonoid", "gaba-a", "benzodiazepine-site", "sleep", "chamomile", "cyp-inhibition", "poor-bioavailability", "cd38", "weak-human-evidence"],
+  "lastVerified": "2026-08-11"
+}

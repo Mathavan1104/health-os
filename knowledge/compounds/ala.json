@@ -1,0 +1,70 @@
+{
+  "id": "ala",
+  "name": "Alpha-lipoic acid",
+  "aliases": ["thioctic acid", "ALA", "R-lipoic acid"],
+  "libraryRef": "ala",
+  "identifiers": {
+    "pubchemCID": 864,
+    "molecularFormula": "C8H14O2S2",
+    "molecularWeight": "206.3",
+    "inchiKey": "AGBQKNBQESQNJD-UHFFFAOYSA-N",
+    "iupacName": "5-(dithiolan-3-yl)pentanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Organosulfur cofactor; amphipathic antioxidant",
+  "status": "otc",
+  "researchStatus": "Used as a prescription medicine for diabetic polyneuropathy in some countries (notably Germany) and sold as a supplement elsewhere. Randomised trials support symptomatic improvement in diabetic neuropathy, particularly intravenously; oral evidence is weaker and critical reviews have questioned how durable and clinically meaningful the effect is.",
+  "mechanism": "Endogenously it is a covalently bound cofactor for mitochondrial dehydrogenase complexes including pyruvate dehydrogenase — but that pool is protein-bound and not what a supplement affects. Supplemental free alpha-lipoic acid acts instead as an antioxidant, and it is unusual in being AMPHIPATHIC: soluble in both water and lipid, so it operates in aqueous cytosol and lipid membranes alike, unlike vitamin C (aqueous only) or vitamin E (lipid only). It also regenerates other antioxidants — vitamin C, vitamin E, glutathione — which is why it is described as a 'universal antioxidant'. It chelates metals, and it activates AMPK, which is the basis of its metabolic claims.",
+  "targets": { "primary": ["Reactive oxygen species (direct scavenging)", "Antioxidant regeneration — vitamin C, vitamin E, glutathione"], "secondary": ["AMPK", "Metal chelation", "Mitochondrial dehydrogenase complexes (endogenous, protein-bound form)"] },
+  "receptors": [],
+  "pathways": ["Antioxidant defence and redox cycling", "AMPK signalling", "Mitochondrial energy metabolism", "Glutathione recycling"],
+  "neurotransmitters": [],
+  "hormones": ["Insulin (improved sensitivity reported)", "Thyroid hormones (T4 to T3 conversion — see interactions)"],
+  "organs": ["Peripheral nerves", "Liver", "Skeletal muscle", "Thyroid (indirect)"],
+  "biomarkers": ["Neuropathy symptom scores (TSS, NIS)", "Fasting glucose and HbA1c", "Oxidative stress markers", "Thyroid function tests where relevant"],
+  "diseases": ["Diabetic peripheral neuropathy", "Insulin resistance", "Metabolic syndrome (adjunct)"],
+  "effects": {
+    "expected": ["Reduced neuropathic symptoms — burning, paraesthesia, numbness — in diabetic polyneuropathy", "Modest improvements in insulin sensitivity and glycaemic markers", "Antioxidant regeneration across both aqueous and lipid compartments"],
+    "sideEffects": ["Nausea and gastrointestinal upset", "Skin rash", "Hypoglycaemia when combined with antidiabetic therapy", "Insulin autoimmune syndrome — rare, and notably associated with certain HLA types more common in East Asian populations", "Reduced thiamine status with chronic use"]
+  },
+  "contraindications": ["Thiamine deficiency, including in alcohol use disorder, where it can precipitate or worsen deficiency", "Caution in thyroid disease (see interactions)"],
+  "interactions": [
+    "ANTIDIABETIC AGENTS ARE THE MAIN CLINICAL INTERACTION. Alpha-lipoic acid lowers glucose independently, so combined with insulin or oral hypoglycaemics it can produce hypoglycaemia. This matters more than usual because its principal indication — diabetic neuropathy — guarantees the combination is common.",
+    "THYROID: it may inhibit peripheral conversion of T4 to T3. Given this app is built around a thyroid-centred profile, that is worth flagging specifically — someone on levothyroxine relies on that conversion, and reduced conversion could blunt their replacement without the TSH picture being obvious.",
+    "THIAMINE: chronic use is associated with reduced thiamine status, and in thiamine-deficient individuals this is a genuine hazard rather than a nutritional footnote.",
+    "It CHELATES METALS, so iron, magnesium, zinc and calcium supplements should be separated in time — another entry in this app's recurring supplement-timing theme alongside magnesium, psyllium and ciprofloxacin.",
+    "Chemotherapy and radiotherapy: as with other high-dose antioxidants, theoretical interference with treatments relying on oxidative mechanisms. Unresolved, and a supervised-only decision.",
+    "Biotin: structurally related, and very high doses may compete, though clinical relevance is unclear."
+  ],
+  "evidence": {
+    "human": "Randomised trials support symptomatic improvement in diabetic polyneuropathy, with intravenous administration better supported than oral. Critical reviews have questioned the durability and clinical significance of oral treatment effects. Meta-analyses report modest improvements in glycaemic and biochemical parameters. Evidence outside diabetes-related indications is considerably weaker.",
+    "animal": "Extensive work on antioxidant mechanisms, AMPK activation and nerve function.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short — around 30 minutes, with rapid clearance, which is one reason intravenous dosing performs better in trials than oral.",
+    "bioavailability": "Roughly 30% orally and reduced substantially by food, which is why it is taken on an empty stomach. The R-enantiomer is the biologically active form; racemic products contain both, so an R-only product at the same milligram figure delivers more active compound.",
+    "metabolism": "Hepatic beta-oxidation and methylation.",
+    "elimination": "Renal as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Neuropathy trials commonly use around 600 mg/day orally; intravenous protocols use comparable doses over shorter courses. Metabolic studies range more widely.",
+    "notes": "Take on an empty stomach — food markedly reduces absorption. Check whether a product is racemic or R-only, since the labelled milligrams are not comparable between the two. Anyone on glucose-lowering medication should be alert to hypoglycaemia, and anyone on thyroid replacement should be aware of the T4-to-T3 conversion concern. Separate from mineral supplements given the chelation."
+  },
+  "unknowns": [
+    "Whether oral dosing achieves clinically meaningful and durable benefit in neuropathy, as opposed to intravenous, remains contested.",
+    "The magnitude and clinical relevance of the T4-to-T3 conversion effect in humans is not well quantified — which matters given how often it is stacked with thyroid medication.",
+    "Whether R-only formulations are clinically superior to racemic, rather than merely more potent per milligram, is not established.",
+    "Long-term safety of chronic high-dose use is uncharacterised."
+  ],
+  "safetyNotes": "Generally well tolerated, with three things that deserve specific attention rather than a generic caution. Hypoglycaemia risk when combined with diabetes medication is real and the combination is near-universal in its main indication. The thiamine-depletion effect is dangerous specifically in people already deficient. And the possible inhibition of T4-to-T3 conversion is worth raising with a clinician if thyroid replacement is part of the picture.",
+  "references": [
+    { "title": "Thioctic acid for patients with symptomatic diabetic polyneuropathy: a critical review (Treatments in Endocrinology)", "url": "https://pubmed.ncbi.nlm.nih.gov/16026113/", "type": "systematic_review" },
+    { "title": "Effectiveness of alpha lipoic acid supplementation on biochemical and clinical parameters (Diabetes & Metabolic Syndrome)", "url": "https://pubmed.ncbi.nlm.nih.gov/41619689/", "type": "meta_analysis" },
+    { "title": "Alpha-lipoic acid — PubChem Compound Summary (CID 864)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/864", "type": "database" }
+  ],
+  "confidence": "medium",
+  "tags": ["antioxidant", "amphipathic", "diabetic-neuropathy", "ampk", "hypoglycaemia-risk", "thiamine-depletion", "thyroid-conversion", "chelation"],
+  "lastVerified": "2026-08-11"
+}

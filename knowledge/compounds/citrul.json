@@ -1,0 +1,70 @@
+{
+  "id": "citrul",
+  "name": "L-citrulline",
+  "aliases": ["citrulline", "citrulline malate"],
+  "libraryRef": "citrul",
+  "identifiers": {
+    "pubchemCID": 9750,
+    "molecularFormula": "C6H13N3O3",
+    "molecularWeight": "175.19",
+    "inchiKey": "RHGKLRLOHDJJDR-BYPYZUCNSA-N",
+    "iupacName": "(2S)-2-amino-5-(carbamoylamino)pentanoic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Non-proteinogenic amino acid; arginine precursor and nitric oxide substrate",
+  "status": "otc",
+  "researchStatus": "Supported for modest blood pressure and endothelial function improvements, with recent systematic reviews describing vascular effects in healthy adults as largely small. Exercise performance evidence is mixed and weaker than marketing suggests. The pharmacokinetic rationale for using it instead of arginine is, however, unusually solid.",
+  "mechanism": "The interesting fact is why citrulline beats arginine at raising arginine. Oral L-arginine is extensively degraded by arginase in the gut wall and liver during first pass, so much of a dose never reaches circulation. L-citrulline BYPASSES that entirely: it is not an arginase substrate, escapes first-pass metabolism, is taken up by the kidney and converted there to arginine — so oral citrulline raises plasma arginine MORE effectively than oral arginine itself. That arginine then serves as substrate for nitric oxide synthase, producing NO and consequent vasodilation. Citrulline malate additionally supplies malate, a citric acid cycle intermediate, which is the (weaker) rationale behind the fatigue claims.",
+  "targets": { "primary": ["Nitric oxide synthase (via arginine substrate supply)"], "secondary": ["Urea cycle", "Malate — citric acid cycle intermediate, in the malate salt form"] },
+  "receptors": [],
+  "pathways": ["Nitric oxide synthesis", "Urea cycle", "Endothelial vasodilation", "Citric acid cycle (malate form)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Vascular endothelium", "Kidney (site of conversion to arginine)", "Skeletal muscle", "Liver (urea cycle)"],
+  "biomarkers": ["Blood pressure", "Flow-mediated dilation", "Plasma arginine and citrulline", "Exercise performance measures"],
+  "diseases": ["Hypertension (adjunct)", "Endothelial dysfunction", "Erectile dysfunction (limited evidence)"],
+  "effects": {
+    "expected": ["Modest reductions in blood pressure", "Improved endothelial function measures, with recent reviews describing effects in healthy adults as small", "Possible reduction in muscle soreness; performance effects are inconsistent across trials"],
+    "sideEffects": ["Very well tolerated", "Mild gastrointestinal upset at higher doses", "Notably free of the GI distress that limits high-dose arginine"]
+  },
+  "contraindications": ["Caution with medications or conditions where further vasodilation or blood-pressure lowering is undesirable"],
+  "interactions": [
+    "PDE5 INHIBITORS ARE THE INTERACTION TO TAKE SERIOUSLY. Tadalafil, sildenafil and similar act on the SAME nitric oxide pathway downstream — they prevent cGMP breakdown while citrulline increases NO production upstream. Additive hypotension is a genuine mechanistic concern, and tadalafil is in this app's library, so the pairing is realistic rather than hypothetical.",
+    "NITRATES (nitroglycerin, isosorbide) are the same mechanism again and combining NO donors with an NO precursor risks significant hypotension.",
+    "Antihypertensives: additive blood-pressure reduction, usually modest but worth knowing.",
+    "Dietary nitrate (beetroot, leafy greens) reaches nitric oxide by a DIFFERENT route — the nitrate-nitrite-NO pathway rather than NOS — so the two are complementary rather than redundant, and additive on the vasodilatory outcome.",
+    "Arginine: taking both is largely redundant, since citrulline's whole advantage is that it raises arginine more efficiently than arginine does.",
+    "No CYP-mediated interactions; it is an amino acid on ordinary metabolic pathways."
+  ],
+  "evidence": {
+    "human": "Randomised trials and systematic reviews support modest blood pressure and endothelial function improvements, though recent reviews characterise the vascular effects in healthy adults as largely small. The superior plasma arginine response versus oral arginine is well demonstrated pharmacokinetically. Exercise performance findings are inconsistent, with citrulline malate trials more favourable than pure citrulline and dose/timing varying widely.",
+    "animal": "Supports the NO pathway mechanism and renal conversion; the human pharmacokinetic evidence is the decisive part.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Roughly an hour for citrulline itself; plasma arginine rises and remains elevated for several hours after a dose.",
+    "bioavailability": "High — and specifically higher in effect than arginine, because it avoids intestinal and hepatic arginase. This bypass is the entire pharmacological argument for the compound.",
+    "metabolism": "Converted to arginine in the kidney by argininosuccinate synthase and lyase.",
+    "elimination": "Renal."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 3-6 g/day of L-citrulline, or around 6-8 g of citrulline malate (which is part malate by weight, so the two figures are not interchangeable). Performance studies typically dose about an hour before exercise; vascular studies often use daily dosing over weeks.",
+    "notes": "Check whether a product states citrulline or citrulline malate — the malate salt delivers less citrulline per gram, and comparing label doses without accounting for that is a common error. For blood pressure the effect builds over weeks of daily use; for acute performance the pre-exercise timing is what trials used. Anyone taking tadalafil or a nitrate should treat this as pharmacologically active on the same pathway, not as an inert amino acid."
+  },
+  "unknowns": [
+    "Whether the modest vascular effects translate into meaningful long-term cardiovascular outcomes is unstudied.",
+    "How much of citrulline malate's reported benefit comes from malate rather than citrulline is not separated in most trials.",
+    "Optimal dose and timing for performance versus vascular goals are not established, and the two use cases may need different protocols.",
+    "Why performance results are so inconsistent across trials is unresolved."
+  ],
+  "safetyNotes": "Very well tolerated, and notably free of the gastrointestinal distress that limits high-dose arginine. The one interaction worth real attention is the nitric oxide pathway overlap with PDE5 inhibitors and nitrates — the effect is additive hypotension, and because citrulline is sold as a sports supplement rather than a vascular drug, that overlap is easy to overlook.",
+  "references": [
+    { "title": "Vascular effects of L-citrulline supplementation in healthy adults are largely small: a systematic review (Nutrition Research)", "url": "https://pubmed.ncbi.nlm.nih.gov/42142423/", "type": "systematic_review" },
+    { "title": "Effect of L-Citrulline Supplementation on Endothelial Function and Body Composition (Nutrients)", "url": "https://pubmed.ncbi.nlm.nih.gov/42280350/", "type": "meta_analysis" },
+    { "title": "L-citrulline — PubChem Compound Summary (CID 9750)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9750", "type": "database" }
+  ],
+  "confidence": "medium",
+  "tags": ["amino-acid", "nitric-oxide", "vasodilation", "blood-pressure", "ergogenic", "pde5-interaction", "arginase-bypass"],
+  "lastVerified": "2026-08-11"
+}

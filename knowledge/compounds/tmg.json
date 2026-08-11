@@ -1,0 +1,70 @@
+{
+  "id": "tmg",
+  "name": "TMG",
+  "aliases": ["trimethylglycine", "betaine", "betaine anhydrous", "glycine betaine"],
+  "libraryRef": "tmg",
+  "identifiers": {
+    "pubchemCID": 247,
+    "molecularFormula": "C5H11NO2",
+    "molecularWeight": "117.15",
+    "inchiKey": "KWIUHFFTVRNATP-UHFFFAOYSA-N",
+    "iupacName": "2-(trimethylazaniumyl)acetate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Methyl donor and organic osmolyte; homocysteine-lowering agent",
+  "status": "otc",
+  "researchStatus": "The homocysteine-lowering effect is well established and dose-dependent in randomised human trials, and betaine is an approved prescription treatment for homocystinuria. What is NOT established is that lowering homocysteine with it improves cardiovascular outcomes — and there is a genuine complication, since betaine also raises LDL and total cholesterol in several trials.",
+  "mechanism": "A methyl donor with three methyl groups on a glycine backbone. It supplies the methyl group for the betaine-homocysteine methyltransferase (BHMT) reaction, remethylating homocysteine back to methionine. This is the FOLATE-INDEPENDENT arm of homocysteine disposal — the parallel route uses 5-methyltetrahydrofolate and B12 — which is precisely why it matters for people with MTHFR polymorphisms or poor folate status: it routes around the impaired pathway rather than pushing harder on it. Methionine then feeds S-adenosylmethionine, the universal methyl donor for DNA, neurotransmitter and phospholipid methylation. Separately it acts as an organic osmolyte, protecting cells against osmotic and dehydration stress, which is the (weaker) basis for its performance claims.",
+  "targets": { "primary": ["Betaine-homocysteine methyltransferase (BHMT)"], "secondary": ["Cellular osmolyte balance", "S-adenosylmethionine supply (downstream)"] },
+  "receptors": [],
+  "pathways": ["One-carbon metabolism / methylation cycle", "Homocysteine remethylation (folate-independent route)", "SAM-dependent methylation", "Osmotic regulation"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver (main site of BHMT activity)", "Kidney", "Skeletal muscle"],
+  "biomarkers": ["Plasma homocysteine — the direct and reliable readout", "LDL and total cholesterol (which it may RAISE)", "Plasma betaine and choline", "SAM/SAH ratio (research setting)"],
+  "diseases": ["Homocystinuria (prescription indication)", "Elevated homocysteine", "Non-alcoholic fatty liver disease (investigational)"],
+  "effects": {
+    "expected": ["Dose-dependent reduction in plasma homocysteine, acutely and with chronic dosing", "Methyl group supply supporting SAM-dependent methylation", "Possible small performance and body-composition effects, on weaker evidence"],
+    "sideEffects": ["INCREASED LDL AND TOTAL CHOLESTEROL — reported consistently enough in trials to be a genuine consideration, not a footnote", "Gastrointestinal upset, nausea, diarrhoea", "Body odour at high doses (trimethylamine)"]
+  },
+  "contraindications": ["Caution where lipid profile is already a clinical concern, given the LDL effect"],
+  "interactions": [
+    "IT IS THE FOLATE-INDEPENDENT ROUTE, WHICH IS THE WHOLE POINT OF STACKING IT. Methylfolate and methylcobalamin lower homocysteine through the methionine synthase pathway; TMG does it through BHMT. For someone with an MTHFR polymorphism or poor folate status, that means TMG works where more folate may not — the two are complementary, not redundant, and this app's library contains both methylfolate and methylcobalamin.",
+    "CHOLINE is metabolically upstream: choline is oxidised to betaine, so supplemental TMG spares choline for acetylcholine and phospholipid synthesis instead. Worth counting alongside alpha-GPC and citicoline, which also supply choline.",
+    "THE LDL EFFECT IS THE INTERACTION MOST PEOPLE MISS. Taking TMG for cardiovascular reasons while it raises LDL is a genuine tension in the evidence, and anyone on a statin or tracking lipids should measure rather than assume.",
+    "Methionine loading opposes it directly — dietary methionine raises homocysteine, TMG lowers it.",
+    "Creatine synthesis consumes SAM-derived methyl groups, so supplemental creatine reduces methylation demand and can itself lower homocysteine. Both appear in this app's protocols, and the interaction is favourable rather than adverse.",
+    "No CYP-mediated drug interactions; it moves on ordinary one-carbon metabolic pathways."
+  ],
+  "evidence": {
+    "human": "Randomised trials establish acute and dose-dependent homocysteine lowering, including at low doses, and betaine is an approved treatment for homocystinuria. Several trials also report increases in LDL and total cholesterol. Whether homocysteine lowering by any agent improves cardiovascular outcomes remains unproven, which limits the practical inference regardless of how reliably the biomarker moves.",
+    "animal": "Supports the methylation and osmolyte roles and the liver-protective effects under investigation in fatty liver disease.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Plasma betaine rises within an hour or two of a dose and declines over hours; the body also maintains an endogenous pool from choline oxidation and dietary intake.",
+    "bioavailability": "Well absorbed orally.",
+    "metabolism": "Donates a methyl group via BHMT, becoming dimethylglycine, which is further demethylated into the folate cycle.",
+    "elimination": "Renal, with active reabsorption maintaining the body pool."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials show homocysteine lowering across a wide range, with effects demonstrable even at low doses (under 1 g/day) and larger effects around 3-6 g/day. Homocystinuria treatment uses considerably higher doses. Dietary intake from beets, spinach and wheat contributes meaningfully.",
+    "notes": "If it is being taken for homocysteine, MEASURE homocysteine — it is one of the few supplements in this library with a direct, cheap, responsive biomarker, so there is no reason to guess. Given the LDL signal, check lipids too rather than assuming a cardiovascular benefit. For anyone with an MTHFR variant, this is the route that does not depend on the impaired enzyme."
+  },
+  "unknowns": [
+    "Whether lowering homocysteine improves clinical cardiovascular outcomes is unproven for every agent tested, which undercuts the main rationale for supplementing regardless of biomarker response.",
+    "Whether the LDL increase offsets any benefit from homocysteine lowering is unresolved and rarely discussed.",
+    "Optimal dose for general use, as opposed to homocystinuria, is not established.",
+    "Long-term safety of chronic gram-level dosing is uncharacterised."
+  ],
+  "safetyNotes": "Well tolerated at typical doses, and unusually accountable — homocysteine is a direct biomarker, so this is a supplement you can actually verify rather than believe in. The finding worth carrying: betaine reliably lowers homocysteine AND raises LDL in several trials. Anyone taking it for cardiovascular reasons should check both numbers, because the two effects point in opposite directions and only one of them is usually mentioned.",
+  "references": [
+    { "title": "Orally administered betaine has an acute and dose-dependent effect on serum betaine and plasma homocysteine (Journal of Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/16365055/", "type": "rct" },
+    { "title": "The effect of low doses of betaine on plasma homocysteine in healthy volunteers (British Journal of Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/15522136/", "type": "rct" },
+    { "title": "Dietary and supplementary betaine: acute effects on plasma betaine and homocysteine (American Journal of Clinical Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/18326594/", "type": "rct" }
+  ],
+  "confidence": "high",
+  "tags": ["methyl-donor", "homocysteine", "one-carbon-metabolism", "mthfr", "bhmt", "raises-ldl", "osmolyte", "measurable-biomarker"],
+  "lastVerified": "2026-08-11"
+}
