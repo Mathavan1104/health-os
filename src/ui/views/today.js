@@ -28,6 +28,7 @@ import { renderKnowledgeBase, kbViewHidden } from './knowledge-base.js';
 import { kbCount } from '../../data/knowledge-base.js';
 import { renderBodyExplorer, bodyExplorerVisibility } from './body-explorer.js';
 import { renderSimulations, stopSims } from './simulations.js';
+import { tweenCount } from '../tween-numbers.js';
 
 export function go(v){UI.curView=v;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   const cb=$('#crumbNow'),vv=VIEWS.find(x=>x[0]===v); if(cb&&vv)cb.textContent=vv[1];
@@ -38,12 +39,16 @@ export function go(v){UI.curView=v;$$('#nav button').forEach(b=>b.classList.togg
     setTimeout(()=>s.classList.remove('cascade'),1200)}}
 export function render(){
   const f=computeFlags();
-  $('#n-stack').textContent=active().length;
-  $('#n-lib').textContent=LIB.length;
-  $('#n-today').textContent=dosesFor(UI.viewDate).length;
-  const nix=$('#n-ix');nix.textContent=f.length;
+  /* Badges tween rather than snap. These are the one set of numbers on
+     screen in every view, so they are where a recomputation becomes
+     visible — a flag count going 2 -> 5 should be something you notice
+     without having memorised that it was 2. */
+  tweenCount($('#n-stack'),active().length);
+  tweenCount($('#n-lib'),LIB.length);
+  tweenCount($('#n-today'),dosesFor(UI.viewDate).length);
+  const nix=$('#n-ix');tweenCount(nix,f.length);
   nix.classList.toggle('alert',f.some(x=>x.s==='crit'||x.s==='high'));
-  const nkb=$('#n-kb');if(nkb&&kbCount())nkb.textContent=kbCount();
+  const nkb=$('#n-kb');if(nkb&&kbCount())tweenCount(nkb,kbCount());
   if(UI.curView==='today')renderToday(f);
   if(UI.curView==='stack')renderStack();
   if(UI.curView==='ix')renderIx(f);

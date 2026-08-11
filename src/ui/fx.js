@@ -3,6 +3,7 @@
    One shared animation loop. Pauses when hidden. Yields to reduced-motion.
    ========================================================================== */
 import { S, UI, esc, $, $$, active, today, addDays, save } from '../state/store.js';
+import { tweenNumber } from './tween-numbers.js';
 import { computeFlags } from '../engine/interactions.js';
 import { energyModel, forecast, limiters, streak, STREAKDEFS, energyTrend, execTrend } from '../engine/goal-layer.js';
 import { SYSTEMS } from './views/bodysystems.js';
@@ -155,14 +156,17 @@ export function sfx(kind){
 /* ==========================================================================
    COUNTERS · RIPPLES · MICRO-FEEDBACK
    ========================================================================== */
+/* Delegates to the shared tween, which fixes three real defects this
+   had as a standalone implementation:
+     - it never cancelled a prior frame request, so a re-render mid-tween
+       left two loops writing the same element and the digits juddered;
+     - .toFixed(0) forced integers, so no decimal readout could ever tween;
+     - 'from' was read out of dataset.n, which starts empty, so the first
+       render always counted up from 0 even when the value was unchanged.
+   Signature is unchanged so existing call sites need no edit. */
 export function rollNumber(el,to,dur,suffix){
-  if(!el)return; const from=parseFloat(el.dataset.n||'0')||0; el.dataset.n=to;
-  if(RMQ.matches||from===to){el.textContent=to+(suffix||'');return}
-  const t0=performance.now();dur=dur||900;
-  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);
-    el.textContent=(Math.round((from+(to-from)*e)*10)/10).toFixed(0)+(suffix||'');
-    if(p<1)requestAnimationFrame(step)};
-  requestAnimationFrame(step)}
+  tweenNumber(el,typeof to==='number'?to:parseFloat(to),{ms:dur,suffix:suffix||''});
+}
 document.addEventListener('pointerdown',e=>{
   const b=e.target.closest('.btn,.pill,.mod,.jvChip');
   if(!b||RMQ.matches)return;
