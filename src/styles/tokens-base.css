@@ -74,3 +74,15 @@ a{color:var(--brand);text-decoration:none}
 
 h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.022em}
 .num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+
+/* ── icon default size ───────────────────────────────────────────────────
+   Icon SVGs carry no intrinsic dimensions, so one placed in a context that
+   has no `… svg{width}` rule expands to fill its parent. Every icon sizing
+   rule in this codebase is a context selector, which means any new icon in
+   a new context is one missing rule away from rendering enormous — that is
+   exactly how the Today panel shipped with a 300px bullseye.
+
+   `.ic` (emitted by ico()) gives every icon a sane fallback tied to the
+   surrounding text. Specificity is 0,1,0, below every context rule such as
+   `.btn svg` (0,1,1), so nothing already sized is affected. */
+.ic{width:1em;height:1em;flex:none}

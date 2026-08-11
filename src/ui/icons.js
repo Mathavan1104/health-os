@@ -37,9 +37,25 @@ export const ICONS={
  sparkles:'<path d="M12 3.2 13.6 8l4.8 1.6-4.8 1.6L12 16l-1.6-4.8L5.6 9.6 10.4 8z"/><path d="M18.6 15.2l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/>',
  grid:'<rect x="3.4" y="3.4" width="7.2" height="7.2" rx="1.8"/><rect x="13.4" y="3.4" width="7.2" height="7.2" rx="1.8"/><rect x="3.4" y="13.4" width="7.2" height="7.2" rx="1.8"/><rect x="13.4" y="13.4" width="7.2" height="7.2" rx="1.8"/>'
 };
-export function ico(n,extra){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"'+(extra||'')+'>'+(ICONS[n]||ICONS.info)+'</svg>'}
+/* Every icon carries class="ic", which exists purely to give it a default
+   size. Icon SVGs have no intrinsic dimensions, so an icon dropped into a
+   context with no `… svg{width}` rule stretches to fill its container —
+   that is how a 13px bullseye became a 300px one on the Today panel. The
+   default is 1em so it tracks the surrounding text, and its specificity
+   (0,1,0) sits below every existing context rule like `.btn svg` (0,1,1),
+   so nothing that was already sized changes. */
+export function ico(n,extra){return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"'+(extra||'')+'>'+(ICONS[n]||ICONS.info)+'</svg>'}
 export function hydrateIcons(root){
   (root||document).querySelectorAll('[data-ico]').forEach(el=>{
     const n=el.dataset.ico; el.removeAttribute('data-ico');
-    el.outerHTML=ico(n)});
+    /* Carry the placeholder's own class and style onto the svg. Replacing
+       outerHTML outright discarded them, so markup that explicitly sized an
+       icon inline had that sizing silently thrown away. */
+    const cls=el.getAttribute('class'), style=el.getAttribute('style');
+    const tmp=document.createElement('div');
+    tmp.innerHTML=ico(n);
+    const svg=tmp.firstChild;
+    if(cls) svg.setAttribute('class','ic '+cls);
+    if(style) svg.setAttribute('style',style);
+    el.replaceWith(svg)});
 }
