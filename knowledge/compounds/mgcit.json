@@ -1,0 +1,137 @@
+{
+  "id": "mgcit",
+  "name": "Magnesium citrate",
+  "aliases": [
+    "trimagnesium dicitrate"
+  ],
+  "libraryRef": "mgcit",
+  "identifiers": {
+    "pubchemCID": 6099959,
+    "molecularFormula": "C12H10Mg3O14",
+    "molecularWeight": "451.12",
+    "inchiKey": "PLSARIKBYIPYPF-UHFFFAOYSA-H",
+    "iupacName": "trimagnesium bis(2-hydroxypropane-1,2,3-tricarboxylate)",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Magnesium salt (organic); mineral supplement and osmotic laxative",
+  "status": "otc",
+  "researchStatus": "Magnesium is an essential mineral with an unambiguous physiological role and widespread suboptimal dietary intake. The citrate salt is well characterised: better absorbed than magnesium oxide, and used clinically as an osmotic laxative and bowel preparation at higher doses.",
+  "mechanism": "Delivers elemental magnesium, a cofactor for more than 300 enzymes — including every reaction that uses ATP, since the biologically active species is Mg-ATP rather than ATP alone. Magnesium is a physiological calcium antagonist at cell membranes and a voltage-dependent blocker of the NMDA receptor channel, which underlies its effects on neuronal excitability and muscle relaxation. THE SALT IS NOT INCIDENTAL: citrate is an organic anion that keeps magnesium soluble across the gut pH range, giving better absorption than magnesium oxide, but unabsorbed citrate also draws water osmotically into the bowel — which is why the same compound is both a well-absorbed supplement and a laxative depending on dose.",
+  "targets": {
+    "primary": [
+      "Mg-ATP-dependent enzymes",
+      "NMDA receptor (voltage-dependent channel block)"
+    ],
+    "secondary": [
+      "Calcium channels (physiological antagonism)",
+      "Intestinal osmotic gradient (laxative effect)"
+    ]
+  },
+  "receptors": [
+    "NMDA receptor (channel block)"
+  ],
+  "pathways": [
+    "ATP-dependent metabolism",
+    "Neuromuscular excitability",
+    "Calcium signalling",
+    "Bone mineralisation",
+    "Vitamin D activation"
+  ],
+  "neurotransmitters": [
+    "Glutamate (NMDA channel block)"
+  ],
+  "hormones": [
+    "Parathyroid hormone (magnesium is required for its secretion and action)",
+    "Vitamin D (magnesium-dependent activation)"
+  ],
+  "organs": [
+    "Bone (main body store)",
+    "Skeletal muscle",
+    "Heart",
+    "Nervous system",
+    "Gut (absorption and laxative effect)",
+    "Kidney (regulation and excretion)"
+  ],
+  "biomarkers": [
+    "Serum magnesium — a poor indicator of total body status, since most magnesium is intracellular and in bone",
+    "RBC magnesium",
+    "Serum potassium and calcium, both of which magnesium status influences"
+  ],
+  "diseases": [
+    "Magnesium deficiency",
+    "Constipation",
+    "Migraine prophylaxis (as magnesium generally)",
+    "Muscle cramps"
+  ],
+  "effects": {
+    "expected": [
+      "Correction of low magnesium status",
+      "Laxative effect at higher doses — reliable, and the main practical difference from other magnesium salts",
+      "Contribution to normal neuromuscular and cardiac function"
+    ],
+    "sideEffects": [
+      "Loose stools and diarrhoea — dose-limiting for many people",
+      "Abdominal cramping",
+      "Hypermagnesaemia in significant renal impairment"
+    ]
+  },
+  "contraindications": [
+    "Severe renal impairment, where magnesium accumulates because the kidney is the regulator of magnesium balance",
+    "Bowel obstruction",
+    "Myasthenia gravis (magnesium can worsen neuromuscular weakness)"
+  ],
+  "interactions": [
+    "CHELATION IS THE INTERACTION THAT MATTERS AND IT IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption. The consequence is undertreatment of the OTHER drug — an infection that fails to clear, or a thyroid dose that stops working — which is easily misread as the other drug being ineffective. Separating doses by several hours resolves it.",
+    "Proton pump inhibitors used long-term are associated with hypomagnesaemia, so a PPI in the stack is a reason to pay MORE attention to magnesium, not less.",
+    "Loop and thiazide diuretics increase renal magnesium loss.",
+    "Digoxin: magnesium disturbance alters digoxin toxicity risk, so status matters more than usual here.",
+    "Aminoglycosides, ciclosporin and cisplatin all cause renal magnesium wasting.",
+    "Other magnesium salts in the same stack (magnesium glycinate is common in this app's sleep protocol) are additive on both the elemental magnesium and the gastrointestinal threshold — the citrate form is what will determine the bowel tolerance.",
+    "Calcium supplements compete for absorption when taken together in large amounts."
+  ],
+  "evidence": {
+    "human": "Magnesium's essentiality and its deficiency syndrome are established. Comparative absorption studies support organic salts including citrate being better absorbed than magnesium oxide. Its osmotic laxative and bowel-preparation use is clinically established. Evidence for supplementation improving sleep, cramps or migraine in magnesium-replete people is considerably weaker than the marketing implies.",
+    "animal": "Enzymatic and electrophysiological roles are well characterised; human evidence is the operative basis.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful single figure — magnesium enters a regulated body pool with the majority stored in bone and intracellular compartments, and homeostasis is maintained principally by renal excretion.",
+    "bioavailability": "Higher than magnesium oxide, which is poorly soluble and correspondingly poorly absorbed despite carrying more elemental magnesium per gram. Fractional absorption falls as dose rises, so splitting doses absorbs more than a single large one.",
+    "metabolism": "Not metabolised; the citrate anion is metabolised via the citric acid cycle while magnesium enters the mineral pool.",
+    "elimination": "Renal — which is why renal impairment is the central safety consideration."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult dietary reference intakes for elemental magnesium are commonly cited in the region of 310-420 mg/day depending on age and sex. Supplement labels state either the salt weight or the elemental content, and confusing the two is a frequent error — the elemental figure is the one that matters. Laxative and bowel-preparation doses are far higher than supplemental ones.",
+    "notes": "Bowel tolerance is the practical limit: increase gradually and split doses. If loose stools are unwanted, a different salt (glycinate, malate) delivers magnesium with much less osmotic effect — and conversely, if constipation is the target, citrate is the right choice rather than a drawback. Serum magnesium is a poor measure of status, so a normal result does not rule out depletion."
+  },
+  "unknowns": [
+    "Whether supplementation improves sleep, cramps or migraine in people who are already magnesium-replete is not well established, despite widespread use for all three.",
+    "No routinely available test reliably reflects total body magnesium status, which limits how well supplementation can be targeted.",
+    "Comparative clinical outcomes between magnesium salts, as opposed to comparative absorption, are largely uncharacterised."
+  ],
+  "safetyNotes": "Safe in people with normal kidney function, where excess is simply excreted; the meaningful risk is in renal impairment, where magnesium accumulates. The most consequential everyday issue is not magnesium toxicity but the chelation effect — a fluoroquinolone, tetracycline, bisphosphonate or levothyroxine taken alongside it may not be absorbed at all. Separate them in time.",
+  "references": [
+    {
+      "title": "Magnesium — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519036/",
+      "type": "review"
+    },
+    {
+      "title": "Magnesium citrate — PubChem Compound Summary (CID 6099959)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6099959",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "magnesium",
+    "chelation",
+    "supplement-timing",
+    "laxative",
+    "nmda",
+    "renal-caution"
+  ],
+  "lastVerified": "2026-08-11"
+}

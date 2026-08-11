@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 60,
+  "compoundCount": 65,
   "compounds": [
     {
       "id": "agpc",
@@ -730,6 +730,150 @@
         "wada-banned"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "caff",
+      "name": "Caffeine",
+      "aliases": [
+        "1,3,7-trimethylxanthine",
+        "guaranine"
+      ],
+      "libraryRef": "caff",
+      "identifiers": {
+        "pubchemCID": 2519,
+        "molecularFormula": "C8H10N4O2",
+        "molecularWeight": "194.19",
+        "inchiKey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+        "iupacName": "1,3,7-trimethylpurine-2,6-dione",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Methylxanthine; adenosine receptor antagonist (CNS stimulant)",
+      "status": "otc",
+      "researchStatus": "The most extensively studied psychoactive compound in existence, with a large randomised human literature covering alertness, cognition and athletic performance. Generally recognised as safe within customary intake ranges; the open questions are about individual variation, not about whether it works.",
+      "mechanism": "A competitive antagonist at adenosine A1 and A2A receptors. This is the key to understanding it: caffeine does NOT add energy, it blocks the signal of accumulated tiredness. Adenosine builds through the waking day and drives sleep pressure; occupying its receptors removes the brake on dopaminergic and noradrenergic signalling, which is experienced as alertness. Because the adenosine keeps accumulating behind the blockade, the sleep debt is deferred rather than paid — which is the mechanistic reason for the rebound crash. At doses far above dietary intake it also inhibits phosphodiesterase and mobilises intracellular calcium, but those are not the mechanisms operating at a normal cup of coffee.",
+      "targets": {
+        "primary": [
+          "Adenosine A1 receptor",
+          "Adenosine A2A receptor"
+        ],
+        "secondary": [
+          "Phosphodiesterase (only at supraphysiological doses)",
+          "Ryanodine receptor (only at supraphysiological doses)"
+        ]
+      },
+      "receptors": [
+        "Adenosine A1 receptor",
+        "Adenosine A2A receptor"
+      ],
+      "pathways": [
+        "Adenosine signalling",
+        "Dopaminergic signalling (disinhibited)",
+        "Sleep-wake homeostasis",
+        "Cyclic AMP signalling"
+      ],
+      "neurotransmitters": [
+        "Adenosine (antagonised)",
+        "Dopamine (indirectly increased)",
+        "Norepinephrine (indirectly increased)"
+      ],
+      "hormones": [
+        "Cortisol (acutely raised, with tolerance developing)",
+        "Epinephrine (acutely raised)"
+      ],
+      "organs": [
+        "Brain",
+        "Heart",
+        "Liver (CYP1A2 metabolism)",
+        "Kidney (mild diuresis)",
+        "Skeletal muscle"
+      ],
+      "biomarkers": [
+        "Resting heart rate",
+        "Blood pressure",
+        "Sleep latency and sleep efficiency",
+        "HRV",
+        "CYP1A2 genotype"
+      ],
+      "diseases": [
+        "Fatigue",
+        "Migraine (as an adjunct)",
+        "Apnoea of prematurity (clinical use)"
+      ],
+      "effects": {
+        "expected": [
+          "Increased alertness and reduced perceived effort",
+          "Improved endurance performance — among the best-evidenced ergogenic effects of any legal compound",
+          "Modest improvement in vigilance and reaction time"
+        ],
+        "sideEffects": [
+          "Disrupted sleep architecture, often without the person noticing",
+          "Anxiety and jitteriness",
+          "Palpitations",
+          "Raised blood pressure in non-habituated users",
+          "Withdrawal headache and fatigue on cessation",
+          "Dependence"
+        ]
+      },
+      "contraindications": [
+        "Significant arrhythmia",
+        "Severe anxiety disorders where it reliably worsens symptoms",
+        "Pregnancy at higher intakes (guidance generally advises limiting)"
+      ],
+      "interactions": [
+        "CIPROFLOXACIN AND OTHER CYP1A2 INHIBITORS raise caffeine exposure substantially, because CYP1A2 does essentially all of its clearance. During a ciprofloxacin course, an unchanged coffee habit can produce a much larger effective dose — a common and frequently missed cause of jitteriness and insomnia while on antibiotics.",
+        "L-THEANINE is the best-characterised deliberate pairing: it attenuates the jitteriness and blood-pressure response without removing the alertness benefit, which is why the combination appears as its own entry in this app's library.",
+        "ADENOSINE is the whole story in reverse — anything raising adenosine tone opposes caffeine, and caffeine antagonises adenosine given diagnostically for cardiac testing.",
+        "Stimulant medications (amphetamines, methylphenidate, modafinil) stack cardiovascular and anxiogenic effects; the combination is common and is worth deliberately dose-managing rather than ignoring.",
+        "Sedatives and sleep aids are pharmacologically opposed; taking both is a common pattern that degrades sleep quality more than either alone would suggest.",
+        "Theophylline is a close structural relative sharing CYP1A2 metabolism — additive toxicity risk.",
+        "Levothyroxine and iron absorption are reduced by coffee taken close to the dose, which is a timing problem rather than a pharmacological one.",
+        "Smoking INDUCES CYP1A2 and roughly halves caffeine's half-life. This matters most on QUITTING: caffeine intake that was fine while smoking can become excessive within days of stopping, and the resulting anxiety is easily misattributed to nicotine withdrawal."
+      ],
+      "evidence": {
+        "human": "Large randomised literature supports acute improvements in alertness, vigilance and endurance performance. Sleep disruption from late intake is well demonstrated, including in people who report no subjective effect. Substantial inter-individual variation in response and clearance is documented, with CYP1A2 genotype a recognised contributor.",
+        "animal": "Adenosine receptor pharmacology is well characterised across species; the human evidence is decisive here.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Around 5 hours in a typical adult, but this is one of the most variable figures in common pharmacology — roughly 2 to 10 hours depending on CYP1A2 activity, smoking status, pregnancy and oral contraceptive use. A 5-hour half-life means a 4pm dose still leaves a meaningful fraction circulating at bedtime, and for a slow metaboliser it can be most of it.",
+        "bioavailability": "Essentially complete oral absorption, with peak levels typically within 30-60 minutes.",
+        "metabolism": "Hepatic, overwhelmingly CYP1A2, to paraxanthine (the main circulating metabolite), theobromine and theophylline.",
+        "elimination": "Renal, as metabolites; very little is excreted unchanged."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Ergogenic effects in trials are typically studied in the region of 3-6 mg/kg taken about an hour before exercise. Habitual dietary intake varies enormously; regulatory bodies commonly cite around 400 mg/day as a reference point for healthy adults, and lower in pregnancy.",
+        "notes": "Timing matters more than dose for most people. Given a ~5 hour half-life, an afternoon dose measurably degrades sleep even when it does not feel like it — and because degraded sleep raises next-day adenosine, the habit is self-reinforcing. Tolerance to alertness develops within days to weeks; tolerance to the sleep disruption develops much less. Abrupt cessation reliably produces headache and fatigue for several days."
+      },
+      "unknowns": [
+        "Whether CYP1A2 genotype should guide individual intake is plausible mechanistically but not established as clinically actionable.",
+        "The long-term consequences of chronic sleep-pressure masking, as distinct from the acute effects, are not well characterised.",
+        "Observational associations between habitual coffee intake and long-term health outcomes are confounded and should not be read as caffeine effects."
+      ],
+      "safetyNotes": "The most useful framing is that caffeine defers tiredness rather than removing it. That makes late-day dosing the dominant practical risk — it degrades the sleep that would have resolved the underlying fatigue, which increases tomorrow's requirement. If this app shows caffeine in the stack alongside ciprofloxacin or another CYP1A2 inhibitor, treat the effective dose as substantially higher than the amount consumed.",
+      "references": [
+        {
+          "title": "Caffeine — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK519490/",
+          "type": "review"
+        },
+        {
+          "title": "Caffeine — PubChem Compound Summary (CID 2519)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "stimulant",
+        "adenosine-antagonist",
+        "cyp1a2",
+        "ergogenic",
+        "sleep-disruption",
+        "dependence",
+        "methylxanthine"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "cardar",
@@ -1983,6 +2127,136 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "glycine",
+      "name": "Glycine",
+      "aliases": [
+        "aminoacetic acid",
+        "Gly"
+      ],
+      "libraryRef": "glycine",
+      "identifiers": {
+        "pubchemCID": 750,
+        "molecularFormula": "C2H5NO2",
+        "molecularWeight": "75.07",
+        "inchiKey": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+        "iupacName": "2-aminoacetic acid",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Non-essential amino acid; inhibitory neurotransmitter and NMDA co-agonist",
+      "status": "otc",
+      "researchStatus": "The simplest amino acid and a well-characterised neurotransmitter. Its supplemental use for sleep rests on a small number of small human trials — genuinely promising and mechanistically coherent, but a much thinner evidence base than its popularity implies. Its role in collagen and glutathione synthesis is settled biochemistry rather than a claim.",
+      "mechanism": "Glycine occupies two opposing neurological roles, which is the thing that confuses most summaries of it. In the brainstem and spinal cord it is a major INHIBITORY neurotransmitter acting on strychnine-sensitive glycine receptors (chloride channels). Simultaneously, it is an obligatory CO-AGONIST at the NMDA glutamate receptor, where it is required for excitatory transmission — an NMDA receptor cannot open on glutamate alone. So it is neither simply calming nor simply excitatory; the effect depends on where it is acting. The proposed sleep mechanism is peripheral vasodilation and a resulting drop in core body temperature, which is a normal sleep-onset signal, rather than sedation. Separately, it is one of the three amino acids in glutathione and roughly a third of the residues in collagen.",
+      "targets": {
+        "primary": [
+          "Glycine receptor (inhibitory, chloride channel)",
+          "NMDA receptor glycine co-agonist site"
+        ],
+        "secondary": [
+          "Glutathione synthesis",
+          "Collagen synthesis",
+          "Creatine synthesis"
+        ]
+      },
+      "receptors": [
+        "Glycine receptor",
+        "NMDA receptor (co-agonist site)"
+      ],
+      "pathways": [
+        "Inhibitory neurotransmission",
+        "NMDA receptor signalling",
+        "Glutathione biosynthesis",
+        "Collagen biosynthesis",
+        "One-carbon metabolism",
+        "Bile acid conjugation"
+      ],
+      "neurotransmitters": [
+        "Glycine",
+        "Glutamate (as required co-agonist)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Brain and spinal cord",
+        "Liver",
+        "Connective tissue",
+        "Skin"
+      ],
+      "biomarkers": [
+        "Core body temperature at sleep onset",
+        "Sleep quality measures",
+        "Glutathione status"
+      ],
+      "diseases": [
+        "Subjective poor sleep quality",
+        "Schizophrenia (investigational, via NMDA co-agonism)"
+      ],
+      "effects": {
+        "expected": [
+          "Improved subjective sleep quality and reduced next-day fatigue in small trials, taken before bed",
+          "Substrate for glutathione and collagen synthesis"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Mild gastrointestinal upset at higher doses",
+          "Soft stools"
+        ]
+      },
+      "contraindications": [
+        "Caution alongside clozapine, where reduced efficacy has been reported"
+      ],
+      "interactions": [
+        "CLOZAPINE: glycine supplementation has been reported to reduce clozapine's antipsychotic efficacy, plausibly because clozapine's mechanism involves NMDA co-agonist site modulation and added glycine works against it. This is the interaction that matters most and is mechanistically specific rather than generic.",
+        "It pairs conventionally with magnesium glycinate — which is itself glycine-bound magnesium, so stacking both means more glycine than the label of either suggests.",
+        "Additive with other sleep-directed agents (theanine, apigenin, magnesium) in the same protocol; no known pharmacokinetic conflict, but the combined effect is what the user experiences.",
+        "As an NMDA co-agonist it is theoretically opposed to NMDA antagonists such as memantine and ketamine. This is a mechanistic inference rather than a documented clinical interaction and should be treated as theoretical.",
+        "No significant CYP-mediated interactions: it is an amino acid handled by ordinary amino acid metabolism, not hepatic drug-metabolising enzymes."
+      ],
+      "evidence": {
+        "human": "Small randomised trials report improved subjective sleep quality and reduced daytime fatigue with a few grams before bed, with polysomnographic changes consistent with faster sleep onset. Sample sizes are small and independent replication is limited. Its structural roles in glutathione and collagen are established biochemistry.",
+        "animal": "Animal work supports the core-temperature-drop mechanism via peripheral vasodilation, and characterises glycine receptor and NMDA co-agonist pharmacology in detail.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short — it enters the body's ordinary amino acid pool rather than behaving like a drug with a discrete elimination curve.",
+        "bioavailability": "Well absorbed orally via amino acid transporters.",
+        "metabolism": "Extensively metabolised, principally through the glycine cleavage system, and consumed as substrate in glutathione, collagen, creatine, haem and purine synthesis.",
+        "elimination": "Largely metabolic rather than excretory; it is used up as a building block."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Sleep trials have typically used around 3 g taken shortly before bed. Dietary intake from protein-containing food is already substantial, and the body also synthesises it, so supplementation is additive to an existing pool rather than correcting a deficiency in most people.",
+        "notes": "Sweet-tasting and water-soluble, so it dissolves easily. Because it is conditionally non-essential and made endogenously, framing it as fixing a deficiency is usually wrong; the sleep rationale is a pharmacological effect on thermoregulation at a dose above dietary intake."
+      },
+      "unknowns": [
+        "Whether the sleep benefit replicates in larger, independent trials remains open — the existing studies are small.",
+        "Whether supplemental glycine meaningfully raises glutathione in healthy people, as opposed to in states of deficiency, is not established.",
+        "Long-term effects of chronic gram-level supplementation on NMDA signalling are not characterised."
+      ],
+      "safetyNotes": "Well tolerated and low-risk for most people. The two things worth knowing: it may reduce clozapine's effectiveness, and if magnesium glycinate is also in the stack the total glycine load is higher than either label indicates. Its dual identity — inhibitory neurotransmitter in the spinal cord, required co-agonist for excitatory NMDA transmission in the forebrain — means simple statements that it is 'calming' are incomplete.",
+      "references": [
+        {
+          "title": "Biochemistry, Glycine — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK554545/",
+          "type": "review"
+        },
+        {
+          "title": "Glycine — PubChem Compound Summary (CID 750)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/750",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "amino-acid",
+        "sleep",
+        "glycine-receptor",
+        "nmda-co-agonist",
+        "glutathione",
+        "collagen",
+        "thermoregulation"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "immsup",
       "name": "Immunosuppressants",
       "aliases": [
@@ -2732,6 +3006,142 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "melat",
+      "name": "Melatonin",
+      "aliases": [
+        "N-acetyl-5-methoxytryptamine"
+      ],
+      "libraryRef": "melat",
+      "identifiers": {
+        "pubchemCID": 896,
+        "molecularFormula": "C13H16N2O2",
+        "molecularWeight": "232.28",
+        "inchiKey": "DRLFMBDRBRZALE-UHFFFAOYSA-N",
+        "iupacName": "N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Pineal indoleamine hormone; chronobiotic",
+      "status": "otc",
+      "researchStatus": "Sold over the counter in some countries and prescription-only in others. The randomised evidence supports a real but modest effect on sleep ONSET and a stronger effect on circadian PHASE; it is much weaker for sleep maintenance or total sleep time. Commonly used at doses far above what the physiology calls for.",
+      "mechanism": "An endogenous hormone secreted by the pineal gland under suprachiasmatic-nucleus control, rising after dusk and suppressed by light — particularly short-wavelength light. It acts on MT1 and MT2 receptors: MT1 principally dampens SCN firing (a mild sleep-promoting effect), while MT2 mediates circadian PHASE SHIFTING. This split is the single most useful thing to know about it. Melatonin is a TIMING signal, not a sedative — it tells the circadian system when biological night is, rather than inducing sleep directly. That is why the time it is taken matters more than the amount.",
+      "targets": {
+        "primary": [
+          "MT1 melatonin receptor",
+          "MT2 melatonin receptor"
+        ],
+        "secondary": [
+          "Antioxidant activity (direct radical scavenging, relevance at physiological doses unclear)"
+        ]
+      },
+      "receptors": [
+        "MT1 receptor",
+        "MT2 receptor"
+      ],
+      "pathways": [
+        "Circadian entrainment",
+        "Suprachiasmatic nucleus signalling",
+        "Sleep-wake regulation"
+      ],
+      "neurotransmitters": [
+        "Serotonin (its biosynthetic precursor)"
+      ],
+      "hormones": [
+        "Melatonin",
+        "Cortisol (phase relationship)"
+      ],
+      "organs": [
+        "Pineal gland",
+        "Brain (suprachiasmatic nucleus)",
+        "Retina",
+        "Liver (extensive first-pass metabolism)"
+      ],
+      "biomarkers": [
+        "Dim light melatonin onset (DLMO)",
+        "Sleep latency",
+        "Sleep efficiency",
+        "Actigraphy-derived timing"
+      ],
+      "diseases": [
+        "Delayed sleep-wake phase disorder",
+        "Jet lag",
+        "Shift work sleep disruption",
+        "Non-24-hour sleep-wake disorder in blind individuals"
+      ],
+      "effects": {
+        "expected": [
+          "Modest reduction in time to fall asleep",
+          "Circadian phase advance when taken in the evening before habitual melatonin onset, or phase delay when taken in the morning",
+          "Useful for realigning timing after travel or shift changes"
+        ],
+        "sideEffects": [
+          "Morning grogginess, particularly at higher doses",
+          "Vivid dreams",
+          "Headache",
+          "Next-day sleepiness if timing or dose is wrong"
+        ]
+      },
+      "contraindications": [
+        "Autoimmune conditions warrant caution given immunomodulatory activity",
+        "Not established for long-term use in children without specialist supervision"
+      ],
+      "interactions": [
+        "FLUVOXAMINE IS THE STANDOUT: it strongly inhibits CYP1A2, the main enzyme clearing melatonin, and can raise exposure many-fold. This turns an ordinary dose into a much larger one.",
+        "Other CYP1A2 inhibitors — ciprofloxacin among them — raise melatonin levels by the same route.",
+        "Sedatives, benzodiazepines, z-drugs and alcohol have additive sedative effects.",
+        "Anticoagulants and antiplatelets: some evidence suggests melatonin may add to bleeding risk, so the combination warrants caution rather than assumption.",
+        "Antihypertensives: effects on blood pressure are reported in both directions and are not consistent enough to predict.",
+        "Caffeine opposes it functionally and also competes for CYP1A2 metabolism.",
+        "Smoking induces CYP1A2 and lowers melatonin exposure, the mirror image of the fluvoxamine interaction.",
+        "BRIGHT LIGHT IS THE MOST POWERFUL INTERACTION AND IS NOT A DRUG. Light exposure suppresses endogenous melatonin and shifts circadian phase far more strongly than a supplement dose does. Taking melatonin while looking at a bright screen is close to self-cancelling."
+      ],
+      "evidence": {
+        "human": "Meta-analyses of randomised trials support a modest reduction in sleep-onset latency and clear efficacy for circadian phase shifting in delayed sleep phase disorder and jet lag. Evidence for sleep maintenance and total sleep time is considerably weaker. Trials generally find low doses as effective as high ones for phase shifting.",
+        "animal": "Receptor pharmacology and circadian mechanisms are well characterised in animal models; human trial evidence is the operative basis here.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short — commonly cited around 40-60 minutes for immediate-release preparations, which is why a standard dose does not cover a whole night and why sustained-release formulations exist for maintenance rather than onset.",
+        "bioavailability": "Low and highly variable, with extensive hepatic first-pass metabolism. This variability is one reason over-the-counter dose-response is unreliable between individuals.",
+        "metabolism": "Hepatic, predominantly CYP1A2, to 6-hydroxymelatonin.",
+        "elimination": "Renal, as sulfate and glucuronide conjugates."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Physiological doses studied for phase shifting are typically well under 1 mg. Commercial products frequently supply 3-10 mg, which is many times the amount needed for the circadian effect and is a common source of morning grogginess without added benefit.",
+        "notes": "TIMING DOMINATES DOSE. For a phase advance — falling asleep earlier — a small dose several hours before habitual sleep onset is what the trial literature supports, not a large dose at bedtime. Taken in the morning it shifts the clock the OTHER way, which is how the same product can help one person and worsen another's schedule. Pair it with reduced evening light, or the light will overwhelm it."
+      },
+      "unknowns": [
+        "Long-term safety of chronic supraphysiological dosing is not well characterised, particularly in adolescents.",
+        "Over-the-counter product content has been found to vary considerably from label claims in some analyses, making real-world dosing uncertain.",
+        "Whether melatonin's antioxidant and immunomodulatory effects are clinically meaningful at supplemental doses is unresolved."
+      ],
+      "safetyNotes": "The common failure mode is treating this as a sleeping pill: taking 5-10 mg at bedtime, getting mild sedation plus morning grogginess, and concluding it does not work. It is a clock signal. Small doses, timed relative to your own sleep phase and paired with evening light control, is what the evidence actually supports. If fluvoxamine or another strong CYP1A2 inhibitor is in the stack, treat the effective dose as much higher than the label.",
+      "references": [
+        {
+          "title": "Melatonin — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK534823/",
+          "type": "review"
+        },
+        {
+          "title": "Melatonin — PubChem Compound Summary (CID 896)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/896",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "sleep",
+        "circadian",
+        "chronobiotic",
+        "hormone",
+        "mt1",
+        "mt2",
+        "cyp1a2",
+        "timing-dependent"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "meldon",
       "name": "Meldonium",
       "aliases": [
@@ -3036,6 +3446,143 @@
         "fda-approved-narrow-use"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "mgcit",
+      "name": "Magnesium citrate",
+      "aliases": [
+        "trimagnesium dicitrate"
+      ],
+      "libraryRef": "mgcit",
+      "identifiers": {
+        "pubchemCID": 6099959,
+        "molecularFormula": "C12H10Mg3O14",
+        "molecularWeight": "451.12",
+        "inchiKey": "PLSARIKBYIPYPF-UHFFFAOYSA-H",
+        "iupacName": "trimagnesium bis(2-hydroxypropane-1,2,3-tricarboxylate)",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Magnesium salt (organic); mineral supplement and osmotic laxative",
+      "status": "otc",
+      "researchStatus": "Magnesium is an essential mineral with an unambiguous physiological role and widespread suboptimal dietary intake. The citrate salt is well characterised: better absorbed than magnesium oxide, and used clinically as an osmotic laxative and bowel preparation at higher doses.",
+      "mechanism": "Delivers elemental magnesium, a cofactor for more than 300 enzymes — including every reaction that uses ATP, since the biologically active species is Mg-ATP rather than ATP alone. Magnesium is a physiological calcium antagonist at cell membranes and a voltage-dependent blocker of the NMDA receptor channel, which underlies its effects on neuronal excitability and muscle relaxation. THE SALT IS NOT INCIDENTAL: citrate is an organic anion that keeps magnesium soluble across the gut pH range, giving better absorption than magnesium oxide, but unabsorbed citrate also draws water osmotically into the bowel — which is why the same compound is both a well-absorbed supplement and a laxative depending on dose.",
+      "targets": {
+        "primary": [
+          "Mg-ATP-dependent enzymes",
+          "NMDA receptor (voltage-dependent channel block)"
+        ],
+        "secondary": [
+          "Calcium channels (physiological antagonism)",
+          "Intestinal osmotic gradient (laxative effect)"
+        ]
+      },
+      "receptors": [
+        "NMDA receptor (channel block)"
+      ],
+      "pathways": [
+        "ATP-dependent metabolism",
+        "Neuromuscular excitability",
+        "Calcium signalling",
+        "Bone mineralisation",
+        "Vitamin D activation"
+      ],
+      "neurotransmitters": [
+        "Glutamate (NMDA channel block)"
+      ],
+      "hormones": [
+        "Parathyroid hormone (magnesium is required for its secretion and action)",
+        "Vitamin D (magnesium-dependent activation)"
+      ],
+      "organs": [
+        "Bone (main body store)",
+        "Skeletal muscle",
+        "Heart",
+        "Nervous system",
+        "Gut (absorption and laxative effect)",
+        "Kidney (regulation and excretion)"
+      ],
+      "biomarkers": [
+        "Serum magnesium — a poor indicator of total body status, since most magnesium is intracellular and in bone",
+        "RBC magnesium",
+        "Serum potassium and calcium, both of which magnesium status influences"
+      ],
+      "diseases": [
+        "Magnesium deficiency",
+        "Constipation",
+        "Migraine prophylaxis (as magnesium generally)",
+        "Muscle cramps"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of low magnesium status",
+          "Laxative effect at higher doses — reliable, and the main practical difference from other magnesium salts",
+          "Contribution to normal neuromuscular and cardiac function"
+        ],
+        "sideEffects": [
+          "Loose stools and diarrhoea — dose-limiting for many people",
+          "Abdominal cramping",
+          "Hypermagnesaemia in significant renal impairment"
+        ]
+      },
+      "contraindications": [
+        "Severe renal impairment, where magnesium accumulates because the kidney is the regulator of magnesium balance",
+        "Bowel obstruction",
+        "Myasthenia gravis (magnesium can worsen neuromuscular weakness)"
+      ],
+      "interactions": [
+        "CHELATION IS THE INTERACTION THAT MATTERS AND IT IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption. The consequence is undertreatment of the OTHER drug — an infection that fails to clear, or a thyroid dose that stops working — which is easily misread as the other drug being ineffective. Separating doses by several hours resolves it.",
+        "Proton pump inhibitors used long-term are associated with hypomagnesaemia, so a PPI in the stack is a reason to pay MORE attention to magnesium, not less.",
+        "Loop and thiazide diuretics increase renal magnesium loss.",
+        "Digoxin: magnesium disturbance alters digoxin toxicity risk, so status matters more than usual here.",
+        "Aminoglycosides, ciclosporin and cisplatin all cause renal magnesium wasting.",
+        "Other magnesium salts in the same stack (magnesium glycinate is common in this app's sleep protocol) are additive on both the elemental magnesium and the gastrointestinal threshold — the citrate form is what will determine the bowel tolerance.",
+        "Calcium supplements compete for absorption when taken together in large amounts."
+      ],
+      "evidence": {
+        "human": "Magnesium's essentiality and its deficiency syndrome are established. Comparative absorption studies support organic salts including citrate being better absorbed than magnesium oxide. Its osmotic laxative and bowel-preparation use is clinically established. Evidence for supplementation improving sleep, cramps or migraine in magnesium-replete people is considerably weaker than the marketing implies.",
+        "animal": "Enzymatic and electrophysiological roles are well characterised; human evidence is the operative basis.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not a meaningful single figure — magnesium enters a regulated body pool with the majority stored in bone and intracellular compartments, and homeostasis is maintained principally by renal excretion.",
+        "bioavailability": "Higher than magnesium oxide, which is poorly soluble and correspondingly poorly absorbed despite carrying more elemental magnesium per gram. Fractional absorption falls as dose rises, so splitting doses absorbs more than a single large one.",
+        "metabolism": "Not metabolised; the citrate anion is metabolised via the citric acid cycle while magnesium enters the mineral pool.",
+        "elimination": "Renal — which is why renal impairment is the central safety consideration."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult dietary reference intakes for elemental magnesium are commonly cited in the region of 310-420 mg/day depending on age and sex. Supplement labels state either the salt weight or the elemental content, and confusing the two is a frequent error — the elemental figure is the one that matters. Laxative and bowel-preparation doses are far higher than supplemental ones.",
+        "notes": "Bowel tolerance is the practical limit: increase gradually and split doses. If loose stools are unwanted, a different salt (glycinate, malate) delivers magnesium with much less osmotic effect — and conversely, if constipation is the target, citrate is the right choice rather than a drawback. Serum magnesium is a poor measure of status, so a normal result does not rule out depletion."
+      },
+      "unknowns": [
+        "Whether supplementation improves sleep, cramps or migraine in people who are already magnesium-replete is not well established, despite widespread use for all three.",
+        "No routinely available test reliably reflects total body magnesium status, which limits how well supplementation can be targeted.",
+        "Comparative clinical outcomes between magnesium salts, as opposed to comparative absorption, are largely uncharacterised."
+      ],
+      "safetyNotes": "Safe in people with normal kidney function, where excess is simply excreted; the meaningful risk is in renal impairment, where magnesium accumulates. The most consequential everyday issue is not magnesium toxicity but the chelation effect — a fluoroquinolone, tetracycline, bisphosphonate or levothyroxine taken alongside it may not be absorbed at all. Separate them in time.",
+      "references": [
+        {
+          "title": "Magnesium — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK519036/",
+          "type": "review"
+        },
+        {
+          "title": "Magnesium citrate — PubChem Compound Summary (CID 6099959)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6099959",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "mineral",
+        "magnesium",
+        "chelation",
+        "supplement-timing",
+        "laxative",
+        "nmda",
+        "renal-caution"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "mggly",
@@ -6117,6 +6664,138 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "vitc",
+      "name": "Vitamin C",
+      "aliases": [
+        "ascorbic acid",
+        "ascorbate",
+        "L-ascorbic acid"
+      ],
+      "libraryRef": "vitc",
+      "identifiers": {
+        "pubchemCID": 54670067,
+        "molecularFormula": "C6H8O6",
+        "molecularWeight": "176.12",
+        "inchiKey": "CIWBSHSKHKDKBQ-JLAZNSOCSA-N",
+        "iupacName": "(2R)-2-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxy-2H-furan-5-one",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Essential water-soluble vitamin; enzymatic cofactor and antioxidant",
+      "status": "otc",
+      "researchStatus": "An established essential nutrient with an unambiguous deficiency disease (scurvy). The supplemental claims are far weaker than the nutritional facts: meta-analyses do not support routine supplementation preventing the common cold in the general population, though they do show a small reduction in duration, and a real preventive effect in people under heavy physical stress.",
+      "mechanism": "Acts as a reducing agent and an obligatory cofactor for a family of enzymes, which is where its non-negotiable roles come from. It is required by prolyl and lysyl hydroxylases for COLLAGEN cross-linking — the failure of which produces the connective-tissue breakdown of scurvy — and by dopamine beta-hydroxylase for converting dopamine to norepinephrine, and by enzymes in carnitine synthesis. Separately it regenerates other antioxidants including vitamin E. Its most practically important non-enzymatic property is REDUCING dietary ferric iron to the ferrous form, which is far better absorbed.",
+      "targets": {
+        "primary": [
+          "Prolyl hydroxylase",
+          "Lysyl hydroxylase",
+          "Dopamine beta-hydroxylase"
+        ],
+        "secondary": [
+          "Carnitine biosynthesis enzymes",
+          "Non-enzymatic antioxidant regeneration"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Collagen biosynthesis",
+        "Catecholamine biosynthesis",
+        "Carnitine biosynthesis",
+        "Iron absorption",
+        "Antioxidant recycling"
+      ],
+      "neurotransmitters": [
+        "Norepinephrine (required cofactor for its synthesis from dopamine)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Connective tissue and skin",
+        "Adrenal glands (high concentration)",
+        "Immune cells",
+        "Gut (iron absorption)",
+        "Kidney (excretion, and oxalate stone risk)"
+      ],
+      "biomarkers": [
+        "Plasma ascorbate",
+        "Ferritin and transferrin saturation (via the absorption effect)",
+        "Urinary oxalate at high doses"
+      ],
+      "diseases": [
+        "Scurvy",
+        "Iron deficiency (as an absorption adjunct)",
+        "Common cold (duration, modestly)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction and prevention of deficiency",
+          "Substantially improved non-haem iron absorption when taken with the iron source",
+          "Small reduction in common cold duration; genuine prevention only in people under extreme physical stress such as marathon runners and soldiers in subarctic conditions"
+        ],
+        "sideEffects": [
+          "Osmotic diarrhoea and gastrointestinal upset at high doses — the practical dose ceiling for most people",
+          "Increased urinary oxalate, relevant to kidney stone formers",
+          "Falsely altered readings on some glucose meters at high doses"
+        ]
+      },
+      "contraindications": [
+        "History of calcium oxalate kidney stones warrants caution at high doses",
+        "Haemochromatosis and other iron-overload states, where enhanced iron absorption is harmful rather than helpful",
+        "G6PD deficiency at very high intravenous doses"
+      ],
+      "interactions": [
+        "IRON IS THE MOST USEFUL INTERACTION AND IT IS DELIBERATE. Ascorbate reduces ferric to ferrous iron and markedly improves non-haem iron absorption, which is why the two are commonly taken together on purpose. The corollary is that in iron-overload conditions the same effect is a hazard.",
+        "The same reducing chemistry means it is theoretically opposed to compounds relying on oxidative mechanisms; this is a general caution rather than a specific documented interaction.",
+        "Concerns about high-dose antioxidants blunting the adaptive response to exercise training, or interfering with some chemotherapy and radiotherapy, are mechanistically plausible and reported in places, but not settled — treat as unresolved rather than established.",
+        "Aluminium-containing antacids: ascorbate can increase aluminium absorption, which matters in renal impairment.",
+        "Warfarin: interaction reports exist at very high doses but are inconsistent, so this is a monitor-rather-than-avoid situation.",
+        "Deferoxamine and iron chelation: combining with high-dose vitamin C requires supervision because of the iron-mobilisation effect."
+      ],
+      "evidence": {
+        "human": "The essentiality and the deficiency syndrome are beyond dispute. Meta-analyses of randomised trials find routine supplementation does not reduce common cold INCIDENCE in the general population but does modestly shorten duration, with a genuine incidence reduction only in populations under extreme physical stress. The iron-absorption enhancement is well established.",
+        "animal": "Most animals synthesise their own ascorbate, which limits the transferability of animal models — a genuinely important caveat here that does not apply to most nutrients.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short; plasma levels are tightly regulated rather than dose-proportional.",
+        "bioavailability": "High at low doses and progressively SATURATING as dose rises — absorption efficiency falls sharply above a few hundred milligrams, and the excess is largely excreted. This is why very large single doses produce expensive urine rather than proportionally higher tissue levels, and why split dosing achieves more than one large dose.",
+        "metabolism": "Partly metabolised to dehydroascorbate and oxalate.",
+        "elimination": "Renal, with excretion rising steeply once transporters are saturated."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Dietary reference intakes for adults sit in the region of 75-90 mg/day, higher for smokers. Trials of cold duration have generally used gram-level daily doses. Tissue saturation is approached at intakes far below the multi-gram doses commonly sold.",
+        "notes": "Because absorption saturates, splitting a dose achieves more than a single large one. For iron absorption, timing is what matters — it must be taken WITH the iron-containing meal or supplement, not at a different time of day."
+      },
+      "unknowns": [
+        "Whether high-dose antioxidant supplementation blunts exercise training adaptations is a real and unresolved question rather than a settled fact in either direction.",
+        "The role of high-dose intravenous vitamin C in oncology remains investigational and should not be conflated with oral supplementation, which cannot reach comparable plasma levels.",
+        "Whether long-term high-dose use meaningfully increases kidney stone risk in people without a stone history is not firmly established."
+      ],
+      "safetyNotes": "Very safe at dietary and moderate supplemental intakes; the body simply excretes the excess. Two situations deserve care: iron-overload conditions, where improved iron absorption is exactly what you do not want, and a history of calcium oxalate stones. The practical ceiling for most people is gastrointestinal — diarrhoea arrives before anything dangerous does.",
+      "references": [
+        {
+          "title": "Vitamin C — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK499877/",
+          "type": "review"
+        },
+        {
+          "title": "Vitamin C for preventing and treating the common cold — Cochrane Database of Systematic Reviews (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23440782/",
+          "type": "meta_analysis"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "essential-nutrient",
+        "collagen",
+        "iron-absorption",
+        "antioxidant",
+        "saturable-absorption",
+        "oxalate"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "vitd",
       "name": "Vitamin D3",
       "aliases": [
@@ -6943,6 +7622,146 @@
         "label": "Gut/gastric mucosa"
       },
       {
+        "id": "compound_caff",
+        "type": "compound",
+        "label": "Caffeine"
+      },
+      {
+        "id": "target_n_adenosine_a1_receptor",
+        "type": "target",
+        "label": "Adenosine A1 receptor"
+      },
+      {
+        "id": "target_n_adenosine_a2a_receptor",
+        "type": "target",
+        "label": "Adenosine A2A receptor"
+      },
+      {
+        "id": "target_n_phosphodiesterase_only_at_supraphysiological_doses",
+        "type": "target",
+        "label": "Phosphodiesterase (only at supraphysiological doses)"
+      },
+      {
+        "id": "target_n_ryanodine_receptor_only_at_supraphysiological_doses",
+        "type": "target",
+        "label": "Ryanodine receptor (only at supraphysiological doses)"
+      },
+      {
+        "id": "receptor_n_adenosine_a1_receptor",
+        "type": "receptor",
+        "label": "Adenosine A1 receptor"
+      },
+      {
+        "id": "receptor_n_adenosine_a2a_receptor",
+        "type": "receptor",
+        "label": "Adenosine A2A receptor"
+      },
+      {
+        "id": "pathway_n_adenosine_signalling",
+        "type": "pathway",
+        "label": "Adenosine signalling"
+      },
+      {
+        "id": "pathway_n_dopaminergic_signalling_disinhibited",
+        "type": "pathway",
+        "label": "Dopaminergic signalling (disinhibited)"
+      },
+      {
+        "id": "pathway_n_sleep_wake_homeostasis",
+        "type": "pathway",
+        "label": "Sleep-wake homeostasis"
+      },
+      {
+        "id": "pathway_n_cyclic_amp_signalling",
+        "type": "pathway",
+        "label": "Cyclic AMP signalling"
+      },
+      {
+        "id": "neurotransmitter_n_adenosine_antagonised",
+        "type": "neurotransmitter",
+        "label": "Adenosine (antagonised)"
+      },
+      {
+        "id": "neurotransmitter_n_dopamine_indirectly_increased",
+        "type": "neurotransmitter",
+        "label": "Dopamine (indirectly increased)"
+      },
+      {
+        "id": "neurotransmitter_n_norepinephrine_indirectly_increased",
+        "type": "neurotransmitter",
+        "label": "Norepinephrine (indirectly increased)"
+      },
+      {
+        "id": "hormone_n_cortisol_acutely_raised_with_tolerance_developing",
+        "type": "hormone",
+        "label": "Cortisol (acutely raised, with tolerance developing)"
+      },
+      {
+        "id": "hormone_n_epinephrine_acutely_raised",
+        "type": "hormone",
+        "label": "Epinephrine (acutely raised)"
+      },
+      {
+        "id": "organ_n_heart",
+        "type": "organ",
+        "label": "Heart"
+      },
+      {
+        "id": "organ_n_liver_cyp1a2_metabolism",
+        "type": "organ",
+        "label": "Liver (CYP1A2 metabolism)"
+      },
+      {
+        "id": "organ_n_kidney_mild_diuresis",
+        "type": "organ",
+        "label": "Kidney (mild diuresis)"
+      },
+      {
+        "id": "organ_n_skeletal_muscle",
+        "type": "organ",
+        "label": "Skeletal muscle"
+      },
+      {
+        "id": "biomarker_n_resting_heart_rate",
+        "type": "biomarker",
+        "label": "Resting heart rate"
+      },
+      {
+        "id": "biomarker_n_blood_pressure",
+        "type": "biomarker",
+        "label": "Blood pressure"
+      },
+      {
+        "id": "biomarker_n_sleep_latency_and_sleep_efficiency",
+        "type": "biomarker",
+        "label": "Sleep latency and sleep efficiency"
+      },
+      {
+        "id": "biomarker_n_hrv",
+        "type": "biomarker",
+        "label": "HRV"
+      },
+      {
+        "id": "biomarker_n_cyp1a2_genotype",
+        "type": "biomarker",
+        "label": "CYP1A2 genotype"
+      },
+      {
+        "id": "disease_n_fatigue",
+        "type": "disease",
+        "label": "Fatigue"
+      },
+      {
+        "id": "disease_n_migraine_as_an_adjunct",
+        "type": "disease",
+        "label": "Migraine (as an adjunct)"
+      },
+      {
+        "id": "disease_n_apnoea_of_prematurity_clinical_use",
+        "type": "disease",
+        "label": "Apnoea of prematurity (clinical use)"
+      },
+      {
         "id": "compound_cardar",
         "type": "compound",
         "label": "Cardarine (GW-501516)"
@@ -6971,11 +7790,6 @@
         "id": "pathway_n_pgc_1_signalling_downstream",
         "type": "pathway",
         "label": "PGC-1α signalling (downstream)"
-      },
-      {
-        "id": "organ_n_skeletal_muscle",
-        "type": "organ",
-        "label": "Skeletal muscle"
       },
       {
         "id": "organ_n_stomach",
@@ -7423,11 +8237,6 @@
         "label": "Mevalonate pathway (shared with statin mechanism)"
       },
       {
-        "id": "organ_n_heart",
-        "type": "organ",
-        "label": "Heart"
-      },
-      {
         "id": "organ_n_liver_endogenous_synthesis_site",
         "type": "organ",
         "label": "Liver (endogenous synthesis site)"
@@ -7546,11 +8355,6 @@
         "id": "biomarker_n_potassium",
         "type": "biomarker",
         "label": "Potassium"
-      },
-      {
-        "id": "biomarker_n_blood_pressure",
-        "type": "biomarker",
-        "label": "Blood pressure"
       },
       {
         "id": "disease_n_autoimmune_and_inflammatory_disease_broad",
@@ -7716,6 +8520,116 @@
         "id": "disease_n_male_hypogonadism_secondary_hpg_axis_intact",
         "type": "disease",
         "label": "Male hypogonadism (secondary, HPG-axis-intact)"
+      },
+      {
+        "id": "compound_glycine",
+        "type": "compound",
+        "label": "Glycine"
+      },
+      {
+        "id": "target_n_glycine_receptor_inhibitory_chloride_channel",
+        "type": "target",
+        "label": "Glycine receptor (inhibitory, chloride channel)"
+      },
+      {
+        "id": "target_n_nmda_receptor_glycine_co_agonist_site",
+        "type": "target",
+        "label": "NMDA receptor glycine co-agonist site"
+      },
+      {
+        "id": "target_n_glutathione_synthesis",
+        "type": "target",
+        "label": "Glutathione synthesis"
+      },
+      {
+        "id": "target_n_collagen_synthesis",
+        "type": "target",
+        "label": "Collagen synthesis"
+      },
+      {
+        "id": "target_n_creatine_synthesis",
+        "type": "target",
+        "label": "Creatine synthesis"
+      },
+      {
+        "id": "receptor_n_glycine_receptor",
+        "type": "receptor",
+        "label": "Glycine receptor"
+      },
+      {
+        "id": "receptor_n_nmda_receptor_co_agonist_site",
+        "type": "receptor",
+        "label": "NMDA receptor (co-agonist site)"
+      },
+      {
+        "id": "pathway_n_inhibitory_neurotransmission",
+        "type": "pathway",
+        "label": "Inhibitory neurotransmission"
+      },
+      {
+        "id": "pathway_n_nmda_receptor_signalling",
+        "type": "pathway",
+        "label": "NMDA receptor signalling"
+      },
+      {
+        "id": "pathway_n_glutathione_biosynthesis",
+        "type": "pathway",
+        "label": "Glutathione biosynthesis"
+      },
+      {
+        "id": "pathway_n_collagen_biosynthesis",
+        "type": "pathway",
+        "label": "Collagen biosynthesis"
+      },
+      {
+        "id": "pathway_n_bile_acid_conjugation",
+        "type": "pathway",
+        "label": "Bile acid conjugation"
+      },
+      {
+        "id": "neurotransmitter_n_glycine",
+        "type": "neurotransmitter",
+        "label": "Glycine"
+      },
+      {
+        "id": "neurotransmitter_n_glutamate_as_required_co_agonist",
+        "type": "neurotransmitter",
+        "label": "Glutamate (as required co-agonist)"
+      },
+      {
+        "id": "organ_n_brain_and_spinal_cord",
+        "type": "organ",
+        "label": "Brain and spinal cord"
+      },
+      {
+        "id": "organ_n_connective_tissue",
+        "type": "organ",
+        "label": "Connective tissue"
+      },
+      {
+        "id": "biomarker_n_core_body_temperature_at_sleep_onset",
+        "type": "biomarker",
+        "label": "Core body temperature at sleep onset"
+      },
+      {
+        "id": "biomarker_n_sleep_quality_measures",
+        "type": "biomarker",
+        "label": "Sleep quality measures"
+      },
+      {
+        "id": "biomarker_n_glutathione_status",
+        "type": "biomarker",
+        "label": "Glutathione status"
+      },
+      {
+        "id": "disease_n_subjective_poor_sleep_quality",
+        "type": "disease",
+        "label": "Subjective poor sleep quality"
+      },
+      {
+        "id": "disease_n_schizophrenia_investigational_via_nmda_co_agonism",
+        "type": "disease",
+        "label": "Schizophrenia (investigational, via NMDA co-agonism)"
       },
       {
         "id": "compound_immsup",
@@ -8063,11 +8977,6 @@
         "label": "TSH (unreliable as a sole guide on T3-containing regimens)"
       },
       {
-        "id": "biomarker_n_resting_heart_rate",
-        "type": "biomarker",
-        "label": "Resting heart rate"
-      },
-      {
         "id": "biomarker_n_bone_density_with_long_term_use",
         "type": "biomarker",
         "label": "Bone density (with long-term use)"
@@ -8171,6 +9080,126 @@
         "id": "disease_n_parkinson_s_disease_mao_b_selective_agents",
         "type": "disease",
         "label": "Parkinson's disease (MAO-B selective agents)"
+      },
+      {
+        "id": "compound_melat",
+        "type": "compound",
+        "label": "Melatonin"
+      },
+      {
+        "id": "target_n_mt1_melatonin_receptor",
+        "type": "target",
+        "label": "MT1 melatonin receptor"
+      },
+      {
+        "id": "target_n_mt2_melatonin_receptor",
+        "type": "target",
+        "label": "MT2 melatonin receptor"
+      },
+      {
+        "id": "target_n_antioxidant_activity_direct_radical_scavenging_relevance_at_physiological_doses_unclear",
+        "type": "target",
+        "label": "Antioxidant activity (direct radical scavenging, relevance at physiological doses unclear)"
+      },
+      {
+        "id": "receptor_n_mt1_receptor",
+        "type": "receptor",
+        "label": "MT1 receptor"
+      },
+      {
+        "id": "receptor_n_mt2_receptor",
+        "type": "receptor",
+        "label": "MT2 receptor"
+      },
+      {
+        "id": "pathway_n_circadian_entrainment",
+        "type": "pathway",
+        "label": "Circadian entrainment"
+      },
+      {
+        "id": "pathway_n_suprachiasmatic_nucleus_signalling",
+        "type": "pathway",
+        "label": "Suprachiasmatic nucleus signalling"
+      },
+      {
+        "id": "pathway_n_sleep_wake_regulation",
+        "type": "pathway",
+        "label": "Sleep-wake regulation"
+      },
+      {
+        "id": "neurotransmitter_n_serotonin_its_biosynthetic_precursor",
+        "type": "neurotransmitter",
+        "label": "Serotonin (its biosynthetic precursor)"
+      },
+      {
+        "id": "hormone_n_melatonin",
+        "type": "hormone",
+        "label": "Melatonin"
+      },
+      {
+        "id": "hormone_n_cortisol_phase_relationship",
+        "type": "hormone",
+        "label": "Cortisol (phase relationship)"
+      },
+      {
+        "id": "organ_n_pineal_gland",
+        "type": "organ",
+        "label": "Pineal gland"
+      },
+      {
+        "id": "organ_n_brain_suprachiasmatic_nucleus",
+        "type": "organ",
+        "label": "Brain (suprachiasmatic nucleus)"
+      },
+      {
+        "id": "organ_n_retina",
+        "type": "organ",
+        "label": "Retina"
+      },
+      {
+        "id": "organ_n_liver_extensive_first_pass_metabolism",
+        "type": "organ",
+        "label": "Liver (extensive first-pass metabolism)"
+      },
+      {
+        "id": "biomarker_n_dim_light_melatonin_onset_dlmo",
+        "type": "biomarker",
+        "label": "Dim light melatonin onset (DLMO)"
+      },
+      {
+        "id": "biomarker_n_sleep_latency",
+        "type": "biomarker",
+        "label": "Sleep latency"
+      },
+      {
+        "id": "biomarker_n_sleep_efficiency",
+        "type": "biomarker",
+        "label": "Sleep efficiency"
+      },
+      {
+        "id": "biomarker_n_actigraphy_derived_timing",
+        "type": "biomarker",
+        "label": "Actigraphy-derived timing"
+      },
+      {
+        "id": "disease_n_delayed_sleep_wake_phase_disorder",
+        "type": "disease",
+        "label": "Delayed sleep-wake phase disorder"
+      },
+      {
+        "id": "disease_n_jet_lag",
+        "type": "disease",
+        "label": "Jet lag"
+      },
+      {
+        "id": "disease_n_shift_work_sleep_disruption",
+        "type": "disease",
+        "label": "Shift work sleep disruption"
+      },
+      {
+        "id": "disease_n_non_24_hour_sleep_wake_disorder_in_blind_individuals",
+        "type": "disease",
+        "label": "Non-24-hour sleep-wake disorder in blind individuals"
       },
       {
         "id": "compound_meldon",
@@ -8288,14 +9317,134 @@
         "label": "Cyanide poisoning"
       },
       {
-        "id": "compound_mggly",
+        "id": "compound_mgcit",
         "type": "compound",
-        "label": "Magnesium glycinate"
+        "label": "Magnesium citrate"
+      },
+      {
+        "id": "target_n_mg_atp_dependent_enzymes",
+        "type": "target",
+        "label": "Mg-ATP-dependent enzymes"
       },
       {
         "id": "target_n_nmda_receptor_voltage_dependent_channel_block",
         "type": "target",
         "label": "NMDA receptor (voltage-dependent channel block)"
+      },
+      {
+        "id": "target_n_calcium_channels_physiological_antagonism",
+        "type": "target",
+        "label": "Calcium channels (physiological antagonism)"
+      },
+      {
+        "id": "target_n_intestinal_osmotic_gradient_laxative_effect",
+        "type": "target",
+        "label": "Intestinal osmotic gradient (laxative effect)"
+      },
+      {
+        "id": "receptor_n_nmda_receptor_channel_block",
+        "type": "receptor",
+        "label": "NMDA receptor (channel block)"
+      },
+      {
+        "id": "pathway_n_atp_dependent_metabolism",
+        "type": "pathway",
+        "label": "ATP-dependent metabolism"
+      },
+      {
+        "id": "pathway_n_neuromuscular_excitability",
+        "type": "pathway",
+        "label": "Neuromuscular excitability"
+      },
+      {
+        "id": "pathway_n_calcium_signalling",
+        "type": "pathway",
+        "label": "Calcium signalling"
+      },
+      {
+        "id": "pathway_n_bone_mineralisation",
+        "type": "pathway",
+        "label": "Bone mineralisation"
+      },
+      {
+        "id": "pathway_n_vitamin_d_activation",
+        "type": "pathway",
+        "label": "Vitamin D activation"
+      },
+      {
+        "id": "neurotransmitter_n_glutamate_nmda_channel_block",
+        "type": "neurotransmitter",
+        "label": "Glutamate (NMDA channel block)"
+      },
+      {
+        "id": "hormone_n_parathyroid_hormone_magnesium_is_required_for_its_secretion_and_action",
+        "type": "hormone",
+        "label": "Parathyroid hormone (magnesium is required for its secretion and action)"
+      },
+      {
+        "id": "hormone_n_vitamin_d_magnesium_dependent_activation",
+        "type": "hormone",
+        "label": "Vitamin D (magnesium-dependent activation)"
+      },
+      {
+        "id": "organ_n_bone_main_body_store",
+        "type": "organ",
+        "label": "Bone (main body store)"
+      },
+      {
+        "id": "organ_n_nervous_system",
+        "type": "organ",
+        "label": "Nervous system"
+      },
+      {
+        "id": "organ_n_gut_absorption_and_laxative_effect",
+        "type": "organ",
+        "label": "Gut (absorption and laxative effect)"
+      },
+      {
+        "id": "organ_n_kidney_regulation_and_excretion",
+        "type": "organ",
+        "label": "Kidney (regulation and excretion)"
+      },
+      {
+        "id": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status_since_most_magnesium_is_intracellular_and_in_bone",
+        "type": "biomarker",
+        "label": "Serum magnesium — a poor indicator of total body status, since most magnesium is intracellular and in bone"
+      },
+      {
+        "id": "biomarker_n_rbc_magnesium",
+        "type": "biomarker",
+        "label": "RBC magnesium"
+      },
+      {
+        "id": "biomarker_n_serum_potassium_and_calcium_both_of_which_magnesium_status_influences",
+        "type": "biomarker",
+        "label": "Serum potassium and calcium, both of which magnesium status influences"
+      },
+      {
+        "id": "disease_n_magnesium_deficiency",
+        "type": "disease",
+        "label": "Magnesium deficiency"
+      },
+      {
+        "id": "disease_n_constipation",
+        "type": "disease",
+        "label": "Constipation"
+      },
+      {
+        "id": "disease_n_migraine_prophylaxis_as_magnesium_generally",
+        "type": "disease",
+        "label": "Migraine prophylaxis (as magnesium generally)"
+      },
+      {
+        "id": "disease_n_muscle_cramps",
+        "type": "disease",
+        "label": "Muscle cramps"
+      },
+      {
+        "id": "compound_mggly",
+        "type": "compound",
+        "label": "Magnesium glycinate"
       },
       {
         "id": "target_n_glycine_receptor_via_the_glycine_component",
@@ -9408,16 +10557,6 @@
         "label": "Calcium-channel modulation"
       },
       {
-        "id": "receptor_n_glycine_receptor",
-        "type": "receptor",
-        "label": "Glycine receptor"
-      },
-      {
-        "id": "pathway_n_bile_acid_conjugation",
-        "type": "pathway",
-        "label": "Bile acid conjugation"
-      },
-      {
         "id": "pathway_n_osmoregulation",
         "type": "pathway",
         "label": "Osmoregulation"
@@ -9628,11 +10767,6 @@
         "label": "Liver (storage in hepatic stellate cells)"
       },
       {
-        "id": "organ_n_retina",
-        "type": "organ",
-        "label": "Retina"
-      },
-      {
         "id": "organ_n_skin_and_epithelium",
         "type": "organ",
         "label": "Skin and epithelium"
@@ -9651,6 +10785,111 @@
         "id": "disease_n_idiopathic_intracranial_hypertension_pseudotumor_cerebri",
         "type": "disease",
         "label": "Idiopathic intracranial hypertension (pseudotumor cerebri)"
+      },
+      {
+        "id": "compound_vitc",
+        "type": "compound",
+        "label": "Vitamin C"
+      },
+      {
+        "id": "target_n_prolyl_hydroxylase",
+        "type": "target",
+        "label": "Prolyl hydroxylase"
+      },
+      {
+        "id": "target_n_lysyl_hydroxylase",
+        "type": "target",
+        "label": "Lysyl hydroxylase"
+      },
+      {
+        "id": "target_n_dopamine_beta_hydroxylase",
+        "type": "target",
+        "label": "Dopamine beta-hydroxylase"
+      },
+      {
+        "id": "target_n_carnitine_biosynthesis_enzymes",
+        "type": "target",
+        "label": "Carnitine biosynthesis enzymes"
+      },
+      {
+        "id": "target_n_non_enzymatic_antioxidant_regeneration",
+        "type": "target",
+        "label": "Non-enzymatic antioxidant regeneration"
+      },
+      {
+        "id": "pathway_n_catecholamine_biosynthesis",
+        "type": "pathway",
+        "label": "Catecholamine biosynthesis"
+      },
+      {
+        "id": "pathway_n_iron_absorption",
+        "type": "pathway",
+        "label": "Iron absorption"
+      },
+      {
+        "id": "pathway_n_antioxidant_recycling",
+        "type": "pathway",
+        "label": "Antioxidant recycling"
+      },
+      {
+        "id": "neurotransmitter_n_norepinephrine_required_cofactor_for_its_synthesis_from_dopamine",
+        "type": "neurotransmitter",
+        "label": "Norepinephrine (required cofactor for its synthesis from dopamine)"
+      },
+      {
+        "id": "organ_n_connective_tissue_and_skin",
+        "type": "organ",
+        "label": "Connective tissue and skin"
+      },
+      {
+        "id": "organ_n_adrenal_glands_high_concentration",
+        "type": "organ",
+        "label": "Adrenal glands (high concentration)"
+      },
+      {
+        "id": "organ_n_immune_cells",
+        "type": "organ",
+        "label": "Immune cells"
+      },
+      {
+        "id": "organ_n_gut_iron_absorption",
+        "type": "organ",
+        "label": "Gut (iron absorption)"
+      },
+      {
+        "id": "organ_n_kidney_excretion_and_oxalate_stone_risk",
+        "type": "organ",
+        "label": "Kidney (excretion, and oxalate stone risk)"
+      },
+      {
+        "id": "biomarker_n_plasma_ascorbate",
+        "type": "biomarker",
+        "label": "Plasma ascorbate"
+      },
+      {
+        "id": "biomarker_n_ferritin_and_transferrin_saturation_via_the_absorption_effect",
+        "type": "biomarker",
+        "label": "Ferritin and transferrin saturation (via the absorption effect)"
+      },
+      {
+        "id": "biomarker_n_urinary_oxalate_at_high_doses",
+        "type": "biomarker",
+        "label": "Urinary oxalate at high doses"
+      },
+      {
+        "id": "disease_n_scurvy",
+        "type": "disease",
+        "label": "Scurvy"
+      },
+      {
+        "id": "disease_n_iron_deficiency_as_an_absorption_adjunct",
+        "type": "disease",
+        "label": "Iron deficiency (as an absorption adjunct)"
+      },
+      {
+        "id": "disease_n_common_cold_duration_modestly",
+        "type": "disease",
+        "label": "Common cold (duration, modestly)"
       },
       {
         "id": "compound_vitd",
@@ -9746,11 +10985,6 @@
         "id": "pathway_n_vitamin_k_dependent_protein_carboxylation",
         "type": "pathway",
         "label": "Vitamin K-dependent protein carboxylation"
-      },
-      {
-        "id": "pathway_n_bone_mineralisation",
-        "type": "pathway",
-        "label": "Bone mineralisation"
       },
       {
         "id": "pathway_n_vascular_calcification_inhibition",
@@ -10283,6 +11517,146 @@
         "from": "compound_bpc157",
         "to": "organ_n_gut_gastric_mucosa",
         "type": "affects_organ"
+      },
+      {
+        "from": "compound_caff",
+        "to": "target_n_adenosine_a1_receptor",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_caff",
+        "to": "target_n_adenosine_a2a_receptor",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_caff",
+        "to": "target_n_phosphodiesterase_only_at_supraphysiological_doses",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_caff",
+        "to": "target_n_ryanodine_receptor_only_at_supraphysiological_doses",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_caff",
+        "to": "receptor_n_adenosine_a1_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_caff",
+        "to": "receptor_n_adenosine_a2a_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_caff",
+        "to": "pathway_n_adenosine_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_caff",
+        "to": "pathway_n_dopaminergic_signalling_disinhibited",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_caff",
+        "to": "pathway_n_sleep_wake_homeostasis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_caff",
+        "to": "pathway_n_cyclic_amp_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_caff",
+        "to": "neurotransmitter_n_adenosine_antagonised",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_caff",
+        "to": "neurotransmitter_n_dopamine_indirectly_increased",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_caff",
+        "to": "neurotransmitter_n_norepinephrine_indirectly_increased",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_caff",
+        "to": "hormone_n_cortisol_acutely_raised_with_tolerance_developing",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_caff",
+        "to": "hormone_n_epinephrine_acutely_raised",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_caff",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_caff",
+        "to": "organ_n_heart",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_caff",
+        "to": "organ_n_liver_cyp1a2_metabolism",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_caff",
+        "to": "organ_n_kidney_mild_diuresis",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_caff",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_caff",
+        "to": "biomarker_n_resting_heart_rate",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_caff",
+        "to": "biomarker_n_blood_pressure",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_caff",
+        "to": "biomarker_n_sleep_latency_and_sleep_efficiency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_caff",
+        "to": "biomarker_n_hrv",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_caff",
+        "to": "biomarker_n_cyp1a2_genotype",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_caff",
+        "to": "disease_n_fatigue",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_caff",
+        "to": "disease_n_migraine_as_an_adjunct",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_caff",
+        "to": "disease_n_apnoea_of_prematurity_clinical_use",
+        "type": "affects_disease"
       },
       {
         "from": "compound_cardar",
@@ -11105,6 +12479,126 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_glycine",
+        "to": "target_n_glycine_receptor_inhibitory_chloride_channel",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "target_n_nmda_receptor_glycine_co_agonist_site",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "target_n_glutathione_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "target_n_collagen_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "target_n_creatine_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "receptor_n_glycine_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "receptor_n_nmda_receptor_co_agonist_site",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "pathway_n_inhibitory_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "pathway_n_nmda_receptor_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "pathway_n_glutathione_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "pathway_n_collagen_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "pathway_n_one_carbon_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "pathway_n_bile_acid_conjugation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "neurotransmitter_n_glycine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "neurotransmitter_n_glutamate_as_required_co_agonist",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "organ_n_brain_and_spinal_cord",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "organ_n_connective_tissue",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "biomarker_n_core_body_temperature_at_sleep_onset",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "biomarker_n_sleep_quality_measures",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "biomarker_n_glutathione_status",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "disease_n_subjective_poor_sleep_quality",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_glycine",
+        "to": "disease_n_schizophrenia_investigational_via_nmda_co_agonism",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_immsup",
         "to": "target_n_calcineurin_tacrolimus_ciclosporin",
         "type": "affects_target"
@@ -11645,6 +13139,121 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_melat",
+        "to": "target_n_mt1_melatonin_receptor",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_melat",
+        "to": "target_n_mt2_melatonin_receptor",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_melat",
+        "to": "target_n_antioxidant_activity_direct_radical_scavenging_relevance_at_physiological_doses_unclear",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_melat",
+        "to": "receptor_n_mt1_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_melat",
+        "to": "receptor_n_mt2_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_melat",
+        "to": "pathway_n_circadian_entrainment",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_melat",
+        "to": "pathway_n_suprachiasmatic_nucleus_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_melat",
+        "to": "pathway_n_sleep_wake_regulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_melat",
+        "to": "neurotransmitter_n_serotonin_its_biosynthetic_precursor",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_melat",
+        "to": "hormone_n_melatonin",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_melat",
+        "to": "hormone_n_cortisol_phase_relationship",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_melat",
+        "to": "organ_n_pineal_gland",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_melat",
+        "to": "organ_n_brain_suprachiasmatic_nucleus",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_melat",
+        "to": "organ_n_retina",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_melat",
+        "to": "organ_n_liver_extensive_first_pass_metabolism",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_melat",
+        "to": "biomarker_n_dim_light_melatonin_onset_dlmo",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_melat",
+        "to": "biomarker_n_sleep_latency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_melat",
+        "to": "biomarker_n_sleep_efficiency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_melat",
+        "to": "biomarker_n_actigraphy_derived_timing",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_melat",
+        "to": "disease_n_delayed_sleep_wake_phase_disorder",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_melat",
+        "to": "disease_n_jet_lag",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_melat",
+        "to": "disease_n_shift_work_sleep_disruption",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_melat",
+        "to": "disease_n_non_24_hour_sleep_wake_disorder_in_blind_individuals",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_meldon",
         "to": "target_n_gamma_butyrobetaine_hydroxylase",
         "type": "affects_target"
@@ -11777,6 +13386,136 @@
       {
         "from": "compound_methb",
         "to": "disease_n_cyanide_poisoning",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "target_n_mg_atp_dependent_enzymes",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "target_n_nmda_receptor_voltage_dependent_channel_block",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "target_n_calcium_channels_physiological_antagonism",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "target_n_intestinal_osmotic_gradient_laxative_effect",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "receptor_n_nmda_receptor_channel_block",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "pathway_n_atp_dependent_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "pathway_n_neuromuscular_excitability",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "pathway_n_calcium_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "pathway_n_bone_mineralisation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "pathway_n_vitamin_d_activation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "neurotransmitter_n_glutamate_nmda_channel_block",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "hormone_n_parathyroid_hormone_magnesium_is_required_for_its_secretion_and_action",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "hormone_n_vitamin_d_magnesium_dependent_activation",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "organ_n_bone_main_body_store",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "organ_n_heart",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "organ_n_nervous_system",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "organ_n_gut_absorption_and_laxative_effect",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "organ_n_kidney_regulation_and_excretion",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status_since_most_magnesium_is_intracellular_and_in_bone",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "biomarker_n_rbc_magnesium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "biomarker_n_serum_potassium_and_calcium_both_of_which_magnesium_status_influences",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "disease_n_magnesium_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "disease_n_constipation",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "disease_n_migraine_prophylaxis_as_magnesium_generally",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "disease_n_muscle_cramps",
         "type": "affects_disease"
       },
       {
@@ -13480,6 +15219,116 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_vitc",
+        "to": "target_n_prolyl_hydroxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "target_n_lysyl_hydroxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "target_n_dopamine_beta_hydroxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "target_n_carnitine_biosynthesis_enzymes",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "target_n_non_enzymatic_antioxidant_regeneration",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "pathway_n_collagen_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "pathway_n_catecholamine_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "pathway_n_carnitine_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "pathway_n_iron_absorption",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "pathway_n_antioxidant_recycling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "neurotransmitter_n_norepinephrine_required_cofactor_for_its_synthesis_from_dopamine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "organ_n_connective_tissue_and_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "organ_n_adrenal_glands_high_concentration",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "organ_n_immune_cells",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "organ_n_gut_iron_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "organ_n_kidney_excretion_and_oxalate_stone_risk",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "biomarker_n_plasma_ascorbate",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "biomarker_n_ferritin_and_transferrin_saturation_via_the_absorption_effect",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "biomarker_n_urinary_oxalate_at_high_doses",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "disease_n_scurvy",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "disease_n_iron_deficiency_as_an_absorption_adjunct",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vitc",
+        "to": "disease_n_common_cold_duration_modestly",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_vitd",
         "to": "target_n_vitamin_d_receptor",
         "type": "affects_target"
@@ -13755,6 +15604,11 @@
         "type": "related_compound"
       },
       {
+        "from": "compound_glycine",
+        "to": "compound_taurine",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_levo",
         "to": "compound_liothy",
         "type": "related_compound"
@@ -13833,6 +15687,11 @@
       "haystack": "bpc-157 | body protection compound 157 | synthetic partial-sequence peptide (pentadecapeptide) | peptide | research-chemical | no-human-data | regulatory-grey-zone | wada-banned | vegfr2 (proposed) | vegfr2 | angiogenesis | growth-factor-mediated tissue repair"
     },
     {
+      "id": "caff",
+      "name": "Caffeine",
+      "haystack": "caffeine | 1,3,7-trimethylxanthine | guaranine | methylxanthine; adenosine receptor antagonist (cns stimulant) | stimulant | adenosine-antagonist | cyp1a2 | ergogenic | sleep-disruption | dependence | methylxanthine | adenosine a1 receptor | adenosine a2a receptor | phosphodiesterase (only at supraphysiological doses) | ryanodine receptor (only at supraphysiological doses) | adenosine a1 receptor | adenosine a2a receptor | adenosine signalling | dopaminergic signalling (disinhibited) | sleep-wake homeostasis | cyclic amp signalling | adenosine (antagonised) | dopamine (indirectly increased) | norepinephrine (indirectly increased) | cortisol (acutely raised, with tolerance developing) | epinephrine (acutely raised) | fatigue | migraine (as an adjunct) | apnoea of prematurity (clinical use)"
+    },
+    {
       "id": "cardar",
       "name": "Cardarine (GW-501516)",
       "haystack": "cardarine (gw-501516) | gw1516 | endurobol | pparδ agonist | pparδ | discontinued | carcinogen | wada-banned | no-human-data | pparδ (ppar-delta / nr1c2) | pparδ | fatty acid oxidation | mitochondrial biogenesis | pgc-1α signalling (downstream)"
@@ -13888,6 +15747,11 @@
       "haystack": "enclomiphene | selective estrogen receptor modulator (serm) | serm | hpg-axis | testosterone | not-fda-approved | compounded | estrogen receptor (hypothalamic/pituitary, antagonist) | estrogen receptor | hypothalamic-pituitary-gonadal (hpg) axis (stimulated) | lh (raised) | fsh (raised) | testosterone (raised, endogenous) | estradiol | male hypogonadism (secondary, hpg-axis-intact)"
     },
     {
+      "id": "glycine",
+      "name": "Glycine",
+      "haystack": "glycine | aminoacetic acid | gly | non-essential amino acid; inhibitory neurotransmitter and nmda co-agonist | amino-acid | sleep | glycine-receptor | nmda-co-agonist | glutathione | collagen | thermoregulation | glycine receptor (inhibitory, chloride channel) | nmda receptor glycine co-agonist site | glutathione synthesis | collagen synthesis | creatine synthesis | glycine receptor | nmda receptor (co-agonist site) | inhibitory neurotransmission | nmda receptor signalling | glutathione biosynthesis | collagen biosynthesis | one-carbon metabolism | bile acid conjugation | glycine | glutamate (as required co-agonist) | subjective poor sleep quality | schizophrenia (investigational, via nmda co-agonism)"
+    },
+    {
       "id": "immsup",
       "name": "Immunosuppressants",
       "haystack": "immunosuppressants | tacrolimus | ciclosporin | cyclosporine | mycophenolate mofetil | methotrexate | azathioprine | immunosuppressants — calcineurin inhibitors, antimetabolites and antifolates | drug-class | transplant | calcineurin-inhibitor | narrow-therapeutic-index | cyp3a4 | p-glycoprotein | st-johns-wort-critical | methotrexate-folate | prescription | calcineurin (tacrolimus, ciclosporin) | inosine monophosphate dehydrogenase (mycophenolate) | dihydrofolate reductase (methotrexate) | fk-binding protein / cyclophilin (immunophilin binding) | il-2 gene transcription | xanthine oxidase pathway (azathioprine metabolite clearance) | calcineurin–nfat signalling | de novo purine synthesis | one-carbon/folate metabolism | cyp3a4 and p-glycoprotein drug disposition | solid organ transplantation | rheumatoid arthritis | psoriasis | inflammatory bowel disease | systemic autoimmune disease"
@@ -13918,6 +15782,11 @@
       "haystack": "mao inhibitors | monoamine oxidase inhibitors | phenelzine | tranylcypromine | isocarboxazid | selegiline | moclobemide | nardil | parnate | emsam | monoamine oxidase inhibitor (maoi) class — non-selective irreversible, selective mao-b, and reversible mao-a (rima) subtypes | maoi | serotonin-syndrome-risk | hypertensive-crisis | tyramine | washout | drug-class | highest-risk | monoamine oxidase-a (mao-a) | monoamine oxidase-b (mao-b) | gut-wall mao-a (governs dietary tyramine handling) | monoamine oxidase metabolism | serotonergic signalling | noradrenergic signalling | dopaminergic signalling | serotonin | norepinephrine | dopamine | phenylethylamine | treatment-resistant major depressive disorder | atypical depression | parkinson's disease (mao-b selective agents)"
     },
     {
+      "id": "melat",
+      "name": "Melatonin",
+      "haystack": "melatonin | n-acetyl-5-methoxytryptamine | pineal indoleamine hormone; chronobiotic | sleep | circadian | chronobiotic | hormone | mt1 | mt2 | cyp1a2 | timing-dependent | mt1 melatonin receptor | mt2 melatonin receptor | antioxidant activity (direct radical scavenging, relevance at physiological doses unclear) | mt1 receptor | mt2 receptor | circadian entrainment | suprachiasmatic nucleus signalling | sleep-wake regulation | serotonin (its biosynthetic precursor) | melatonin | cortisol (phase relationship) | delayed sleep-wake phase disorder | jet lag | shift work sleep disruption | non-24-hour sleep-wake disorder in blind individuals"
+    },
+    {
       "id": "meldon",
       "name": "Meldonium",
       "haystack": "meldonium | mildronate | gamma-butyrobetaine hydroxylase inhibitor (metabolic modulator) | metabolic-modulator | cardioprotective | wada-banned | not-fda-approved | long-half-life | gamma-butyrobetaine hydroxylase | carnitine biosynthesis | fatty acid oxidation (reduced) | glucose oxidation (favoured) | ischaemic heart disease (eastern european clinical use)"
@@ -13931,6 +15800,11 @@
       "id": "methb",
       "name": "Methylene blue",
       "haystack": "methylene blue | phenothiazine dye / redox-active electron carrier | maoi | serotonin-syndrome-risk | methemoglobinemia | mitochondrial | fda-approved-narrow-use | mitochondrial electron transport chain (complex iv electron donation) | monoamine oxidase-a (mao-a, inhibition) | mitochondrial electron transport | monoamine oxidase metabolism | serotonin (via mao-a inhibition) | acquired methaemoglobinaemia | vasoplegic syndrome | ifosfamide-induced encephalopathy | cyanide poisoning"
+    },
+    {
+      "id": "mgcit",
+      "name": "Magnesium citrate",
+      "haystack": "magnesium citrate | trimagnesium dicitrate | magnesium salt (organic); mineral supplement and osmotic laxative | mineral | magnesium | chelation | supplement-timing | laxative | nmda | renal-caution | mg-atp-dependent enzymes | nmda receptor (voltage-dependent channel block) | calcium channels (physiological antagonism) | intestinal osmotic gradient (laxative effect) | nmda receptor (channel block) | atp-dependent metabolism | neuromuscular excitability | calcium signalling | bone mineralisation | vitamin d activation | glutamate (nmda channel block) | parathyroid hormone (magnesium is required for its secretion and action) | vitamin d (magnesium-dependent activation) | magnesium deficiency | constipation | migraine prophylaxis (as magnesium generally) | muscle cramps"
     },
     {
       "id": "mggly",
@@ -14076,6 +15950,11 @@
       "id": "vita",
       "name": "Vitamin A (retinol)",
       "haystack": "vitamin a (retinol) | retinol | retinyl palmitate | preformed vitamin a | fat-soluble vitamin (preformed retinoid) | vitamin | fat-soluble | retinoid | teratogen | hepatotoxicity | isotretinoin-interaction | otc | retinoic acid receptor (rar) | retinoid x receptor (rxr) | rhodopsin (via retinal) | retinoic acid receptor (rar, nuclear) | retinoid x receptor (rxr, nuclear) | retinoid-regulated gene transcription | visual cycle (11-cis-retinal/rhodopsin) | epithelial differentiation | osteoclast-mediated bone resorption (in excess) | vitamin a deficiency (night blindness, xerophthalmia) | hypervitaminosis a | idiopathic intracranial hypertension (pseudotumor cerebri)"
+    },
+    {
+      "id": "vitc",
+      "name": "Vitamin C",
+      "haystack": "vitamin c | ascorbic acid | ascorbate | l-ascorbic acid | essential water-soluble vitamin; enzymatic cofactor and antioxidant | vitamin | essential-nutrient | collagen | iron-absorption | antioxidant | saturable-absorption | oxalate | prolyl hydroxylase | lysyl hydroxylase | dopamine beta-hydroxylase | carnitine biosynthesis enzymes | non-enzymatic antioxidant regeneration | collagen biosynthesis | catecholamine biosynthesis | carnitine biosynthesis | iron absorption | antioxidant recycling | norepinephrine (required cofactor for its synthesis from dopamine) | scurvy | iron deficiency (as an absorption adjunct) | common cold (duration, modestly)"
     },
     {
       "id": "vitd",

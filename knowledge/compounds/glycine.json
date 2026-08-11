@@ -1,0 +1,130 @@
+{
+  "id": "glycine",
+  "name": "Glycine",
+  "aliases": [
+    "aminoacetic acid",
+    "Gly"
+  ],
+  "libraryRef": "glycine",
+  "identifiers": {
+    "pubchemCID": 750,
+    "molecularFormula": "C2H5NO2",
+    "molecularWeight": "75.07",
+    "inchiKey": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+    "iupacName": "2-aminoacetic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Non-essential amino acid; inhibitory neurotransmitter and NMDA co-agonist",
+  "status": "otc",
+  "researchStatus": "The simplest amino acid and a well-characterised neurotransmitter. Its supplemental use for sleep rests on a small number of small human trials — genuinely promising and mechanistically coherent, but a much thinner evidence base than its popularity implies. Its role in collagen and glutathione synthesis is settled biochemistry rather than a claim.",
+  "mechanism": "Glycine occupies two opposing neurological roles, which is the thing that confuses most summaries of it. In the brainstem and spinal cord it is a major INHIBITORY neurotransmitter acting on strychnine-sensitive glycine receptors (chloride channels). Simultaneously, it is an obligatory CO-AGONIST at the NMDA glutamate receptor, where it is required for excitatory transmission — an NMDA receptor cannot open on glutamate alone. So it is neither simply calming nor simply excitatory; the effect depends on where it is acting. The proposed sleep mechanism is peripheral vasodilation and a resulting drop in core body temperature, which is a normal sleep-onset signal, rather than sedation. Separately, it is one of the three amino acids in glutathione and roughly a third of the residues in collagen.",
+  "targets": {
+    "primary": [
+      "Glycine receptor (inhibitory, chloride channel)",
+      "NMDA receptor glycine co-agonist site"
+    ],
+    "secondary": [
+      "Glutathione synthesis",
+      "Collagen synthesis",
+      "Creatine synthesis"
+    ]
+  },
+  "receptors": [
+    "Glycine receptor",
+    "NMDA receptor (co-agonist site)"
+  ],
+  "pathways": [
+    "Inhibitory neurotransmission",
+    "NMDA receptor signalling",
+    "Glutathione biosynthesis",
+    "Collagen biosynthesis",
+    "One-carbon metabolism",
+    "Bile acid conjugation"
+  ],
+  "neurotransmitters": [
+    "Glycine",
+    "Glutamate (as required co-agonist)"
+  ],
+  "hormones": [],
+  "organs": [
+    "Brain and spinal cord",
+    "Liver",
+    "Connective tissue",
+    "Skin"
+  ],
+  "biomarkers": [
+    "Core body temperature at sleep onset",
+    "Sleep quality measures",
+    "Glutathione status"
+  ],
+  "diseases": [
+    "Subjective poor sleep quality",
+    "Schizophrenia (investigational, via NMDA co-agonism)"
+  ],
+  "effects": {
+    "expected": [
+      "Improved subjective sleep quality and reduced next-day fatigue in small trials, taken before bed",
+      "Substrate for glutathione and collagen synthesis"
+    ],
+    "sideEffects": [
+      "Generally well tolerated",
+      "Mild gastrointestinal upset at higher doses",
+      "Soft stools"
+    ]
+  },
+  "contraindications": [
+    "Caution alongside clozapine, where reduced efficacy has been reported"
+  ],
+  "interactions": [
+    "CLOZAPINE: glycine supplementation has been reported to reduce clozapine's antipsychotic efficacy, plausibly because clozapine's mechanism involves NMDA co-agonist site modulation and added glycine works against it. This is the interaction that matters most and is mechanistically specific rather than generic.",
+    "It pairs conventionally with magnesium glycinate — which is itself glycine-bound magnesium, so stacking both means more glycine than the label of either suggests.",
+    "Additive with other sleep-directed agents (theanine, apigenin, magnesium) in the same protocol; no known pharmacokinetic conflict, but the combined effect is what the user experiences.",
+    "As an NMDA co-agonist it is theoretically opposed to NMDA antagonists such as memantine and ketamine. This is a mechanistic inference rather than a documented clinical interaction and should be treated as theoretical.",
+    "No significant CYP-mediated interactions: it is an amino acid handled by ordinary amino acid metabolism, not hepatic drug-metabolising enzymes."
+  ],
+  "evidence": {
+    "human": "Small randomised trials report improved subjective sleep quality and reduced daytime fatigue with a few grams before bed, with polysomnographic changes consistent with faster sleep onset. Sample sizes are small and independent replication is limited. Its structural roles in glutathione and collagen are established biochemistry.",
+    "animal": "Animal work supports the core-temperature-drop mechanism via peripheral vasodilation, and characterises glycine receptor and NMDA co-agonist pharmacology in detail.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short — it enters the body's ordinary amino acid pool rather than behaving like a drug with a discrete elimination curve.",
+    "bioavailability": "Well absorbed orally via amino acid transporters.",
+    "metabolism": "Extensively metabolised, principally through the glycine cleavage system, and consumed as substrate in glutathione, collagen, creatine, haem and purine synthesis.",
+    "elimination": "Largely metabolic rather than excretory; it is used up as a building block."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Sleep trials have typically used around 3 g taken shortly before bed. Dietary intake from protein-containing food is already substantial, and the body also synthesises it, so supplementation is additive to an existing pool rather than correcting a deficiency in most people.",
+    "notes": "Sweet-tasting and water-soluble, so it dissolves easily. Because it is conditionally non-essential and made endogenously, framing it as fixing a deficiency is usually wrong; the sleep rationale is a pharmacological effect on thermoregulation at a dose above dietary intake."
+  },
+  "unknowns": [
+    "Whether the sleep benefit replicates in larger, independent trials remains open — the existing studies are small.",
+    "Whether supplemental glycine meaningfully raises glutathione in healthy people, as opposed to in states of deficiency, is not established.",
+    "Long-term effects of chronic gram-level supplementation on NMDA signalling are not characterised."
+  ],
+  "safetyNotes": "Well tolerated and low-risk for most people. The two things worth knowing: it may reduce clozapine's effectiveness, and if magnesium glycinate is also in the stack the total glycine load is higher than either label indicates. Its dual identity — inhibitory neurotransmitter in the spinal cord, required co-agonist for excitatory NMDA transmission in the forebrain — means simple statements that it is 'calming' are incomplete.",
+  "references": [
+    {
+      "title": "Biochemistry, Glycine — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554545/",
+      "type": "review"
+    },
+    {
+      "title": "Glycine — PubChem Compound Summary (CID 750)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/750",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "amino-acid",
+    "sleep",
+    "glycine-receptor",
+    "nmda-co-agonist",
+    "glutathione",
+    "collagen",
+    "thermoregulation"
+  ],
+  "lastVerified": "2026-08-11"
+}
