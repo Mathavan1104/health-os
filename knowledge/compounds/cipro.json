@@ -1,0 +1,143 @@
+{
+  "id": "cipro",
+  "name": "Ciprofloxacin",
+  "aliases": [
+    "Cipro"
+  ],
+  "libraryRef": "cipro",
+  "identifiers": {
+    "pubchemCID": 2764,
+    "molecularFormula": "C17H18FN3O3",
+    "molecularWeight": "331.34",
+    "inchiKey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+    "iupacName": "1-cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Fluoroquinolone antibiotic; CYP1A2 inhibitor",
+  "status": "prescription",
+  "researchStatus": "FDA-approved, with boxed warnings covering tendinitis and tendon rupture, peripheral neuropathy, central nervous system effects, and exacerbation of myasthenia gravis. Regulatory guidance now restricts fluoroquinolones in uncomplicated infections where alternatives exist, on the basis that the risk of disabling and potentially irreversible adverse effects can outweigh the benefit.",
+  "mechanism": "Inhibits bacterial DNA gyrase (topoisomerase II) and topoisomerase IV, blocking DNA replication and causing bacterial death. Independently of its antibacterial action it is a moderate-to-strong inhibitor of CYP1A2, which is the basis of its most clinically important drug interactions and has nothing to do with treating the infection.",
+  "targets": {
+    "primary": [
+      "Bacterial DNA gyrase",
+      "Bacterial topoisomerase IV"
+    ],
+    "secondary": [
+      "CYP1A2 (inhibition)",
+      "GABA-A receptor (antagonism, underlying CNS effects)",
+      "hERG potassium channel (QT effect)"
+    ]
+  },
+  "receptors": [
+    "GABA-A receptor (antagonist activity contributing to seizure risk)"
+  ],
+  "pathways": [
+    "Bacterial DNA replication",
+    "CYP1A2-mediated drug metabolism",
+    "Collagen and tendon matrix (adverse effect)",
+    "Cardiac repolarisation (QT interval)"
+  ],
+  "neurotransmitters": [
+    "GABA (antagonised)"
+  ],
+  "hormones": [],
+  "organs": [
+    "Tendons — Achilles most characteristically",
+    "Peripheral nerves",
+    "Central nervous system",
+    "Heart (QT prolongation)",
+    "Aorta (aneurysm and dissection signal)",
+    "Kidney",
+    "Liver"
+  ],
+  "biomarkers": [
+    "Renal function (dose adjustment)",
+    "Liver enzymes",
+    "Blood glucose (dysglycaemia risk)",
+    "ECG QTc interval"
+  ],
+  "diseases": [
+    "Urinary tract infection",
+    "Complicated intra-abdominal infection",
+    "Bone and joint infection",
+    "Certain respiratory and gastrointestinal infections",
+    "Anthrax post-exposure prophylaxis"
+  ],
+  "effects": {
+    "expected": [
+      "Resolution of susceptible bacterial infection, with good tissue penetration including bone and prostate"
+    ],
+    "sideEffects": [
+      "Tendinitis and tendon rupture, which can occur during treatment or months afterwards",
+      "Peripheral neuropathy, potentially irreversible",
+      "CNS effects — confusion, agitation, insomnia, seizures",
+      "QT prolongation",
+      "Aortic aneurysm and dissection (observational signal)",
+      "Hypoglycaemia and hyperglycaemia",
+      "Clostridioides difficile colitis",
+      "Photosensitivity",
+      "Exacerbation of myasthenia gravis"
+    ]
+  },
+  "contraindications": [
+    "History of tendon disorder associated with fluoroquinolone use",
+    "Myasthenia gravis",
+    "Concurrent tizanidine"
+  ],
+  "interactions": [
+    "TIZANIDINE IS CONTRAINDICATED. Ciprofloxacin's CYP1A2 inhibition raises tizanidine exposure dramatically, producing profound hypotension and sedation. This is the clearest example of the pattern: the harm lands on the other drug, not on the antibiotic.",
+    "CAFFEINE AND THEOPHYLLINE are both CYP1A2 substrates and accumulate. Theophylline has a narrow therapeutic index and can reach toxic levels with seizures; caffeine accumulation is milder but is a genuine and frequently missed cause of jitteriness, palpitations and insomnia during a course — worth knowing if caffeine is tracked in this app's stack.",
+    "POLYVALENT CATIONS BLOCK ABSORPTION ENTIRELY THROUGH CHELATION — magnesium, calcium, iron, zinc, aluminium, and therefore most multivitamins, antacids and dairy. This is a supplement-timing problem with real consequences: taken together, the antibiotic may simply not be absorbed and the infection is undertreated. Separation in time is the standard mitigation, and the direction matters (typically the antibiotic well before, or several hours after, the cation).",
+    "Warfarin anticoagulant effect can be potentiated, with INR rises and bleeding reported.",
+    "NSAIDs may increase CNS stimulation and seizure risk when combined.",
+    "Corticosteroids substantially increase tendon rupture risk, particularly in older adults — an additive-risk interaction rather than a pharmacokinetic one.",
+    "Other QT-prolonging agents combine additively; hypokalaemia and hypomagnesaemia amplify the risk.",
+    "Antidiabetic agents: dysglycaemia in both directions has been reported, so glucose warrants closer attention during a course."
+  ],
+  "evidence": {
+    "human": "Randomised trials support antibacterial efficacy. Tendinopathy, peripheral neuropathy, CNS effects and myasthenia exacerbation carry FDA boxed warnings; the aortic aneurysm and dissection association comes from observational data and is reflected in regulatory warnings. The CYP1A2 interactions with tizanidine, theophylline and caffeine are documented pharmacokinetically, and the cation chelation effect on absorption is well established.",
+    "animal": "Cartilage toxicity in juvenile animals is the historical basis for caution in growing children; the clinically decisive evidence is human.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Roughly 4 hours in normal renal function, prolonged in renal impairment.",
+    "bioavailability": "High orally — around 70% — but this figure is conditional: co-administration with polyvalent cations can reduce absorption dramatically, which is why the chelation interaction is a treatment-failure risk rather than a minor inconvenience.",
+    "metabolism": "Partially hepatic; ciprofloxacin inhibits CYP1A2 rather than depending on it.",
+    "elimination": "Predominantly renal, requiring dose adjustment in renal impairment."
+  },
+  "dosing": {
+    "rangesFromLiterature": "As prescribed, by indication, severity and renal function.",
+    "notes": "Separate from magnesium, calcium, iron, zinc, antacids and dairy — this is the single most actionable practical point for anyone taking supplements. Stop and seek advice at the first sign of tendon pain or swelling, new numbness or tingling, or unusual confusion or agitation; these are the boxed-warning effects and continuing through them is what turns a reversible problem into a lasting one. Avoid strenuous exercise loading the Achilles during and shortly after a course."
+  },
+  "unknowns": [
+    "Whether the aortic aneurysm and dissection association is causal remains unresolved; the evidence is observational and confounding by indication is difficult to exclude.",
+    "Why tendinopathy and neuropathy affect some individuals severely and most not at all is not understood, and no validated way to predict susceptibility exists.",
+    "The mechanism of persistent, long-lasting symptoms after fluoroquinolone exposure is not established."
+  ],
+  "safetyNotes": "Two distinct classes of risk. First, the boxed-warning adverse effects — tendon, nerve and CNS — which can be disabling and are not always reversible, and which are the reason regulators now advise against fluoroquinolones for uncomplicated infections when alternatives exist. Second, the interaction profile: contraindicated with tizanidine, accumulating caffeine and theophylline through CYP1A2, and losing its own absorption to any polyvalent cation taken alongside it.",
+  "references": [
+    {
+      "title": "Ciprofloxacin — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535454/",
+      "type": "review"
+    },
+    {
+      "title": "CIPRO (ciprofloxacin) — FDA label via DailyMed (NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0",
+      "type": "label"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "antibiotic",
+    "fluoroquinolone",
+    "cyp1a2-inhibitor",
+    "chelation",
+    "tendon-rupture",
+    "boxed-warning",
+    "qt-prolongation",
+    "supplement-timing"
+  ],
+  "lastVerified": "2026-08-11"
+}

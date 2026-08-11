@@ -21,6 +21,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { LIB } from '../src/data/library.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -151,6 +152,25 @@ function main() {
 
   console.log(`Built knowledge DB: ${records.length} compounds, ${graph.nodes.length} graph nodes, ${graph.edges.length} edges.`);
   if (invalid) console.log(`${invalid} record(s) had validation warnings — see above.`);
+
+  /* Library linkage check. A record whose id does not match a LIB entry is
+     the worst kind of failure here, because NOTHING breaks: the record still
+     validates, still builds into the DB, still shows up in search — it just
+     never links to the compound in the app, and the coverage count silently
+     overstates itself. Caught once by hand (a batch written under full drug
+     names when the library uses short ids); this makes it impossible to miss
+     a second time. */
+  const libIds = new Set(LIB.map(x => x.i));
+  const orphans = records.filter(r => !libIds.has(r.id)).map(r => r.id);
+  if (orphans.length){
+    console.warn(`\n! ${orphans.length} record(s) match no library compound and will not link:`);
+    for (const id of orphans){
+      const rec = records.find(r => r.id === id);
+      const guess = LIB.find(x => (rec.name || '').toLowerCase().startsWith(x.i.slice(0, 5)));
+      console.warn(`    ${id}${guess ? `  — did you mean "${guess.i}" (${guess.n})?` : ''}`);
+    }
+    console.warn('  Rename the record file and its id/libraryRef to the library id.\n');
+  }
 }
 
 main();

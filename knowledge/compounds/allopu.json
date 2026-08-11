@@ -1,0 +1,124 @@
+{
+  "id": "allopu",
+  "name": "Allopurinol",
+  "aliases": [
+    "Zyloprim",
+    "Aloprim"
+  ],
+  "libraryRef": "allopu",
+  "identifiers": {
+    "pubchemCID": 135401907,
+    "molecularFormula": "C5H4N4O",
+    "molecularWeight": "136.11",
+    "inchiKey": "OFCNXPDARWKPPY-UHFFFAOYSA-N",
+    "iupacName": "1,5-dihydropyrazolo[5,4-d]pyrimidin-4-one",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Xanthine oxidase inhibitor (urate-lowering)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved and the long-standing first-line urate-lowering therapy for gout, with decades of clinical use and an established pharmacogenomic risk marker (HLA-B*58:01) for severe cutaneous reactions.",
+  "mechanism": "A purine analogue that inhibits xanthine oxidase, the enzyme converting hypoxanthine to xanthine and xanthine to uric acid. Its major metabolite oxypurinol is itself a xanthine oxidase inhibitor with a much longer half-life and accounts for most of the sustained effect, which is why once-daily dosing works despite allopurinol's own short half-life. Blocking the enzyme lowers serum urate and, over months, dissolves existing crystal deposits.",
+  "targets": {
+    "primary": [
+      "Xanthine oxidase"
+    ],
+    "secondary": [
+      "Purine salvage pathway (indirect)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Purine catabolism",
+    "Uric acid synthesis"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": [
+    "Liver",
+    "Kidney (elimination of oxypurinol, and the site of urate handling)",
+    "Joints (site of the underlying disease)",
+    "Skin (severe hypersensitivity reactions)"
+  ],
+  "biomarkers": [
+    "Serum urate — the treat-to-target measure",
+    "Renal function",
+    "Full blood count",
+    "Liver enzymes",
+    "HLA-B*58:01 status where indicated"
+  ],
+  "diseases": [
+    "Gout",
+    "Tumour lysis syndrome prophylaxis",
+    "Recurrent uric acid nephrolithiasis"
+  ],
+  "effects": {
+    "expected": [
+      "Sustained serum urate reduction",
+      "Fewer gout flares once urate is at target and deposits have dissolved",
+      "Regression of tophi over time"
+    ],
+    "sideEffects": [
+      "Paradoxical flare on initiation",
+      "Rash",
+      "Allopurinol hypersensitivity syndrome — rare but potentially fatal, including DRESS and Stevens-Johnson syndrome/toxic epidermal necrolysis",
+      "Hepatotoxicity",
+      "Cytopenias"
+    ]
+  },
+  "contraindications": [
+    "Prior severe hypersensitivity to allopurinol",
+    "Known HLA-B*58:01 positivity is a strong reason to choose a different agent in populations where testing is recommended"
+  ],
+  "interactions": [
+    "AZATHIOPRINE AND MERCAPTOPURINE ARE THE CRITICAL PAIR, and the mechanism is unusually clean: xanthine oxidase is the main route that inactivates their active metabolites, so inhibiting it causes those metabolites to accumulate and can produce life-threatening bone-marrow suppression. Standard practice is to avoid the combination, or to reduce the thiopurine dose drastically (commonly to about a quarter) under specialist supervision with close blood-count monitoring. This app flags this pair as critical.",
+    "ACE inhibitors and thiazide diuretics increase the risk of hypersensitivity reactions, particularly in renal impairment — an interaction about immune risk rather than drug levels.",
+    "Amoxicillin and ampicillin are associated with a markedly increased incidence of rash when given with allopurinol.",
+    "Warfarin anticoagulant effect may be potentiated, so INR warrants closer attention around initiation.",
+    "Theophylline clearance can be reduced, since xanthine oxidase contributes to its metabolism.",
+    "Ciclosporin levels may rise, adding to nephrotoxicity risk."
+  ],
+  "evidence": {
+    "human": "Long-standing randomised and observational evidence supports urate lowering and gout outcome improvement. The HLA-B*58:01 association with severe cutaneous adverse reactions is well documented, as is the xanthine-oxidase-mediated thiopurine interaction.",
+    "animal": "Mechanism is enzymologically well characterised; the clinically relevant evidence base is human.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Allopurinol itself is short-lived; the active metabolite oxypurinol is long-lived and is what sustains the effect, so the parent drug's half-life is misleading if read on its own.",
+    "bioavailability": "Well absorbed orally.",
+    "metabolism": "Oxidised by xanthine oxidase to oxypurinol — the enzyme it inhibits also creates its principal active metabolite.",
+    "elimination": "Oxypurinol is cleared renally and accumulates in renal impairment, which is the main reason dosing is adjusted for kidney function."
+  },
+  "dosing": {
+    "rangesFromLiterature": "As prescribed, started low and titrated against serum urate to a target rather than to a fixed dose. Renal function guides the starting dose and the titration pace.",
+    "notes": "Flares are common when starting and are NOT a sign the drug is failing — they reflect mobilisation of existing deposits, and prophylactic anti-inflammatory cover is often prescribed alongside for the first months. Stopping at the first flare is the common self-management error. Any rash warrants stopping and same-day medical contact, because the early presentation of a benign rash and of a life-threatening hypersensitivity reaction can look identical."
+  },
+  "unknowns": [
+    "Whether treat-to-target urate lowering improves cardiovascular or renal outcomes independently of gout control remains contested.",
+    "Optimal thresholds and populations for routine HLA-B*58:01 screening are not uniform across guidelines."
+  ],
+  "safetyNotes": "Two things dominate safety here. First, any new rash is a stop-and-seek-advice event, not a wait-and-see one. Second, the azathioprine/mercaptopurine combination can cause fatal marrow suppression through a well-understood mechanism and must never be self-assembled — if both are genuinely needed, the thiopurine dose has to be cut under supervision with monitoring.",
+  "references": [
+    {
+      "title": "Allopurinol — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499942/",
+      "type": "review"
+    },
+    {
+      "title": "ZYLOPRIM (allopurinol) — FDA label via DailyMed (NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=342832b5-1a32-4bea-bc49-ab0fd152154e",
+      "type": "label"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "gout",
+    "urate-lowering",
+    "xanthine-oxidase",
+    "thiopurine-interaction",
+    "hla-b5801",
+    "hypersensitivity",
+    "critical-interaction"
+  ],
+  "lastVerified": "2026-08-11"
+}

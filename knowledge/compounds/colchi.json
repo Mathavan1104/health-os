@@ -1,0 +1,128 @@
+{
+  "id": "colchi",
+  "name": "Colchicine",
+  "aliases": [
+    "Colcrys",
+    "Mitigare",
+    "Lodoco"
+  ],
+  "libraryRef": "colchi",
+  "identifiers": {
+    "pubchemCID": 6167,
+    "molecularFormula": "C22H25NO6",
+    "molecularWeight": "399.4",
+    "inchiKey": "IAKHMKGGTNLKSZ-INIZCTEOSA-N",
+    "iupacName": "N-[(7S)-1,2,3,10-tetramethoxy-9-oxo-6,7-dihydro-5H-benzo[a]heptalen-7-yl]acetamide",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Microtubule polymerisation inhibitor (anti-inflammatory alkaloid)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved for gout flares, familial Mediterranean fever and pericarditis, with a more recent low-dose cardiovascular indication. Among the oldest drugs in continuous clinical use, and one of the narrowest therapeutic indices in routine outpatient prescribing.",
+  "mechanism": "Binds tubulin and prevents microtubule polymerisation. In neutrophils this disables the cytoskeletal machinery needed for chemotaxis, adhesion and degranulation, and it also inhibits NLRP3 inflammasome assembly — which is why it works on crystal-driven inflammation specifically rather than acting as a general analgesic. It is not an analgesic and does not lower urate; it suppresses the inflammatory response to crystals that are still there.",
+  "targets": {
+    "primary": [
+      "Tubulin"
+    ],
+    "secondary": [
+      "NLRP3 inflammasome",
+      "Neutrophil chemotaxis and adhesion"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Microtubule assembly",
+    "NLRP3 inflammasome / IL-1beta release",
+    "Neutrophil migration"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": [
+    "Joints (site of action)",
+    "Bone marrow (toxicity)",
+    "Gastrointestinal tract (toxicity and dose-limiting effect)",
+    "Skeletal muscle (myotoxicity)",
+    "Kidney and liver (elimination)"
+  ],
+  "biomarkers": [
+    "Full blood count (myelosuppression)",
+    "Creatine kinase (myopathy)",
+    "Renal function",
+    "Liver enzymes",
+    "Serum urate (for the underlying condition, not for colchicine effect)"
+  ],
+  "diseases": [
+    "Gout flare",
+    "Familial Mediterranean fever",
+    "Pericarditis",
+    "Atherosclerotic cardiovascular disease (low-dose indication)"
+  ],
+  "effects": {
+    "expected": [
+      "Resolution of crystal-driven inflammation",
+      "Reduced flare frequency when used prophylactically"
+    ],
+    "sideEffects": [
+      "Diarrhoea, nausea, vomiting and abdominal pain — typically the first sign of too much",
+      "Myelosuppression",
+      "Myopathy and rhabdomyolysis",
+      "Peripheral neuropathy",
+      "Multi-organ failure in overdose"
+    ]
+  },
+  "contraindications": [
+    "Concurrent P-glycoprotein or strong CYP3A4 inhibitors IN PATIENTS WITH RENAL OR HEPATIC IMPAIRMENT — this specific combination is an absolute contraindication in the label because fatalities have occurred.",
+    "Severe renal or hepatic impairment (dose adjustment or avoidance)"
+  ],
+  "interactions": [
+    "THIS IS THE INTERACTION THAT KILLS PEOPLE. Colchicine is a substrate of BOTH CYP3A4 and P-glycoprotein, and it has a narrow therapeutic index, so inhibiting either route can push it into toxicity. Clarithromycin is the classic and best-documented fatal example; other strong CYP3A4 inhibitors (ketoconazole, itraconazole, ritonavir) and P-gp inhibitors (ciclosporin, verapamil, quinidine) carry the same mechanism. This app flags the clarithromycin pair as critical.",
+    "Statins add myopathy and rhabdomyolysis risk through an independent route; the combination has produced rhabdomyolysis cases and warrants attention to muscle symptoms.",
+    "Grapefruit juice inhibits intestinal CYP3A4 — a dietary exposure with the same mechanism as the drug interactions above.",
+    "Ciclosporin inhibits both CYP3A4 and P-gp simultaneously, which is why it is singled out rather than grouped with the other immunosuppressants.",
+    "Renal or hepatic impairment is not an interaction but behaves like one here: it removes the clearance reserve that would otherwise absorb a modest interaction, which is why the label's absolute contraindication is defined by the COMBINATION of an inhibitor and impaired clearance."
+  ],
+  "evidence": {
+    "human": "Randomised trials support efficacy in gout flares, familial Mediterranean fever, pericarditis and, at low dose, cardiovascular risk reduction. The CYP3A4/P-gp interaction toxicity is documented in case reports, pharmacokinetic studies and the FDA label, including fatal outcomes with clarithromycin.",
+    "animal": "Tubulin binding and antimitotic effects are well characterised mechanistically; the clinically relevant evidence is human.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Long and variable, and prolonged further in renal or hepatic impairment — which matters more than the number itself, because toxicity is cumulative rather than peak-driven.",
+    "bioavailability": "Incomplete oral absorption, limited by intestinal P-glycoprotein efflux. That efflux step is exactly what P-gp inhibitors remove, raising exposure before hepatic metabolism is even involved.",
+    "metabolism": "Hepatic CYP3A4, with substantial enterohepatic recirculation.",
+    "elimination": "Biliary/faecal with a significant renal component; both routes must be intact for safe use."
+  },
+  "dosing": {
+    "rangesFromLiterature": "As prescribed. Modern gout-flare regimens use markedly lower total doses than historical practice, which titrated to diarrhoea — an approach abandoned because the toxic and effective doses are too close together.",
+    "notes": "Dose must be reduced or the drug avoided with interacting agents and in renal or hepatic impairment. Gastrointestinal symptoms are the early warning sign of excess and should prompt medical contact rather than pushing through. Overdose is a medical emergency with a delayed presentation — someone can look well initially and deteriorate over the following days."
+  },
+  "unknowns": [
+    "Optimal duration of low-dose colchicine for cardiovascular prevention, and which patients benefit most, are still being defined.",
+    "How best to individualise dosing across the range of renal function and concurrent P-gp/CYP3A4 exposure remains largely judgement-based rather than formula-driven."
+  ],
+  "safetyNotes": "Treat the therapeutic index as the defining fact about this drug. The margin between a therapeutic dose and a toxic one is small, toxicity can be delayed and severe, and the single most dangerous scenario is a strong CYP3A4 or P-gp inhibitor added on top of impaired renal or hepatic clearance. Any new diarrhoea, muscle weakness or unusual bruising while taking it warrants prompt medical review.",
+  "references": [
+    {
+      "title": "Colchicine — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK431102/",
+      "type": "review"
+    },
+    {
+      "title": "COLCRYS (colchicine) — FDA label via DailyMed (NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7",
+      "type": "label"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "gout",
+    "anti-inflammatory",
+    "tubulin",
+    "nlrp3",
+    "cyp3a4",
+    "p-glycoprotein",
+    "narrow-therapeutic-index",
+    "critical-interaction"
+  ],
+  "lastVerified": "2026-08-11"
+}

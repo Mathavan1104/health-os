@@ -1,0 +1,122 @@
+{
+  "id": "clopid",
+  "name": "Clopidogrel",
+  "aliases": [
+    "Plavix"
+  ],
+  "libraryRef": "clopid",
+  "identifiers": {
+    "pubchemCID": 60606,
+    "molecularFormula": "C16H16ClNO2S",
+    "molecularWeight": "321.8",
+    "inchiKey": "GKTWGGQPFAXNFI-HNNXBMFYSA-N",
+    "iupacName": "methyl (2S)-2-(2-chlorophenyl)-2-(6,7-dihydro-4H-thieno[3,2-c]pyridin-5-yl)acetate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Thienopyridine P2Y12 platelet inhibitor (antiplatelet prodrug)",
+  "status": "prescription",
+  "researchStatus": "FDA-approved with a large randomised outcome-trial base in acute coronary syndrome, recent myocardial infarction, stroke and peripheral arterial disease. Carries an FDA boxed warning on diminished effectiveness in CYP2C19 poor metabolisers.",
+  "mechanism": "A prodrug with no antiplatelet activity of its own. Roughly 85% of an absorbed dose is hydrolysed by carboxylesterase-1 to an inactive carboxylic acid; only the remaining fraction undergoes a two-step hepatic CYP oxidation — CYP2C19 is the dominant enzyme at both steps — to the active thiol metabolite. That metabolite binds the platelet P2Y12 ADP receptor IRREVERSIBLY, so inhibition lasts the lifetime of the affected platelet (about 7-10 days) and recovers only as new platelets are produced, not as the drug is cleared.",
+  "targets": {
+    "primary": [
+      "P2Y12 ADP receptor (platelet)"
+    ],
+    "secondary": [
+      "CYP2C19 (activation route, not a target of action)",
+      "Carboxylesterase-1 (inactivation route)"
+    ]
+  },
+  "receptors": [
+    "P2Y12 purinergic receptor"
+  ],
+  "pathways": [
+    "ADP-mediated platelet activation",
+    "Glycoprotein IIb/IIIa activation (downstream)",
+    "CYP2C19 bioactivation"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": [
+    "Platelets",
+    "Liver (bioactivation)",
+    "Gastrointestinal tract (bleeding site)"
+  ],
+  "biomarkers": [
+    "Platelet reactivity (VerifyNow / VASP assays)",
+    "Haemoglobin",
+    "CYP2C19 genotype"
+  ],
+  "diseases": [
+    "Acute coronary syndrome",
+    "Recent MI, stroke or established peripheral arterial disease",
+    "Post-percutaneous coronary intervention (stent thrombosis prevention)"
+  ],
+  "effects": {
+    "expected": [
+      "Reduced atherothrombotic events in the indicated populations",
+      "Irreversible inhibition of ADP-induced platelet aggregation"
+    ],
+    "sideEffects": [
+      "Bleeding — the dominant risk, including gastrointestinal and intracranial",
+      "Bruising",
+      "Thrombotic thrombocytopenic purpura (rare)",
+      "Rash"
+    ]
+  },
+  "contraindications": [
+    "Active pathological bleeding such as peptic ulcer or intracranial haemorrhage",
+    "Severe hepatic impairment"
+  ],
+  "interactions": [
+    "PHARMACOGENOMICS IS THE HEADLINE INTERACTION. Because CYP2C19 performs the bioactivation, poor metabolisers form less active metabolite and get less antiplatelet effect — this is the subject of an FDA boxed warning, and it is the inverse of the usual pattern where a poor metaboliser accumulates a drug. This app's pharmacogenomic profile (Settings) covers CYP2C19 and applies directly here.",
+    "For the same reason, CYP2C19 INHIBITORS REDUCE clopidogrel's effect rather than increasing it. Omeprazole and esomeprazole are the clinically important examples and their labels advise avoiding the combination; pantoprazole is generally preferred when a proton pump inhibitor is needed alongside clopidogrel.",
+    "Anticoagulants (warfarin, direct oral anticoagulants, heparin) and other antiplatelets add bleeding risk through an independent mechanism — the combination is sometimes deliberate and supervised, but it is never incidental.",
+    "NSAIDs including aspirin increase gastrointestinal bleeding risk. Aspirin plus clopidogrel is a standard prescribed regimen after stenting; the caution is against unsupervised addition, not against the regimen itself.",
+    "Supplements with antiplatelet activity — high-dose fish oil, ginkgo, garlic, vitamin E, curcumin, nattokinase — stack onto the bleeding risk. Individually modest, but this is an additive-risk situation where the sum is what matters.",
+    "St John's Wort induces CYP2C19 and CYP3A4; the direction of the net effect on an activation-dependent prodrug is not something to assume, which is itself a reason to avoid the combination without supervision."
+  ],
+  "evidence": {
+    "human": "Randomised outcome trials support event reduction across acute coronary syndrome, recent MI, stroke and peripheral arterial disease. The CYP2C19 metabolizer effect on active-metabolite exposure and on antiplatelet response is documented in the FDA label and underpins its boxed warning.",
+    "animal": "Not the primary evidence base; the human trial and pharmacogenomic literature is substantially larger.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "The active metabolite is short-lived (about 30 minutes), but this is one of the drugs where half-life is nearly irrelevant to duration of effect: P2Y12 binding is irreversible, so the effect persists for the platelet lifespan of roughly 7-10 days regardless of how fast the drug clears.",
+    "bioavailability": "Rapidly absorbed; about 85% of absorbed drug is diverted to an inactive carboxylic acid by carboxylesterase-1 before any CYP step, leaving only a minority available for bioactivation.",
+    "metabolism": "Two-step hepatic oxidation to the active thiol, with CYP2C19 dominant at both steps and CYP3A4, CYP2B6, CYP1A2 and CYP2C9 contributing.",
+    "elimination": "Roughly half in urine and half in faeces as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "As prescribed. A loading dose followed by daily maintenance is the standard pattern in acute settings; the specific regimen is indication-dependent and is a clinical decision.",
+    "notes": "Because inhibition is irreversible, stopping does not restore platelet function quickly — this is why surgical and dental teams need to know about it several days ahead, and why it must never be stopped after coronary stenting without the cardiologist who placed the stent being involved. Premature discontinuation is itself a recognised cause of stent thrombosis."
+  },
+  "unknowns": [
+    "Whether routine CYP2C19 genotype-guided antiplatelet selection improves outcomes enough to justify universal testing is still debated, even though the pharmacological effect on active-metabolite exposure is not in doubt.",
+    "The clinical magnitude of the omeprazole interaction has been argued over for years — the pharmacokinetic interaction is well established, but how much it translates into excess events is less settled."
+  ],
+  "safetyNotes": "This is an irreversible antiplatelet, and the two risks that matter run in opposite directions: too much effect means bleeding, too little (CYP2C19 poor metaboliser, or an interacting CYP2C19 inhibitor) means thrombosis in someone who believes they are protected. Never stop it around a procedure on your own initiative, and treat any new bleeding, black stools or unexplained severe headache as urgent.",
+  "references": [
+    {
+      "title": "Clopidogrel — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470539/",
+      "type": "review"
+    },
+    {
+      "title": "PLAVIX (clopidogrel) — FDA label via DailyMed (NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227",
+      "type": "label"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "antiplatelet",
+    "p2y12",
+    "prodrug",
+    "cyp2c19",
+    "pharmacogenomics",
+    "bleeding-risk",
+    "boxed-warning"
+  ],
+  "lastVerified": "2026-08-11"
+}

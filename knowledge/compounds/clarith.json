@@ -1,0 +1,132 @@
+{
+  "id": "clarith",
+  "name": "Clarithromycin",
+  "aliases": [
+    "Biaxin",
+    "Klacid"
+  ],
+  "libraryRef": "clarith",
+  "identifiers": {
+    "pubchemCID": 84029,
+    "molecularFormula": "C38H69NO13",
+    "molecularWeight": "748.0",
+    "inchiKey": "AGOYDEPGAOXOCK-KCBOHYOISA-N",
+    "iupacName": "(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-12,13-dihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-7-methoxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Macrolide antibiotic; strong CYP3A4 inhibitor",
+  "status": "prescription",
+  "researchStatus": "FDA-approved antibiotic with a well-established efficacy base. Its significance in this knowledge base is as much pharmacokinetic as antimicrobial: it is one of the strongest and most commonly prescribed CYP3A4 inhibitors, and is the precipitant drug in several of this app's critical interaction rules.",
+  "mechanism": "Binds the 50S bacterial ribosomal subunit and blocks translocation during protein synthesis, giving bacteriostatic (sometimes bactericidal) activity. Separately and independently of its antibacterial action, it is a potent mechanism-based inhibitor of CYP3A4 and also inhibits P-glycoprotein — this is not a side effect of treating infection but a distinct pharmacological property, and it is the reason a short antibiotic course can be dangerous to someone stable on other medicines.",
+  "targets": {
+    "primary": [
+      "Bacterial 50S ribosomal subunit"
+    ],
+    "secondary": [
+      "CYP3A4 (potent inhibition)",
+      "P-glycoprotein (inhibition)",
+      "hERG potassium channel (QT effect)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Bacterial protein synthesis",
+    "CYP3A4-mediated drug metabolism",
+    "Cardiac repolarisation (QT interval)"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": [
+    "Liver (metabolism and the site of the interaction)",
+    "Heart (QT prolongation)",
+    "Gastrointestinal tract",
+    "Kidney"
+  ],
+  "biomarkers": [
+    "ECG QTc interval",
+    "Liver enzymes",
+    "Renal function",
+    "Serum potassium and magnesium (as QT risk modifiers)"
+  ],
+  "diseases": [
+    "Respiratory tract infections",
+    "Skin and soft tissue infections",
+    "Helicobacter pylori eradication (as part of combination therapy)",
+    "Mycobacterium avium complex"
+  ],
+  "effects": {
+    "expected": [
+      "Resolution of susceptible bacterial infection"
+    ],
+    "sideEffects": [
+      "Taste disturbance (characteristic metallic taste)",
+      "Nausea, diarrhoea, abdominal pain",
+      "QT prolongation and torsades de pointes",
+      "Hepatotoxicity",
+      "Clostridioides difficile colitis",
+      "Confusion or delirium, particularly in older adults"
+    ]
+  },
+  "contraindications": [
+    "Concurrent simvastatin or lovastatin",
+    "Concurrent colchicine in patients with renal or hepatic impairment",
+    "History of QT prolongation, torsades de pointes, or clinically significant electrolyte disturbance",
+    "Concurrent ergot alkaloids",
+    "History of cholestatic jaundice or hepatic dysfunction with prior clarithromycin use"
+  ],
+  "interactions": [
+    "THIS COMPOUND IS USUALLY THE PRECIPITANT, NOT THE VICTIM. The pattern to internalise: a short course added to a stable long-term regimen raises the levels of whatever else is CYP3A4-dependent, and the harm shows up in the OTHER drug. Several of this app's critical rules have clarithromycin on one side for exactly this reason.",
+    "SIMVASTATIN AND LOVASTATIN: contraindicated. CYP3A4 inhibition drives statin levels up and has produced rhabdomyolysis and death. Atorvastatin is also CYP3A4-dependent and needs caution; pravastatin, rosuvastatin and pitavastatin are not CYP substrates, which is why switching agent is often the cleanest resolution.",
+    "COLCHICINE: a documented fatal combination, and an absolute contraindication where renal or hepatic impairment is also present. Clarithromycin inhibits both CYP3A4 and P-glycoprotein, hitting both of colchicine's clearance routes at once in a drug with a narrow therapeutic index.",
+    "Other QT-prolonging drugs — many antipsychotics, antiarrhythmics, ondansetron, some antidepressants, fluoroquinolones — combine additively on repolarisation risk, and hypokalaemia or hypomagnesaemia amplifies it.",
+    "Warfarin: INR can rise substantially and bleeding events are documented.",
+    "Calcium channel blockers (verapamil, diltiazem, amlodipine, nifedipine) accumulate, with hypotension and acute kidney injury reported particularly in older adults.",
+    "Midazolam, triazolam and similar CYP3A4-metabolised benzodiazepines accumulate, producing excessive and prolonged sedation.",
+    "Ergot alkaloids: contraindicated, with risk of acute ergot toxicity.",
+    "Digoxin and other P-gp substrates accumulate through the transporter route rather than the CYP route."
+  ],
+  "evidence": {
+    "human": "Antibacterial efficacy is supported by randomised trials. The CYP3A4 and P-glycoprotein inhibition and the resulting interactions are documented in the FDA label, in pharmacokinetic studies, and in case series including fatal outcomes with simvastatin and with colchicine. QT prolongation is a labelled effect.",
+    "animal": "Not the primary evidence base.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Several hours, with an active 14-hydroxy metabolite that contributes to antibacterial activity. Its enzyme inhibition outlasts its own presence: because CYP3A4 inhibition is mechanism-based, enzyme activity recovers only as new enzyme is made, so interaction risk persists for days after the last dose.",
+    "bioavailability": "Well absorbed orally; absorption is not meaningfully affected by food.",
+    "metabolism": "Hepatic, largely via CYP3A4 — the same enzyme it inhibits.",
+    "elimination": "Renal and biliary; dose adjustment is needed in significant renal impairment."
+  },
+  "dosing": {
+    "rangesFromLiterature": "As prescribed, by indication and duration of course.",
+    "notes": "The single most useful habit with this drug is to review the entire existing medication list BEFORE starting it, not after. Because the inhibition is mechanism-based, the interaction window does not close the moment the course finishes — it extends for several days while CYP3A4 is resynthesised."
+  },
+  "unknowns": [
+    "Reported longer-term cardiovascular mortality signals in some observational studies have not been consistently reproduced, and causality remains unresolved.",
+    "The precise duration of clinically meaningful CYP3A4 inhibition after a course ends is variable between individuals and not precisely defined."
+  ],
+  "safetyNotes": "Think of this as two drugs in one: an antibiotic, and a potent metabolic inhibitor. The antibiotic part is usually uneventful; the inhibitor part is what causes serious harm, and it does so to a medicine the person was already taking safely. Anyone on a statin, colchicine, warfarin, a calcium channel blocker or any QT-prolonging agent should have that regimen reviewed before a course is started. A different antibiotic class is frequently the simplest answer.",
+  "references": [
+    {
+      "title": "Clarithromycin — StatPearls (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559250/",
+      "type": "review"
+    },
+    {
+      "title": "BIAXIN (clarithromycin) — FDA label via DailyMed (NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6",
+      "type": "label"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "antibiotic",
+    "macrolide",
+    "cyp3a4-inhibitor",
+    "p-glycoprotein",
+    "qt-prolongation",
+    "precipitant-drug",
+    "critical-interaction"
+  ],
+  "lastVerified": "2026-08-11"
+}

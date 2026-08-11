@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 55,
+  "compoundCount": 60,
   "compounds": [
     {
       "id": "agpc",
@@ -100,6 +100,130 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "allopu",
+      "name": "Allopurinol",
+      "aliases": [
+        "Zyloprim",
+        "Aloprim"
+      ],
+      "libraryRef": "allopu",
+      "identifiers": {
+        "pubchemCID": 135401907,
+        "molecularFormula": "C5H4N4O",
+        "molecularWeight": "136.11",
+        "inchiKey": "OFCNXPDARWKPPY-UHFFFAOYSA-N",
+        "iupacName": "1,5-dihydropyrazolo[5,4-d]pyrimidin-4-one",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Xanthine oxidase inhibitor (urate-lowering)",
+      "status": "prescription",
+      "researchStatus": "FDA-approved and the long-standing first-line urate-lowering therapy for gout, with decades of clinical use and an established pharmacogenomic risk marker (HLA-B*58:01) for severe cutaneous reactions.",
+      "mechanism": "A purine analogue that inhibits xanthine oxidase, the enzyme converting hypoxanthine to xanthine and xanthine to uric acid. Its major metabolite oxypurinol is itself a xanthine oxidase inhibitor with a much longer half-life and accounts for most of the sustained effect, which is why once-daily dosing works despite allopurinol's own short half-life. Blocking the enzyme lowers serum urate and, over months, dissolves existing crystal deposits.",
+      "targets": {
+        "primary": [
+          "Xanthine oxidase"
+        ],
+        "secondary": [
+          "Purine salvage pathway (indirect)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Purine catabolism",
+        "Uric acid synthesis"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver",
+        "Kidney (elimination of oxypurinol, and the site of urate handling)",
+        "Joints (site of the underlying disease)",
+        "Skin (severe hypersensitivity reactions)"
+      ],
+      "biomarkers": [
+        "Serum urate — the treat-to-target measure",
+        "Renal function",
+        "Full blood count",
+        "Liver enzymes",
+        "HLA-B*58:01 status where indicated"
+      ],
+      "diseases": [
+        "Gout",
+        "Tumour lysis syndrome prophylaxis",
+        "Recurrent uric acid nephrolithiasis"
+      ],
+      "effects": {
+        "expected": [
+          "Sustained serum urate reduction",
+          "Fewer gout flares once urate is at target and deposits have dissolved",
+          "Regression of tophi over time"
+        ],
+        "sideEffects": [
+          "Paradoxical flare on initiation",
+          "Rash",
+          "Allopurinol hypersensitivity syndrome — rare but potentially fatal, including DRESS and Stevens-Johnson syndrome/toxic epidermal necrolysis",
+          "Hepatotoxicity",
+          "Cytopenias"
+        ]
+      },
+      "contraindications": [
+        "Prior severe hypersensitivity to allopurinol",
+        "Known HLA-B*58:01 positivity is a strong reason to choose a different agent in populations where testing is recommended"
+      ],
+      "interactions": [
+        "AZATHIOPRINE AND MERCAPTOPURINE ARE THE CRITICAL PAIR, and the mechanism is unusually clean: xanthine oxidase is the main route that inactivates their active metabolites, so inhibiting it causes those metabolites to accumulate and can produce life-threatening bone-marrow suppression. Standard practice is to avoid the combination, or to reduce the thiopurine dose drastically (commonly to about a quarter) under specialist supervision with close blood-count monitoring. This app flags this pair as critical.",
+        "ACE inhibitors and thiazide diuretics increase the risk of hypersensitivity reactions, particularly in renal impairment — an interaction about immune risk rather than drug levels.",
+        "Amoxicillin and ampicillin are associated with a markedly increased incidence of rash when given with allopurinol.",
+        "Warfarin anticoagulant effect may be potentiated, so INR warrants closer attention around initiation.",
+        "Theophylline clearance can be reduced, since xanthine oxidase contributes to its metabolism.",
+        "Ciclosporin levels may rise, adding to nephrotoxicity risk."
+      ],
+      "evidence": {
+        "human": "Long-standing randomised and observational evidence supports urate lowering and gout outcome improvement. The HLA-B*58:01 association with severe cutaneous adverse reactions is well documented, as is the xanthine-oxidase-mediated thiopurine interaction.",
+        "animal": "Mechanism is enzymologically well characterised; the clinically relevant evidence base is human.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Allopurinol itself is short-lived; the active metabolite oxypurinol is long-lived and is what sustains the effect, so the parent drug's half-life is misleading if read on its own.",
+        "bioavailability": "Well absorbed orally.",
+        "metabolism": "Oxidised by xanthine oxidase to oxypurinol — the enzyme it inhibits also creates its principal active metabolite.",
+        "elimination": "Oxypurinol is cleared renally and accumulates in renal impairment, which is the main reason dosing is adjusted for kidney function."
+      },
+      "dosing": {
+        "rangesFromLiterature": "As prescribed, started low and titrated against serum urate to a target rather than to a fixed dose. Renal function guides the starting dose and the titration pace.",
+        "notes": "Flares are common when starting and are NOT a sign the drug is failing — they reflect mobilisation of existing deposits, and prophylactic anti-inflammatory cover is often prescribed alongside for the first months. Stopping at the first flare is the common self-management error. Any rash warrants stopping and same-day medical contact, because the early presentation of a benign rash and of a life-threatening hypersensitivity reaction can look identical."
+      },
+      "unknowns": [
+        "Whether treat-to-target urate lowering improves cardiovascular or renal outcomes independently of gout control remains contested.",
+        "Optimal thresholds and populations for routine HLA-B*58:01 screening are not uniform across guidelines."
+      ],
+      "safetyNotes": "Two things dominate safety here. First, any new rash is a stop-and-seek-advice event, not a wait-and-see one. Second, the azathioprine/mercaptopurine combination can cause fatal marrow suppression through a well-understood mechanism and must never be self-assembled — if both are genuinely needed, the thiopurine dose has to be cut under supervision with monitoring.",
+      "references": [
+        {
+          "title": "Allopurinol — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK499942/",
+          "type": "review"
+        },
+        {
+          "title": "ZYLOPRIM (allopurinol) — FDA label via DailyMed (NLM)",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=342832b5-1a32-4bea-bc49-ab0fd152154e",
+          "type": "label"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "gout",
+        "urate-lowering",
+        "xanthine-oxidase",
+        "thiopurine-interaction",
+        "hla-b5801",
+        "hypersensitivity",
+        "critical-interaction"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "b12",
@@ -793,6 +917,531 @@
         "contested-evidence"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "cipro",
+      "name": "Ciprofloxacin",
+      "aliases": [
+        "Cipro"
+      ],
+      "libraryRef": "cipro",
+      "identifiers": {
+        "pubchemCID": 2764,
+        "molecularFormula": "C17H18FN3O3",
+        "molecularWeight": "331.34",
+        "inchiKey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+        "iupacName": "1-cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Fluoroquinolone antibiotic; CYP1A2 inhibitor",
+      "status": "prescription",
+      "researchStatus": "FDA-approved, with boxed warnings covering tendinitis and tendon rupture, peripheral neuropathy, central nervous system effects, and exacerbation of myasthenia gravis. Regulatory guidance now restricts fluoroquinolones in uncomplicated infections where alternatives exist, on the basis that the risk of disabling and potentially irreversible adverse effects can outweigh the benefit.",
+      "mechanism": "Inhibits bacterial DNA gyrase (topoisomerase II) and topoisomerase IV, blocking DNA replication and causing bacterial death. Independently of its antibacterial action it is a moderate-to-strong inhibitor of CYP1A2, which is the basis of its most clinically important drug interactions and has nothing to do with treating the infection.",
+      "targets": {
+        "primary": [
+          "Bacterial DNA gyrase",
+          "Bacterial topoisomerase IV"
+        ],
+        "secondary": [
+          "CYP1A2 (inhibition)",
+          "GABA-A receptor (antagonism, underlying CNS effects)",
+          "hERG potassium channel (QT effect)"
+        ]
+      },
+      "receptors": [
+        "GABA-A receptor (antagonist activity contributing to seizure risk)"
+      ],
+      "pathways": [
+        "Bacterial DNA replication",
+        "CYP1A2-mediated drug metabolism",
+        "Collagen and tendon matrix (adverse effect)",
+        "Cardiac repolarisation (QT interval)"
+      ],
+      "neurotransmitters": [
+        "GABA (antagonised)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Tendons — Achilles most characteristically",
+        "Peripheral nerves",
+        "Central nervous system",
+        "Heart (QT prolongation)",
+        "Aorta (aneurysm and dissection signal)",
+        "Kidney",
+        "Liver"
+      ],
+      "biomarkers": [
+        "Renal function (dose adjustment)",
+        "Liver enzymes",
+        "Blood glucose (dysglycaemia risk)",
+        "ECG QTc interval"
+      ],
+      "diseases": [
+        "Urinary tract infection",
+        "Complicated intra-abdominal infection",
+        "Bone and joint infection",
+        "Certain respiratory and gastrointestinal infections",
+        "Anthrax post-exposure prophylaxis"
+      ],
+      "effects": {
+        "expected": [
+          "Resolution of susceptible bacterial infection, with good tissue penetration including bone and prostate"
+        ],
+        "sideEffects": [
+          "Tendinitis and tendon rupture, which can occur during treatment or months afterwards",
+          "Peripheral neuropathy, potentially irreversible",
+          "CNS effects — confusion, agitation, insomnia, seizures",
+          "QT prolongation",
+          "Aortic aneurysm and dissection (observational signal)",
+          "Hypoglycaemia and hyperglycaemia",
+          "Clostridioides difficile colitis",
+          "Photosensitivity",
+          "Exacerbation of myasthenia gravis"
+        ]
+      },
+      "contraindications": [
+        "History of tendon disorder associated with fluoroquinolone use",
+        "Myasthenia gravis",
+        "Concurrent tizanidine"
+      ],
+      "interactions": [
+        "TIZANIDINE IS CONTRAINDICATED. Ciprofloxacin's CYP1A2 inhibition raises tizanidine exposure dramatically, producing profound hypotension and sedation. This is the clearest example of the pattern: the harm lands on the other drug, not on the antibiotic.",
+        "CAFFEINE AND THEOPHYLLINE are both CYP1A2 substrates and accumulate. Theophylline has a narrow therapeutic index and can reach toxic levels with seizures; caffeine accumulation is milder but is a genuine and frequently missed cause of jitteriness, palpitations and insomnia during a course — worth knowing if caffeine is tracked in this app's stack.",
+        "POLYVALENT CATIONS BLOCK ABSORPTION ENTIRELY THROUGH CHELATION — magnesium, calcium, iron, zinc, aluminium, and therefore most multivitamins, antacids and dairy. This is a supplement-timing problem with real consequences: taken together, the antibiotic may simply not be absorbed and the infection is undertreated. Separation in time is the standard mitigation, and the direction matters (typically the antibiotic well before, or several hours after, the cation).",
+        "Warfarin anticoagulant effect can be potentiated, with INR rises and bleeding reported.",
+        "NSAIDs may increase CNS stimulation and seizure risk when combined.",
+        "Corticosteroids substantially increase tendon rupture risk, particularly in older adults — an additive-risk interaction rather than a pharmacokinetic one.",
+        "Other QT-prolonging agents combine additively; hypokalaemia and hypomagnesaemia amplify the risk.",
+        "Antidiabetic agents: dysglycaemia in both directions has been reported, so glucose warrants closer attention during a course."
+      ],
+      "evidence": {
+        "human": "Randomised trials support antibacterial efficacy. Tendinopathy, peripheral neuropathy, CNS effects and myasthenia exacerbation carry FDA boxed warnings; the aortic aneurysm and dissection association comes from observational data and is reflected in regulatory warnings. The CYP1A2 interactions with tizanidine, theophylline and caffeine are documented pharmacokinetically, and the cation chelation effect on absorption is well established.",
+        "animal": "Cartilage toxicity in juvenile animals is the historical basis for caution in growing children; the clinically decisive evidence is human.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Roughly 4 hours in normal renal function, prolonged in renal impairment.",
+        "bioavailability": "High orally — around 70% — but this figure is conditional: co-administration with polyvalent cations can reduce absorption dramatically, which is why the chelation interaction is a treatment-failure risk rather than a minor inconvenience.",
+        "metabolism": "Partially hepatic; ciprofloxacin inhibits CYP1A2 rather than depending on it.",
+        "elimination": "Predominantly renal, requiring dose adjustment in renal impairment."
+      },
+      "dosing": {
+        "rangesFromLiterature": "As prescribed, by indication, severity and renal function.",
+        "notes": "Separate from magnesium, calcium, iron, zinc, antacids and dairy — this is the single most actionable practical point for anyone taking supplements. Stop and seek advice at the first sign of tendon pain or swelling, new numbness or tingling, or unusual confusion or agitation; these are the boxed-warning effects and continuing through them is what turns a reversible problem into a lasting one. Avoid strenuous exercise loading the Achilles during and shortly after a course."
+      },
+      "unknowns": [
+        "Whether the aortic aneurysm and dissection association is causal remains unresolved; the evidence is observational and confounding by indication is difficult to exclude.",
+        "Why tendinopathy and neuropathy affect some individuals severely and most not at all is not understood, and no validated way to predict susceptibility exists.",
+        "The mechanism of persistent, long-lasting symptoms after fluoroquinolone exposure is not established."
+      ],
+      "safetyNotes": "Two distinct classes of risk. First, the boxed-warning adverse effects — tendon, nerve and CNS — which can be disabling and are not always reversible, and which are the reason regulators now advise against fluoroquinolones for uncomplicated infections when alternatives exist. Second, the interaction profile: contraindicated with tizanidine, accumulating caffeine and theophylline through CYP1A2, and losing its own absorption to any polyvalent cation taken alongside it.",
+      "references": [
+        {
+          "title": "Ciprofloxacin — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK535454/",
+          "type": "review"
+        },
+        {
+          "title": "CIPRO (ciprofloxacin) — FDA label via DailyMed (NLM)",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0",
+          "type": "label"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "antibiotic",
+        "fluoroquinolone",
+        "cyp1a2-inhibitor",
+        "chelation",
+        "tendon-rupture",
+        "boxed-warning",
+        "qt-prolongation",
+        "supplement-timing"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "clarith",
+      "name": "Clarithromycin",
+      "aliases": [
+        "Biaxin",
+        "Klacid"
+      ],
+      "libraryRef": "clarith",
+      "identifiers": {
+        "pubchemCID": 84029,
+        "molecularFormula": "C38H69NO13",
+        "molecularWeight": "748.0",
+        "inchiKey": "AGOYDEPGAOXOCK-KCBOHYOISA-N",
+        "iupacName": "(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-12,13-dihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-7-methoxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Macrolide antibiotic; strong CYP3A4 inhibitor",
+      "status": "prescription",
+      "researchStatus": "FDA-approved antibiotic with a well-established efficacy base. Its significance in this knowledge base is as much pharmacokinetic as antimicrobial: it is one of the strongest and most commonly prescribed CYP3A4 inhibitors, and is the precipitant drug in several of this app's critical interaction rules.",
+      "mechanism": "Binds the 50S bacterial ribosomal subunit and blocks translocation during protein synthesis, giving bacteriostatic (sometimes bactericidal) activity. Separately and independently of its antibacterial action, it is a potent mechanism-based inhibitor of CYP3A4 and also inhibits P-glycoprotein — this is not a side effect of treating infection but a distinct pharmacological property, and it is the reason a short antibiotic course can be dangerous to someone stable on other medicines.",
+      "targets": {
+        "primary": [
+          "Bacterial 50S ribosomal subunit"
+        ],
+        "secondary": [
+          "CYP3A4 (potent inhibition)",
+          "P-glycoprotein (inhibition)",
+          "hERG potassium channel (QT effect)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Bacterial protein synthesis",
+        "CYP3A4-mediated drug metabolism",
+        "Cardiac repolarisation (QT interval)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver (metabolism and the site of the interaction)",
+        "Heart (QT prolongation)",
+        "Gastrointestinal tract",
+        "Kidney"
+      ],
+      "biomarkers": [
+        "ECG QTc interval",
+        "Liver enzymes",
+        "Renal function",
+        "Serum potassium and magnesium (as QT risk modifiers)"
+      ],
+      "diseases": [
+        "Respiratory tract infections",
+        "Skin and soft tissue infections",
+        "Helicobacter pylori eradication (as part of combination therapy)",
+        "Mycobacterium avium complex"
+      ],
+      "effects": {
+        "expected": [
+          "Resolution of susceptible bacterial infection"
+        ],
+        "sideEffects": [
+          "Taste disturbance (characteristic metallic taste)",
+          "Nausea, diarrhoea, abdominal pain",
+          "QT prolongation and torsades de pointes",
+          "Hepatotoxicity",
+          "Clostridioides difficile colitis",
+          "Confusion or delirium, particularly in older adults"
+        ]
+      },
+      "contraindications": [
+        "Concurrent simvastatin or lovastatin",
+        "Concurrent colchicine in patients with renal or hepatic impairment",
+        "History of QT prolongation, torsades de pointes, or clinically significant electrolyte disturbance",
+        "Concurrent ergot alkaloids",
+        "History of cholestatic jaundice or hepatic dysfunction with prior clarithromycin use"
+      ],
+      "interactions": [
+        "THIS COMPOUND IS USUALLY THE PRECIPITANT, NOT THE VICTIM. The pattern to internalise: a short course added to a stable long-term regimen raises the levels of whatever else is CYP3A4-dependent, and the harm shows up in the OTHER drug. Several of this app's critical rules have clarithromycin on one side for exactly this reason.",
+        "SIMVASTATIN AND LOVASTATIN: contraindicated. CYP3A4 inhibition drives statin levels up and has produced rhabdomyolysis and death. Atorvastatin is also CYP3A4-dependent and needs caution; pravastatin, rosuvastatin and pitavastatin are not CYP substrates, which is why switching agent is often the cleanest resolution.",
+        "COLCHICINE: a documented fatal combination, and an absolute contraindication where renal or hepatic impairment is also present. Clarithromycin inhibits both CYP3A4 and P-glycoprotein, hitting both of colchicine's clearance routes at once in a drug with a narrow therapeutic index.",
+        "Other QT-prolonging drugs — many antipsychotics, antiarrhythmics, ondansetron, some antidepressants, fluoroquinolones — combine additively on repolarisation risk, and hypokalaemia or hypomagnesaemia amplifies it.",
+        "Warfarin: INR can rise substantially and bleeding events are documented.",
+        "Calcium channel blockers (verapamil, diltiazem, amlodipine, nifedipine) accumulate, with hypotension and acute kidney injury reported particularly in older adults.",
+        "Midazolam, triazolam and similar CYP3A4-metabolised benzodiazepines accumulate, producing excessive and prolonged sedation.",
+        "Ergot alkaloids: contraindicated, with risk of acute ergot toxicity.",
+        "Digoxin and other P-gp substrates accumulate through the transporter route rather than the CYP route."
+      ],
+      "evidence": {
+        "human": "Antibacterial efficacy is supported by randomised trials. The CYP3A4 and P-glycoprotein inhibition and the resulting interactions are documented in the FDA label, in pharmacokinetic studies, and in case series including fatal outcomes with simvastatin and with colchicine. QT prolongation is a labelled effect.",
+        "animal": "Not the primary evidence base.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Several hours, with an active 14-hydroxy metabolite that contributes to antibacterial activity. Its enzyme inhibition outlasts its own presence: because CYP3A4 inhibition is mechanism-based, enzyme activity recovers only as new enzyme is made, so interaction risk persists for days after the last dose.",
+        "bioavailability": "Well absorbed orally; absorption is not meaningfully affected by food.",
+        "metabolism": "Hepatic, largely via CYP3A4 — the same enzyme it inhibits.",
+        "elimination": "Renal and biliary; dose adjustment is needed in significant renal impairment."
+      },
+      "dosing": {
+        "rangesFromLiterature": "As prescribed, by indication and duration of course.",
+        "notes": "The single most useful habit with this drug is to review the entire existing medication list BEFORE starting it, not after. Because the inhibition is mechanism-based, the interaction window does not close the moment the course finishes — it extends for several days while CYP3A4 is resynthesised."
+      },
+      "unknowns": [
+        "Reported longer-term cardiovascular mortality signals in some observational studies have not been consistently reproduced, and causality remains unresolved.",
+        "The precise duration of clinically meaningful CYP3A4 inhibition after a course ends is variable between individuals and not precisely defined."
+      ],
+      "safetyNotes": "Think of this as two drugs in one: an antibiotic, and a potent metabolic inhibitor. The antibiotic part is usually uneventful; the inhibitor part is what causes serious harm, and it does so to a medicine the person was already taking safely. Anyone on a statin, colchicine, warfarin, a calcium channel blocker or any QT-prolonging agent should have that regimen reviewed before a course is started. A different antibiotic class is frequently the simplest answer.",
+      "references": [
+        {
+          "title": "Clarithromycin — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK559250/",
+          "type": "review"
+        },
+        {
+          "title": "BIAXIN (clarithromycin) — FDA label via DailyMed (NLM)",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6",
+          "type": "label"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "antibiotic",
+        "macrolide",
+        "cyp3a4-inhibitor",
+        "p-glycoprotein",
+        "qt-prolongation",
+        "precipitant-drug",
+        "critical-interaction"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "clopid",
+      "name": "Clopidogrel",
+      "aliases": [
+        "Plavix"
+      ],
+      "libraryRef": "clopid",
+      "identifiers": {
+        "pubchemCID": 60606,
+        "molecularFormula": "C16H16ClNO2S",
+        "molecularWeight": "321.8",
+        "inchiKey": "GKTWGGQPFAXNFI-HNNXBMFYSA-N",
+        "iupacName": "methyl (2S)-2-(2-chlorophenyl)-2-(6,7-dihydro-4H-thieno[3,2-c]pyridin-5-yl)acetate",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Thienopyridine P2Y12 platelet inhibitor (antiplatelet prodrug)",
+      "status": "prescription",
+      "researchStatus": "FDA-approved with a large randomised outcome-trial base in acute coronary syndrome, recent myocardial infarction, stroke and peripheral arterial disease. Carries an FDA boxed warning on diminished effectiveness in CYP2C19 poor metabolisers.",
+      "mechanism": "A prodrug with no antiplatelet activity of its own. Roughly 85% of an absorbed dose is hydrolysed by carboxylesterase-1 to an inactive carboxylic acid; only the remaining fraction undergoes a two-step hepatic CYP oxidation — CYP2C19 is the dominant enzyme at both steps — to the active thiol metabolite. That metabolite binds the platelet P2Y12 ADP receptor IRREVERSIBLY, so inhibition lasts the lifetime of the affected platelet (about 7-10 days) and recovers only as new platelets are produced, not as the drug is cleared.",
+      "targets": {
+        "primary": [
+          "P2Y12 ADP receptor (platelet)"
+        ],
+        "secondary": [
+          "CYP2C19 (activation route, not a target of action)",
+          "Carboxylesterase-1 (inactivation route)"
+        ]
+      },
+      "receptors": [
+        "P2Y12 purinergic receptor"
+      ],
+      "pathways": [
+        "ADP-mediated platelet activation",
+        "Glycoprotein IIb/IIIa activation (downstream)",
+        "CYP2C19 bioactivation"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Platelets",
+        "Liver (bioactivation)",
+        "Gastrointestinal tract (bleeding site)"
+      ],
+      "biomarkers": [
+        "Platelet reactivity (VerifyNow / VASP assays)",
+        "Haemoglobin",
+        "CYP2C19 genotype"
+      ],
+      "diseases": [
+        "Acute coronary syndrome",
+        "Recent MI, stroke or established peripheral arterial disease",
+        "Post-percutaneous coronary intervention (stent thrombosis prevention)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced atherothrombotic events in the indicated populations",
+          "Irreversible inhibition of ADP-induced platelet aggregation"
+        ],
+        "sideEffects": [
+          "Bleeding — the dominant risk, including gastrointestinal and intracranial",
+          "Bruising",
+          "Thrombotic thrombocytopenic purpura (rare)",
+          "Rash"
+        ]
+      },
+      "contraindications": [
+        "Active pathological bleeding such as peptic ulcer or intracranial haemorrhage",
+        "Severe hepatic impairment"
+      ],
+      "interactions": [
+        "PHARMACOGENOMICS IS THE HEADLINE INTERACTION. Because CYP2C19 performs the bioactivation, poor metabolisers form less active metabolite and get less antiplatelet effect — this is the subject of an FDA boxed warning, and it is the inverse of the usual pattern where a poor metaboliser accumulates a drug. This app's pharmacogenomic profile (Settings) covers CYP2C19 and applies directly here.",
+        "For the same reason, CYP2C19 INHIBITORS REDUCE clopidogrel's effect rather than increasing it. Omeprazole and esomeprazole are the clinically important examples and their labels advise avoiding the combination; pantoprazole is generally preferred when a proton pump inhibitor is needed alongside clopidogrel.",
+        "Anticoagulants (warfarin, direct oral anticoagulants, heparin) and other antiplatelets add bleeding risk through an independent mechanism — the combination is sometimes deliberate and supervised, but it is never incidental.",
+        "NSAIDs including aspirin increase gastrointestinal bleeding risk. Aspirin plus clopidogrel is a standard prescribed regimen after stenting; the caution is against unsupervised addition, not against the regimen itself.",
+        "Supplements with antiplatelet activity — high-dose fish oil, ginkgo, garlic, vitamin E, curcumin, nattokinase — stack onto the bleeding risk. Individually modest, but this is an additive-risk situation where the sum is what matters.",
+        "St John's Wort induces CYP2C19 and CYP3A4; the direction of the net effect on an activation-dependent prodrug is not something to assume, which is itself a reason to avoid the combination without supervision."
+      ],
+      "evidence": {
+        "human": "Randomised outcome trials support event reduction across acute coronary syndrome, recent MI, stroke and peripheral arterial disease. The CYP2C19 metabolizer effect on active-metabolite exposure and on antiplatelet response is documented in the FDA label and underpins its boxed warning.",
+        "animal": "Not the primary evidence base; the human trial and pharmacogenomic literature is substantially larger.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "The active metabolite is short-lived (about 30 minutes), but this is one of the drugs where half-life is nearly irrelevant to duration of effect: P2Y12 binding is irreversible, so the effect persists for the platelet lifespan of roughly 7-10 days regardless of how fast the drug clears.",
+        "bioavailability": "Rapidly absorbed; about 85% of absorbed drug is diverted to an inactive carboxylic acid by carboxylesterase-1 before any CYP step, leaving only a minority available for bioactivation.",
+        "metabolism": "Two-step hepatic oxidation to the active thiol, with CYP2C19 dominant at both steps and CYP3A4, CYP2B6, CYP1A2 and CYP2C9 contributing.",
+        "elimination": "Roughly half in urine and half in faeces as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "As prescribed. A loading dose followed by daily maintenance is the standard pattern in acute settings; the specific regimen is indication-dependent and is a clinical decision.",
+        "notes": "Because inhibition is irreversible, stopping does not restore platelet function quickly — this is why surgical and dental teams need to know about it several days ahead, and why it must never be stopped after coronary stenting without the cardiologist who placed the stent being involved. Premature discontinuation is itself a recognised cause of stent thrombosis."
+      },
+      "unknowns": [
+        "Whether routine CYP2C19 genotype-guided antiplatelet selection improves outcomes enough to justify universal testing is still debated, even though the pharmacological effect on active-metabolite exposure is not in doubt.",
+        "The clinical magnitude of the omeprazole interaction has been argued over for years — the pharmacokinetic interaction is well established, but how much it translates into excess events is less settled."
+      ],
+      "safetyNotes": "This is an irreversible antiplatelet, and the two risks that matter run in opposite directions: too much effect means bleeding, too little (CYP2C19 poor metaboliser, or an interacting CYP2C19 inhibitor) means thrombosis in someone who believes they are protected. Never stop it around a procedure on your own initiative, and treat any new bleeding, black stools or unexplained severe headache as urgent.",
+      "references": [
+        {
+          "title": "Clopidogrel — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470539/",
+          "type": "review"
+        },
+        {
+          "title": "PLAVIX (clopidogrel) — FDA label via DailyMed (NLM)",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227",
+          "type": "label"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "antiplatelet",
+        "p2y12",
+        "prodrug",
+        "cyp2c19",
+        "pharmacogenomics",
+        "bleeding-risk",
+        "boxed-warning"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "colchi",
+      "name": "Colchicine",
+      "aliases": [
+        "Colcrys",
+        "Mitigare",
+        "Lodoco"
+      ],
+      "libraryRef": "colchi",
+      "identifiers": {
+        "pubchemCID": 6167,
+        "molecularFormula": "C22H25NO6",
+        "molecularWeight": "399.4",
+        "inchiKey": "IAKHMKGGTNLKSZ-INIZCTEOSA-N",
+        "iupacName": "N-[(7S)-1,2,3,10-tetramethoxy-9-oxo-6,7-dihydro-5H-benzo[a]heptalen-7-yl]acetamide",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Microtubule polymerisation inhibitor (anti-inflammatory alkaloid)",
+      "status": "prescription",
+      "researchStatus": "FDA-approved for gout flares, familial Mediterranean fever and pericarditis, with a more recent low-dose cardiovascular indication. Among the oldest drugs in continuous clinical use, and one of the narrowest therapeutic indices in routine outpatient prescribing.",
+      "mechanism": "Binds tubulin and prevents microtubule polymerisation. In neutrophils this disables the cytoskeletal machinery needed for chemotaxis, adhesion and degranulation, and it also inhibits NLRP3 inflammasome assembly — which is why it works on crystal-driven inflammation specifically rather than acting as a general analgesic. It is not an analgesic and does not lower urate; it suppresses the inflammatory response to crystals that are still there.",
+      "targets": {
+        "primary": [
+          "Tubulin"
+        ],
+        "secondary": [
+          "NLRP3 inflammasome",
+          "Neutrophil chemotaxis and adhesion"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Microtubule assembly",
+        "NLRP3 inflammasome / IL-1beta release",
+        "Neutrophil migration"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Joints (site of action)",
+        "Bone marrow (toxicity)",
+        "Gastrointestinal tract (toxicity and dose-limiting effect)",
+        "Skeletal muscle (myotoxicity)",
+        "Kidney and liver (elimination)"
+      ],
+      "biomarkers": [
+        "Full blood count (myelosuppression)",
+        "Creatine kinase (myopathy)",
+        "Renal function",
+        "Liver enzymes",
+        "Serum urate (for the underlying condition, not for colchicine effect)"
+      ],
+      "diseases": [
+        "Gout flare",
+        "Familial Mediterranean fever",
+        "Pericarditis",
+        "Atherosclerotic cardiovascular disease (low-dose indication)"
+      ],
+      "effects": {
+        "expected": [
+          "Resolution of crystal-driven inflammation",
+          "Reduced flare frequency when used prophylactically"
+        ],
+        "sideEffects": [
+          "Diarrhoea, nausea, vomiting and abdominal pain — typically the first sign of too much",
+          "Myelosuppression",
+          "Myopathy and rhabdomyolysis",
+          "Peripheral neuropathy",
+          "Multi-organ failure in overdose"
+        ]
+      },
+      "contraindications": [
+        "Concurrent P-glycoprotein or strong CYP3A4 inhibitors IN PATIENTS WITH RENAL OR HEPATIC IMPAIRMENT — this specific combination is an absolute contraindication in the label because fatalities have occurred.",
+        "Severe renal or hepatic impairment (dose adjustment or avoidance)"
+      ],
+      "interactions": [
+        "THIS IS THE INTERACTION THAT KILLS PEOPLE. Colchicine is a substrate of BOTH CYP3A4 and P-glycoprotein, and it has a narrow therapeutic index, so inhibiting either route can push it into toxicity. Clarithromycin is the classic and best-documented fatal example; other strong CYP3A4 inhibitors (ketoconazole, itraconazole, ritonavir) and P-gp inhibitors (ciclosporin, verapamil, quinidine) carry the same mechanism. This app flags the clarithromycin pair as critical.",
+        "Statins add myopathy and rhabdomyolysis risk through an independent route; the combination has produced rhabdomyolysis cases and warrants attention to muscle symptoms.",
+        "Grapefruit juice inhibits intestinal CYP3A4 — a dietary exposure with the same mechanism as the drug interactions above.",
+        "Ciclosporin inhibits both CYP3A4 and P-gp simultaneously, which is why it is singled out rather than grouped with the other immunosuppressants.",
+        "Renal or hepatic impairment is not an interaction but behaves like one here: it removes the clearance reserve that would otherwise absorb a modest interaction, which is why the label's absolute contraindication is defined by the COMBINATION of an inhibitor and impaired clearance."
+      ],
+      "evidence": {
+        "human": "Randomised trials support efficacy in gout flares, familial Mediterranean fever, pericarditis and, at low dose, cardiovascular risk reduction. The CYP3A4/P-gp interaction toxicity is documented in case reports, pharmacokinetic studies and the FDA label, including fatal outcomes with clarithromycin.",
+        "animal": "Tubulin binding and antimitotic effects are well characterised mechanistically; the clinically relevant evidence is human.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Long and variable, and prolonged further in renal or hepatic impairment — which matters more than the number itself, because toxicity is cumulative rather than peak-driven.",
+        "bioavailability": "Incomplete oral absorption, limited by intestinal P-glycoprotein efflux. That efflux step is exactly what P-gp inhibitors remove, raising exposure before hepatic metabolism is even involved.",
+        "metabolism": "Hepatic CYP3A4, with substantial enterohepatic recirculation.",
+        "elimination": "Biliary/faecal with a significant renal component; both routes must be intact for safe use."
+      },
+      "dosing": {
+        "rangesFromLiterature": "As prescribed. Modern gout-flare regimens use markedly lower total doses than historical practice, which titrated to diarrhoea — an approach abandoned because the toxic and effective doses are too close together.",
+        "notes": "Dose must be reduced or the drug avoided with interacting agents and in renal or hepatic impairment. Gastrointestinal symptoms are the early warning sign of excess and should prompt medical contact rather than pushing through. Overdose is a medical emergency with a delayed presentation — someone can look well initially and deteriorate over the following days."
+      },
+      "unknowns": [
+        "Optimal duration of low-dose colchicine for cardiovascular prevention, and which patients benefit most, are still being defined.",
+        "How best to individualise dosing across the range of renal function and concurrent P-gp/CYP3A4 exposure remains largely judgement-based rather than formula-driven."
+      ],
+      "safetyNotes": "Treat the therapeutic index as the defining fact about this drug. The margin between a therapeutic dose and a toxic one is small, toxicity can be delayed and severe, and the single most dangerous scenario is a strong CYP3A4 or P-gp inhibitor added on top of impaired renal or hepatic clearance. Any new diarrhoea, muscle weakness or unusual bruising while taking it warrants prompt medical review.",
+      "references": [
+        {
+          "title": "Colchicine — StatPearls (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK431102/",
+          "type": "review"
+        },
+        {
+          "title": "COLCRYS (colchicine) — FDA label via DailyMed (NLM)",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7",
+          "type": "label"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "gout",
+        "anti-inflammatory",
+        "tubulin",
+        "nlrp3",
+        "cyp3a4",
+        "p-glycoprotein",
+        "narrow-therapeutic-index",
+        "critical-interaction"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "coq10",
@@ -5949,6 +6598,91 @@
         "label": "Cognitive impairment (studied, and an approved indication in some countries)"
       },
       {
+        "id": "compound_allopu",
+        "type": "compound",
+        "label": "Allopurinol"
+      },
+      {
+        "id": "target_n_xanthine_oxidase",
+        "type": "target",
+        "label": "Xanthine oxidase"
+      },
+      {
+        "id": "target_n_purine_salvage_pathway_indirect",
+        "type": "target",
+        "label": "Purine salvage pathway (indirect)"
+      },
+      {
+        "id": "pathway_n_purine_catabolism",
+        "type": "pathway",
+        "label": "Purine catabolism"
+      },
+      {
+        "id": "pathway_n_uric_acid_synthesis",
+        "type": "pathway",
+        "label": "Uric acid synthesis"
+      },
+      {
+        "id": "organ_n_liver",
+        "type": "organ",
+        "label": "Liver"
+      },
+      {
+        "id": "organ_n_kidney_elimination_of_oxypurinol_and_the_site_of_urate_handling",
+        "type": "organ",
+        "label": "Kidney (elimination of oxypurinol, and the site of urate handling)"
+      },
+      {
+        "id": "organ_n_joints_site_of_the_underlying_disease",
+        "type": "organ",
+        "label": "Joints (site of the underlying disease)"
+      },
+      {
+        "id": "organ_n_skin_severe_hypersensitivity_reactions",
+        "type": "organ",
+        "label": "Skin (severe hypersensitivity reactions)"
+      },
+      {
+        "id": "biomarker_n_serum_urate_the_treat_to_target_measure",
+        "type": "biomarker",
+        "label": "Serum urate — the treat-to-target measure"
+      },
+      {
+        "id": "biomarker_n_renal_function",
+        "type": "biomarker",
+        "label": "Renal function"
+      },
+      {
+        "id": "biomarker_n_full_blood_count",
+        "type": "biomarker",
+        "label": "Full blood count"
+      },
+      {
+        "id": "biomarker_n_liver_enzymes",
+        "type": "biomarker",
+        "label": "Liver enzymes"
+      },
+      {
+        "id": "biomarker_n_hla_b_58_01_status_where_indicated",
+        "type": "biomarker",
+        "label": "HLA-B*58:01 status where indicated"
+      },
+      {
+        "id": "disease_n_gout",
+        "type": "disease",
+        "label": "Gout"
+      },
+      {
+        "id": "disease_n_tumour_lysis_syndrome_prophylaxis",
+        "type": "disease",
+        "label": "Tumour lysis syndrome prophylaxis"
+      },
+      {
+        "id": "disease_n_recurrent_uric_acid_nephrolithiasis",
+        "type": "disease",
+        "label": "Recurrent uric acid nephrolithiasis"
+      },
+      {
         "id": "compound_b12",
         "type": "compound",
         "label": "Vitamin B12"
@@ -6134,11 +6868,6 @@
         "label": "Insulin (sensitivity improved)"
       },
       {
-        "id": "organ_n_liver",
-        "type": "organ",
-        "label": "Liver"
-      },
-      {
         "id": "organ_n_gut_microbiota",
         "type": "organ",
         "label": "Gut (microbiota)"
@@ -6302,6 +7031,376 @@
         "id": "disease_n_vascular_dementia",
         "type": "disease",
         "label": "Vascular dementia"
+      },
+      {
+        "id": "compound_cipro",
+        "type": "compound",
+        "label": "Ciprofloxacin"
+      },
+      {
+        "id": "target_n_bacterial_dna_gyrase",
+        "type": "target",
+        "label": "Bacterial DNA gyrase"
+      },
+      {
+        "id": "target_n_bacterial_topoisomerase_iv",
+        "type": "target",
+        "label": "Bacterial topoisomerase IV"
+      },
+      {
+        "id": "target_n_cyp1a2_inhibition",
+        "type": "target",
+        "label": "CYP1A2 (inhibition)"
+      },
+      {
+        "id": "target_n_gaba_a_receptor_antagonism_underlying_cns_effects",
+        "type": "target",
+        "label": "GABA-A receptor (antagonism, underlying CNS effects)"
+      },
+      {
+        "id": "target_n_herg_potassium_channel_qt_effect",
+        "type": "target",
+        "label": "hERG potassium channel (QT effect)"
+      },
+      {
+        "id": "receptor_n_gaba_a_receptor_antagonist_activity_contributing_to_seizure_risk",
+        "type": "receptor",
+        "label": "GABA-A receptor (antagonist activity contributing to seizure risk)"
+      },
+      {
+        "id": "pathway_n_bacterial_dna_replication",
+        "type": "pathway",
+        "label": "Bacterial DNA replication"
+      },
+      {
+        "id": "pathway_n_cyp1a2_mediated_drug_metabolism",
+        "type": "pathway",
+        "label": "CYP1A2-mediated drug metabolism"
+      },
+      {
+        "id": "pathway_n_collagen_and_tendon_matrix_adverse_effect",
+        "type": "pathway",
+        "label": "Collagen and tendon matrix (adverse effect)"
+      },
+      {
+        "id": "pathway_n_cardiac_repolarisation_qt_interval",
+        "type": "pathway",
+        "label": "Cardiac repolarisation (QT interval)"
+      },
+      {
+        "id": "neurotransmitter_n_gaba_antagonised",
+        "type": "neurotransmitter",
+        "label": "GABA (antagonised)"
+      },
+      {
+        "id": "organ_n_tendons_achilles_most_characteristically",
+        "type": "organ",
+        "label": "Tendons — Achilles most characteristically"
+      },
+      {
+        "id": "organ_n_peripheral_nerves",
+        "type": "organ",
+        "label": "Peripheral nerves"
+      },
+      {
+        "id": "organ_n_central_nervous_system",
+        "type": "organ",
+        "label": "Central nervous system"
+      },
+      {
+        "id": "organ_n_heart_qt_prolongation",
+        "type": "organ",
+        "label": "Heart (QT prolongation)"
+      },
+      {
+        "id": "organ_n_aorta_aneurysm_and_dissection_signal",
+        "type": "organ",
+        "label": "Aorta (aneurysm and dissection signal)"
+      },
+      {
+        "id": "organ_n_kidney",
+        "type": "organ",
+        "label": "Kidney"
+      },
+      {
+        "id": "biomarker_n_renal_function_dose_adjustment",
+        "type": "biomarker",
+        "label": "Renal function (dose adjustment)"
+      },
+      {
+        "id": "biomarker_n_blood_glucose_dysglycaemia_risk",
+        "type": "biomarker",
+        "label": "Blood glucose (dysglycaemia risk)"
+      },
+      {
+        "id": "biomarker_n_ecg_qtc_interval",
+        "type": "biomarker",
+        "label": "ECG QTc interval"
+      },
+      {
+        "id": "disease_n_urinary_tract_infection",
+        "type": "disease",
+        "label": "Urinary tract infection"
+      },
+      {
+        "id": "disease_n_complicated_intra_abdominal_infection",
+        "type": "disease",
+        "label": "Complicated intra-abdominal infection"
+      },
+      {
+        "id": "disease_n_bone_and_joint_infection",
+        "type": "disease",
+        "label": "Bone and joint infection"
+      },
+      {
+        "id": "disease_n_certain_respiratory_and_gastrointestinal_infections",
+        "type": "disease",
+        "label": "Certain respiratory and gastrointestinal infections"
+      },
+      {
+        "id": "disease_n_anthrax_post_exposure_prophylaxis",
+        "type": "disease",
+        "label": "Anthrax post-exposure prophylaxis"
+      },
+      {
+        "id": "compound_clarith",
+        "type": "compound",
+        "label": "Clarithromycin"
+      },
+      {
+        "id": "target_n_bacterial_50s_ribosomal_subunit",
+        "type": "target",
+        "label": "Bacterial 50S ribosomal subunit"
+      },
+      {
+        "id": "target_n_cyp3a4_potent_inhibition",
+        "type": "target",
+        "label": "CYP3A4 (potent inhibition)"
+      },
+      {
+        "id": "pathway_n_bacterial_protein_synthesis",
+        "type": "pathway",
+        "label": "Bacterial protein synthesis"
+      },
+      {
+        "id": "pathway_n_cyp3a4_mediated_drug_metabolism",
+        "type": "pathway",
+        "label": "CYP3A4-mediated drug metabolism"
+      },
+      {
+        "id": "organ_n_liver_metabolism_and_the_site_of_the_interaction",
+        "type": "organ",
+        "label": "Liver (metabolism and the site of the interaction)"
+      },
+      {
+        "id": "organ_n_gastrointestinal_tract",
+        "type": "organ",
+        "label": "Gastrointestinal tract"
+      },
+      {
+        "id": "biomarker_n_serum_potassium_and_magnesium_as_qt_risk_modifiers",
+        "type": "biomarker",
+        "label": "Serum potassium and magnesium (as QT risk modifiers)"
+      },
+      {
+        "id": "disease_n_respiratory_tract_infections",
+        "type": "disease",
+        "label": "Respiratory tract infections"
+      },
+      {
+        "id": "disease_n_skin_and_soft_tissue_infections",
+        "type": "disease",
+        "label": "Skin and soft tissue infections"
+      },
+      {
+        "id": "disease_n_helicobacter_pylori_eradication_as_part_of_combination_therapy",
+        "type": "disease",
+        "label": "Helicobacter pylori eradication (as part of combination therapy)"
+      },
+      {
+        "id": "disease_n_mycobacterium_avium_complex",
+        "type": "disease",
+        "label": "Mycobacterium avium complex"
+      },
+      {
+        "id": "compound_clopid",
+        "type": "compound",
+        "label": "Clopidogrel"
+      },
+      {
+        "id": "target_n_p2y12_adp_receptor_platelet",
+        "type": "target",
+        "label": "P2Y12 ADP receptor (platelet)"
+      },
+      {
+        "id": "target_n_cyp2c19_activation_route_not_a_target_of_action",
+        "type": "target",
+        "label": "CYP2C19 (activation route, not a target of action)"
+      },
+      {
+        "id": "target_n_carboxylesterase_1_inactivation_route",
+        "type": "target",
+        "label": "Carboxylesterase-1 (inactivation route)"
+      },
+      {
+        "id": "receptor_n_p2y12_purinergic_receptor",
+        "type": "receptor",
+        "label": "P2Y12 purinergic receptor"
+      },
+      {
+        "id": "pathway_n_adp_mediated_platelet_activation",
+        "type": "pathway",
+        "label": "ADP-mediated platelet activation"
+      },
+      {
+        "id": "pathway_n_glycoprotein_iib_iiia_activation_downstream",
+        "type": "pathway",
+        "label": "Glycoprotein IIb/IIIa activation (downstream)"
+      },
+      {
+        "id": "pathway_n_cyp2c19_bioactivation",
+        "type": "pathway",
+        "label": "CYP2C19 bioactivation"
+      },
+      {
+        "id": "organ_n_platelets",
+        "type": "organ",
+        "label": "Platelets"
+      },
+      {
+        "id": "organ_n_liver_bioactivation",
+        "type": "organ",
+        "label": "Liver (bioactivation)"
+      },
+      {
+        "id": "organ_n_gastrointestinal_tract_bleeding_site",
+        "type": "organ",
+        "label": "Gastrointestinal tract (bleeding site)"
+      },
+      {
+        "id": "biomarker_n_platelet_reactivity_verifynow_vasp_assays",
+        "type": "biomarker",
+        "label": "Platelet reactivity (VerifyNow / VASP assays)"
+      },
+      {
+        "id": "biomarker_n_haemoglobin",
+        "type": "biomarker",
+        "label": "Haemoglobin"
+      },
+      {
+        "id": "biomarker_n_cyp2c19_genotype",
+        "type": "biomarker",
+        "label": "CYP2C19 genotype"
+      },
+      {
+        "id": "disease_n_acute_coronary_syndrome",
+        "type": "disease",
+        "label": "Acute coronary syndrome"
+      },
+      {
+        "id": "disease_n_recent_mi_stroke_or_established_peripheral_arterial_disease",
+        "type": "disease",
+        "label": "Recent MI, stroke or established peripheral arterial disease"
+      },
+      {
+        "id": "disease_n_post_percutaneous_coronary_intervention_stent_thrombosis_prevention",
+        "type": "disease",
+        "label": "Post-percutaneous coronary intervention (stent thrombosis prevention)"
+      },
+      {
+        "id": "compound_colchi",
+        "type": "compound",
+        "label": "Colchicine"
+      },
+      {
+        "id": "target_n_tubulin",
+        "type": "target",
+        "label": "Tubulin"
+      },
+      {
+        "id": "target_n_nlrp3_inflammasome",
+        "type": "target",
+        "label": "NLRP3 inflammasome"
+      },
+      {
+        "id": "target_n_neutrophil_chemotaxis_and_adhesion",
+        "type": "target",
+        "label": "Neutrophil chemotaxis and adhesion"
+      },
+      {
+        "id": "pathway_n_microtubule_assembly",
+        "type": "pathway",
+        "label": "Microtubule assembly"
+      },
+      {
+        "id": "pathway_n_nlrp3_inflammasome_il_1beta_release",
+        "type": "pathway",
+        "label": "NLRP3 inflammasome / IL-1beta release"
+      },
+      {
+        "id": "pathway_n_neutrophil_migration",
+        "type": "pathway",
+        "label": "Neutrophil migration"
+      },
+      {
+        "id": "organ_n_joints_site_of_action",
+        "type": "organ",
+        "label": "Joints (site of action)"
+      },
+      {
+        "id": "organ_n_bone_marrow_toxicity",
+        "type": "organ",
+        "label": "Bone marrow (toxicity)"
+      },
+      {
+        "id": "organ_n_gastrointestinal_tract_toxicity_and_dose_limiting_effect",
+        "type": "organ",
+        "label": "Gastrointestinal tract (toxicity and dose-limiting effect)"
+      },
+      {
+        "id": "organ_n_skeletal_muscle_myotoxicity",
+        "type": "organ",
+        "label": "Skeletal muscle (myotoxicity)"
+      },
+      {
+        "id": "organ_n_kidney_and_liver_elimination",
+        "type": "organ",
+        "label": "Kidney and liver (elimination)"
+      },
+      {
+        "id": "biomarker_n_full_blood_count_myelosuppression",
+        "type": "biomarker",
+        "label": "Full blood count (myelosuppression)"
+      },
+      {
+        "id": "biomarker_n_creatine_kinase_myopathy",
+        "type": "biomarker",
+        "label": "Creatine kinase (myopathy)"
+      },
+      {
+        "id": "biomarker_n_serum_urate_for_the_underlying_condition_not_for_colchicine_effect",
+        "type": "biomarker",
+        "label": "Serum urate (for the underlying condition, not for colchicine effect)"
+      },
+      {
+        "id": "disease_n_gout_flare",
+        "type": "disease",
+        "label": "Gout flare"
+      },
+      {
+        "id": "disease_n_familial_mediterranean_fever",
+        "type": "disease",
+        "label": "Familial Mediterranean fever"
+      },
+      {
+        "id": "disease_n_pericarditis",
+        "type": "disease",
+        "label": "Pericarditis"
+      },
+      {
+        "id": "disease_n_atherosclerotic_cardiovascular_disease_low_dose_indication",
+        "type": "disease",
+        "label": "Atherosclerotic cardiovascular disease (low-dose indication)"
       },
       {
         "id": "compound_coq10",
@@ -6839,11 +7938,6 @@
         "label": "Pancreas"
       },
       {
-        "id": "organ_n_gastrointestinal_tract",
-        "type": "organ",
-        "label": "Gastrointestinal tract"
-      },
-      {
         "id": "biomarker_n_ferritin",
         "type": "biomarker",
         "label": "Ferritin"
@@ -7054,11 +8148,6 @@
         "label": "Gut"
       },
       {
-        "id": "organ_n_platelets",
-        "type": "organ",
-        "label": "Platelets"
-      },
-      {
         "id": "organ_n_cardiovascular_system",
         "type": "organ",
         "label": "Cardiovascular system"
@@ -7137,11 +8226,6 @@
         "id": "neurotransmitter_n_glutamate",
         "type": "neurotransmitter",
         "label": "Glutamate"
-      },
-      {
-        "id": "organ_n_kidney",
-        "type": "organ",
-        "label": "Kidney"
       },
       {
         "id": "biomarker_n_creatinine_egfr_renal_clearance",
@@ -8184,11 +9268,6 @@
         "label": "LDL cholesterol"
       },
       {
-        "id": "biomarker_n_liver_enzymes",
-        "type": "biomarker",
-        "label": "Liver enzymes"
-      },
-      {
         "id": "biomarker_n_creatine_kinase_if_muscle_symptoms_occur",
         "type": "biomarker",
         "label": "Creatine kinase (if muscle symptoms occur)"
@@ -8866,6 +9945,86 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_allopu",
+        "to": "target_n_xanthine_oxidase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "target_n_purine_salvage_pathway_indirect",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "pathway_n_purine_catabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "pathway_n_uric_acid_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "organ_n_kidney_elimination_of_oxypurinol_and_the_site_of_urate_handling",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "organ_n_joints_site_of_the_underlying_disease",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "organ_n_skin_severe_hypersensitivity_reactions",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "biomarker_n_serum_urate_the_treat_to_target_measure",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "biomarker_n_renal_function",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "biomarker_n_full_blood_count",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "biomarker_n_liver_enzymes",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "biomarker_n_hla_b_58_01_status_where_indicated",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "disease_n_gout",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "disease_n_tumour_lysis_syndrome_prophylaxis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_allopu",
+        "to": "disease_n_recurrent_uric_acid_nephrolithiasis",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_b12",
         "to": "target_n_methionine_synthase_cofactor",
         "type": "affects_target"
@@ -9218,6 +10377,416 @@
       {
         "from": "compound_cerebro",
         "to": "disease_n_vascular_dementia",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "target_n_bacterial_dna_gyrase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "target_n_bacterial_topoisomerase_iv",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "target_n_cyp1a2_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "target_n_gaba_a_receptor_antagonism_underlying_cns_effects",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "target_n_herg_potassium_channel_qt_effect",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "receptor_n_gaba_a_receptor_antagonist_activity_contributing_to_seizure_risk",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "pathway_n_bacterial_dna_replication",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "pathway_n_cyp1a2_mediated_drug_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "pathway_n_collagen_and_tendon_matrix_adverse_effect",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "pathway_n_cardiac_repolarisation_qt_interval",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "neurotransmitter_n_gaba_antagonised",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_tendons_achilles_most_characteristically",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_peripheral_nerves",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_central_nervous_system",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_heart_qt_prolongation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_aorta_aneurysm_and_dissection_signal",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_kidney",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "biomarker_n_renal_function_dose_adjustment",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "biomarker_n_liver_enzymes",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "biomarker_n_blood_glucose_dysglycaemia_risk",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "biomarker_n_ecg_qtc_interval",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "disease_n_urinary_tract_infection",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "disease_n_complicated_intra_abdominal_infection",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "disease_n_bone_and_joint_infection",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "disease_n_certain_respiratory_and_gastrointestinal_infections",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_cipro",
+        "to": "disease_n_anthrax_post_exposure_prophylaxis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "target_n_bacterial_50s_ribosomal_subunit",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "target_n_cyp3a4_potent_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "target_n_p_glycoprotein_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "target_n_herg_potassium_channel_qt_effect",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "pathway_n_bacterial_protein_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "pathway_n_cyp3a4_mediated_drug_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "pathway_n_cardiac_repolarisation_qt_interval",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "organ_n_liver_metabolism_and_the_site_of_the_interaction",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "organ_n_heart_qt_prolongation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "organ_n_gastrointestinal_tract",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "organ_n_kidney",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "biomarker_n_ecg_qtc_interval",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "biomarker_n_liver_enzymes",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "biomarker_n_renal_function",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "biomarker_n_serum_potassium_and_magnesium_as_qt_risk_modifiers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "disease_n_respiratory_tract_infections",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "disease_n_skin_and_soft_tissue_infections",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "disease_n_helicobacter_pylori_eradication_as_part_of_combination_therapy",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clarith",
+        "to": "disease_n_mycobacterium_avium_complex",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "target_n_p2y12_adp_receptor_platelet",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "target_n_cyp2c19_activation_route_not_a_target_of_action",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "target_n_carboxylesterase_1_inactivation_route",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "receptor_n_p2y12_purinergic_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "pathway_n_adp_mediated_platelet_activation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "pathway_n_glycoprotein_iib_iiia_activation_downstream",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "pathway_n_cyp2c19_bioactivation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "organ_n_platelets",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "organ_n_liver_bioactivation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "organ_n_gastrointestinal_tract_bleeding_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "biomarker_n_platelet_reactivity_verifynow_vasp_assays",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "biomarker_n_haemoglobin",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "biomarker_n_cyp2c19_genotype",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "disease_n_acute_coronary_syndrome",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "disease_n_recent_mi_stroke_or_established_peripheral_arterial_disease",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_clopid",
+        "to": "disease_n_post_percutaneous_coronary_intervention_stent_thrombosis_prevention",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "target_n_tubulin",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "target_n_nlrp3_inflammasome",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "target_n_neutrophil_chemotaxis_and_adhesion",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "pathway_n_microtubule_assembly",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "pathway_n_nlrp3_inflammasome_il_1beta_release",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "pathway_n_neutrophil_migration",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "organ_n_joints_site_of_action",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "organ_n_bone_marrow_toxicity",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "organ_n_gastrointestinal_tract_toxicity_and_dose_limiting_effect",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "organ_n_skeletal_muscle_myotoxicity",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "organ_n_kidney_and_liver_elimination",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "biomarker_n_full_blood_count_myelosuppression",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "biomarker_n_creatine_kinase_myopathy",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "biomarker_n_renal_function",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "biomarker_n_liver_enzymes",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "biomarker_n_serum_urate_for_the_underlying_condition_not_for_colchicine_effect",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "disease_n_gout_flare",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "disease_n_familial_mediterranean_fever",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "disease_n_pericarditis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_colchi",
+        "to": "disease_n_atherosclerotic_cardiovascular_disease_low_dose_indication",
         "type": "affects_disease"
       },
       {
@@ -12181,6 +13750,11 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_cipro",
+        "to": "compound_clarith",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_levo",
         "to": "compound_liothy",
         "type": "related_compound"
@@ -12229,6 +13803,11 @@
       "haystack": "alpha-gpc | l-alpha glycerylphosphorylcholine | choline donor (phospholipid-derived) | choline | cholinergic | tmao | contested-evidence | otc | acetylcholine synthesis pathway (choline substrate supply) | cholinergic signalling | trimethylamine n-oxide (tmao) production, via gut microbial metabolism of the choline moiety | acetylcholine | cognitive impairment (studied, and an approved indication in some countries)"
     },
     {
+      "id": "allopu",
+      "name": "Allopurinol",
+      "haystack": "allopurinol | zyloprim | aloprim | xanthine oxidase inhibitor (urate-lowering) | gout | urate-lowering | xanthine-oxidase | thiopurine-interaction | hla-b5801 | hypersensitivity | critical-interaction | xanthine oxidase | purine salvage pathway (indirect) | purine catabolism | uric acid synthesis | gout | tumour lysis syndrome prophylaxis | recurrent uric acid nephrolithiasis"
+    },
+    {
       "id": "b12",
       "name": "Vitamin B12",
       "haystack": "vitamin b12 | methylcobalamin | hydroxocobalamin | cobalamin (essential vitamin) | vitamin | cobalamin | methylation | deficiency-risk-groups | otc | methionine synthase (cofactor) | methylmalonyl-coa mutase (cofactor) | homocysteine remethylation | propionate metabolism | b12 deficiency (pernicious anaemia and other causes)"
@@ -12262,6 +13841,26 @@
       "id": "cerebro",
       "name": "Cerebrolysin",
       "haystack": "cerebrolysin | peptide mixture / neurotrophic-factor-mimetic biologic | peptide-mixture | biologic | stroke | not-us-eu-approved | contested-evidence | proposed neurotrophic signalling (mechanism not resolved to a single target given the mixture composition) | acute ischaemic stroke | traumatic brain injury | vascular dementia"
+    },
+    {
+      "id": "cipro",
+      "name": "Ciprofloxacin",
+      "haystack": "ciprofloxacin | cipro | fluoroquinolone antibiotic; cyp1a2 inhibitor | antibiotic | fluoroquinolone | cyp1a2-inhibitor | chelation | tendon-rupture | boxed-warning | qt-prolongation | supplement-timing | bacterial dna gyrase | bacterial topoisomerase iv | cyp1a2 (inhibition) | gaba-a receptor (antagonism, underlying cns effects) | herg potassium channel (qt effect) | gaba-a receptor (antagonist activity contributing to seizure risk) | bacterial dna replication | cyp1a2-mediated drug metabolism | collagen and tendon matrix (adverse effect) | cardiac repolarisation (qt interval) | gaba (antagonised) | urinary tract infection | complicated intra-abdominal infection | bone and joint infection | certain respiratory and gastrointestinal infections | anthrax post-exposure prophylaxis"
+    },
+    {
+      "id": "clarith",
+      "name": "Clarithromycin",
+      "haystack": "clarithromycin | biaxin | klacid | macrolide antibiotic; strong cyp3a4 inhibitor | antibiotic | macrolide | cyp3a4-inhibitor | p-glycoprotein | qt-prolongation | precipitant-drug | critical-interaction | bacterial 50s ribosomal subunit | cyp3a4 (potent inhibition) | p-glycoprotein (inhibition) | herg potassium channel (qt effect) | bacterial protein synthesis | cyp3a4-mediated drug metabolism | cardiac repolarisation (qt interval) | respiratory tract infections | skin and soft tissue infections | helicobacter pylori eradication (as part of combination therapy) | mycobacterium avium complex"
+    },
+    {
+      "id": "clopid",
+      "name": "Clopidogrel",
+      "haystack": "clopidogrel | plavix | thienopyridine p2y12 platelet inhibitor (antiplatelet prodrug) | antiplatelet | p2y12 | prodrug | cyp2c19 | pharmacogenomics | bleeding-risk | boxed-warning | p2y12 adp receptor (platelet) | cyp2c19 (activation route, not a target of action) | carboxylesterase-1 (inactivation route) | p2y12 purinergic receptor | adp-mediated platelet activation | glycoprotein iib/iiia activation (downstream) | cyp2c19 bioactivation | acute coronary syndrome | recent mi, stroke or established peripheral arterial disease | post-percutaneous coronary intervention (stent thrombosis prevention)"
+    },
+    {
+      "id": "colchi",
+      "name": "Colchicine",
+      "haystack": "colchicine | colcrys | mitigare | lodoco | microtubule polymerisation inhibitor (anti-inflammatory alkaloid) | gout | anti-inflammatory | tubulin | nlrp3 | cyp3a4 | p-glycoprotein | narrow-therapeutic-index | critical-interaction | tubulin | nlrp3 inflammasome | neutrophil chemotaxis and adhesion | microtubule assembly | nlrp3 inflammasome / il-1beta release | neutrophil migration | gout flare | familial mediterranean fever | pericarditis | atherosclerotic cardiovascular disease (low-dose indication)"
     },
     {
       "id": "coq10",
