@@ -616,9 +616,20 @@ export function createBodyEngine(canvas, opts){
     drag = { x: e.clientX, y: e.clientY };
   };
   const onUp = e => {
+    /* This listener is on WINDOW, not the canvas, so that an orbit drag
+       which wanders off the canvas still terminates correctly. The cost is
+       that it also fires for clicks everywhere else in the app — and
+       without this guard it would raycast those, hit nothing, and call
+       onSelect(null).
+
+       That was a real bug: clicking a row in the "systems under load" list
+       set the selection via the row's own handler, and then this handler
+       immediately cleared it, so the panel appeared completely dead. Only
+       gestures that BEGAN on the canvas are ours to interpret. */
+    const startedOnCanvas = !!drag;
     const wasDrag = moved > 6;
     drag = null;
-    if (wasDrag) return;
+    if (!startedOnCanvas || wasDrag) return;
     // treat as a click: raycast against organ meshes
     const r = canvas.getBoundingClientRect();
     ndc.x = ((e.clientX - r.left) / r.width) * 2 - 1;
