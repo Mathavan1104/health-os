@@ -1,0 +1,128 @@
+{
+  "id": "rhodi",
+  "name": "Rhodiola rosea",
+  "aliases": [
+    "golden root",
+    "arctic root",
+    "SHR-5"
+  ],
+  "libraryRef": "rhodi",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A whole-root extract rather than a single chemical entity, so no single PubChem CID applies. Products are standardised to rosavins and salidroside — typically to a 3:1 rosavin-to-salidroside ratio intended to mimic the native root — and both marker classes have individual CIDs, but neither alone represents the extract."
+  },
+  "class": "Adaptogenic botanical (Crassulaceae root extract); rosavin- and salidroside-containing",
+  "status": "otc",
+  "researchStatus": "Studied mainly for fatigue and stress-related exhaustion, with several small randomised trials showing benefit. The evidence base is weaker and more heterogeneous than ashwagandha's: systematic reviews consistently note methodological limitations, small samples and high risk of bias, while acknowledging a plausible signal for fatigue specifically.",
+  "mechanism": "Not definitively established. The leading account is modulation of monoamine neurotransmission — inhibition of monoamine oxidase and altered transport affecting serotonin, dopamine and norepinephrine — together with attenuation of the stress response and effects on cellular energy metabolism. Salidroside is the constituent with the most mechanistic work behind it. It is best understood as anti-fatigue rather than stimulant: it does not produce the acute arousal of a stimulant and has no established dependence liability.",
+  "targets": {
+    "primary": [
+      "Monoamine oxidase (inhibition)",
+      "Monoamine transporters"
+    ],
+    "secondary": [
+      "HPA axis stress response",
+      "AMPK and cellular energy metabolism",
+      "Heat shock proteins"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Monoamine neurotransmission",
+    "HPA axis regulation",
+    "Cellular stress response",
+    "Cellular energy metabolism"
+  ],
+  "neurotransmitters": [
+    "Serotonin",
+    "Dopamine",
+    "Norepinephrine"
+  ],
+  "hormones": [
+    "Cortisol (attenuated stress response)"
+  ],
+  "organs": [
+    "Brain",
+    "Adrenal glands",
+    "Skeletal muscle"
+  ],
+  "biomarkers": [
+    "Fatigue scales",
+    "Salivary cortisol awakening response",
+    "Perceived stress scores"
+  ],
+  "diseases": [
+    "Stress-related fatigue and burnout",
+    "Mild depressive symptoms (investigational)"
+  ],
+  "effects": {
+    "expected": [
+      "Reduced fatigue in stress-related exhaustion — the best-supported use",
+      "Modest improvement in subjective wellbeing under stress",
+      "Possible small effect on mental performance during fatigue"
+    ],
+    "sideEffects": [
+      "Generally well tolerated",
+      "Agitation, jitteriness or insomnia — particularly if taken late in the day",
+      "Dry mouth",
+      "Dizziness"
+    ]
+  },
+  "contraindications": [
+    "Bipolar disorder — case reports describe activation and manic switching",
+    "Pregnancy and breastfeeding, where safety is not established"
+  ],
+  "interactions": [
+    "MAO INHIBITION IS THE MECHANISM TO TAKE SERIOUSLY. Rhodiola shows MAO-inhibiting activity in vitro, which creates a theoretical serotonergic risk alongside SSRIs, SNRIs, MAOIs, tramadol and triptans. The extent of clinically meaningful MAO inhibition in humans at customary doses is NOT established — so this is a documented mechanistic concern rather than a demonstrated clinical interaction, and should be labelled as such rather than presented as a confirmed serotonin syndrome risk.",
+    "Antidepressants generally: the same caution applies, and the combination has been used in some studies, so this is a supervise-rather-than-avoid situation.",
+    "Stimulants: additive activating effects, and rhodiola's own tendency to cause jitteriness compounds this.",
+    "Antihypertensives and antidiabetic agents: possible additive effects reported.",
+    "Some evidence suggests CYP inhibition, which would raise levels of a range of medications; this is not well quantified in humans and should be treated as an open question rather than a specific interaction.",
+    "Its activating profile makes it poorly matched to evening dosing alongside sleep-directed compounds in the same stack — a scheduling conflict rather than a pharmacological one."
+  ],
+  "evidence": {
+    "human": "Several small randomised trials report reduced fatigue in stress-related exhaustion and during demanding work. Systematic reviews describe the evidence as promising but limited by small samples, heterogeneous extracts and methodological weaknesses. Evidence for cognitive enhancement in non-fatigued people is weak.",
+    "animal": "Substantial animal work on anti-fatigue effects, stress-response attenuation and monoamine modulation, which is where most of the mechanistic account comes from.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised for the whole extract; a multi-constituent botanical has no single elimination curve. Salidroside pharmacokinetics have been studied in isolation.",
+    "bioavailability": "Variable and product-dependent. Rosavin and salidroside content differs substantially between extracts, and adulteration with cheaper Rhodiola species has been documented — a genuine quality-control problem for this botanical specifically.",
+    "metabolism": "Hepatic; poorly characterised for the extract as a whole.",
+    "elimination": "Not well characterised."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 200-600 mg/day of extract standardised to around 3% rosavins and 1% salidroside. The standardisation matters more than the raw milligram figure.",
+    "notes": "Take in the morning. Its activating profile means late dosing frequently causes insomnia, which is the single most common practical complaint. Unlike ashwagandha it is often reported to act within days rather than requiring weeks, though this is inconsistent between trials. Species adulteration is a documented issue, so product provenance matters more here than for most supplements."
+  },
+  "unknowns": [
+    "Whether MAO inhibition observed in vitro occurs to a clinically meaningful degree in humans at supplemental doses is unresolved — and this is the question that determines whether the antidepressant interaction is real or theoretical.",
+    "Optimal dose and whether effects are sustained with long-term use are not established.",
+    "How much trial evidence transfers between extracts with different rosavin-to-salidroside ratios is unclear.",
+    "Long-term safety data is limited."
+  ],
+  "safetyNotes": "Generally well tolerated, and the most common problem is simply taking it too late in the day. Two situations warrant more care: bipolar disorder, where case reports describe activation, and concurrent serotonergic medication, where the in-vitro MAO inhibition creates a mechanistic concern that has not been quantified in humans. Treat that second one as an unresolved question to raise with a clinician rather than either a confirmed danger or a non-issue.",
+  "references": [
+    {
+      "title": "Rhodiola rosea for physical and mental fatigue: a systematic review (BMC Complementary and Alternative Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22643043/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "The effectiveness and efficacy of Rhodiola rosea L.: a systematic review of randomized clinical trials (Phytomedicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21036578/",
+      "type": "systematic_review"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "adaptogen",
+    "botanical",
+    "fatigue",
+    "monoamine",
+    "mao-inhibition-theoretical",
+    "morning-dosing",
+    "quality-variable"
+  ],
+  "lastVerified": "2026-08-11"
+}

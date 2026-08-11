@@ -108,9 +108,9 @@
   "safetyNotes": "Think of this as two drugs in one: an antibiotic, and a potent metabolic inhibitor. The antibiotic part is usually uneventful; the inhibitor part is what causes serious harm, and it does so to a medicine the person was already taking safely. Anyone on a statin, colchicine, warfarin, a calcium channel blocker or any QT-prolonging agent should have that regimen reviewed before a course is started. A different antibiotic class is frequently the simplest answer.",
   "references": [
     {
-      "title": "Clarithromycin — StatPearls (NCBI Bookshelf)",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559250/",
-      "type": "review"
+      "title": "Interaction potential between clarithromycin and individual statins — a systematic review (Basic & Clinical Pharmacology & Toxicology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31628882/",
+      "type": "systematic_review"
     },
     {
       "title": "BIAXIN (clarithromycin) — FDA label via DailyMed (NLM)",

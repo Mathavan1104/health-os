@@ -1,0 +1,132 @@
+{
+  "id": "citicol",
+  "name": "Citicoline",
+  "aliases": [
+    "CDP-choline",
+    "cytidine 5'-diphosphocholine",
+    "Cognizin"
+  ],
+  "libraryRef": "citicol",
+  "identifiers": {
+    "pubchemCID": 13804,
+    "molecularFormula": "C14H26N4O11P2",
+    "molecularWeight": "488.32",
+    "inchiKey": "RZZPDXZPRHQOCG-OJAKKHQRSA-N",
+    "iupacName": "[[(2R,3S,4R,5R)-5-(4-amino-2-oxopyrimidin-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] 2-(trimethylazaniumyl)ethyl phosphate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Cholinergic precursor and membrane phospholipid intermediate (nucleotide)",
+  "status": "otc",
+  "researchStatus": "Sold as a supplement in some countries and used as a prescription neuroprotective agent in others, notably Japan and parts of Europe. Substantial clinical trial literature in stroke and vascular cognitive impairment with mixed results — the large ICTUS trial in acute stroke was negative — while evidence for cognitive support in healthy people is much thinner than its supplement marketing implies.",
+  "mechanism": "An endogenous intermediate in the Kennedy pathway, the route by which cells synthesise phosphatidylcholine for their membranes. Taken orally it does NOT survive intact: it is hydrolysed in the gut to cytidine and choline, which are absorbed separately, cross the blood-brain barrier, and are then resynthesised into CDP-choline inside neurons. This two-step delivery is the key to the compound. Choline feeds acetylcholine synthesis; cytidine converts to uridine in humans (unlike in rodents, an important species difference) and contributes to membrane phospholipid synthesis. So it supports both cholinergic neurotransmission and membrane repair, which is why the neuroprotective and nootropic rationales are separate rather than the same claim.",
+  "targets": {
+    "primary": [
+      "Kennedy pathway (phosphatidylcholine synthesis)",
+      "Acetylcholine synthesis (as choline donor)"
+    ],
+    "secondary": [
+      "Uridine-dependent pyrimidine metabolism",
+      "Dopaminergic signalling (reported, less well characterised)"
+    ]
+  },
+  "receptors": [
+    "Nicotinic and muscarinic acetylcholine receptors (indirect, via acetylcholine availability)"
+  ],
+  "pathways": [
+    "Kennedy pathway / phosphatidylcholine biosynthesis",
+    "Cholinergic neurotransmission",
+    "Neuronal membrane repair",
+    "Pyrimidine metabolism"
+  ],
+  "neurotransmitters": [
+    "Acetylcholine",
+    "Dopamine (reported)"
+  ],
+  "hormones": [],
+  "organs": [
+    "Brain",
+    "Eye (studied in glaucoma and amblyopia)",
+    "Liver"
+  ],
+  "biomarkers": [
+    "Attention and processing-speed tests",
+    "Brain phosphomonoester levels on MR spectroscopy (research setting)"
+  ],
+  "diseases": [
+    "Ischaemic stroke (mixed evidence)",
+    "Vascular cognitive impairment",
+    "Age-associated memory impairment",
+    "Glaucoma (investigational)"
+  ],
+  "effects": {
+    "expected": [
+      "Increased choline availability for acetylcholine synthesis",
+      "Support for neuronal membrane synthesis and repair",
+      "Modest attention and processing-speed effects in some trials, particularly in older adults or those with impairment"
+    ],
+    "sideEffects": [
+      "Generally well tolerated",
+      "Headache — often a sign of excess cholinergic tone",
+      "Insomnia if taken late",
+      "Gastrointestinal upset",
+      "Restlessness"
+    ]
+  },
+  "contraindications": [
+    "Caution in bradycardia and conditions where increased cholinergic tone is undesirable"
+  ],
+  "interactions": [
+    "CHOLINERGIC LOAD IS ADDITIVE AND THIS IS THE PRACTICAL ISSUE. Citicoline stacks with alpha-GPC, choline bitartrate, bacopa (via acetylcholinesterase inhibition) and prescription cholinesterase inhibitors such as donepezil. This app's cognition protocol pairs it with bacopa directly. The failure mode is not dramatic — headache, a heavy or foggy feeling, nausea, sometimes low mood — and it is routinely misread as 'the stack is not working' when the actual problem is too much cholinergic tone, calling for less rather than more.",
+    "Levodopa: enhanced effect has been reported, so the combination warrants attention in Parkinson's disease.",
+    "Anticholinergic medications are pharmacologically opposed and may be blunted.",
+    "Meclofenoxate (centrophenoxine) and other cholinergics: same additive logic.",
+    "No significant CYP-mediated interactions are established — it enters normal choline and pyrimidine metabolism rather than hepatic drug-metabolising pathways.",
+    "Racetams are commonly stacked with it on the theory that they increase choline demand; this is a widely repeated rationale rather than a well-demonstrated one, and should be treated as theoretical."
+  ],
+  "evidence": {
+    "human": "A large clinical literature in stroke and vascular cognitive impairment with genuinely mixed results — the large randomised ICTUS trial in acute ischaemic stroke did not show benefit, while some earlier and smaller studies and pooled analyses did. Trials in age-associated memory impairment and in healthy adults report modest attention effects, with small samples and frequent industry funding. The biochemistry of the Kennedy pathway is established independently of the clinical claims.",
+    "animal": "Extensive animal work on membrane synthesis and neuroprotection. Note a genuine species caveat: rodents convert cytidine differently from humans, who use uridine, which limits direct transfer of rodent findings.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Its constituents rather than the parent molecule determine the kinetics, since it is hydrolysed before absorption. Elimination occurs largely as carbon dioxide via respiration and through urine.",
+    "bioavailability": "Effectively complete in the sense that nearly all is absorbed — but as cytidine and choline, not as intact citicoline. Any description of it as a molecule that reaches the brain whole is wrong.",
+    "metabolism": "Hydrolysed in the intestine and liver to cytidine and choline; resynthesised to CDP-choline intracellularly.",
+    "elimination": "Predominantly as CO2 in expired air, with a urinary component."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 250-2000 mg/day depending on indication, with cognitive-support studies in healthy adults generally at the lower end of that range. Clinical stroke and cognitive-impairment protocols use considerably higher doses than supplement products.",
+    "notes": "Take earlier in the day — cholinergic stimulation late can interfere with sleep. If headache or a heavy, foggy feeling develops, the appropriate response is to reduce the dose or the total cholinergic load in the stack, not to add more. Worth counting alongside any other choline source when totalling intake."
+  },
+  "unknowns": [
+    "Whether it produces meaningful cognitive benefit in healthy, non-impaired adults is not established — most positive evidence is in older or impaired populations.",
+    "The reasons for the discrepancy between earlier positive stroke studies and the negative ICTUS result are not resolved.",
+    "Comparative effectiveness against alpha-GPC as a choline source is not well characterised despite the two being routinely compared in practice.",
+    "Optimal dosing for cognitive support in healthy people is essentially unstudied."
+  ],
+  "safetyNotes": "Well tolerated with a good safety profile, and the endogenous biochemistry is solid. Two honest caveats: the clinical evidence in healthy people is much weaker than its marketing suggests, and total cholinergic load matters when it is stacked with bacopa, alpha-GPC or a cholinesterase inhibitor — the resulting headache and mental heaviness are the most common problem with this compound and are easily misattributed.",
+  "references": [
+    {
+      "title": "Citicoline in the treatment of acute ischaemic stroke: an international, randomised, multicentre, placebo-controlled study (ICTUS trial) — The Lancet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22691567/",
+      "type": "rct"
+    },
+    {
+      "title": "Citicoline — PubChem Compound Summary (CID 13804)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/13804",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "nootropic",
+    "cholinergic",
+    "choline-donor",
+    "kennedy-pathway",
+    "membrane-synthesis",
+    "stroke",
+    "cholinergic-load"
+  ],
+  "lastVerified": "2026-08-11"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "bacopa",
+  "name": "Bacopa monnieri",
+  "aliases": [
+    "brahmi",
+    "water hyssop",
+    "CDRI 08",
+    "BacoMind"
+  ],
+  "libraryRef": "bacopa",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A whole-plant extract, not a single chemical entity, so no single PubChem CID applies. Products are standardised to bacoside content (bacoside A being a mixture of several saponins, principally bacoside A3, bacopaside II and related compounds), each of which has its own CID, but the extract is defined by total bacoside percentage rather than by any one molecule."
+  },
+  "class": "Nootropic botanical (Plantaginaceae whole-plant extract); bacoside-containing",
+  "status": "otc",
+  "researchStatus": "Among the better-evidenced botanical nootropics, with multiple randomised placebo-controlled trials and meta-analyses supporting improved memory acquisition and retention. The defining feature of the evidence is that benefits appear only after CHRONIC dosing — typically 8 to 12 weeks — which is why acute trials are consistently null and why most self-experiments abandon it before it could have worked.",
+  "mechanism": "Multiple proposed mechanisms rather than a single clean one. The best supported are enhancement of synaptic transmission and dendritic branching in the hippocampus, modulation of cholinergic signalling including acetylcholinesterase inhibition, antioxidant activity in neural tissue, and effects on serotonergic and BDNF signalling. The slow onset is consistent with a structural/neuroplastic mechanism rather than an acute neurotransmitter effect — this is not a compound that does something the day you take it.",
+  "targets": {
+    "primary": [
+      "Acetylcholinesterase (inhibition)",
+      "Hippocampal synaptic plasticity"
+    ],
+    "secondary": [
+      "BDNF signalling",
+      "Serotonergic (5-HT) signalling",
+      "Antioxidant defence in neural tissue"
+    ]
+  },
+  "receptors": [
+    "Muscarinic acetylcholine receptors (indirect, via cholinesterase inhibition)",
+    "5-HT receptors"
+  ],
+  "pathways": [
+    "Cholinergic neurotransmission",
+    "Hippocampal synaptic plasticity and dendritic arborisation",
+    "BDNF signalling",
+    "Antioxidant defence"
+  ],
+  "neurotransmitters": [
+    "Acetylcholine",
+    "Serotonin",
+    "GABA"
+  ],
+  "hormones": [
+    "Thyroid hormones (T4 increase reported in animal work — see interactions)"
+  ],
+  "organs": [
+    "Brain, particularly the hippocampus",
+    "Thyroid (animal evidence)",
+    "Gut (side-effect site)"
+  ],
+  "biomarkers": [
+    "Memory acquisition and retention tests",
+    "Delayed recall scores",
+    "Thyroid function tests where relevant"
+  ],
+  "diseases": [
+    "Age-associated memory decline",
+    "Anxiety (secondary evidence)",
+    "ADHD (limited, investigational)"
+  ],
+  "effects": {
+    "expected": [
+      "Improved memory acquisition and delayed recall after 8-12 weeks of consistent dosing",
+      "Modest anxiolytic effect in some trials",
+      "Slowed rate of forgetting rather than acute recall enhancement"
+    ],
+    "sideEffects": [
+      "Gastrointestinal upset, cramping, nausea and loose stools — common enough to be the main reason people stop",
+      "Dry mouth",
+      "Fatigue or sedation",
+      "Increased stool frequency"
+    ]
+  },
+  "contraindications": [
+    "Bradycardia and some cardiac conditions, given cholinergic activity",
+    "Gastrointestinal obstruction",
+    "Caution in thyroid disorders (see interactions)"
+  ],
+  "interactions": [
+    "CHOLINERGIC ADDITIVITY IS THE MECHANISM TO TRACK. Because bacopa inhibits acetylcholinesterase, it is additive with cholinesterase inhibitors (donepezil, rivastigmine, galantamine) and with cholinergic precursors such as alpha-GPC and citicoline — both of which appear in this app's cognition protocol alongside it. Excess cholinergic tone presents as headache, nausea, cramping and a heavy, foggy feeling, which is easily misread as the stack not working.",
+    "Anticholinergic drugs are pharmacologically opposed and may be blunted by it.",
+    "THYROID: animal studies report increased T4. Given this app's thyroid-centred profile, this is worth flagging even though human confirmation is lacking — treat as a theoretical concern requiring monitoring rather than an established interaction.",
+    "Sedatives: additive sedation has been reported.",
+    "Calcium channel blockers: theoretical additive effects.",
+    "Its gastrointestinal side effects are markedly worse on an empty stomach, which is an administration issue rather than a drug interaction but is the most common practical problem."
+  ],
+  "evidence": {
+    "human": "Meta-analyses of randomised placebo-controlled trials support improved memory acquisition and retention with chronic dosing, with the most consistent finding being improved delayed recall. Acute single-dose studies are generally null, which is consistent with the proposed neuroplastic mechanism. Trials are mostly modest in size and use varying extracts.",
+    "animal": "Extensive animal evidence for hippocampal dendritic branching, cholinergic modulation and antioxidant effects — this is where the mechanistic account largely comes from, and where the thyroid signal originates.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised for the extract; bacoside pharmacokinetics have been studied individually. Given the chronic mechanism, half-life is largely irrelevant to how it is used.",
+    "bioavailability": "Bacosides are poorly absorbed, which is one reason effective doses are relatively high and effects accumulate slowly.",
+    "metabolism": "Hepatic; poorly characterised for the extract as a whole.",
+    "elimination": "Not well characterised."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials typically use around 300 mg/day of extract standardised to roughly 45-55% bacosides, or equivalent doses of specific standardised preparations such as CDRI 08. The standardised bacoside percentage matters more than the raw extract weight.",
+    "notes": "TAKE IT WITH FOOD, ideally a meal containing some fat — the gastrointestinal side effects are substantially worse fasted, and they are the main reason people quit. Commit to a full 8-12 weeks before judging it; expecting an acute effect is the single most common error with this compound, and the trial literature is unambiguous that there is no acute effect to expect."
+  },
+  "unknowns": [
+    "Whether the thyroid effect seen in animals occurs in humans is unresolved, and it matters more than usual for anyone on thyroid replacement.",
+    "Optimal duration and whether benefits persist after stopping are not established.",
+    "How much evidence transfers between different standardised extracts is unclear.",
+    "Long-term safety beyond a few months is not well characterised."
+  ],
+  "safetyNotes": "The practical issues are gastrointestinal tolerance and patience — take it with food and give it three months. The pharmacological point worth attention is cholinergic additivity: this app's cognition protocol pairs it with citicoline, and alpha-GPC is elsewhere in the library, so total cholinergic load is a real consideration rather than a theoretical one. The animal thyroid signal is unconfirmed in humans but deserves mention given the thyroid focus of this knowledge base.",
+  "references": [
+    {
+      "title": "Meta-analysis of randomized controlled trials on cognitive effects of Bacopa monnieri extract (Journal of Ethnopharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24252493/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Comparative effects of Bacopa monnieri and Ginkgo biloba on cognitive functions: a systematic review (Phytomedicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41678913/",
+      "type": "systematic_review"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "nootropic",
+    "botanical",
+    "memory",
+    "cholinergic",
+    "acetylcholinesterase",
+    "chronic-dosing",
+    "gi-tolerance",
+    "thyroid-theoretical"
+  ],
+  "lastVerified": "2026-08-11"
+}

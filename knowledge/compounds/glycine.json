@@ -106,9 +106,14 @@
   "safetyNotes": "Well tolerated and low-risk for most people. The two things worth knowing: it may reduce clozapine's effectiveness, and if magnesium glycinate is also in the stack the total glycine load is higher than either label indicates. Its dual identity — inhibitory neurotransmitter in the spinal cord, required co-agonist for excitatory NMDA transmission in the forebrain — means simple statements that it is 'calming' are incomplete.",
   "references": [
     {
-      "title": "Biochemistry, Glycine — StatPearls (NCBI Bookshelf)",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554545/",
+      "title": "New therapeutic strategy for amino acid medicine: glycine improves the quality of sleep (Journal of Pharmacological Sciences)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22293292/",
       "type": "review"
+    },
+    {
+      "title": "The effects of glycine on subjective daytime performance in partially sleep-restricted healthy volunteers (Frontiers in Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22529837/",
+      "type": "rct"
     },
     {
       "title": "Glycine — PubChem Compound Summary (CID 750)",

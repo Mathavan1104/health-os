@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 65,
+  "compoundCount": 69,
   "compounds": [
     {
       "id": "agpc",
@@ -226,6 +226,152 @@
       "lastVerified": "2026-08-11"
     },
     {
+      "id": "ashwa",
+      "name": "Ashwagandha",
+      "aliases": [
+        "Withania somnifera",
+        "Indian ginseng",
+        "KSM-66",
+        "Sensoril"
+      ],
+      "libraryRef": "ashwa",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A whole-plant root extract, not a single chemical entity, so no single PubChem CID applies. Its characterised constituents are the withanolides (withaferin A, withanolide A and others), which do have individual CIDs, but extract products are standardised to total withanolide content rather than to any one molecule — and the ratio between constituents differs between extracts, which is precisely why trial results are not automatically transferable between products."
+      },
+      "class": "Adaptogenic botanical (Solanaceae root extract); withanolide-containing",
+      "status": "otc",
+      "researchStatus": "The most studied adaptogen, with multiple randomised placebo-controlled trials for stress and anxiety showing consistent direction of effect. Two important caveats: many trials are small, industry-funded and use one specific standardised extract, and there are documented cases of hepatotoxicity that have prompted regulatory warnings in several countries.",
+      "mechanism": "Not fully resolved, which is the honest position. The best-supported account is modulation of the hypothalamic-pituitary-adrenal axis, with trials consistently showing reduced serum cortisol — the mechanistic basis of the adaptogen framing. Withanolides also show GABAergic activity at GABA-A receptors, which likely contributes to the anxiolytic and sleep effects, plus antioxidant and anti-inflammatory activity. It is NOT a single-target compound and should not be described as one.",
+      "targets": {
+        "primary": [
+          "Hypothalamic-pituitary-adrenal axis",
+          "GABA-A receptor (GABA-mimetic activity)"
+        ],
+        "secondary": [
+          "Nrf2 antioxidant signalling",
+          "NF-kB inflammatory signalling",
+          "Thyroid hormone output (see interactions)"
+        ]
+      },
+      "receptors": [
+        "GABA-A receptor"
+      ],
+      "pathways": [
+        "HPA axis regulation",
+        "Cortisol signalling",
+        "GABAergic neurotransmission",
+        "Inflammatory signalling",
+        "Thyroid hormone axis"
+      ],
+      "neurotransmitters": [
+        "GABA"
+      ],
+      "hormones": [
+        "Cortisol (reduced)",
+        "Testosterone (increased in some male trials)",
+        "Thyroid hormones T3 and T4 (increased — see cautions)",
+        "DHEA-S"
+      ],
+      "organs": [
+        "Adrenal glands",
+        "Brain",
+        "Thyroid",
+        "Liver (hepatotoxicity risk)",
+        "Testes"
+      ],
+      "biomarkers": [
+        "Serum cortisol",
+        "Perceived stress scale scores",
+        "TSH, free T3 and free T4",
+        "Liver enzymes (ALT, AST, bilirubin)",
+        "Testosterone"
+      ],
+      "diseases": [
+        "Chronic stress",
+        "Anxiety",
+        "Insomnia",
+        "Subclinical hypothyroidism (investigational, and a double-edged use)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced perceived stress and serum cortisol",
+          "Improved sleep quality",
+          "Modest anxiolytic effect",
+          "Small increases in testosterone and strength outcomes in some male resistance-training trials"
+        ],
+        "sideEffects": [
+          "Gastrointestinal upset and nausea",
+          "Drowsiness",
+          "HEPATOTOXICITY — rare but documented, including cases requiring hospitalisation",
+          "Thyrotoxicosis in susceptible individuals",
+          "Vivid dreams"
+        ]
+      },
+      "contraindications": [
+        "Pregnancy — traditionally regarded as abortifacient and not established as safe",
+        "Hyperthyroidism or thyrotoxicosis",
+        "Active liver disease",
+        "Autoimmune conditions warrant caution given immunostimulant activity",
+        "Nightshade (Solanaceae) sensitivity"
+      ],
+      "interactions": [
+        "THYROID IS THE INTERACTION THIS APP SHOULD SURFACE FIRST. Ashwagandha raises T3 and T4 in multiple trials. In someone on levothyroxine that is ADDITIVE to their replacement dose and has produced thyrotoxicosis; in someone with subclinical hypothyroidism it may be the desired effect. Same pharmacology, opposite clinical meaning depending on thyroid status — which is why it cannot be given a blanket safety rating.",
+        "HEPATOTOXICITY is the second headline. Case reports and regulatory advisories describe liver injury, and combining with other hepatotoxic agents or alcohol compounds the risk. Onset is typically weeks to months into use, so it is easily missed.",
+        "Sedatives, benzodiazepines, z-drugs and alcohol: additive sedation via the GABAergic mechanism.",
+        "Immunosuppressants: ashwagandha has immunostimulant activity and may oppose them — relevant to transplant recipients and autoimmune treatment.",
+        "Antidiabetic agents: may lower blood glucose additively.",
+        "Antihypertensives: possible additive blood-pressure reduction.",
+        "Thyroid medication timing aside, the direction of effect matters more than the timing here — this is a pharmacodynamic interaction, not an absorption one."
+      ],
+      "evidence": {
+        "human": "Multiple randomised placebo-controlled trials support reduced perceived stress and serum cortisol, with improvements in sleep and anxiety measures. Effects on testosterone and strength appear in some male trials. The literature is dominated by small studies of specific standardised extracts, frequently with industry funding, so effect sizes should be read cautiously. Hepatotoxicity is documented in case reports and has prompted regulatory warnings.",
+        "animal": "Extensive animal work on HPA modulation, GABAergic activity and antioxidant effects, which is where much of the mechanistic account originates.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not well characterised for the whole extract — a multi-constituent botanical does not have a single elimination curve, and published pharmacokinetics exist mainly for isolated withanolides.",
+        "bioavailability": "Variable and extract-dependent. Withanolide content and ratio differ between products, which is the main reason results from one branded extract should not be assumed to transfer to another.",
+        "metabolism": "Hepatic; poorly characterised for the extract as a whole.",
+        "elimination": "Not well characterised."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 300-600 mg/day of a root extract standardised to a stated withanolide percentage. The standardisation figure matters more than the milligram figure — 600 mg of a weakly standardised extract is not equivalent to 600 mg of a concentrated one.",
+        "notes": "Effects on stress build over weeks rather than acting acutely. Because of the hepatotoxicity signal, periodic liver enzymes are reasonable with sustained use, and any jaundice, dark urine, right-upper-quadrant pain or unexplained fatigue warrants stopping and seeking medical review. Anyone on thyroid medication should treat this as a drug that affects their thyroid dose, not as a neutral supplement."
+      },
+      "unknowns": [
+        "The mechanism of the hepatotoxicity is not established, and no way to predict susceptibility exists.",
+        "Whether benefits persist with long-term continuous use, or whether tolerance develops, is not characterised.",
+        "How much of the trial evidence generalises beyond the specific branded extracts studied is genuinely unclear.",
+        "Long-term safety data beyond a few months is limited."
+      ],
+      "safetyNotes": "Two things separate this from a low-risk supplement. First, the thyroid effect is real and additive to thyroid medication — given this app is built around a thyroid-centred profile, that is the interaction to take seriously rather than treat as theoretical. Second, hepatotoxicity is documented well enough to have triggered regulatory warnings; it is rare, but it is not hypothetical, and its delayed onset makes it easy to attribute to something else. Not for use in pregnancy.",
+      "references": [
+        {
+          "title": "Ashwagandha — LiverTox: Clinical and Research Information on Drug-Induced Liver Injury (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+          "type": "review"
+        },
+        {
+          "title": "Enhancing healthspan with Ashwagandha (Withania somnifera): a comprehensive review (Biogerontology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40921883/",
+          "type": "review"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "adaptogen",
+        "botanical",
+        "hpa-axis",
+        "cortisol",
+        "gaba",
+        "thyroid-interaction",
+        "hepatotoxicity",
+        "pregnancy-contraindicated"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "b12",
       "name": "Vitamin B12",
       "aliases": [
@@ -414,6 +560,141 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "bacopa",
+      "name": "Bacopa monnieri",
+      "aliases": [
+        "brahmi",
+        "water hyssop",
+        "CDRI 08",
+        "BacoMind"
+      ],
+      "libraryRef": "bacopa",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A whole-plant extract, not a single chemical entity, so no single PubChem CID applies. Products are standardised to bacoside content (bacoside A being a mixture of several saponins, principally bacoside A3, bacopaside II and related compounds), each of which has its own CID, but the extract is defined by total bacoside percentage rather than by any one molecule."
+      },
+      "class": "Nootropic botanical (Plantaginaceae whole-plant extract); bacoside-containing",
+      "status": "otc",
+      "researchStatus": "Among the better-evidenced botanical nootropics, with multiple randomised placebo-controlled trials and meta-analyses supporting improved memory acquisition and retention. The defining feature of the evidence is that benefits appear only after CHRONIC dosing — typically 8 to 12 weeks — which is why acute trials are consistently null and why most self-experiments abandon it before it could have worked.",
+      "mechanism": "Multiple proposed mechanisms rather than a single clean one. The best supported are enhancement of synaptic transmission and dendritic branching in the hippocampus, modulation of cholinergic signalling including acetylcholinesterase inhibition, antioxidant activity in neural tissue, and effects on serotonergic and BDNF signalling. The slow onset is consistent with a structural/neuroplastic mechanism rather than an acute neurotransmitter effect — this is not a compound that does something the day you take it.",
+      "targets": {
+        "primary": [
+          "Acetylcholinesterase (inhibition)",
+          "Hippocampal synaptic plasticity"
+        ],
+        "secondary": [
+          "BDNF signalling",
+          "Serotonergic (5-HT) signalling",
+          "Antioxidant defence in neural tissue"
+        ]
+      },
+      "receptors": [
+        "Muscarinic acetylcholine receptors (indirect, via cholinesterase inhibition)",
+        "5-HT receptors"
+      ],
+      "pathways": [
+        "Cholinergic neurotransmission",
+        "Hippocampal synaptic plasticity and dendritic arborisation",
+        "BDNF signalling",
+        "Antioxidant defence"
+      ],
+      "neurotransmitters": [
+        "Acetylcholine",
+        "Serotonin",
+        "GABA"
+      ],
+      "hormones": [
+        "Thyroid hormones (T4 increase reported in animal work — see interactions)"
+      ],
+      "organs": [
+        "Brain, particularly the hippocampus",
+        "Thyroid (animal evidence)",
+        "Gut (side-effect site)"
+      ],
+      "biomarkers": [
+        "Memory acquisition and retention tests",
+        "Delayed recall scores",
+        "Thyroid function tests where relevant"
+      ],
+      "diseases": [
+        "Age-associated memory decline",
+        "Anxiety (secondary evidence)",
+        "ADHD (limited, investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Improved memory acquisition and delayed recall after 8-12 weeks of consistent dosing",
+          "Modest anxiolytic effect in some trials",
+          "Slowed rate of forgetting rather than acute recall enhancement"
+        ],
+        "sideEffects": [
+          "Gastrointestinal upset, cramping, nausea and loose stools — common enough to be the main reason people stop",
+          "Dry mouth",
+          "Fatigue or sedation",
+          "Increased stool frequency"
+        ]
+      },
+      "contraindications": [
+        "Bradycardia and some cardiac conditions, given cholinergic activity",
+        "Gastrointestinal obstruction",
+        "Caution in thyroid disorders (see interactions)"
+      ],
+      "interactions": [
+        "CHOLINERGIC ADDITIVITY IS THE MECHANISM TO TRACK. Because bacopa inhibits acetylcholinesterase, it is additive with cholinesterase inhibitors (donepezil, rivastigmine, galantamine) and with cholinergic precursors such as alpha-GPC and citicoline — both of which appear in this app's cognition protocol alongside it. Excess cholinergic tone presents as headache, nausea, cramping and a heavy, foggy feeling, which is easily misread as the stack not working.",
+        "Anticholinergic drugs are pharmacologically opposed and may be blunted by it.",
+        "THYROID: animal studies report increased T4. Given this app's thyroid-centred profile, this is worth flagging even though human confirmation is lacking — treat as a theoretical concern requiring monitoring rather than an established interaction.",
+        "Sedatives: additive sedation has been reported.",
+        "Calcium channel blockers: theoretical additive effects.",
+        "Its gastrointestinal side effects are markedly worse on an empty stomach, which is an administration issue rather than a drug interaction but is the most common practical problem."
+      ],
+      "evidence": {
+        "human": "Meta-analyses of randomised placebo-controlled trials support improved memory acquisition and retention with chronic dosing, with the most consistent finding being improved delayed recall. Acute single-dose studies are generally null, which is consistent with the proposed neuroplastic mechanism. Trials are mostly modest in size and use varying extracts.",
+        "animal": "Extensive animal evidence for hippocampal dendritic branching, cholinergic modulation and antioxidant effects — this is where the mechanistic account largely comes from, and where the thyroid signal originates.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not well characterised for the extract; bacoside pharmacokinetics have been studied individually. Given the chronic mechanism, half-life is largely irrelevant to how it is used.",
+        "bioavailability": "Bacosides are poorly absorbed, which is one reason effective doses are relatively high and effects accumulate slowly.",
+        "metabolism": "Hepatic; poorly characterised for the extract as a whole.",
+        "elimination": "Not well characterised."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials typically use around 300 mg/day of extract standardised to roughly 45-55% bacosides, or equivalent doses of specific standardised preparations such as CDRI 08. The standardised bacoside percentage matters more than the raw extract weight.",
+        "notes": "TAKE IT WITH FOOD, ideally a meal containing some fat — the gastrointestinal side effects are substantially worse fasted, and they are the main reason people quit. Commit to a full 8-12 weeks before judging it; expecting an acute effect is the single most common error with this compound, and the trial literature is unambiguous that there is no acute effect to expect."
+      },
+      "unknowns": [
+        "Whether the thyroid effect seen in animals occurs in humans is unresolved, and it matters more than usual for anyone on thyroid replacement.",
+        "Optimal duration and whether benefits persist after stopping are not established.",
+        "How much evidence transfers between different standardised extracts is unclear.",
+        "Long-term safety beyond a few months is not well characterised."
+      ],
+      "safetyNotes": "The practical issues are gastrointestinal tolerance and patience — take it with food and give it three months. The pharmacological point worth attention is cholinergic additivity: this app's cognition protocol pairs it with citicoline, and alpha-GPC is elsewhere in the library, so total cholinergic load is a real consideration rather than a theoretical one. The animal thyroid signal is unconfirmed in humans but deserves mention given the thyroid focus of this knowledge base.",
+      "references": [
+        {
+          "title": "Meta-analysis of randomized controlled trials on cognitive effects of Bacopa monnieri extract (Journal of Ethnopharmacology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24252493/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Comparative effects of Bacopa monnieri and Ginkgo biloba on cognitive functions: a systematic review (Phytomedicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41678913/",
+          "type": "systematic_review"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nootropic",
+        "botanical",
+        "memory",
+        "cholinergic",
+        "acetylcholinesterase",
+        "chronic-dosing",
+        "gi-tolerance",
+        "thyroid-theoretical"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "benzo",
@@ -1206,6 +1487,138 @@
       "lastVerified": "2026-08-11"
     },
     {
+      "id": "citicol",
+      "name": "Citicoline",
+      "aliases": [
+        "CDP-choline",
+        "cytidine 5'-diphosphocholine",
+        "Cognizin"
+      ],
+      "libraryRef": "citicol",
+      "identifiers": {
+        "pubchemCID": 13804,
+        "molecularFormula": "C14H26N4O11P2",
+        "molecularWeight": "488.32",
+        "inchiKey": "RZZPDXZPRHQOCG-OJAKKHQRSA-N",
+        "iupacName": "[[(2R,3S,4R,5R)-5-(4-amino-2-oxopyrimidin-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] 2-(trimethylazaniumyl)ethyl phosphate",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Cholinergic precursor and membrane phospholipid intermediate (nucleotide)",
+      "status": "otc",
+      "researchStatus": "Sold as a supplement in some countries and used as a prescription neuroprotective agent in others, notably Japan and parts of Europe. Substantial clinical trial literature in stroke and vascular cognitive impairment with mixed results — the large ICTUS trial in acute stroke was negative — while evidence for cognitive support in healthy people is much thinner than its supplement marketing implies.",
+      "mechanism": "An endogenous intermediate in the Kennedy pathway, the route by which cells synthesise phosphatidylcholine for their membranes. Taken orally it does NOT survive intact: it is hydrolysed in the gut to cytidine and choline, which are absorbed separately, cross the blood-brain barrier, and are then resynthesised into CDP-choline inside neurons. This two-step delivery is the key to the compound. Choline feeds acetylcholine synthesis; cytidine converts to uridine in humans (unlike in rodents, an important species difference) and contributes to membrane phospholipid synthesis. So it supports both cholinergic neurotransmission and membrane repair, which is why the neuroprotective and nootropic rationales are separate rather than the same claim.",
+      "targets": {
+        "primary": [
+          "Kennedy pathway (phosphatidylcholine synthesis)",
+          "Acetylcholine synthesis (as choline donor)"
+        ],
+        "secondary": [
+          "Uridine-dependent pyrimidine metabolism",
+          "Dopaminergic signalling (reported, less well characterised)"
+        ]
+      },
+      "receptors": [
+        "Nicotinic and muscarinic acetylcholine receptors (indirect, via acetylcholine availability)"
+      ],
+      "pathways": [
+        "Kennedy pathway / phosphatidylcholine biosynthesis",
+        "Cholinergic neurotransmission",
+        "Neuronal membrane repair",
+        "Pyrimidine metabolism"
+      ],
+      "neurotransmitters": [
+        "Acetylcholine",
+        "Dopamine (reported)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Brain",
+        "Eye (studied in glaucoma and amblyopia)",
+        "Liver"
+      ],
+      "biomarkers": [
+        "Attention and processing-speed tests",
+        "Brain phosphomonoester levels on MR spectroscopy (research setting)"
+      ],
+      "diseases": [
+        "Ischaemic stroke (mixed evidence)",
+        "Vascular cognitive impairment",
+        "Age-associated memory impairment",
+        "Glaucoma (investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Increased choline availability for acetylcholine synthesis",
+          "Support for neuronal membrane synthesis and repair",
+          "Modest attention and processing-speed effects in some trials, particularly in older adults or those with impairment"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Headache — often a sign of excess cholinergic tone",
+          "Insomnia if taken late",
+          "Gastrointestinal upset",
+          "Restlessness"
+        ]
+      },
+      "contraindications": [
+        "Caution in bradycardia and conditions where increased cholinergic tone is undesirable"
+      ],
+      "interactions": [
+        "CHOLINERGIC LOAD IS ADDITIVE AND THIS IS THE PRACTICAL ISSUE. Citicoline stacks with alpha-GPC, choline bitartrate, bacopa (via acetylcholinesterase inhibition) and prescription cholinesterase inhibitors such as donepezil. This app's cognition protocol pairs it with bacopa directly. The failure mode is not dramatic — headache, a heavy or foggy feeling, nausea, sometimes low mood — and it is routinely misread as 'the stack is not working' when the actual problem is too much cholinergic tone, calling for less rather than more.",
+        "Levodopa: enhanced effect has been reported, so the combination warrants attention in Parkinson's disease.",
+        "Anticholinergic medications are pharmacologically opposed and may be blunted.",
+        "Meclofenoxate (centrophenoxine) and other cholinergics: same additive logic.",
+        "No significant CYP-mediated interactions are established — it enters normal choline and pyrimidine metabolism rather than hepatic drug-metabolising pathways.",
+        "Racetams are commonly stacked with it on the theory that they increase choline demand; this is a widely repeated rationale rather than a well-demonstrated one, and should be treated as theoretical."
+      ],
+      "evidence": {
+        "human": "A large clinical literature in stroke and vascular cognitive impairment with genuinely mixed results — the large randomised ICTUS trial in acute ischaemic stroke did not show benefit, while some earlier and smaller studies and pooled analyses did. Trials in age-associated memory impairment and in healthy adults report modest attention effects, with small samples and frequent industry funding. The biochemistry of the Kennedy pathway is established independently of the clinical claims.",
+        "animal": "Extensive animal work on membrane synthesis and neuroprotection. Note a genuine species caveat: rodents convert cytidine differently from humans, who use uridine, which limits direct transfer of rodent findings.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Its constituents rather than the parent molecule determine the kinetics, since it is hydrolysed before absorption. Elimination occurs largely as carbon dioxide via respiration and through urine.",
+        "bioavailability": "Effectively complete in the sense that nearly all is absorbed — but as cytidine and choline, not as intact citicoline. Any description of it as a molecule that reaches the brain whole is wrong.",
+        "metabolism": "Hydrolysed in the intestine and liver to cytidine and choline; resynthesised to CDP-choline intracellularly.",
+        "elimination": "Predominantly as CO2 in expired air, with a urinary component."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 250-2000 mg/day depending on indication, with cognitive-support studies in healthy adults generally at the lower end of that range. Clinical stroke and cognitive-impairment protocols use considerably higher doses than supplement products.",
+        "notes": "Take earlier in the day — cholinergic stimulation late can interfere with sleep. If headache or a heavy, foggy feeling develops, the appropriate response is to reduce the dose or the total cholinergic load in the stack, not to add more. Worth counting alongside any other choline source when totalling intake."
+      },
+      "unknowns": [
+        "Whether it produces meaningful cognitive benefit in healthy, non-impaired adults is not established — most positive evidence is in older or impaired populations.",
+        "The reasons for the discrepancy between earlier positive stroke studies and the negative ICTUS result are not resolved.",
+        "Comparative effectiveness against alpha-GPC as a choline source is not well characterised despite the two being routinely compared in practice.",
+        "Optimal dosing for cognitive support in healthy people is essentially unstudied."
+      ],
+      "safetyNotes": "Well tolerated with a good safety profile, and the endogenous biochemistry is solid. Two honest caveats: the clinical evidence in healthy people is much weaker than its marketing suggests, and total cholinergic load matters when it is stacked with bacopa, alpha-GPC or a cholinesterase inhibitor — the resulting headache and mental heaviness are the most common problem with this compound and are easily misattributed.",
+      "references": [
+        {
+          "title": "Citicoline in the treatment of acute ischaemic stroke: an international, randomised, multicentre, placebo-controlled study (ICTUS trial) — The Lancet",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22691567/",
+          "type": "rct"
+        },
+        {
+          "title": "Citicoline — PubChem Compound Summary (CID 13804)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/13804",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nootropic",
+        "cholinergic",
+        "choline-donor",
+        "kennedy-pathway",
+        "membrane-synthesis",
+        "stroke",
+        "cholinergic-load"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "clarith",
       "name": "Clarithromycin",
       "aliases": [
@@ -1315,9 +1728,9 @@
       "safetyNotes": "Think of this as two drugs in one: an antibiotic, and a potent metabolic inhibitor. The antibiotic part is usually uneventful; the inhibitor part is what causes serious harm, and it does so to a medicine the person was already taking safely. Anyone on a statin, colchicine, warfarin, a calcium channel blocker or any QT-prolonging agent should have that regimen reviewed before a course is started. A different antibiotic class is frequently the simplest answer.",
       "references": [
         {
-          "title": "Clarithromycin — StatPearls (NCBI Bookshelf)",
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK559250/",
-          "type": "review"
+          "title": "Interaction potential between clarithromycin and individual statins — a systematic review (Basic & Clinical Pharmacology & Toxicology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31628882/",
+          "type": "systematic_review"
         },
         {
           "title": "BIAXIN (clarithromycin) — FDA label via DailyMed (NLM)",
@@ -2234,9 +2647,14 @@
       "safetyNotes": "Well tolerated and low-risk for most people. The two things worth knowing: it may reduce clozapine's effectiveness, and if magnesium glycinate is also in the stack the total glycine load is higher than either label indicates. Its dual identity — inhibitory neurotransmitter in the spinal cord, required co-agonist for excitatory NMDA transmission in the forebrain — means simple statements that it is 'calming' are incomplete.",
       "references": [
         {
-          "title": "Biochemistry, Glycine — StatPearls (NCBI Bookshelf)",
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK554545/",
+          "title": "New therapeutic strategy for amino acid medicine: glycine improves the quality of sleep (Journal of Pharmacological Sciences)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22293292/",
           "type": "review"
+        },
+        {
+          "title": "The effects of glycine on subjective daytime performance in partially sleep-restricted healthy volunteers (Frontiers in Neurology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22529837/",
+          "type": "rct"
         },
         {
           "title": "Glycine — PubChem Compound Summary (CID 750)",
@@ -5146,6 +5564,134 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "rhodi",
+      "name": "Rhodiola rosea",
+      "aliases": [
+        "golden root",
+        "arctic root",
+        "SHR-5"
+      ],
+      "libraryRef": "rhodi",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A whole-root extract rather than a single chemical entity, so no single PubChem CID applies. Products are standardised to rosavins and salidroside — typically to a 3:1 rosavin-to-salidroside ratio intended to mimic the native root — and both marker classes have individual CIDs, but neither alone represents the extract."
+      },
+      "class": "Adaptogenic botanical (Crassulaceae root extract); rosavin- and salidroside-containing",
+      "status": "otc",
+      "researchStatus": "Studied mainly for fatigue and stress-related exhaustion, with several small randomised trials showing benefit. The evidence base is weaker and more heterogeneous than ashwagandha's: systematic reviews consistently note methodological limitations, small samples and high risk of bias, while acknowledging a plausible signal for fatigue specifically.",
+      "mechanism": "Not definitively established. The leading account is modulation of monoamine neurotransmission — inhibition of monoamine oxidase and altered transport affecting serotonin, dopamine and norepinephrine — together with attenuation of the stress response and effects on cellular energy metabolism. Salidroside is the constituent with the most mechanistic work behind it. It is best understood as anti-fatigue rather than stimulant: it does not produce the acute arousal of a stimulant and has no established dependence liability.",
+      "targets": {
+        "primary": [
+          "Monoamine oxidase (inhibition)",
+          "Monoamine transporters"
+        ],
+        "secondary": [
+          "HPA axis stress response",
+          "AMPK and cellular energy metabolism",
+          "Heat shock proteins"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Monoamine neurotransmission",
+        "HPA axis regulation",
+        "Cellular stress response",
+        "Cellular energy metabolism"
+      ],
+      "neurotransmitters": [
+        "Serotonin",
+        "Dopamine",
+        "Norepinephrine"
+      ],
+      "hormones": [
+        "Cortisol (attenuated stress response)"
+      ],
+      "organs": [
+        "Brain",
+        "Adrenal glands",
+        "Skeletal muscle"
+      ],
+      "biomarkers": [
+        "Fatigue scales",
+        "Salivary cortisol awakening response",
+        "Perceived stress scores"
+      ],
+      "diseases": [
+        "Stress-related fatigue and burnout",
+        "Mild depressive symptoms (investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced fatigue in stress-related exhaustion — the best-supported use",
+          "Modest improvement in subjective wellbeing under stress",
+          "Possible small effect on mental performance during fatigue"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Agitation, jitteriness or insomnia — particularly if taken late in the day",
+          "Dry mouth",
+          "Dizziness"
+        ]
+      },
+      "contraindications": [
+        "Bipolar disorder — case reports describe activation and manic switching",
+        "Pregnancy and breastfeeding, where safety is not established"
+      ],
+      "interactions": [
+        "MAO INHIBITION IS THE MECHANISM TO TAKE SERIOUSLY. Rhodiola shows MAO-inhibiting activity in vitro, which creates a theoretical serotonergic risk alongside SSRIs, SNRIs, MAOIs, tramadol and triptans. The extent of clinically meaningful MAO inhibition in humans at customary doses is NOT established — so this is a documented mechanistic concern rather than a demonstrated clinical interaction, and should be labelled as such rather than presented as a confirmed serotonin syndrome risk.",
+        "Antidepressants generally: the same caution applies, and the combination has been used in some studies, so this is a supervise-rather-than-avoid situation.",
+        "Stimulants: additive activating effects, and rhodiola's own tendency to cause jitteriness compounds this.",
+        "Antihypertensives and antidiabetic agents: possible additive effects reported.",
+        "Some evidence suggests CYP inhibition, which would raise levels of a range of medications; this is not well quantified in humans and should be treated as an open question rather than a specific interaction.",
+        "Its activating profile makes it poorly matched to evening dosing alongside sleep-directed compounds in the same stack — a scheduling conflict rather than a pharmacological one."
+      ],
+      "evidence": {
+        "human": "Several small randomised trials report reduced fatigue in stress-related exhaustion and during demanding work. Systematic reviews describe the evidence as promising but limited by small samples, heterogeneous extracts and methodological weaknesses. Evidence for cognitive enhancement in non-fatigued people is weak.",
+        "animal": "Substantial animal work on anti-fatigue effects, stress-response attenuation and monoamine modulation, which is where most of the mechanistic account comes from.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not well characterised for the whole extract; a multi-constituent botanical has no single elimination curve. Salidroside pharmacokinetics have been studied in isolation.",
+        "bioavailability": "Variable and product-dependent. Rosavin and salidroside content differs substantially between extracts, and adulteration with cheaper Rhodiola species has been documented — a genuine quality-control problem for this botanical specifically.",
+        "metabolism": "Hepatic; poorly characterised for the extract as a whole.",
+        "elimination": "Not well characterised."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 200-600 mg/day of extract standardised to around 3% rosavins and 1% salidroside. The standardisation matters more than the raw milligram figure.",
+        "notes": "Take in the morning. Its activating profile means late dosing frequently causes insomnia, which is the single most common practical complaint. Unlike ashwagandha it is often reported to act within days rather than requiring weeks, though this is inconsistent between trials. Species adulteration is a documented issue, so product provenance matters more here than for most supplements."
+      },
+      "unknowns": [
+        "Whether MAO inhibition observed in vitro occurs to a clinically meaningful degree in humans at supplemental doses is unresolved — and this is the question that determines whether the antidepressant interaction is real or theoretical.",
+        "Optimal dose and whether effects are sustained with long-term use are not established.",
+        "How much trial evidence transfers between extracts with different rosavin-to-salidroside ratios is unclear.",
+        "Long-term safety data is limited."
+      ],
+      "safetyNotes": "Generally well tolerated, and the most common problem is simply taking it too late in the day. Two situations warrant more care: bipolar disorder, where case reports describe activation, and concurrent serotonergic medication, where the in-vitro MAO inhibition creates a mechanistic concern that has not been quantified in humans. Treat that second one as an unresolved question to raise with a clinician rather than either a confirmed danger or a non-issue.",
+      "references": [
+        {
+          "title": "Rhodiola rosea for physical and mental fatigue: a systematic review (BMC Complementary and Alternative Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22643043/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "The effectiveness and efficacy of Rhodiola rosea L.: a systematic review of randomized clinical trials (Phytomedicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21036578/",
+          "type": "systematic_review"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "adaptogen",
+        "botanical",
+        "fatigue",
+        "monoamine",
+        "mao-inhibition-theoretical",
+        "morning-dosing",
+        "quality-variable"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "seleg",
       "name": "Selegiline",
       "aliases": [
@@ -6234,81 +6780,110 @@
       "id": "thean",
       "name": "L-theanine",
       "aliases": [
-        "N-ethyl-L-glutamine"
+        "theanine",
+        "N-ethyl-L-glutamine",
+        "Suntheanine"
       ],
       "libraryRef": "thean",
       "identifiers": {
         "pubchemCID": 439378,
         "molecularFormula": "C7H14N2O3",
         "molecularWeight": "174.20",
-        "smiles": "CCNC(=O)CC[C@@H](C(=O)O)N",
         "inchiKey": "DATAGRPVKZEWHA-YFKPBYRVSA-N",
         "iupacName": "(2S)-2-amino-5-(ethylamino)-5-oxopentanoic acid",
         "source": "PubChem PUG REST",
-        "fetchedAt": "2026-08-05"
+        "fetchedAt": "2026-08-11",
+        "smiles": "CCNC(=O)CC[C@@H](C(=O)O)N"
       },
-      "class": "Non-protein amino acid (glutamine/glutamate analogue) found in tea",
+      "class": "Non-protein amino acid (glutamine analogue); anxiolytic without sedation",
       "status": "otc",
-      "researchStatus": "Widely available OTC supplement and a natural constituent of Camellia sinensis. Not a prescription drug. The controlled human research is real but small-scale, and most of it studies theanine alongside caffeine rather than alone.",
-      "mechanism": "A structural analogue of glutamate and glutamine that crosses the blood-brain barrier and modulates glutamate/GABA balance. Its most reproducible objective signature in human work is a change in cortical alpha-band oscillatory activity — the electroencephalographic correlate of relaxed but alert attention — which is the mechanistic bridge between the subjective 'calm focus' description and measurable task performance.",
+      "researchStatus": "A naturally occurring constituent of tea with a modest but genuine randomised human evidence base for acute stress and attention measures. Best evidenced in COMBINATION with caffeine, where the effect is more consistent than for either alone — which is why this app carries the combination as a separate library entry.",
+      "mechanism": "A structural analogue of glutamine and glutamate, which is the basis of most of its activity. It crosses the blood-brain barrier via the large neutral amino acid transporter, acts as a weak antagonist at ionotropic glutamate receptors and blocks glutamine transporters, dampening excitatory tone. It reliably increases alpha-band EEG activity — the oscillatory signature of relaxed, alert wakefulness rather than drowsiness, which is the mechanistic reason it reduces jitteriness WITHOUT sedation. That distinction is the whole point of the compound: sedatives trade alertness for calm, theanine does not appear to.",
       "targets": {
         "primary": [
-          "Glutamatergic signalling (glutamate/glutamine analogue)"
+          "Ionotropic glutamate receptors (weak antagonism)",
+          "Glutamine transporters"
         ],
         "secondary": [
-          "GABAergic tone",
-          "Cortical alpha-band oscillatory activity"
+          "AMPA and kainate receptors",
+          "Alpha-wave cortical activity"
         ]
       },
-      "receptors": [],
+      "receptors": [
+        "NMDA receptor (weak)",
+        "AMPA receptor",
+        "Kainate receptor"
+      ],
       "pathways": [
-        "Glutamate/GABA balance",
-        "Cortical alpha-band oscillatory activity"
+        "Glutamatergic neurotransmission",
+        "GABAergic tone (indirect)",
+        "Cortical alpha oscillation"
       ],
       "neurotransmitters": [
-        "Glutamate",
-        "GABA"
+        "Glutamate (antagonised)",
+        "GABA",
+        "Dopamine",
+        "Serotonin"
       ],
-      "hormones": [],
+      "hormones": [
+        "Cortisol (attenuated acute stress response in some trials)"
+      ],
       "organs": [
         "Brain"
       ],
-      "biomarkers": [],
-      "diseases": [],
+      "biomarkers": [
+        "EEG alpha power",
+        "Salivary cortisol",
+        "Blood pressure under acute stress",
+        "Subjective anxiety scales"
+      ],
+      "diseases": [
+        "Acute stress and situational anxiety",
+        "Caffeine-induced jitteriness"
+      ],
       "effects": {
         "expected": [
-          "Improved attention and target discriminability when combined with caffeine",
-          "Subjectively calmer alertness; smoother caffeine response"
+          "Reduced jitteriness and blood-pressure response to caffeine",
+          "Increased relaxed alertness (alpha activity) without drowsiness",
+          "Modest attenuation of acute stress markers"
         ],
         "sideEffects": [
-          "Very well tolerated. One trial in the systematic review below reported higher headache ratings for theanine alone, which decreased when it was combined with caffeine"
+          "Very well tolerated",
+          "Headache in some users",
+          "Mild drowsiness at high doses in sensitive individuals"
         ]
       },
-      "contraindications": [],
+      "contraindications": [
+        "No established contraindications at customary doses; caution alongside antihypertensives given possible additive blood-pressure lowering"
+      ],
       "interactions": [
-        "Additive with sedatives and with blood-pressure-lowering drugs.",
-        "The interaction that matters most is not a risk but a benefit: the human evidence supports the caffeine pairing considerably better than it supports theanine on its own."
+        "CAFFEINE IS THE DEFINING PAIRING AND IT IS DELIBERATE. Theanine blunts caffeine's cardiovascular and anxiogenic effects while leaving the alertness benefit largely intact, and the combination has more consistent cognitive trial evidence than either component alone. Typical study ratios pair theanine roughly 1:1 to 2:1 against caffeine.",
+        "Antihypertensives: possible additive blood-pressure reduction, so worth watching rather than avoiding.",
+        "Sedatives and anxiolytics: theoretically additive on calming effects, though theanine's non-sedating profile makes this less of a practical concern than with true sedatives.",
+        "Stimulant medications: the same attenuating logic as caffeine plausibly applies, but this is a mechanistic inference rather than trial-demonstrated, and should be treated as theoretical.",
+        "No meaningful CYP-mediated interactions — it is an amino acid handled by ordinary amino acid metabolism rather than hepatic drug-metabolising enzymes."
       ],
       "evidence": {
-        "human": "The evidence here is genuinely about a combination, not about theanine in isolation, and stating it that way is the honest reading. Kelly et al. (Journal of Nutrition, 2008) tested 100 mg L-theanine and 50 mg caffeine, alone and together, against placebo across four days of testing while subjects performed a cued visuospatial attention task with simultaneous EEG. The combined treatment increased both hit rate and target discriminability (d′) relative to placebo; caffeine alone increased d′ but not hit rate; and L-theanine alone produced no behavioural effect. The combination also lowered overall tonic alpha power, which the authors interpreted as a more generalised deployment of attentional resources to the visual modality. A 2021 systematic review in Cureus covering five clinical trials reached a compatible conclusion: the pairing improved short-term sustained attention and overall cognition, improved inhibitory control in children with ADHD, and outperformed caffeine alone under psychological stress in adults aged 50–69 — notably, each substance individually sometimes worsened inhibitory control while the combination did not. The authors described the combination as a safe and effective cognitive enhancer while acknowledging the small trial base. So: real randomised human data, consistently favouring the pairing, but on a small number of small studies.",
-        "animal": "Not the primary evidence base for this compound given the availability of controlled human EEG and cognitive-task data.",
+        "human": "Randomised trials support acute anxiolytic and attention effects, with the caffeine combination the most consistently replicated finding. EEG alpha increases are well documented. Effect sizes for theanine alone are modest and some trials are null; the evidence is real but should not be oversold.",
+        "animal": "Animal work establishes glutamate receptor interaction and blood-brain-barrier transport.",
         "level": "rct"
       },
       "pharmacokinetics": {
-        "halfLife": "Not established to a regulatory-label standard in the sources reviewed for this record.",
-        "bioavailability": "Orally absorbed and crosses the blood-brain barrier, which is the basis for its central effects.",
-        "metabolism": "Hydrolysed to glutamate and ethylamine.",
+        "halfLife": "Short — a few hours, consistent with its use as an acute rather than accumulating agent.",
+        "bioavailability": "Well absorbed orally, crossing the blood-brain barrier via the large neutral amino acid transporter. Because that transporter is shared with other large neutral amino acids, a large protein meal taken simultaneously may compete for uptake.",
+        "metabolism": "Hydrolysed to glutamate and ethylamine, principally in the kidney.",
         "elimination": "Renal."
       },
       "dosing": {
-        "rangesFromLiterature": "100–400 mg in typical supplement use. The controlled trial described above used 100 mg with 50 mg caffeine — roughly a 2:1 theanine-to-caffeine ratio, which is a lower absolute dose than most commercial products deliver.",
-        "notes": "Timing is 'as needed' rather than scheduled, since the studied effects are acute rather than accumulating."
+        "rangesFromLiterature": "Trials commonly use roughly 100-250 mg acutely, frequently paired with about 50-100 mg caffeine. A cup of tea supplies far less than the studied doses, so tea drinking is not equivalent to supplementation.",
+        "notes": "Acts acutely rather than requiring loading, so it is taken when needed rather than daily. Taking it on an empty stomach or away from a large protein meal avoids transporter competition. If the goal is specifically to smooth out caffeine, take them together rather than separately."
       },
       "unknowns": [
-        "Whether theanine alone does anything measurable for attention — in the best-controlled trial reviewed here it did not, and the benefit appeared only in combination with caffeine.",
-        "Whether the commonly used 200–400 mg doses outperform the 100 mg dose that carries the actual trial evidence."
+        "Whether chronic daily use confers benefits beyond the acute effect is not established.",
+        "The optimal theanine-to-caffeine ratio is not settled; study ratios vary and head-to-head comparisons are limited.",
+        "Long-term effects of sustained glutamatergic modulation at supplemental doses are uncharacterised."
       ],
-      "safetyNotes": "One of the lowest-risk entries in this database. The main thing worth getting right is expectation-setting rather than safety: buy it as a caffeine modifier, which is what the controlled evidence supports, not as a standalone nootropic.",
+      "safetyNotes": "One of the lower-risk compounds in this library — well tolerated, no established contraindications at customary doses, and no significant drug-metabolism interactions. The realistic expectation is a modest, acute smoothing effect, most reliably in combination with caffeine. Note that magnesium glycinate and glycine also appear in this app's sleep protocol alongside it; there is no pharmacokinetic conflict, but the combined subjective effect is what you will actually experience.",
       "references": [
         {
           "title": "L-theanine and caffeine in combination affect human cognition as evidenced by oscillatory alpha-band activity and attention task performance (Kelly et al., Journal of Nutrition 2008)",
@@ -6319,18 +6894,24 @@
           "title": "The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review (Cureus 2021)",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794723/",
           "type": "review"
+        },
+        {
+          "title": "L-theanine — PubChem Compound Summary (CID 439378)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/439378",
+          "type": "database"
         }
       ],
       "confidence": "medium",
       "tags": [
         "amino-acid",
-        "gaba",
+        "anxiolytic",
         "glutamate",
-        "attention",
-        "caffeine-pairing",
-        "otc"
+        "alpha-waves",
+        "caffeine-synergy",
+        "acute-acting",
+        "tea"
       ],
-      "lastVerified": "2026-08-05"
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "trt",
@@ -7362,6 +7943,156 @@
         "label": "Recurrent uric acid nephrolithiasis"
       },
       {
+        "id": "compound_ashwa",
+        "type": "compound",
+        "label": "Ashwagandha"
+      },
+      {
+        "id": "target_n_hypothalamic_pituitary_adrenal_axis",
+        "type": "target",
+        "label": "Hypothalamic-pituitary-adrenal axis"
+      },
+      {
+        "id": "target_n_gaba_a_receptor_gaba_mimetic_activity",
+        "type": "target",
+        "label": "GABA-A receptor (GABA-mimetic activity)"
+      },
+      {
+        "id": "target_n_nrf2_antioxidant_signalling",
+        "type": "target",
+        "label": "Nrf2 antioxidant signalling"
+      },
+      {
+        "id": "target_n_nf_kb_inflammatory_signalling",
+        "type": "target",
+        "label": "NF-kB inflammatory signalling"
+      },
+      {
+        "id": "target_n_thyroid_hormone_output_see_interactions",
+        "type": "target",
+        "label": "Thyroid hormone output (see interactions)"
+      },
+      {
+        "id": "receptor_n_gaba_a_receptor",
+        "type": "receptor",
+        "label": "GABA-A receptor"
+      },
+      {
+        "id": "pathway_n_hpa_axis_regulation",
+        "type": "pathway",
+        "label": "HPA axis regulation"
+      },
+      {
+        "id": "pathway_n_cortisol_signalling",
+        "type": "pathway",
+        "label": "Cortisol signalling"
+      },
+      {
+        "id": "pathway_n_gabaergic_neurotransmission",
+        "type": "pathway",
+        "label": "GABAergic neurotransmission"
+      },
+      {
+        "id": "pathway_n_inflammatory_signalling",
+        "type": "pathway",
+        "label": "Inflammatory signalling"
+      },
+      {
+        "id": "pathway_n_thyroid_hormone_axis",
+        "type": "pathway",
+        "label": "Thyroid hormone axis"
+      },
+      {
+        "id": "neurotransmitter_n_gaba",
+        "type": "neurotransmitter",
+        "label": "GABA"
+      },
+      {
+        "id": "hormone_n_cortisol_reduced",
+        "type": "hormone",
+        "label": "Cortisol (reduced)"
+      },
+      {
+        "id": "hormone_n_testosterone_increased_in_some_male_trials",
+        "type": "hormone",
+        "label": "Testosterone (increased in some male trials)"
+      },
+      {
+        "id": "hormone_n_thyroid_hormones_t3_and_t4_increased_see_cautions",
+        "type": "hormone",
+        "label": "Thyroid hormones T3 and T4 (increased — see cautions)"
+      },
+      {
+        "id": "hormone_n_dhea_s",
+        "type": "hormone",
+        "label": "DHEA-S"
+      },
+      {
+        "id": "organ_n_adrenal_glands",
+        "type": "organ",
+        "label": "Adrenal glands"
+      },
+      {
+        "id": "organ_n_thyroid",
+        "type": "organ",
+        "label": "Thyroid"
+      },
+      {
+        "id": "organ_n_liver_hepatotoxicity_risk",
+        "type": "organ",
+        "label": "Liver (hepatotoxicity risk)"
+      },
+      {
+        "id": "organ_n_testes",
+        "type": "organ",
+        "label": "Testes"
+      },
+      {
+        "id": "biomarker_n_serum_cortisol",
+        "type": "biomarker",
+        "label": "Serum cortisol"
+      },
+      {
+        "id": "biomarker_n_perceived_stress_scale_scores",
+        "type": "biomarker",
+        "label": "Perceived stress scale scores"
+      },
+      {
+        "id": "biomarker_n_tsh_free_t3_and_free_t4",
+        "type": "biomarker",
+        "label": "TSH, free T3 and free T4"
+      },
+      {
+        "id": "biomarker_n_liver_enzymes_alt_ast_bilirubin",
+        "type": "biomarker",
+        "label": "Liver enzymes (ALT, AST, bilirubin)"
+      },
+      {
+        "id": "biomarker_n_testosterone",
+        "type": "biomarker",
+        "label": "Testosterone"
+      },
+      {
+        "id": "disease_n_chronic_stress",
+        "type": "disease",
+        "label": "Chronic stress"
+      },
+      {
+        "id": "disease_n_anxiety",
+        "type": "disease",
+        "label": "Anxiety"
+      },
+      {
+        "id": "disease_n_insomnia",
+        "type": "disease",
+        "label": "Insomnia"
+      },
+      {
+        "id": "disease_n_subclinical_hypothyroidism_investigational_and_a_double_edged_use",
+        "type": "disease",
+        "label": "Subclinical hypothyroidism (investigational, and a double-edged use)"
+      },
+      {
         "id": "compound_b12",
         "type": "compound",
         "label": "Vitamin B12"
@@ -7452,6 +8183,121 @@
         "label": "Neural tube defect prevention (established indication)"
       },
       {
+        "id": "compound_bacopa",
+        "type": "compound",
+        "label": "Bacopa monnieri"
+      },
+      {
+        "id": "target_n_acetylcholinesterase_inhibition",
+        "type": "target",
+        "label": "Acetylcholinesterase (inhibition)"
+      },
+      {
+        "id": "target_n_hippocampal_synaptic_plasticity",
+        "type": "target",
+        "label": "Hippocampal synaptic plasticity"
+      },
+      {
+        "id": "target_n_bdnf_signalling",
+        "type": "target",
+        "label": "BDNF signalling"
+      },
+      {
+        "id": "target_n_serotonergic_5_ht_signalling",
+        "type": "target",
+        "label": "Serotonergic (5-HT) signalling"
+      },
+      {
+        "id": "target_n_antioxidant_defence_in_neural_tissue",
+        "type": "target",
+        "label": "Antioxidant defence in neural tissue"
+      },
+      {
+        "id": "receptor_n_muscarinic_acetylcholine_receptors_indirect_via_cholinesterase_inhibition",
+        "type": "receptor",
+        "label": "Muscarinic acetylcholine receptors (indirect, via cholinesterase inhibition)"
+      },
+      {
+        "id": "receptor_n_5_ht_receptors",
+        "type": "receptor",
+        "label": "5-HT receptors"
+      },
+      {
+        "id": "pathway_n_cholinergic_neurotransmission",
+        "type": "pathway",
+        "label": "Cholinergic neurotransmission"
+      },
+      {
+        "id": "pathway_n_hippocampal_synaptic_plasticity_and_dendritic_arborisation",
+        "type": "pathway",
+        "label": "Hippocampal synaptic plasticity and dendritic arborisation"
+      },
+      {
+        "id": "pathway_n_bdnf_signalling",
+        "type": "pathway",
+        "label": "BDNF signalling"
+      },
+      {
+        "id": "pathway_n_antioxidant_defence",
+        "type": "pathway",
+        "label": "Antioxidant defence"
+      },
+      {
+        "id": "neurotransmitter_n_serotonin",
+        "type": "neurotransmitter",
+        "label": "Serotonin"
+      },
+      {
+        "id": "hormone_n_thyroid_hormones_t4_increase_reported_in_animal_work_see_interactions",
+        "type": "hormone",
+        "label": "Thyroid hormones (T4 increase reported in animal work — see interactions)"
+      },
+      {
+        "id": "organ_n_brain_particularly_the_hippocampus",
+        "type": "organ",
+        "label": "Brain, particularly the hippocampus"
+      },
+      {
+        "id": "organ_n_thyroid_animal_evidence",
+        "type": "organ",
+        "label": "Thyroid (animal evidence)"
+      },
+      {
+        "id": "organ_n_gut_side_effect_site",
+        "type": "organ",
+        "label": "Gut (side-effect site)"
+      },
+      {
+        "id": "biomarker_n_memory_acquisition_and_retention_tests",
+        "type": "biomarker",
+        "label": "Memory acquisition and retention tests"
+      },
+      {
+        "id": "biomarker_n_delayed_recall_scores",
+        "type": "biomarker",
+        "label": "Delayed recall scores"
+      },
+      {
+        "id": "biomarker_n_thyroid_function_tests_where_relevant",
+        "type": "biomarker",
+        "label": "Thyroid function tests where relevant"
+      },
+      {
+        "id": "disease_n_age_associated_memory_decline",
+        "type": "disease",
+        "label": "Age-associated memory decline"
+      },
+      {
+        "id": "disease_n_anxiety_secondary_evidence",
+        "type": "disease",
+        "label": "Anxiety (secondary evidence)"
+      },
+      {
+        "id": "disease_n_adhd_limited_investigational",
+        "type": "disease",
+        "label": "ADHD (limited, investigational)"
+      },
+      {
         "id": "compound_benzo",
         "type": "compound",
         "label": "Benzodiazepines"
@@ -7462,19 +8308,9 @@
         "label": "GABA-A receptor (benzodiazepine allosteric site)"
       },
       {
-        "id": "receptor_n_gaba_a_receptor",
-        "type": "receptor",
-        "label": "GABA-A receptor"
-      },
-      {
         "id": "pathway_n_gabaergic_inhibitory_neurotransmission",
         "type": "pathway",
         "label": "GABAergic inhibitory neurotransmission"
-      },
-      {
-        "id": "neurotransmitter_n_gaba",
-        "type": "neurotransmitter",
-        "label": "GABA"
       },
       {
         "id": "organ_n_brainstem_respiratory_centres",
@@ -7807,11 +8643,6 @@
         "label": "Bladder"
       },
       {
-        "id": "organ_n_thyroid",
-        "type": "organ",
-        "label": "Thyroid"
-      },
-      {
         "id": "organ_n_tongue",
         "type": "organ",
         "label": "Tongue"
@@ -7975,6 +8806,91 @@
         "id": "disease_n_anthrax_post_exposure_prophylaxis",
         "type": "disease",
         "label": "Anthrax post-exposure prophylaxis"
+      },
+      {
+        "id": "compound_citicol",
+        "type": "compound",
+        "label": "Citicoline"
+      },
+      {
+        "id": "target_n_kennedy_pathway_phosphatidylcholine_synthesis",
+        "type": "target",
+        "label": "Kennedy pathway (phosphatidylcholine synthesis)"
+      },
+      {
+        "id": "target_n_acetylcholine_synthesis_as_choline_donor",
+        "type": "target",
+        "label": "Acetylcholine synthesis (as choline donor)"
+      },
+      {
+        "id": "target_n_uridine_dependent_pyrimidine_metabolism",
+        "type": "target",
+        "label": "Uridine-dependent pyrimidine metabolism"
+      },
+      {
+        "id": "target_n_dopaminergic_signalling_reported_less_well_characterised",
+        "type": "target",
+        "label": "Dopaminergic signalling (reported, less well characterised)"
+      },
+      {
+        "id": "receptor_n_nicotinic_and_muscarinic_acetylcholine_receptors_indirect_via_acetylcholine_availability",
+        "type": "receptor",
+        "label": "Nicotinic and muscarinic acetylcholine receptors (indirect, via acetylcholine availability)"
+      },
+      {
+        "id": "pathway_n_kennedy_pathway_phosphatidylcholine_biosynthesis",
+        "type": "pathway",
+        "label": "Kennedy pathway / phosphatidylcholine biosynthesis"
+      },
+      {
+        "id": "pathway_n_neuronal_membrane_repair",
+        "type": "pathway",
+        "label": "Neuronal membrane repair"
+      },
+      {
+        "id": "pathway_n_pyrimidine_metabolism",
+        "type": "pathway",
+        "label": "Pyrimidine metabolism"
+      },
+      {
+        "id": "neurotransmitter_n_dopamine_reported",
+        "type": "neurotransmitter",
+        "label": "Dopamine (reported)"
+      },
+      {
+        "id": "organ_n_eye_studied_in_glaucoma_and_amblyopia",
+        "type": "organ",
+        "label": "Eye (studied in glaucoma and amblyopia)"
+      },
+      {
+        "id": "biomarker_n_attention_and_processing_speed_tests",
+        "type": "biomarker",
+        "label": "Attention and processing-speed tests"
+      },
+      {
+        "id": "biomarker_n_brain_phosphomonoester_levels_on_mr_spectroscopy_research_setting",
+        "type": "biomarker",
+        "label": "Brain phosphomonoester levels on MR spectroscopy (research setting)"
+      },
+      {
+        "id": "disease_n_ischaemic_stroke_mixed_evidence",
+        "type": "disease",
+        "label": "Ischaemic stroke (mixed evidence)"
+      },
+      {
+        "id": "disease_n_vascular_cognitive_impairment",
+        "type": "disease",
+        "label": "Vascular cognitive impairment"
+      },
+      {
+        "id": "disease_n_age_associated_memory_impairment",
+        "type": "disease",
+        "label": "Age-associated memory impairment"
+      },
+      {
+        "id": "disease_n_glaucoma_investigational",
+        "type": "disease",
+        "label": "Glaucoma (investigational)"
       },
       {
         "id": "compound_clarith",
@@ -8480,11 +9396,6 @@
         "id": "organ_n_pituitary",
         "type": "organ",
         "label": "Pituitary"
-      },
-      {
-        "id": "organ_n_testes",
-        "type": "organ",
-        "label": "Testes"
       },
       {
         "id": "biomarker_n_total_and_free_testosterone",
@@ -9030,11 +9941,6 @@
         "id": "pathway_n_dopaminergic_signalling",
         "type": "pathway",
         "label": "Dopaminergic signalling"
-      },
-      {
-        "id": "neurotransmitter_n_serotonin",
-        "type": "neurotransmitter",
-        "label": "Serotonin"
       },
       {
         "id": "neurotransmitter_n_norepinephrine",
@@ -10097,6 +11003,81 @@
         "label": "Clostridium difficile-associated diarrhoea prevention (strain-specific)"
       },
       {
+        "id": "compound_rhodi",
+        "type": "compound",
+        "label": "Rhodiola rosea"
+      },
+      {
+        "id": "target_n_monoamine_oxidase_inhibition",
+        "type": "target",
+        "label": "Monoamine oxidase (inhibition)"
+      },
+      {
+        "id": "target_n_monoamine_transporters",
+        "type": "target",
+        "label": "Monoamine transporters"
+      },
+      {
+        "id": "target_n_hpa_axis_stress_response",
+        "type": "target",
+        "label": "HPA axis stress response"
+      },
+      {
+        "id": "target_n_ampk_and_cellular_energy_metabolism",
+        "type": "target",
+        "label": "AMPK and cellular energy metabolism"
+      },
+      {
+        "id": "target_n_heat_shock_proteins",
+        "type": "target",
+        "label": "Heat shock proteins"
+      },
+      {
+        "id": "pathway_n_monoamine_neurotransmission",
+        "type": "pathway",
+        "label": "Monoamine neurotransmission"
+      },
+      {
+        "id": "pathway_n_cellular_stress_response",
+        "type": "pathway",
+        "label": "Cellular stress response"
+      },
+      {
+        "id": "pathway_n_cellular_energy_metabolism",
+        "type": "pathway",
+        "label": "Cellular energy metabolism"
+      },
+      {
+        "id": "hormone_n_cortisol_attenuated_stress_response",
+        "type": "hormone",
+        "label": "Cortisol (attenuated stress response)"
+      },
+      {
+        "id": "biomarker_n_fatigue_scales",
+        "type": "biomarker",
+        "label": "Fatigue scales"
+      },
+      {
+        "id": "biomarker_n_salivary_cortisol_awakening_response",
+        "type": "biomarker",
+        "label": "Salivary cortisol awakening response"
+      },
+      {
+        "id": "biomarker_n_perceived_stress_scores",
+        "type": "biomarker",
+        "label": "Perceived stress scores"
+      },
+      {
+        "id": "disease_n_stress_related_fatigue_and_burnout",
+        "type": "disease",
+        "label": "Stress-related fatigue and burnout"
+      },
+      {
+        "id": "disease_n_mild_depressive_symptoms_investigational",
+        "type": "disease",
+        "label": "Mild depressive symptoms (investigational)"
+      },
+      {
         "id": "compound_seleg",
         "type": "compound",
         "label": "Selegiline"
@@ -10190,11 +11171,6 @@
         "id": "target_n_pi3k_akt_pathway",
         "type": "target",
         "label": "PI3K/Akt pathway"
-      },
-      {
-        "id": "pathway_n_bdnf_signalling",
-        "type": "pathway",
-        "label": "BDNF signalling"
       },
       {
         "id": "pathway_n_mapk_erk",
@@ -10572,29 +11548,84 @@
         "label": "L-theanine"
       },
       {
-        "id": "target_n_glutamatergic_signalling_glutamate_glutamine_analogue",
+        "id": "target_n_ionotropic_glutamate_receptors_weak_antagonism",
         "type": "target",
-        "label": "Glutamatergic signalling (glutamate/glutamine analogue)"
+        "label": "Ionotropic glutamate receptors (weak antagonism)"
       },
       {
-        "id": "target_n_gabaergic_tone",
+        "id": "target_n_glutamine_transporters",
         "type": "target",
-        "label": "GABAergic tone"
+        "label": "Glutamine transporters"
       },
       {
-        "id": "target_n_cortical_alpha_band_oscillatory_activity",
+        "id": "target_n_ampa_and_kainate_receptors",
         "type": "target",
-        "label": "Cortical alpha-band oscillatory activity"
+        "label": "AMPA and kainate receptors"
       },
       {
-        "id": "pathway_n_glutamate_gaba_balance",
+        "id": "target_n_alpha_wave_cortical_activity",
+        "type": "target",
+        "label": "Alpha-wave cortical activity"
+      },
+      {
+        "id": "receptor_n_nmda_receptor_weak",
+        "type": "receptor",
+        "label": "NMDA receptor (weak)"
+      },
+      {
+        "id": "receptor_n_kainate_receptor",
+        "type": "receptor",
+        "label": "Kainate receptor"
+      },
+      {
+        "id": "pathway_n_glutamatergic_neurotransmission",
         "type": "pathway",
-        "label": "Glutamate/GABA balance"
+        "label": "Glutamatergic neurotransmission"
       },
       {
-        "id": "pathway_n_cortical_alpha_band_oscillatory_activity",
+        "id": "pathway_n_gabaergic_tone_indirect",
         "type": "pathway",
-        "label": "Cortical alpha-band oscillatory activity"
+        "label": "GABAergic tone (indirect)"
+      },
+      {
+        "id": "pathway_n_cortical_alpha_oscillation",
+        "type": "pathway",
+        "label": "Cortical alpha oscillation"
+      },
+      {
+        "id": "hormone_n_cortisol_attenuated_acute_stress_response_in_some_trials",
+        "type": "hormone",
+        "label": "Cortisol (attenuated acute stress response in some trials)"
+      },
+      {
+        "id": "biomarker_n_eeg_alpha_power",
+        "type": "biomarker",
+        "label": "EEG alpha power"
+      },
+      {
+        "id": "biomarker_n_salivary_cortisol",
+        "type": "biomarker",
+        "label": "Salivary cortisol"
+      },
+      {
+        "id": "biomarker_n_blood_pressure_under_acute_stress",
+        "type": "biomarker",
+        "label": "Blood pressure under acute stress"
+      },
+      {
+        "id": "biomarker_n_subjective_anxiety_scales",
+        "type": "biomarker",
+        "label": "Subjective anxiety scales"
+      },
+      {
+        "id": "disease_n_acute_stress_and_situational_anxiety",
+        "type": "disease",
+        "label": "Acute stress and situational anxiety"
+      },
+      {
+        "id": "disease_n_caffeine_induced_jitteriness",
+        "type": "disease",
+        "label": "Caffeine-induced jitteriness"
       },
       {
         "id": "compound_trt",
@@ -11259,6 +12290,156 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_ashwa",
+        "to": "target_n_hypothalamic_pituitary_adrenal_axis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "target_n_gaba_a_receptor_gaba_mimetic_activity",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "target_n_nrf2_antioxidant_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "target_n_nf_kb_inflammatory_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "target_n_thyroid_hormone_output_see_interactions",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "receptor_n_gaba_a_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "pathway_n_hpa_axis_regulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "pathway_n_cortisol_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "pathway_n_gabaergic_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "pathway_n_inflammatory_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "pathway_n_thyroid_hormone_axis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "neurotransmitter_n_gaba",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "hormone_n_cortisol_reduced",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "hormone_n_testosterone_increased_in_some_male_trials",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "hormone_n_thyroid_hormones_t3_and_t4_increased_see_cautions",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "hormone_n_dhea_s",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "organ_n_adrenal_glands",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "organ_n_thyroid",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "organ_n_liver_hepatotoxicity_risk",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "organ_n_testes",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "biomarker_n_serum_cortisol",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "biomarker_n_perceived_stress_scale_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "biomarker_n_tsh_free_t3_and_free_t4",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "biomarker_n_liver_enzymes_alt_ast_bilirubin",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "biomarker_n_testosterone",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "disease_n_chronic_stress",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "disease_n_anxiety",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "disease_n_insomnia",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_ashwa",
+        "to": "disease_n_subclinical_hypothyroidism_investigational_and_a_double_edged_use",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_b12",
         "to": "target_n_methionine_synthase_cofactor",
         "type": "affects_target"
@@ -11351,6 +12532,126 @@
       {
         "from": "compound_b9",
         "to": "disease_n_neural_tube_defect_prevention_established_indication",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "target_n_acetylcholinesterase_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "target_n_hippocampal_synaptic_plasticity",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "target_n_bdnf_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "target_n_serotonergic_5_ht_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "target_n_antioxidant_defence_in_neural_tissue",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "receptor_n_muscarinic_acetylcholine_receptors_indirect_via_cholinesterase_inhibition",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "receptor_n_5_ht_receptors",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "pathway_n_cholinergic_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "pathway_n_hippocampal_synaptic_plasticity_and_dendritic_arborisation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "pathway_n_bdnf_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "pathway_n_antioxidant_defence",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "neurotransmitter_n_acetylcholine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "neurotransmitter_n_serotonin",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "neurotransmitter_n_gaba",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "hormone_n_thyroid_hormones_t4_increase_reported_in_animal_work_see_interactions",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "organ_n_brain_particularly_the_hippocampus",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "organ_n_thyroid_animal_evidence",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "organ_n_gut_side_effect_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "biomarker_n_memory_acquisition_and_retention_tests",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "biomarker_n_delayed_recall_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "biomarker_n_thyroid_function_tests_where_relevant",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "disease_n_age_associated_memory_decline",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "disease_n_anxiety_secondary_evidence",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_bacopa",
+        "to": "disease_n_adhd_limited_investigational",
         "type": "affects_disease"
       },
       {
@@ -11886,6 +13187,106 @@
       {
         "from": "compound_cipro",
         "to": "disease_n_anthrax_post_exposure_prophylaxis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "target_n_kennedy_pathway_phosphatidylcholine_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "target_n_acetylcholine_synthesis_as_choline_donor",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "target_n_uridine_dependent_pyrimidine_metabolism",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "target_n_dopaminergic_signalling_reported_less_well_characterised",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "receptor_n_nicotinic_and_muscarinic_acetylcholine_receptors_indirect_via_acetylcholine_availability",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "pathway_n_kennedy_pathway_phosphatidylcholine_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "pathway_n_cholinergic_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "pathway_n_neuronal_membrane_repair",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "pathway_n_pyrimidine_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "neurotransmitter_n_acetylcholine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "neurotransmitter_n_dopamine_reported",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "organ_n_eye_studied_in_glaucoma_and_amblyopia",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "biomarker_n_attention_and_processing_speed_tests",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "biomarker_n_brain_phosphomonoester_levels_on_mr_spectroscopy_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "disease_n_ischaemic_stroke_mixed_evidence",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "disease_n_vascular_cognitive_impairment",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "disease_n_age_associated_memory_impairment",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_citicol",
+        "to": "disease_n_glaucoma_investigational",
         "type": "affects_disease"
       },
       {
@@ -14319,6 +15720,111 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_rhodi",
+        "to": "target_n_monoamine_oxidase_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "target_n_monoamine_transporters",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "target_n_hpa_axis_stress_response",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "target_n_ampk_and_cellular_energy_metabolism",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "target_n_heat_shock_proteins",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "pathway_n_monoamine_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "pathway_n_hpa_axis_regulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "pathway_n_cellular_stress_response",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "pathway_n_cellular_energy_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "neurotransmitter_n_serotonin",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "neurotransmitter_n_dopamine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "neurotransmitter_n_norepinephrine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "hormone_n_cortisol_attenuated_stress_response",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "organ_n_adrenal_glands",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "biomarker_n_fatigue_scales",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "biomarker_n_salivary_cortisol_awakening_response",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "biomarker_n_perceived_stress_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "disease_n_stress_related_fatigue_and_burnout",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_rhodi",
+        "to": "disease_n_mild_depressive_symptoms_investigational",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_seleg",
         "to": "target_n_monoamine_oxidase_b_mao_b",
         "type": "affects_target"
@@ -14955,32 +16461,57 @@
       },
       {
         "from": "compound_thean",
-        "to": "target_n_glutamatergic_signalling_glutamate_glutamine_analogue",
+        "to": "target_n_ionotropic_glutamate_receptors_weak_antagonism",
         "type": "affects_target"
       },
       {
         "from": "compound_thean",
-        "to": "target_n_gabaergic_tone",
+        "to": "target_n_glutamine_transporters",
         "type": "affects_target"
       },
       {
         "from": "compound_thean",
-        "to": "target_n_cortical_alpha_band_oscillatory_activity",
+        "to": "target_n_ampa_and_kainate_receptors",
         "type": "affects_target"
       },
       {
         "from": "compound_thean",
-        "to": "pathway_n_glutamate_gaba_balance",
+        "to": "target_n_alpha_wave_cortical_activity",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_thean",
+        "to": "receptor_n_nmda_receptor_weak",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_thean",
+        "to": "receptor_n_ampa_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_thean",
+        "to": "receptor_n_kainate_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_thean",
+        "to": "pathway_n_glutamatergic_neurotransmission",
         "type": "affects_pathway"
       },
       {
         "from": "compound_thean",
-        "to": "pathway_n_cortical_alpha_band_oscillatory_activity",
+        "to": "pathway_n_gabaergic_tone_indirect",
         "type": "affects_pathway"
       },
       {
         "from": "compound_thean",
-        "to": "neurotransmitter_n_glutamate",
+        "to": "pathway_n_cortical_alpha_oscillation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_thean",
+        "to": "neurotransmitter_n_glutamate_antagonised",
         "type": "affects_neurotransmitter"
       },
       {
@@ -14990,8 +16521,53 @@
       },
       {
         "from": "compound_thean",
+        "to": "neurotransmitter_n_dopamine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_thean",
+        "to": "neurotransmitter_n_serotonin",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_thean",
+        "to": "hormone_n_cortisol_attenuated_acute_stress_response_in_some_trials",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_thean",
         "to": "organ_n_brain",
         "type": "affects_organ"
+      },
+      {
+        "from": "compound_thean",
+        "to": "biomarker_n_eeg_alpha_power",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_thean",
+        "to": "biomarker_n_salivary_cortisol",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_thean",
+        "to": "biomarker_n_blood_pressure_under_acute_stress",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_thean",
+        "to": "biomarker_n_subjective_anxiety_scales",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_thean",
+        "to": "disease_n_acute_stress_and_situational_anxiety",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_thean",
+        "to": "disease_n_caffeine_induced_jitteriness",
+        "type": "affects_disease"
       },
       {
         "from": "compound_trt",
@@ -15662,6 +17238,11 @@
       "haystack": "allopurinol | zyloprim | aloprim | xanthine oxidase inhibitor (urate-lowering) | gout | urate-lowering | xanthine-oxidase | thiopurine-interaction | hla-b5801 | hypersensitivity | critical-interaction | xanthine oxidase | purine salvage pathway (indirect) | purine catabolism | uric acid synthesis | gout | tumour lysis syndrome prophylaxis | recurrent uric acid nephrolithiasis"
     },
     {
+      "id": "ashwa",
+      "name": "Ashwagandha",
+      "haystack": "ashwagandha | withania somnifera | indian ginseng | ksm-66 | sensoril | adaptogenic botanical (solanaceae root extract); withanolide-containing | adaptogen | botanical | hpa-axis | cortisol | gaba | thyroid-interaction | hepatotoxicity | pregnancy-contraindicated | hypothalamic-pituitary-adrenal axis | gaba-a receptor (gaba-mimetic activity) | nrf2 antioxidant signalling | nf-kb inflammatory signalling | thyroid hormone output (see interactions) | gaba-a receptor | hpa axis regulation | cortisol signalling | gabaergic neurotransmission | inflammatory signalling | thyroid hormone axis | gaba | cortisol (reduced) | testosterone (increased in some male trials) | thyroid hormones t3 and t4 (increased — see cautions) | dhea-s | chronic stress | anxiety | insomnia | subclinical hypothyroidism (investigational, and a double-edged use)"
+    },
+    {
       "id": "b12",
       "name": "Vitamin B12",
       "haystack": "vitamin b12 | methylcobalamin | hydroxocobalamin | cobalamin (essential vitamin) | vitamin | cobalamin | methylation | deficiency-risk-groups | otc | methionine synthase (cofactor) | methylmalonyl-coa mutase (cofactor) | homocysteine remethylation | propionate metabolism | b12 deficiency (pernicious anaemia and other causes)"
@@ -15670,6 +17251,11 @@
       "id": "b9",
       "name": "Methylfolate (B9)",
       "haystack": "methylfolate (b9) | l-5-mthf | active folate (vitamin b9) form | vitamin | folate | methylation | methotrexate-interaction | otc | methionine synthase (methyl donor substrate) | homocysteine remethylation (methionine cycle) | one-carbon metabolism | neural tube defect prevention (established indication)"
+    },
+    {
+      "id": "bacopa",
+      "name": "Bacopa monnieri",
+      "haystack": "bacopa monnieri | brahmi | water hyssop | cdri 08 | bacomind | nootropic botanical (plantaginaceae whole-plant extract); bacoside-containing | nootropic | botanical | memory | cholinergic | acetylcholinesterase | chronic-dosing | gi-tolerance | thyroid-theoretical | acetylcholinesterase (inhibition) | hippocampal synaptic plasticity | bdnf signalling | serotonergic (5-ht) signalling | antioxidant defence in neural tissue | muscarinic acetylcholine receptors (indirect, via cholinesterase inhibition) | 5-ht receptors | cholinergic neurotransmission | hippocampal synaptic plasticity and dendritic arborisation | bdnf signalling | antioxidant defence | acetylcholine | serotonin | gaba | thyroid hormones (t4 increase reported in animal work — see interactions) | age-associated memory decline | anxiety (secondary evidence) | adhd (limited, investigational)"
     },
     {
       "id": "benzo",
@@ -15705,6 +17291,11 @@
       "id": "cipro",
       "name": "Ciprofloxacin",
       "haystack": "ciprofloxacin | cipro | fluoroquinolone antibiotic; cyp1a2 inhibitor | antibiotic | fluoroquinolone | cyp1a2-inhibitor | chelation | tendon-rupture | boxed-warning | qt-prolongation | supplement-timing | bacterial dna gyrase | bacterial topoisomerase iv | cyp1a2 (inhibition) | gaba-a receptor (antagonism, underlying cns effects) | herg potassium channel (qt effect) | gaba-a receptor (antagonist activity contributing to seizure risk) | bacterial dna replication | cyp1a2-mediated drug metabolism | collagen and tendon matrix (adverse effect) | cardiac repolarisation (qt interval) | gaba (antagonised) | urinary tract infection | complicated intra-abdominal infection | bone and joint infection | certain respiratory and gastrointestinal infections | anthrax post-exposure prophylaxis"
+    },
+    {
+      "id": "citicol",
+      "name": "Citicoline",
+      "haystack": "citicoline | cdp-choline | cytidine 5'-diphosphocholine | cognizin | cholinergic precursor and membrane phospholipid intermediate (nucleotide) | nootropic | cholinergic | choline-donor | kennedy-pathway | membrane-synthesis | stroke | cholinergic-load | kennedy pathway (phosphatidylcholine synthesis) | acetylcholine synthesis (as choline donor) | uridine-dependent pyrimidine metabolism | dopaminergic signalling (reported, less well characterised) | nicotinic and muscarinic acetylcholine receptors (indirect, via acetylcholine availability) | kennedy pathway / phosphatidylcholine biosynthesis | cholinergic neurotransmission | neuronal membrane repair | pyrimidine metabolism | acetylcholine | dopamine (reported) | ischaemic stroke (mixed evidence) | vascular cognitive impairment | age-associated memory impairment | glaucoma (investigational)"
     },
     {
       "id": "clarith",
@@ -15882,6 +17473,11 @@
       "haystack": "probiotics | multi-strain | category: live microorganism supplements (not a single pharmacological agent) | gut-microbiome | strain-specific | not-a-single-compound | otc | gut microbiota modulation | immune/mucosal barrier signalling | antibiotic-associated diarrhoea (strain-specific) | clostridium difficile-associated diarrhoea prevention (strain-specific)"
     },
     {
+      "id": "rhodi",
+      "name": "Rhodiola rosea",
+      "haystack": "rhodiola rosea | golden root | arctic root | shr-5 | adaptogenic botanical (crassulaceae root extract); rosavin- and salidroside-containing | adaptogen | botanical | fatigue | monoamine | mao-inhibition-theoretical | morning-dosing | quality-variable | monoamine oxidase (inhibition) | monoamine transporters | hpa axis stress response | ampk and cellular energy metabolism | heat shock proteins | monoamine neurotransmission | hpa axis regulation | cellular stress response | cellular energy metabolism | serotonin | dopamine | norepinephrine | cortisol (attenuated stress response) | stress-related fatigue and burnout | mild depressive symptoms (investigational)"
+    },
+    {
       "id": "seleg",
       "name": "Selegiline",
       "haystack": "selegiline | l-deprenyl | emsam patch | monoamine oxidase-b (mao-b) inhibitor | maoi | parkinsons | dopamine | serotonin-syndrome-risk | monoamine oxidase-b (mao-b) | monoamine oxidase-a (mao-a, dose-dependent) | dopamine reuptake transporter | dopaminergic signalling | monoamine oxidase metabolism | dopamine | serotonin (via mao-a at higher exposure) | norepinephrine (via mao-a at higher exposure) | parkinson's disease | major depressive disorder (transdermal)"
@@ -15934,7 +17530,7 @@
     {
       "id": "thean",
       "name": "L-theanine",
-      "haystack": "l-theanine | n-ethyl-l-glutamine | non-protein amino acid (glutamine/glutamate analogue) found in tea | amino-acid | gaba | glutamate | attention | caffeine-pairing | otc | glutamatergic signalling (glutamate/glutamine analogue) | gabaergic tone | cortical alpha-band oscillatory activity | glutamate/gaba balance | cortical alpha-band oscillatory activity | glutamate | gaba"
+      "haystack": "l-theanine | theanine | n-ethyl-l-glutamine | suntheanine | non-protein amino acid (glutamine analogue); anxiolytic without sedation | amino-acid | anxiolytic | glutamate | alpha-waves | caffeine-synergy | acute-acting | tea | ionotropic glutamate receptors (weak antagonism) | glutamine transporters | ampa and kainate receptors | alpha-wave cortical activity | nmda receptor (weak) | ampa receptor | kainate receptor | glutamatergic neurotransmission | gabaergic tone (indirect) | cortical alpha oscillation | glutamate (antagonised) | gaba | dopamine | serotonin | cortisol (attenuated acute stress response in some trials) | acute stress and situational anxiety | caffeine-induced jitteriness"
     },
     {
       "id": "trt",

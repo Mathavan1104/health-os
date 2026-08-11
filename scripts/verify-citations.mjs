@@ -56,18 +56,66 @@ function classify(status, finalUrl){
   return 'dead';
 }
 
-async function check(url){
+/* ── topic match ────────────────────────────────────────────────────────
+   A 200 proves a page EXISTS. It does not prove the page is the one being
+   cited, and those are very different things when identifiers are written
+   from memory: a plausible-looking NCBI Bookshelf id or PMID resolves
+   perfectly well to somebody else's paper. Three citations in this corpus
+   were caught that way — an id cited for Rhodiola resolved to a monograph
+   on corticosteroids, one cited for Bacopa to an atlas of health care, and
+   a PMID cited for the citicoline stroke trial to a melanoma paper. Every
+   one returned 200 and passed the old check.
+
+   So: fetch the title and require the compound to be named in it. This is
+   deliberately a WEAK signal reported as "suspect" rather than "dead" —
+   a legitimate source can carry a title that never names the compound
+   (a class review, a guideline). It flags for human judgement instead of
+   deleting, which matters because --fix removes what it condemns. */
+function topicTerms(rec){
+  const terms = [rec.name, ...(rec.aliases || [])]
+    .filter(Boolean)
+    .flatMap(t => [t, t.split(/[\s(,-]/)[0]])       // "Bacopa monnieri" -> also "Bacopa"
+    .map(t => t.toLowerCase().trim())
+    .filter(t => t.length >= 4);                     // drop noise like "Gly", "Mg"
+  return [...new Set(terms)];
+}
+
+/* Titles carrying a bot challenge are not evidence about the topic either
+   way — they mean the page was never seen. Treated as inconclusive, the
+   same as an HTTP-level block. */
+const CHALLENGE_TITLE = /recaptcha|checking your browser|just a moment|are you a robot|access denied|attention required/i;
+
+function titleMatches(title, terms){
+  if (!title) return null;                           // no title recovered — unknown, not a failure
+  if (CHALLENGE_TITLE.test(title)) return null;      // bot wall, not an off-topic page
+  const t = title.toLowerCase();
+  // Match on a singular stem so "Benzodiazepines" still matches a title
+  // reading "benzodiazepine drug class". Plural mismatch is the single most
+  // common way a correct citation would otherwise be flagged.
+  return terms.some(term => {
+    const stem = term.replace(/s$/, '');
+    return t.includes(term) || (stem.length >= 5 && t.includes(stem));
+  });
+}
+
+async function check(url, terms){
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  const UA = 'Mozilla/5.0 (compatible; HealthOS-citation-check/1.0)';
   try {
-    // HEAD first (cheap); some servers reject HEAD, so fall back to a ranged GET
-    let res = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: ctrl.signal,
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HealthOS-citation-check/1.0)' } });
-    if (res.status === 405 || res.status === 501){
-      res = await fetch(url, { method: 'GET', redirect: 'follow', signal: ctrl.signal,
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HealthOS-citation-check/1.0)', Range: 'bytes=0-2048' } });
+    /* GET rather than HEAD now: the topic check needs the <title>, and a
+       HEAD response has no body to read it from. Range-limited so this
+       stays nearly as cheap as the HEAD it replaces. */
+    const res = await fetch(url, { method: 'GET', redirect: 'follow', signal: ctrl.signal,
+      headers: { 'User-Agent': UA, Range: 'bytes=0-8192' } });
+    const verdict = classify(res.status, res.url);
+    let title = null, topic = null;
+    if (verdict === 'ok'){
+      const html = await res.text().catch(() => '');
+      title = (html.match(/<title[^>]*>([^<]{0,200})/i) || [, ''])[1].replace(/\s+/g, ' ').trim() || null;
+      topic = titleMatches(title, terms);
     }
-    return { status: res.status, verdict: classify(res.status, res.url), finalUrl: res.url };
+    return { status: res.status, verdict, finalUrl: res.url, title, topic };
   } catch (e) {
     return { status: 0, verdict: e.name === 'AbortError' ? 'timeout' : 'dead', error: e.message };
   } finally { clearTimeout(timer); }
@@ -77,6 +125,7 @@ async function main(){
   const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json'));
   const totals = { ok: 0, blocked: 0, dead: 0, timeout: 0 };
   const problems = [];
+  const suspects = [];
   let withRefs = 0, withoutRefs = [];
 
   for (const file of files){
@@ -87,10 +136,20 @@ async function main(){
     withRefs++;
     const keep = [];
     for (const ref of refs){
-      const r = await check(ref.url);
+      const r = await check(ref.url, topicTerms(rec));
       totals[r.verdict] = (totals[r.verdict] || 0) + 1;
       const line = `${rec.id.padEnd(10)} ${String(r.status).padEnd(4)} ${r.verdict.padEnd(8)} ${ref.url}`;
-      if (r.verdict === 'ok') { console.log('  ok   ' + line); keep.push(ref); }
+      if (r.verdict === 'ok') {
+        if (r.topic === false){
+          // Resolves fine, but the page is about something else entirely.
+          suspects.push({ id: rec.id, url: ref.url, title: r.title });
+          console.log('  SUSPECT ' + line);
+          console.log('           page title: ' + r.title);
+        } else {
+          console.log('  ok   ' + line);
+        }
+        keep.push(ref);   // never auto-remove on a weak signal
+      }
       else {
         console.log('  ' + (r.verdict === 'dead' ? 'DEAD ' : 'warn ') + line);
         problems.push({ id: rec.id, url: ref.url, title: ref.title, ...r });
@@ -118,6 +177,15 @@ async function main(){
   console.log(`URLs blocked by publisher (kept, inconclusive) : ${totals.blocked || 0}`);
   console.log(`URLs timed out (kept)   : ${totals.timeout || 0}`);
   console.log(`URLs DEAD               : ${totals.dead || 0}${FIX ? ' (removed)' : ' (run with --fix to remove)'}`);
+  console.log(`URLs resolving off-topic: ${suspects.length}${suspects.length ? ' (SUSPECT — check by hand; never auto-removed)' : ''}`);
+  if (suspects.length){
+    console.log('\nSuspect URLs — these resolve, but the page title never names the compound.');
+    console.log('A wrong-but-valid identifier looks exactly like this, so check each one:');
+    for (const s of suspects){
+      console.log(`  ${s.id.padEnd(10)} ${s.url}`);
+      console.log(`             -> ${s.title}`);
+    }
+  }
   if (problems.length){
     console.log('\nProblem URLs:');
     for (const p of problems) console.log(`  [${p.verdict}] ${p.id}: ${p.url}`);

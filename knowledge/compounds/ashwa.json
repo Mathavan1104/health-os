@@ -1,0 +1,146 @@
+{
+  "id": "ashwa",
+  "name": "Ashwagandha",
+  "aliases": [
+    "Withania somnifera",
+    "Indian ginseng",
+    "KSM-66",
+    "Sensoril"
+  ],
+  "libraryRef": "ashwa",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A whole-plant root extract, not a single chemical entity, so no single PubChem CID applies. Its characterised constituents are the withanolides (withaferin A, withanolide A and others), which do have individual CIDs, but extract products are standardised to total withanolide content rather than to any one molecule — and the ratio between constituents differs between extracts, which is precisely why trial results are not automatically transferable between products."
+  },
+  "class": "Adaptogenic botanical (Solanaceae root extract); withanolide-containing",
+  "status": "otc",
+  "researchStatus": "The most studied adaptogen, with multiple randomised placebo-controlled trials for stress and anxiety showing consistent direction of effect. Two important caveats: many trials are small, industry-funded and use one specific standardised extract, and there are documented cases of hepatotoxicity that have prompted regulatory warnings in several countries.",
+  "mechanism": "Not fully resolved, which is the honest position. The best-supported account is modulation of the hypothalamic-pituitary-adrenal axis, with trials consistently showing reduced serum cortisol — the mechanistic basis of the adaptogen framing. Withanolides also show GABAergic activity at GABA-A receptors, which likely contributes to the anxiolytic and sleep effects, plus antioxidant and anti-inflammatory activity. It is NOT a single-target compound and should not be described as one.",
+  "targets": {
+    "primary": [
+      "Hypothalamic-pituitary-adrenal axis",
+      "GABA-A receptor (GABA-mimetic activity)"
+    ],
+    "secondary": [
+      "Nrf2 antioxidant signalling",
+      "NF-kB inflammatory signalling",
+      "Thyroid hormone output (see interactions)"
+    ]
+  },
+  "receptors": [
+    "GABA-A receptor"
+  ],
+  "pathways": [
+    "HPA axis regulation",
+    "Cortisol signalling",
+    "GABAergic neurotransmission",
+    "Inflammatory signalling",
+    "Thyroid hormone axis"
+  ],
+  "neurotransmitters": [
+    "GABA"
+  ],
+  "hormones": [
+    "Cortisol (reduced)",
+    "Testosterone (increased in some male trials)",
+    "Thyroid hormones T3 and T4 (increased — see cautions)",
+    "DHEA-S"
+  ],
+  "organs": [
+    "Adrenal glands",
+    "Brain",
+    "Thyroid",
+    "Liver (hepatotoxicity risk)",
+    "Testes"
+  ],
+  "biomarkers": [
+    "Serum cortisol",
+    "Perceived stress scale scores",
+    "TSH, free T3 and free T4",
+    "Liver enzymes (ALT, AST, bilirubin)",
+    "Testosterone"
+  ],
+  "diseases": [
+    "Chronic stress",
+    "Anxiety",
+    "Insomnia",
+    "Subclinical hypothyroidism (investigational, and a double-edged use)"
+  ],
+  "effects": {
+    "expected": [
+      "Reduced perceived stress and serum cortisol",
+      "Improved sleep quality",
+      "Modest anxiolytic effect",
+      "Small increases in testosterone and strength outcomes in some male resistance-training trials"
+    ],
+    "sideEffects": [
+      "Gastrointestinal upset and nausea",
+      "Drowsiness",
+      "HEPATOTOXICITY — rare but documented, including cases requiring hospitalisation",
+      "Thyrotoxicosis in susceptible individuals",
+      "Vivid dreams"
+    ]
+  },
+  "contraindications": [
+    "Pregnancy — traditionally regarded as abortifacient and not established as safe",
+    "Hyperthyroidism or thyrotoxicosis",
+    "Active liver disease",
+    "Autoimmune conditions warrant caution given immunostimulant activity",
+    "Nightshade (Solanaceae) sensitivity"
+  ],
+  "interactions": [
+    "THYROID IS THE INTERACTION THIS APP SHOULD SURFACE FIRST. Ashwagandha raises T3 and T4 in multiple trials. In someone on levothyroxine that is ADDITIVE to their replacement dose and has produced thyrotoxicosis; in someone with subclinical hypothyroidism it may be the desired effect. Same pharmacology, opposite clinical meaning depending on thyroid status — which is why it cannot be given a blanket safety rating.",
+    "HEPATOTOXICITY is the second headline. Case reports and regulatory advisories describe liver injury, and combining with other hepatotoxic agents or alcohol compounds the risk. Onset is typically weeks to months into use, so it is easily missed.",
+    "Sedatives, benzodiazepines, z-drugs and alcohol: additive sedation via the GABAergic mechanism.",
+    "Immunosuppressants: ashwagandha has immunostimulant activity and may oppose them — relevant to transplant recipients and autoimmune treatment.",
+    "Antidiabetic agents: may lower blood glucose additively.",
+    "Antihypertensives: possible additive blood-pressure reduction.",
+    "Thyroid medication timing aside, the direction of effect matters more than the timing here — this is a pharmacodynamic interaction, not an absorption one."
+  ],
+  "evidence": {
+    "human": "Multiple randomised placebo-controlled trials support reduced perceived stress and serum cortisol, with improvements in sleep and anxiety measures. Effects on testosterone and strength appear in some male trials. The literature is dominated by small studies of specific standardised extracts, frequently with industry funding, so effect sizes should be read cautiously. Hepatotoxicity is documented in case reports and has prompted regulatory warnings.",
+    "animal": "Extensive animal work on HPA modulation, GABAergic activity and antioxidant effects, which is where much of the mechanistic account originates.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised for the whole extract — a multi-constituent botanical does not have a single elimination curve, and published pharmacokinetics exist mainly for isolated withanolides.",
+    "bioavailability": "Variable and extract-dependent. Withanolide content and ratio differ between products, which is the main reason results from one branded extract should not be assumed to transfer to another.",
+    "metabolism": "Hepatic; poorly characterised for the extract as a whole.",
+    "elimination": "Not well characterised."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 300-600 mg/day of a root extract standardised to a stated withanolide percentage. The standardisation figure matters more than the milligram figure — 600 mg of a weakly standardised extract is not equivalent to 600 mg of a concentrated one.",
+    "notes": "Effects on stress build over weeks rather than acting acutely. Because of the hepatotoxicity signal, periodic liver enzymes are reasonable with sustained use, and any jaundice, dark urine, right-upper-quadrant pain or unexplained fatigue warrants stopping and seeking medical review. Anyone on thyroid medication should treat this as a drug that affects their thyroid dose, not as a neutral supplement."
+  },
+  "unknowns": [
+    "The mechanism of the hepatotoxicity is not established, and no way to predict susceptibility exists.",
+    "Whether benefits persist with long-term continuous use, or whether tolerance develops, is not characterised.",
+    "How much of the trial evidence generalises beyond the specific branded extracts studied is genuinely unclear.",
+    "Long-term safety data beyond a few months is limited."
+  ],
+  "safetyNotes": "Two things separate this from a low-risk supplement. First, the thyroid effect is real and additive to thyroid medication — given this app is built around a thyroid-centred profile, that is the interaction to take seriously rather than treat as theoretical. Second, hepatotoxicity is documented well enough to have triggered regulatory warnings; it is rare, but it is not hypothetical, and its delayed onset makes it easy to attribute to something else. Not for use in pregnancy.",
+  "references": [
+    {
+      "title": "Ashwagandha — LiverTox: Clinical and Research Information on Drug-Induced Liver Injury (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+      "type": "review"
+    },
+    {
+      "title": "Enhancing healthspan with Ashwagandha (Withania somnifera): a comprehensive review (Biogerontology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40921883/",
+      "type": "review"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "adaptogen",
+    "botanical",
+    "hpa-axis",
+    "cortisol",
+    "gaba",
+    "thyroid-interaction",
+    "hepatotoxicity",
+    "pregnancy-contraindicated"
+  ],
+  "lastVerified": "2026-08-11"
+}
