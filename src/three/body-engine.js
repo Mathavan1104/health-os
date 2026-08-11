@@ -21,11 +21,12 @@
    ========================================================================== */
 import {
   Scene, PerspectiveCamera, WebGLRenderer, Color, Fog, Group, Mesh,
-  MeshStandardMaterial, MeshBasicMaterial, SphereGeometry, CapsuleGeometry,
+  MeshStandardMaterial, MeshPhysicalMaterial, MeshBasicMaterial, SphereGeometry, CapsuleGeometry,
   LatheGeometry, BoxGeometry, TorusGeometry, Vector2, Vector3, Raycaster,
   AmbientLight, DirectionalLight, PointLight, HemisphereLight,
   BufferGeometry, BufferAttribute, Points, PointsMaterial, AdditiveBlending,
-  CatmullRomCurve3, TubeGeometry, DoubleSide, BackSide, MathUtils, Clock
+  CatmullRomCurve3, TubeGeometry, DoubleSide, BackSide, MathUtils, Clock,
+  ACESFilmicToneMapping, PMREMGenerator
 } from 'three';
 /* Postprocessing — bloom is what turns flat emissive organs into something
    that reads as volumetric glow. These live in three/examples/jsm and are
@@ -35,6 +36,9 @@ import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { ORGANS, buildMuscle } from './organs-def.js';
+import { blob } from './organic.js';
 
 /* ── layer registry ─────────────────────────────────────────────────────
    Each anatomical layer is an independently toggleable Group, which is what
@@ -42,6 +46,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 export const LAYERS = [
   { k: 'skin',     n: 'Skin',           d: 'Translucent outer surface' },
   { k: 'skeleton', n: 'Skeleton',       d: 'Skull, spine, ribcage, pelvis' },
+  { k: 'muscle',   n: 'Muscles',        d: 'Major muscle groups' },
   { k: 'organs',   n: 'Organs',         d: 'Driven by your stack' },
   { k: 'glands',   n: 'Glands',         d: 'Endocrine sources — hypothalamus to gonads' },
   { k: 'vascular', n: 'Circulation',    d: 'Transport paths and flow' },
@@ -50,6 +55,22 @@ export const LAYERS = [
 ];
 
 const TISSUE = 0x6f8299;
+
+/** Resting colour per organ, approximating real tissue rather than the UI's
+ *  system-coding palette. Without this every organ takes its system's brand
+ *  colour and the body reads as a toy: mint intestines, a purple brain. */
+const TISSUE_TINT = {
+  cns:     0xbe9a9e,   // pinkish-grey cortex
+  thyroid: 0x9c574f,   // dark vascular red-brown
+  heart:   0x8d3236,   // deep cardiac muscle
+  liver:   0x6d3227,   // characteristic red-brown
+  kidney:  0x7a3a33,
+  metab:   0xc39468,   // pancreas — pale tan
+  gut:     0xc4867a,   // pinkish tan
+  immune:  0x6a394a,   // spleen — dark purple-red
+  endo:    0xa8807c,
+  skin:    0xbb9583
+};
 
 /** Human proportions in engine units (1 unit ~= 10 cm, ~17.5 units tall).
  *  Kept in one place so organ placement below reads against known landmarks
@@ -66,21 +87,65 @@ const P = {
 /** Torso as a lathe profile — narrows at the waist and widens at the chest,
  *  which a scaled capsule cannot do. Profile is (radius, height) pairs. */
 function torsoGeometry(){
+  /* The earlier profile ran ~0.88–1.16 over its whole height, which is a
+     cylinder with a bump — that is why the silhouette read as a box. A body
+     reads as a body because of ratios: shoulders clearly the widest point,
+     a waist meaningfully narrower than both chest and hips, and a shoulder
+     line that slopes rather than terminating in a corner. */
   const pts = [
-    [0.06, 1.50], [0.86, 1.66], [1.02, 2.30], [0.96, 3.05], [0.88, 3.70],
-    [0.94, 4.45], [1.08, 5.25], [1.16, 5.85], [1.02, 6.24], [0.62, 6.46], [0.06, 6.54]
+    [0.10, 1.32], [0.72, 1.42], [0.95, 1.78],   // hip / pelvic girdle
+    [0.90, 2.35], [0.80, 2.95],                  // taper into the waist
+    [0.76, 3.42],                                // narrowest point
+    [0.86, 3.95], [1.02, 4.60],                  // ribcage flares back out
+    [1.14, 5.30], [1.22, 5.80],                  // chest, widest at shoulders
+    [1.18, 6.10], [0.94, 6.40], [0.52, 6.58], [0.10, 6.66]  // sloped shoulder line
   ].map(([x, y]) => new Vector2(x, y));
-  return new LatheGeometry(pts, 48);
+  return new LatheGeometry(pts, 64);
+}
+
+/** Fresnel shell material. A flat-opacity skin is the thing that makes the
+ *  body read as a grey slab: every pixel gets the same alpha, so the form
+ *  has no edge and the silhouette dies. Real translucent surfaces are
+ *  nearly invisible face-on and bright at grazing angles, which is exactly
+ *  what a fresnel term gives — the body then reads as a volume you're
+ *  seeing *into*, and the organs stay legible through the middle.
+ *
+ *  Done as an onBeforeCompile patch over MeshBasicMaterial rather than a
+ *  full ShaderMaterial so it still respects fog and tone mapping. */
+function fresnelSkin(color, strength, power){
+  const m = new MeshBasicMaterial({
+    color, transparent: true, side: DoubleSide, depthWrite: false,
+    blending: AdditiveBlending, opacity: 1
+  });
+  m.onBeforeCompile = (sh) => {
+    sh.uniforms.uStrength = { value: strength };
+    sh.uniforms.uPower = { value: power };
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vWorldNrm;\nvarying vec3 vWorldPos;')
+      .replace('#include <fog_vertex>', `#include <fog_vertex>
+        vWorldNrm = normalize(mat3(modelMatrix) * normal);
+        vWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;`);
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vWorldNrm;\nvarying vec3 vWorldPos;\nuniform float uStrength;\nuniform float uPower;')
+      .replace('#include <fog_fragment>', `
+        vec3 vDir = normalize(cameraPosition - vWorldPos);
+        float fres = pow(1.0 - abs(dot(normalize(vWorldNrm), vDir)), uPower);
+        gl_FragColor.rgb *= fres * uStrength;
+        gl_FragColor.a = fres * uStrength;
+        #include <fog_fragment>`);
+  };
+  return m;
 }
 
 function buildSkin(){
   const g = new Group();
-  const mat = new MeshStandardMaterial({
-    color: TISSUE, transparent: true, opacity: 0.13, roughness: 0.55,
-    metalness: 0.05, side: DoubleSide, depthWrite: false
-  });
-  // faint rim shell so the silhouette reads even at low opacity
-  const rim = new MeshBasicMaterial({ color: 0x8fb6cc, transparent: true, opacity: 0.055, side: BackSide, depthWrite: false });
+  // Face-on this is almost fully transparent; at the silhouette it lifts to
+  // a cool edge light. Power 2.6 keeps the falloff tight so the middle of
+  // the torso stays clear for the organs.
+  const mat = fresnelSkin(0x9ad4f0, 0.55, 2.6);
+  // Slightly wider, softer outer shell — a second falloff at a different
+  // power reads as atmosphere around the body rather than a hard outline.
+  const rim = fresnelSkin(0x5fa8d8, 0.30, 3.6);
 
   const torso = new Mesh(torsoGeometry(), mat);
   torso.scale.z = P.chestZ; g.add(torso);
@@ -92,27 +157,63 @@ function buildSkin(){
   const headRim = new Mesh(new SphereGeometry(P.headR * 1.05, 24, 18), rim);
   headRim.position.y = P.headY; headRim.scale.z = 0.88; g.add(headRim);
 
-  const neck = new Mesh(new CapsuleGeometry(0.24, 0.34, 6, 14), mat);
+  /* Limb material is SOLID, not a fresnel shell. Additive fresnel is only
+     correct for one enclosing volume: two overlapping shells each draw
+     their own silhouette, so a shoulder sphere sitting inside an arm
+     capsule renders as a visible ring floating in the body. The torso and
+     head stay transparent because organs live inside them; arms and legs
+     have nothing to show through, so they become opaque and get real
+     shading — which also gives the figure the solid mass it was missing. */
+  const limb = new MeshPhysicalMaterial({
+    /* Deliberately dark and matte. The limbs are context, not content —
+       every bit of brightness they take is brightness the organs lose, and
+       a pale limb reads as a shop mannequin. */
+    color: 0x101a26, roughness: 0.85, metalness: 0.0,
+    clearcoat: 0.15, clearcoatRoughness: 0.7,
+    sheen: 0.5, sheenRoughness: 0.85, sheenColor: new Color(0x5f92b8)
+  });
+
+  const neck = new Mesh(new CapsuleGeometry(0.24, 0.34, 8, 18), limb);
   neck.position.y = P.neckY; g.add(neck);
 
-  // limbs, mirrored
+  /* Limbs, mirrored. A shoulder cap is added where the arm meets the torso:
+     without it the capsule butts into the lathe at a right angle and the
+     silhouette gets the square corner that made this read as a mannequin.
+     Limb radii taper down the chain (upper > fore, thigh > shin) because
+     uniform-width limbs are another thing that reads as a mannequin. */
   for (const s of [-1, 1]){
-    const upperArm = new Mesh(new CapsuleGeometry(0.21, 1.35, 6, 14), mat);
-    upperArm.position.set(s * 1.28, 5.15, 0); upperArm.rotation.z = s * 0.13; g.add(upperArm);
-    const foreArm = new Mesh(new CapsuleGeometry(0.175, 1.25, 6, 14), mat);
-    foreArm.position.set(s * 1.52, 3.65, 0); foreArm.rotation.z = s * 0.06; g.add(foreArm);
-    const thigh = new Mesh(new CapsuleGeometry(0.3, 1.6, 6, 14), mat);
-    thigh.position.set(s * 0.44, 0.72, 0); g.add(thigh);
-    const shin = new Mesh(new CapsuleGeometry(0.235, 1.55, 6, 14), mat);
-    shin.position.set(s * 0.46, -0.98, 0); g.add(shin);
+    const deltoid = new Mesh(new SphereGeometry(0.30, 20, 16), limb);
+    deltoid.position.set(s * 1.16, 5.86, 0); deltoid.scale.set(1, 0.92, 0.82); g.add(deltoid);
+
+    const upperArm = new Mesh(new CapsuleGeometry(0.215, 1.30, 8, 20), limb);
+    upperArm.position.set(s * 1.30, 5.10, 0); upperArm.rotation.z = s * 0.10; g.add(upperArm);
+    const elbow = new Mesh(new SphereGeometry(0.185, 14, 12), limb);
+    elbow.position.set(s * 1.44, 4.38, 0); g.add(elbow);
+    const foreArm = new Mesh(new CapsuleGeometry(0.165, 1.20, 8, 18), limb);
+    foreArm.position.set(s * 1.50, 3.68, 0); foreArm.rotation.z = s * 0.05; g.add(foreArm);
+    const hand = new Mesh(new SphereGeometry(0.17, 14, 12), limb);
+    hand.position.set(s * 1.55, 2.90, 0); hand.scale.set(0.72, 1.25, 0.5); g.add(hand);
+
+    const thigh = new Mesh(new CapsuleGeometry(0.325, 1.55, 8, 20), limb);
+    thigh.position.set(s * 0.42, 0.66, 0); thigh.rotation.z = s * 0.045; g.add(thigh);
+    const knee = new Mesh(new SphereGeometry(0.245, 14, 12), limb);
+    knee.position.set(s * 0.46, -0.20, 0); g.add(knee);
+    const shin = new Mesh(new CapsuleGeometry(0.225, 1.50, 8, 18), limb);
+    shin.position.set(s * 0.47, -1.02, 0); g.add(shin);
+    const foot = new Mesh(new SphereGeometry(0.22, 14, 12), limb);
+    foot.position.set(s * 0.47, -1.92, 0.14); foot.scale.set(0.78, 0.5, 1.7); g.add(foot);
   }
   return g;
 }
 
 function buildSkeleton(){
   const g = new Group();
-  const bone = new MeshStandardMaterial({ color: 0xdfe7ef, roughness: 0.85, metalness: 0.02,
-    transparent: true, opacity: 0.72 });
+  /* Bone is deliberately well below white. At 0xdfe7ef it sat above the
+     bloom threshold under the new key light, so the skull became a glowing
+     lamp — brighter than any organ and drawing the eye to the least
+     informative part of the scene. */
+  const bone = new MeshStandardMaterial({ color: 0x8e9aa8, roughness: 0.9, metalness: 0.02,
+    transparent: true, opacity: 0.7 });
 
   const skull = new Mesh(new SphereGeometry(P.headR * 0.86, 24, 18), bone);
   skull.position.y = P.headY; skull.scale.z = 0.9; g.add(skull);
@@ -152,78 +253,8 @@ function buildSkeleton(){
 /** Anatomical placement + a builder per organ. Keys match SYSTEMS[].k in
  *  bodysystems.js so the view can bind live stack data straight onto these
  *  without a translation table. */
-const ORGANS = {
-  cns: { label: 'Brain & nervous system', pos: [0, P.headY, 0.02], focus: 2.5,
-    build: () => { const g = new Group();
-      const l = new SphereGeometry(0.30, 20, 16);
-      const a = new Mesh(l); a.position.x = -0.16; g.add(a);
-      const b = new Mesh(l); b.position.x = 0.16; g.add(b);
-      const stem = new Mesh(new CapsuleGeometry(0.075, 0.3, 4, 10)); stem.position.y = -0.32; g.add(stem);
-      const cbl = new Mesh(new SphereGeometry(0.17, 14, 10)); cbl.position.set(0, -0.22, -0.26); cbl.scale.y = 0.62; g.add(cbl);
-      return g; } },
-  thyroid: { label: 'Thyroid', pos: [0, 6.52, 0.2], focus: 1.5,
-    build: () => { const g = new Group();
-      for (const s of [-1, 1]){ const lobe = new Mesh(new SphereGeometry(0.13, 14, 10));
-        lobe.position.set(s * 0.13, 0, 0); lobe.scale.set(0.72, 1.35, 0.72); g.add(lobe); }
-      const isth = new Mesh(new BoxGeometry(0.16, 0.09, 0.09)); g.add(isth); return g; } },
-  heart: { label: 'Heart & vessels', pos: [-0.16, 5.05, 0.12], focus: 2.0,
-    build: () => { const g = new Group();
-      const v = new Mesh(new SphereGeometry(0.30, 20, 16)); v.scale.set(0.92, 1.16, 0.86); g.add(v);
-      const at = new Mesh(new SphereGeometry(0.17, 14, 10)); at.position.set(0.11, 0.25, 0); g.add(at);
-      const ao = new Mesh(new TorusGeometry(0.17, 0.055, 8, 20, Math.PI * 1.1));
-      ao.position.set(0, 0.32, 0); ao.rotation.set(0, 0, -0.3); g.add(ao);
-      return g; } },
-  liver: { label: 'Liver & metabolism', pos: [0.30, 4.10, 0.10], focus: 2.2,
-    build: () => { const g = new Group();
-      const big = new Mesh(new SphereGeometry(0.46, 18, 14)); big.scale.set(1.28, 0.60, 0.74); g.add(big);
-      const small = new Mesh(new SphereGeometry(0.26, 14, 10));
-      small.position.set(-0.44, -0.07, 0.04); small.scale.set(0.92, 0.58, 0.72); g.add(small);
-      return g; } },
-  kidney: { label: 'Kidneys & electrolytes', pos: [0, 3.30, -0.22], focus: 2.0,
-    build: () => { const g = new Group();
-      for (const s of [-1, 1]){ const k = new Mesh(new SphereGeometry(0.19, 14, 10));
-        k.position.set(s * 0.46, 0, 0); k.scale.set(0.62, 1.22, 0.72); g.add(k); }
-      return g; } },
-  metab: { label: 'Pancreas & glucose', pos: [-0.06, 3.66, 0.02], focus: 1.8,
-    build: () => { const g = new Group();
-      const p = new Mesh(new CapsuleGeometry(0.10, 0.62, 5, 12));
-      p.rotation.z = Math.PI / 2 - 0.24; g.add(p); return g; } },
-  gut: { label: 'Gut & absorption', pos: [0, 2.85, 0.06], focus: 2.2,
-    build: () => { const g = new Group();
-      const st = new Mesh(new SphereGeometry(0.26, 16, 12));
-      st.position.set(-0.22, 0.52, 0); st.scale.set(1.05, 0.78, 0.72); g.add(st);
-      // coiled intestine — a real curve, so it reads as anatomy up close
-      const pts = [];
-      for (let i = 0; i <= 60; i++){ const t = i / 60, ang = t * Math.PI * 6.2;
-        pts.push(new Vector3(Math.cos(ang) * (0.44 - t * 0.10), 0.24 - t * 0.72, Math.sin(ang) * 0.20)); }
-      const tube = new Mesh(new TubeGeometry(new CatmullRomCurve3(pts), 90, 0.085, 8, false));
-      g.add(tube); return g; } },
-  immune: { label: 'Immune system', pos: [0.52, 4.05, -0.12], focus: 1.8,
-    build: () => { const g = new Group();
-      const spleen = new Mesh(new SphereGeometry(0.20, 14, 10)); spleen.scale.set(0.82, 1.18, 0.66); g.add(spleen);
-      for (const n of [[-0.9, 1.15], [-0.66, 0.42], [-1.0, -1.05]]){
-        const node = new Mesh(new SphereGeometry(0.055, 8, 6)); node.position.set(n[0], n[1], 0); g.add(node); }
-      return g; } },
-  endo: { label: 'Hormones & gonads', pos: [0, 1.58, 0.10], focus: 1.8,
-    build: () => { const g = new Group();
-      for (const s of [-1, 1]){ const gd = new Mesh(new SphereGeometry(0.115, 12, 9));
-        gd.position.set(s * 0.17, 0, 0); g.add(gd); }
-      const adr = new Mesh(new SphereGeometry(0.10, 10, 8));
-      adr.position.set(0, 2.0, -0.2); g.add(adr); return g; } },
-  /* Skin is a surface, not a lump — represented as small patches on the
-     sun-exposed sites (deltoids, forearms) rather than a slab on the chest.
-     An earlier chest-plate version physically occluded every other organ
-     from the front, which is why this is deliberately peripheral and thin. */
-  skin: { label: 'Skin & photosensitivity', pos: [0, 5.2, 0], focus: 3.8,
-    build: () => { const g = new Group();
-      for (const s of [-1, 1]){
-        const delt = new Mesh(new SphereGeometry(0.22, 14, 10));
-        delt.position.set(s * 1.34, -0.05, 0.06); delt.scale.set(0.85, 1.1, 0.55); g.add(delt);
-        const fore = new Mesh(new SphereGeometry(0.17, 12, 9));
-        fore.position.set(s * 1.55, -1.5, 0.04); fore.scale.set(0.8, 1.25, 0.5); g.add(fore);
-      }
-      return g; } }
-};
+/* Organ definitions live in organs-def.js — real anatomical form built
+   from the organic toolkit rather than raw primitives. */
 
 /* ── endocrine gland system ─────────────────────────────────────────────
    Glands are modelled separately from the SYSTEMS-derived organs above
@@ -279,6 +310,23 @@ export function createBodyEngine(canvas, opts){
 
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
   renderer.setClearColor(0x070a0f, 1);
+  /* ACES filmic tonemapping is the difference between "colours clip to flat
+     white" and a rolled-off highlight that keeps detail in the bright wet
+     spots. Exposure sits slightly under 1 so bloom has headroom. */
+  renderer.toneMapping = ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 0.95;
+
+  /* Image-based lighting. Clearcoat and transmission are specular effects —
+     with only point/directional lights they have nothing to reflect and the
+     material collapses back to looking like matte plastic. A PMREM-filtered
+     room environment gives every curved surface something to catch, which is
+     what actually sells "wet tissue". Intensity is held low so the scene
+     stays dark and clinical rather than turning into a photo studio. */
+  const pmrem = new PMREMGenerator(renderer);
+  const envRT = pmrem.fromScene(new RoomEnvironment(), 0.04);
+  scene.environment = envRT.texture;
+  if ('environmentIntensity' in scene) scene.environmentIntensity = 0.34;
+  pmrem.dispose();
 
   /* Bloom chain. Threshold is set high (0.72) so only genuinely emissive
      things — loaded organs, hormone particles, the energy core — bleed
@@ -291,11 +339,25 @@ export function createBodyEngine(canvas, opts){
   composer.addPass(bloom);
   composer.addPass(new OutputPass());
 
-  /* lighting: cool key + warm rim reads as clinical-but-alive */
-  scene.add(new HemisphereLight(0x9fd4ff, 0x0a1018, 0.55));
-  scene.add(new AmbientLight(0x223044, 0.5));
-  const key = new DirectionalLight(0xdfefff, 1.15); key.position.set(4, 9, 7); scene.add(key);
-  const rim = new DirectionalLight(0x2f6f8f, 0.85); rim.position.set(-6, 3, -6); scene.add(rim);
+  /* Lighting rig — a real three-point setup rather than "some lights".
+     Ambient is now near-zero: flat ambient fill is the single biggest cause
+     of CG looking cheap, because it lifts the shadow side uniformly and
+     destroys form. Shape comes from the key/fill ratio instead, and the
+     environment map above supplies the soft indirect term ambient used to
+     fake. */
+  scene.add(new HemisphereLight(0x9fd4ff, 0x0a1018, 0.32));
+  scene.add(new AmbientLight(0x1a2434, 0.16));
+  // KEY: high, front-right, slightly cool white — defines the form
+  const key = new DirectionalLight(0xeaf4ff, 2.05); key.position.set(5.5, 9.5, 7.5); scene.add(key);
+  // FILL: opposite side, dim and cool — keeps the shadow side readable
+  // without flattening it. ~1:5 against the key.
+  const fill = new DirectionalLight(0x4f7fa8, 0.42); fill.position.set(-7, 2.5, 5); scene.add(fill);
+  // RIM / kicker: behind and off-axis — separates the silhouette from the
+  // dark background, which is what gives the body depth on a black field.
+  const rim = new DirectionalLight(0x86e8ff, 1.35); rim.position.set(-5.5, 5, -8); scene.add(rim);
+  // Warm underlight: a faint bounce from below so the abdomen doesn't fall
+  // into featureless black. Real bodies are lit from more than one hemisphere.
+  const bounce = new DirectionalLight(0xff9a7a, 0.3); bounce.position.set(1.5, -6, 3); scene.add(bounce);
   /* Ambient core glow. Kept well clear of the organ volume (z=3.4, not 1.1)
      and short-range — sitting it close to the chest blew out whichever organ
      happened to be nearest instead of lighting the scene. */
@@ -308,13 +370,36 @@ export function createBodyEngine(canvas, opts){
   for (const l of LAYERS){ const g = new Group(); layerGroups[l.k] = g; root.add(g); }
   layerGroups.skin.add(buildSkin());
   layerGroups.skeleton.add(buildSkeleton());
+  /* Muscle. buildMuscle() returns bare Meshes — the material is assigned
+     here rather than in the definition so every layer's look stays owned by
+     the engine. Without this they take Three's default white basic material
+     and the bloom pass turns the whole layer into a glowing blur. */
+  const muscleMat = new MeshPhysicalMaterial({
+    color: 0x7d2b30, roughness: 0.52, metalness: 0.0,
+    clearcoat: 0.3, clearcoatRoughness: 0.45,        // fascia sheen
+    sheen: 0.55, sheenRoughness: 0.65, sheenColor: new Color(0xd4646a),
+    transparent: true, opacity: 0.92
+  });
+  const muscleGroup = buildMuscle();
+  muscleGroup.traverse(o => { if (o.isMesh) o.material = muscleMat; });
+  layerGroups.muscle.add(muscleGroup);
 
-  /* organs — one Group each, material owned per organ so state can drive it */
+  /* organs — one Group each, material owned per organ so state can drive it.
+     MeshPhysicalMaterial (not Standard) because tissue needs three things a
+     standard PBR lobe can't give: a clearcoat for the wet peritoneal sheen,
+     sheen itself for the soft velvet falloff at grazing angles, and
+     transmission/thickness so thin edges glow the way real translucent
+     tissue does. Together these are what stop an organ reading as painted
+     plastic. */
   const organs = {};
   for (const [k, def] of Object.entries(ORGANS)){
-    const mat = new MeshStandardMaterial({
-      color: new Color(0x5b6b7d), emissive: new Color(0x000000),
-      roughness: 0.42, metalness: 0.12, transparent: true, opacity: 0.97
+    const mat = new MeshPhysicalMaterial({
+      color: new Color(0x7d5560), emissive: new Color(0x000000),
+      roughness: 0.34, metalness: 0.0,
+      clearcoat: 0.55, clearcoatRoughness: 0.28,       // wet serosal surface
+      sheen: 0.6, sheenRoughness: 0.7, sheenColor: new Color(0xff9aa8),
+      transmission: 0.18, thickness: 0.55, ior: 1.38,  // subsurface-ish depth
+      transparent: true, opacity: 0.98
     });
     const g = def.build();
     g.traverse(o => { if (o.isMesh) o.material = mat; });
@@ -339,21 +424,21 @@ export function createBodyEngine(canvas, opts){
     if (k === 'parathyroid'){
       // four small glands, anatomically posterior to the thyroid lobes
       for (const [dx, dy] of [[-0.13, 0.07], [0.13, 0.07], [-0.13, -0.07], [0.13, -0.07]]){
-        const m = new Mesh(new SphereGeometry(def.r, 8, 6), mat);
+        const m = new Mesh(blob(def.r, { seg: 20, relief: 0.09, seed: 31 }), mat);
         m.position.set(dx, dy, -0.07); g.add(m);
       }
     } else if (k === 'adrenal'){
       for (const s of [-1, 1]){
-        const m = new Mesh(new SphereGeometry(def.r, 12, 9), mat);
+        const m = new Mesh(blob(def.r, { seg: 26, relief: 0.08, sy: 1.15, seed: 17 }), mat);
         m.position.set(s * 0.46, 0, 0); m.scale.set(1.2, 0.7, 1); g.add(m);
       }
     } else if (k === 'gonad'){
       for (const s of [-1, 1]){
-        const m = new Mesh(new SphereGeometry(def.r, 12, 9), mat);
+        const m = new Mesh(blob(def.r, { seg: 26, relief: 0.08, sy: 1.15, seed: 17 }), mat);
         m.position.set(s * 0.17, 0, 0); g.add(m);
       }
     } else {
-      g.add(new Mesh(new SphereGeometry(def.r, 14, 10), mat));
+      g.add(new Mesh(blob(def.r, { seg: 30, relief: 0.07, bias: 0.12, seed: 23 }), mat));
     }
     g.position.set(def.pos[0], def.pos[1], def.pos[2]);
     g.userData = { glandKey: k, label: def.label, focus: 1.3 };
@@ -486,7 +571,7 @@ export function createBodyEngine(canvas, opts){
      The camera never jumps. A flight is a cubic-eased interpolation of both
      position and look-at target; orbit input applies on top once it lands. */
   const camState = {
-    target: new Vector3(0, 4.3, 0), dist: 14.5, yaw: 0, pitch: 0.06,
+    target: new Vector3(0, 3.15, 0), dist: 16.2, yaw: 0, pitch: 0.05,
     flight: null, autoSpin: !reduced
   };
   function flyTo(targetVec, dist, ms){
@@ -516,7 +601,7 @@ export function createBodyEngine(canvas, opts){
     const src = organs[key] || glands[key]; if (!src) return;
     flyTo(new Vector3(...src.def.pos), 0.42, 1250);
   }
-  function resetView(){ flyTo(new Vector3(0, 4.3, 0), 14.5, 1300); }
+  function resetView(){ flyTo(new Vector3(0, 3.15, 0), 16.2, 1300); }
 
   /* pointer: orbit-drag + click-to-select via raycasting */
   const ray = new Raycaster(), ndc = new Vector2();
@@ -577,15 +662,26 @@ export function createBodyEngine(canvas, opts){
     for (const s of (states || [])){
       const o = organs[s.key]; if (!o) continue;
       o.state = s;
-      const base = new Color(s.color || 0x5b6b7d);
-      o.mat.color.copy(base).multiplyScalar(0.55);
+      /* Resting colour is the organ's real tissue colour; the system's
+         coding colour is blended in proportion to how loaded it is. An
+         untouched organ therefore looks like tissue, and a heavily-loaded
+         one visibly shifts toward its system hue — the colour carries the
+         data instead of replacing the anatomy with it. */
       const glow = MathUtils.clamp(s.load || 0, 0, 1);
-      o.mat.emissive.copy(base).multiplyScalar(0.18 + glow * 0.72);
+      const tissue = new Color(TISSUE_TINT[s.key] || 0x8a5a55);
+      const coded = new Color(s.color || 0x5b6b7d);
+      o.mat.color.copy(tissue).lerp(coded, 0.20 + glow * 0.55).multiplyScalar(0.9);
+      o.mat.emissive.copy(coded).multiplyScalar(0.05 + glow * 0.62);
     }
     for (const [k, o] of Object.entries(organs)){
-      if (!o.state){ o.mat.color.set(0x46525f); o.mat.emissive.set(0x0a0f14); o.mat.opacity = 0.55; }
+      if (!o.state){
+        // Idle: real tissue colour, dimmed and slightly translucent so
+        // loaded organs read as the foreground without going grey.
+        o.mat.color.set(TISSUE_TINT[k] || 0x8a5a55).multiplyScalar(0.62);
+        o.mat.emissive.set(0x0a0f14);
+        o.mat.opacity = 0.72;
+      }
       else o.mat.opacity = 0.98;
-      void k;
     }
   }
 

@@ -6,3 +6,4 @@ dist/
 # transient verification artifacts (smoke tests + screenshots)
 .smoke-*.mjs
 .shot-*.png
+shots/
