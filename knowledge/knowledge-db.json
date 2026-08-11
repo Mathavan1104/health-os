@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 79,
+  "compoundCount": 82,
   "compounds": [
     {
       "id": "agpc",
@@ -4302,6 +4302,146 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "lthecaff",
+      "name": "Caffeine + L-theanine",
+      "aliases": [
+        "theanine-caffeine stack",
+        "smooth caffeine"
+      ],
+      "libraryRef": "lthecaff",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A two-component combination rather than a single chemical entity, so no single PubChem CID applies. Both constituents have their own records and identifiers in this knowledge base — see [[caff]] (CID 2519) and [[thean]] (CID 439378)."
+      },
+      "class": "Combination: adenosine antagonist stimulant + glutamate-analogue anxiolytic",
+      "status": "otc",
+      "researchStatus": "One of the few supplement COMBINATIONS with randomised evidence for the combination itself rather than for its parts separately. Trials support improved attention and reduced susceptibility to distraction, with the pairing more consistently effective than either component alone — which is the specific reason it exists as its own library entry rather than as two.",
+      "mechanism": "The two act on different systems and their side-effect profiles cancel, which is what makes this a genuine pharmacological pairing rather than a marketing bundle. Caffeine antagonises adenosine A1 and A2A receptors, removing the brake on dopaminergic and noradrenergic signalling — producing alertness, and also the jitteriness, raised blood pressure and anxiety that limit its usefulness. L-theanine, a glutamine analogue, weakly antagonises ionotropic glutamate receptors and increases cortical alpha-band activity, the signature of relaxed alertness. Trials show theanine attenuates caffeine's cardiovascular and anxiogenic effects WITHOUT removing the alertness benefit. The result is caffeine's upside with a substantial part of its downside subtracted.",
+      "targets": {
+        "primary": [
+          "Adenosine A1 and A2A receptors (caffeine, antagonism)",
+          "Ionotropic glutamate receptors (theanine, weak antagonism)"
+        ],
+        "secondary": [
+          "Cortical alpha oscillation",
+          "Dopaminergic and noradrenergic signalling (disinhibited)"
+        ]
+      },
+      "receptors": [
+        "Adenosine A1 receptor",
+        "Adenosine A2A receptor",
+        "NMDA/AMPA/kainate receptors (weak)"
+      ],
+      "pathways": [
+        "Adenosine signalling",
+        "Glutamatergic neurotransmission",
+        "Cortical alpha oscillation",
+        "Sleep-wake homeostasis"
+      ],
+      "neurotransmitters": [
+        "Adenosine (antagonised)",
+        "Glutamate (attenuated)",
+        "Dopamine",
+        "Norepinephrine",
+        "GABA"
+      ],
+      "hormones": [
+        "Cortisol (caffeine raises acutely; theanine attenuates the stress response)"
+      ],
+      "organs": [
+        "Brain",
+        "Heart (where the attenuation of caffeine's effect is most measurable)",
+        "Liver (CYP1A2 metabolism of caffeine)"
+      ],
+      "biomarkers": [
+        "Attention and reaction-time task performance",
+        "Blood pressure",
+        "EEG alpha power",
+        "Subjective jitteriness and anxiety ratings"
+      ],
+      "diseases": [
+        "None — used for cognitive performance rather than disease"
+      ],
+      "effects": {
+        "expected": [
+          "Improved attention and reduced distractibility, better evidenced for the combination than for either component alone",
+          "Reduced jitteriness, anxiety and blood-pressure response compared with caffeine alone",
+          "Alertness preserved rather than traded away"
+        ],
+        "sideEffects": [
+          "Sleep disruption from the caffeine component — theanine does NOT protect against this",
+          "Caffeine dependence and withdrawal headache",
+          "Headache",
+          "Mild drowsiness at high theanine ratios"
+        ]
+      },
+      "contraindications": [
+        "Significant arrhythmia",
+        "Severe anxiety disorders where caffeine reliably worsens symptoms",
+        "Pregnancy at higher caffeine intakes"
+      ],
+      "interactions": [
+        "THEANINE FIXES THE JITTERINESS, NOT THE SLEEP DISRUPTION. This is the most important practical point and the most commonly misunderstood: theanine attenuates caffeine's acute anxiogenic and cardiovascular effects, but the adenosine blockade responsible for degrading sleep is untouched. An afternoon dose of this combination still costs you sleep — it just feels smoother while doing it.",
+        "CYP1A2 inhibitors — ciprofloxacin, fluvoxamine — raise the caffeine component substantially, so the effective caffeine dose during such a course is much higher than the label. Theanine will not offset that.",
+        "Stimulant medications stack with the caffeine component on cardiovascular and anxiogenic effects.",
+        "Smoking induces CYP1A2 and roughly halves caffeine's half-life; QUITTING can therefore turn a previously comfortable dose into an excessive one within days.",
+        "Antihypertensives: the two components pull in opposite directions here — caffeine acutely raises blood pressure, theanine lowers it modestly.",
+        "See [[caff]] and [[thean]] for the full interaction profiles of each component; this record covers what is specific to the combination."
+      ],
+      "evidence": {
+        "human": "Randomised trials support improved attention and reduced distractibility from the combination, with EEG alpha-band changes accompanying the behavioural effects. A systematic review of the caffeine and L-theanine combination supports cognitive-enhancing outcomes. The combination is more consistently effective than theanine alone; caffeine alone accounts for much of the alertness effect, with theanine's contribution being attenuation of the downside.",
+        "animal": "Not the primary evidence base; the human combination trials are the relevant literature.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Governed by the caffeine component — around 5 hours typically, but ranging roughly 2-10 hours depending on CYP1A2 activity, smoking status, pregnancy and oral contraceptive use. Theanine is shorter-acting, which means the smoothing effect may fade before the stimulation does.",
+        "bioavailability": "Both components are well absorbed orally, with effects within roughly 30-60 minutes.",
+        "metabolism": "Caffeine via hepatic CYP1A2; theanine hydrolysed to glutamate and ethylamine, largely renally.",
+        "elimination": "Renal for both."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly pair roughly 50-100 mg caffeine with about 100-250 mg L-theanine, giving theanine-to-caffeine ratios of roughly 1:1 to 2:1. Note the caffeine doses studied are modest — comparable to a small coffee rather than a large energy drink.",
+        "notes": "Because theanine is shorter-acting than caffeine, the two do not decay together — the smoothing can wear off while the stimulation continues. Take it in the morning: the sleep cost of the caffeine is unchanged by the theanine, and it is the component with the ~5 hour half-life. If the goal is specifically to blunt caffeine's edge, take them together rather than at different times."
+      },
+      "unknowns": [
+        "The optimal theanine-to-caffeine ratio is not settled; trial ratios vary and direct head-to-head comparisons are limited.",
+        "Whether tolerance develops to theanine's attenuating effect as it does to caffeine's alertness effect is unstudied.",
+        "Whether chronic daily use of the combination confers anything beyond the acute effect is unknown.",
+        "Whether the differing half-lives matter practically — a stimulation tail after the smoothing fades — has not been formally examined."
+      ],
+      "safetyNotes": "Low-risk for most people, and a rare example of a supplement combination whose synergy is actually tested rather than asserted. The one thing worth internalising: theanine makes caffeine feel better, not act more safely on sleep. Adenosine blockade is what degrades sleep architecture, theanine does nothing to it, and a smoother-feeling afternoon dose is still an afternoon dose. Component detail lives in [[caff]] and [[thean]].",
+      "references": [
+        {
+          "title": "L-theanine and caffeine in combination affect human cognition as evidenced by oscillatory alpha-band activity and attention task performance (Journal of Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18641209/",
+          "type": "rct"
+        },
+        {
+          "title": "The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review (Cureus)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794723/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "The effects of L-theanine, caffeine and their combination on cognition and mood (Biological Psychology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18006208/",
+          "type": "rct"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "combination",
+        "stimulant",
+        "anxiolytic",
+        "attention",
+        "adenosine",
+        "alpha-waves",
+        "cyp1a2",
+        "sleep-disruption",
+        "tested-synergy"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "maoi",
       "name": "MAO inhibitors",
       "aliases": [
@@ -7296,6 +7436,136 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "spermi",
+      "name": "Spermidine",
+      "aliases": [
+        "wheat germ extract spermidine"
+      ],
+      "libraryRef": "spermi",
+      "identifiers": {
+        "pubchemCID": 1102,
+        "molecularFormula": "C7H19N3",
+        "molecularWeight": "145.25",
+        "inchiKey": "ATHGHQPFGPMSJY-UHFFFAOYSA-N",
+        "iupacName": "N'-(3-aminopropyl)butane-1,4-diamine",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Endogenous polyamine; autophagy inducer",
+      "status": "otc",
+      "researchStatus": "A genuine case of strong preclinical evidence and weak human evidence. Spermidine extends lifespan across multiple model organisms and observational human data associates higher dietary intake with lower mortality — but the randomised human trials that exist are small and have largely been NULL on their primary cognitive endpoints, which is a much less favourable picture than the popular longevity framing suggests.",
+      "mechanism": "Induces AUTOPHAGY, the cellular recycling process that clears damaged proteins and organelles, principally by inhibiting the acetyltransferase EP300 and promoting hypusination of eIF5A. Autophagy induction is the mechanism most consistently linked to lifespan extension across species, which is why spermidine is one of the more mechanistically credible longevity candidates. Two important qualifications: it is an ENDOGENOUS polyamine that the body synthesises and that gut bacteria also produce, so supplementation adds to an existing regulated pool rather than introducing something new; and polyamine levels decline with age, which is the premise of supplementing but is a correlation rather than a demonstrated cause of ageing.",
+      "targets": {
+        "primary": [
+          "EP300 acetyltransferase (inhibition)",
+          "eIF5A hypusination"
+        ],
+        "secondary": [
+          "Autophagy machinery",
+          "Mitochondrial function",
+          "Anti-inflammatory signalling"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Autophagy",
+        "Polyamine metabolism",
+        "Protein translation (eIF5A-dependent)",
+        "Mitochondrial quality control"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Whole-body (polyamines are ubiquitous)",
+        "Brain (cognition trials)",
+        "Heart (cardioprotection in animal models)",
+        "Gut (bacterial production site)"
+      ],
+      "biomarkers": [
+        "Cognitive test scores",
+        "Autophagy markers (research setting)",
+        "Plasma and red cell polyamine levels",
+        "Inflammatory markers"
+      ],
+      "diseases": [
+        "Age-related cognitive decline (trials largely null)",
+        "Cardiovascular ageing (animal evidence)"
+      ],
+      "effects": {
+        "expected": [
+          "Autophagy induction — well demonstrated preclinically, not directly measurable in a supplementing individual",
+          "Cognitive benefit was NOT demonstrated in the randomised trials conducted to date"
+        ],
+        "sideEffects": [
+          "Well tolerated in trials at dietary-equivalent doses",
+          "Mild gastrointestinal effects",
+          "No significant safety signals reported at studied doses"
+        ]
+      },
+      "contraindications": [
+        "Active or suspected malignancy warrants caution — see interactions"
+      ],
+      "interactions": [
+        "THE CANCER QUESTION IS THE ONE THAT MATTERS AND IT CUTS BOTH WAYS. Polyamines are required for cell proliferation and are elevated in many tumours; polyamine synthesis inhibitors have been investigated as anticancer agents. At the same time, autophagy induction is often protective against cancer initiation. So the theoretical risk in someone with an existing malignancy and the theoretical benefit in a healthy person are BOTH plausible, and neither is settled. That ambiguity is the honest answer, not a reason to pick whichever half suits.",
+        "Caloric restriction and fasting induce autophagy through overlapping pathways — arguably the closest thing to a natural comparator, and free.",
+        "In this app's longevity protocol it sits alongside NMN, urolithin A and CoQ10; all four target cellular maintenance by different routes, and no trial has tested the combination.",
+        "Antibiotics may reduce gut bacterial polyamine production, altering the endogenous contribution.",
+        "No established CYP-mediated drug interactions.",
+        "Dietary sources — wheat germ, aged cheese, natto, mushrooms, legumes — contribute meaningfully, and most supplements are simply concentrated wheat germ extract rather than isolated compound."
+      ],
+      "evidence": {
+        "human": "Randomised trials in older adults with subjective cognitive decline or dementia risk have been small and largely null on primary cognitive endpoints. Observational cohort data associates higher dietary spermidine intake with reduced mortality, which is subject to the usual dietary-pattern confounding. The gap between preclinical promise and human results is the defining feature of this compound's evidence base.",
+        "animal": "Strong and consistent: lifespan extension in yeast, flies, worms and mice, with cardioprotective and neuroprotective effects, all mechanistically tied to autophagy induction.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not well characterised for supplemental dosing; it enters a regulated endogenous polyamine pool rather than behaving like a drug with a discrete curve.",
+        "bioavailability": "Absorbed from the gut, though the body also synthesises spermidine and gut bacteria produce it, so supplemental intake is one input among several into a homeostatically controlled pool.",
+        "metabolism": "Polyamine catabolic pathway; interconverted with putrescine and spermine.",
+        "elimination": "Renal, partly as acetylated derivatives."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 1-6 mg/day of spermidine, typically as wheat germ extract — doses within the range achievable from a spermidine-rich diet rather than pharmacological ones.",
+        "notes": "Note the dose scale: these are milligram amounts comparable to dietary intake, not the gram-level pharmacological doses used for many supplements. That makes 'eat more wheat germ, natto, aged cheese and mushrooms' a genuinely reasonable alternative to buying an extract. Expect no perceptible acute effect — the proposed mechanism operates over years and is not something you can feel or measure at home."
+      },
+      "unknowns": [
+        "Whether the striking animal lifespan results translate to humans at all is unknown, and the null cognitive trials are not encouraging on that point.",
+        "Whether supplementation meaningfully raises tissue polyamine levels above what homeostasis maintains is unclear.",
+        "The cancer risk-versus-benefit balance is genuinely unresolved in both directions.",
+        "Optimal dose, duration and whether any human endpoint should be expected to move are all unestablished."
+      ],
+      "safetyNotes": "Well tolerated at dietary-equivalent doses, which is most of what can honestly be said. This is a compound where the preclinical evidence is genuinely impressive and the human evidence is thin and largely null — a gap worth being explicit about rather than papering over with mechanism. The unresolved polyamine-and-cancer question is a real reason for caution in anyone with a malignancy. Given the doses used are achievable from food, dietary sources are a defensible alternative.",
+      "references": [
+        {
+          "title": "Effects of spermidine supplementation on cognition and biomarkers in older adults with subjective cognitive decline: a randomized clinical trial (Alzheimer's Research & Therapy)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31039826/",
+          "type": "rct"
+        },
+        {
+          "title": "The positive effect of spermidine in older adults suffering from dementia (Wiener klinische Wochenschrift)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33211152/",
+          "type": "rct"
+        },
+        {
+          "title": "Spermidine — PubChem Compound Summary (CID 1102)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1102",
+          "type": "database"
+        }
+      ],
+      "confidence": "low",
+      "tags": [
+        "longevity",
+        "polyamine",
+        "autophagy",
+        "ep300",
+        "eif5a",
+        "null-human-trials",
+        "dietary-achievable",
+        "cancer-uncertainty"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "ssri",
       "name": "SSRI antidepressants",
       "aliases": [
@@ -8396,6 +8666,132 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "urolith",
+      "name": "Urolithin A",
+      "aliases": [
+        "UA",
+        "Mitopure"
+      ],
+      "libraryRef": "urolith",
+      "identifiers": {
+        "pubchemCID": 5488186,
+        "molecularFormula": "C13H8O4",
+        "molecularWeight": "228.20",
+        "inchiKey": "RIUPLDUFZCXCHM-UHFFFAOYSA-N",
+        "iupacName": "3,8-dihydroxybenzo[c]chromen-6-one",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Gut microbial metabolite of ellagitannins; mitophagy inducer",
+      "status": "otc",
+      "researchStatus": "Unusually well-studied for a longevity supplement, with randomised placebo-controlled trials in humans including muscle endurance and strength endpoints. The effects reported are real but modest, and the most recent work in trained athletes found no benefit to running performance — so the picture is 'measurable mitochondrial and strength effects, limited translation to performance' rather than a clean win.",
+      "mechanism": "Induces MITOPHAGY — the selective autophagic clearance of damaged mitochondria — which improves the quality of the mitochondrial pool rather than simply increasing its quantity. This is a genuinely different lever from most ergogenic or metabolic supplements, and it is why the endpoints that move are mitochondrial gene expression and muscle strength rather than acute energy. The compound is NOT present in food: it is produced by gut bacteria from dietary ellagitannins found in pomegranate, walnuts and berries. Direct supplementation exists precisely because that conversion is unreliable.",
+      "targets": {
+        "primary": [
+          "Mitophagy pathway"
+        ],
+        "secondary": [
+          "Mitochondrial biogenesis gene expression",
+          "Skeletal muscle mitochondrial function"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Mitophagy and autophagy",
+        "Mitochondrial quality control",
+        "Mitochondrial biogenesis"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Skeletal muscle",
+        "Gut (site of production from ellagitannins)",
+        "Liver"
+      ],
+      "biomarkers": [
+        "Muscle strength and endurance measures",
+        "Plasma acylcarnitines (mitochondrial function proxy)",
+        "Mitochondrial gene expression in muscle biopsy (research setting)",
+        "C-reactive protein"
+      ],
+      "diseases": [
+        "Age-related muscle decline (sarcopenia, investigational)",
+        "Mitochondrial dysfunction"
+      ],
+      "effects": {
+        "expected": [
+          "Improved muscle strength in randomised trials in middle-aged and older adults",
+          "Changes in mitochondrial biomarkers including plasma acylcarnitines",
+          "No demonstrated benefit to running performance in trained athletes"
+        ],
+        "sideEffects": [
+          "Well tolerated in trials",
+          "Mild gastrointestinal effects",
+          "No significant safety signals reported at studied doses"
+        ]
+      },
+      "contraindications": [
+        "None established; long-term data is limited"
+      ],
+      "interactions": [
+        "THE MOST IMPORTANT INTERACTION IS WITH YOUR OWN GUT MICROBIOME, NOT WITH A DRUG. Only an estimated minority of people — commonly cited as around 30-40% — harbour the bacteria that convert dietary ellagitannins into urolithin A. That is the entire commercial rationale for direct supplementation: eating pomegranate reliably delivers the precursor, but not the active compound. Anything that disrupts the microbiome, antibiotics above all, plausibly affects endogenous production.",
+        "Antibiotics: by the same logic, a course could reduce endogenous conversion from dietary sources. Direct supplementation bypasses this.",
+        "Exercise is the closest thing to a synergy with an evidence base — both induce mitochondrial adaptation, and trials were conducted in the context of normal activity. Note, though, that the trained-athlete trial found no additional performance benefit.",
+        "No established CYP-mediated drug interactions.",
+        "In this app's longevity protocol it sits alongside NMN, spermidine and CoQ10, all of which target mitochondrial or cellular maintenance through different mechanisms — complementary in principle, though no trial has tested the combination."
+      ],
+      "evidence": {
+        "human": "Randomised placebo-controlled trials report improved muscle endurance and mitochondrial biomarkers, and improved muscle strength and exercise performance in middle-aged adults. A more recent trial in the context of running performance found no benefit, which meaningfully qualifies the performance claim. Trials to date are relatively short and several involve the commercial developer.",
+        "animal": "Substantial preclinical work establishing mitophagy induction and lifespan or healthspan effects in model organisms — this is where the longevity framing originates, and it has not been demonstrated in humans.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Detectable in plasma for many hours after dosing; conjugated forms predominate in circulation.",
+        "bioavailability": "Direct supplementation produces far more consistent plasma levels than relying on dietary ellagitannins, because the gut conversion step is the bottleneck and most people do not perform it efficiently.",
+        "metabolism": "Extensive glucuronidation and sulfation; circulating material is largely conjugated.",
+        "elimination": "Renal and biliary as conjugates."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use around 500-1000 mg/day of urolithin A. Pomegranate juice or extract supplies ellagitannin precursors rather than the compound itself, and is not equivalent at any dose.",
+        "notes": "Effects in trials emerge over months, not weeks. If the goal is mitochondrial quality in an ageing-muscle context the evidence is reasonable; if the goal is athletic performance in an already-trained person, the most relevant trial was null. Buying pomegranate extract instead is not a cheaper substitute unless you happen to be a converter, and there is no routine way to find out whether you are."
+      },
+      "unknowns": [
+        "Whether the mitophagy mechanism produces long-term healthspan benefit in humans, as opposed to short-term biomarker and strength changes, is entirely unestablished.",
+        "Why performance benefits appear in middle-aged and older adults but not in trained athletes is unresolved — it may reflect baseline mitochondrial quality.",
+        "Whether non-converters benefit more from supplementation than converters is plausible but untested.",
+        "Long-term safety beyond trial durations is uncharacterised."
+      ],
+      "safetyNotes": "Well tolerated, with no significant safety signals at studied doses, and better human evidence than most compounds in the longevity category. The realistic expectation is a modest strength and mitochondrial-biomarker effect over months in middle-aged or older adults — not an ergogenic effect in trained athletes, where the relevant trial was null. The microbiome point is the one genuinely useful piece of practical knowledge: most people do not make this compound from food, which is why the supplement exists at all.",
+      "references": [
+        {
+          "title": "Effect of Urolithin A Supplementation on Muscle Endurance and Mitochondrial Health in Older Adults: a randomized clinical trial (JAMA Network Open)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35050355/",
+          "type": "rct"
+        },
+        {
+          "title": "Urolithin A improves muscle strength, exercise performance, and biomarkers of mitochondrial health (Cell Reports Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35584623/",
+          "type": "rct"
+        },
+        {
+          "title": "Evaluating the Impact of Urolithin A Supplementation on Running Performance (Sports Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40839339/",
+          "type": "rct"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "longevity",
+        "mitophagy",
+        "mitochondria",
+        "gut-microbiome",
+        "ellagitannin",
+        "muscle-strength",
+        "microbiome-dependent"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "vita",
@@ -11764,6 +12160,96 @@
         "label": "Treatment-resistant depression (off-label augmentation)"
       },
       {
+        "id": "compound_lthecaff",
+        "type": "compound",
+        "label": "Caffeine + L-theanine"
+      },
+      {
+        "id": "target_n_adenosine_a1_and_a2a_receptors_caffeine_antagonism",
+        "type": "target",
+        "label": "Adenosine A1 and A2A receptors (caffeine, antagonism)"
+      },
+      {
+        "id": "target_n_ionotropic_glutamate_receptors_theanine_weak_antagonism",
+        "type": "target",
+        "label": "Ionotropic glutamate receptors (theanine, weak antagonism)"
+      },
+      {
+        "id": "target_n_cortical_alpha_oscillation",
+        "type": "target",
+        "label": "Cortical alpha oscillation"
+      },
+      {
+        "id": "target_n_dopaminergic_and_noradrenergic_signalling_disinhibited",
+        "type": "target",
+        "label": "Dopaminergic and noradrenergic signalling (disinhibited)"
+      },
+      {
+        "id": "receptor_n_nmda_ampa_kainate_receptors_weak",
+        "type": "receptor",
+        "label": "NMDA/AMPA/kainate receptors (weak)"
+      },
+      {
+        "id": "pathway_n_glutamatergic_neurotransmission",
+        "type": "pathway",
+        "label": "Glutamatergic neurotransmission"
+      },
+      {
+        "id": "pathway_n_cortical_alpha_oscillation",
+        "type": "pathway",
+        "label": "Cortical alpha oscillation"
+      },
+      {
+        "id": "neurotransmitter_n_glutamate_attenuated",
+        "type": "neurotransmitter",
+        "label": "Glutamate (attenuated)"
+      },
+      {
+        "id": "neurotransmitter_n_dopamine",
+        "type": "neurotransmitter",
+        "label": "Dopamine"
+      },
+      {
+        "id": "neurotransmitter_n_norepinephrine",
+        "type": "neurotransmitter",
+        "label": "Norepinephrine"
+      },
+      {
+        "id": "hormone_n_cortisol_caffeine_raises_acutely_theanine_attenuates_the_stress_response",
+        "type": "hormone",
+        "label": "Cortisol (caffeine raises acutely; theanine attenuates the stress response)"
+      },
+      {
+        "id": "organ_n_heart_where_the_attenuation_of_caffeine_s_effect_is_most_measurable",
+        "type": "organ",
+        "label": "Heart (where the attenuation of caffeine's effect is most measurable)"
+      },
+      {
+        "id": "organ_n_liver_cyp1a2_metabolism_of_caffeine",
+        "type": "organ",
+        "label": "Liver (CYP1A2 metabolism of caffeine)"
+      },
+      {
+        "id": "biomarker_n_attention_and_reaction_time_task_performance",
+        "type": "biomarker",
+        "label": "Attention and reaction-time task performance"
+      },
+      {
+        "id": "biomarker_n_eeg_alpha_power",
+        "type": "biomarker",
+        "label": "EEG alpha power"
+      },
+      {
+        "id": "biomarker_n_subjective_jitteriness_and_anxiety_ratings",
+        "type": "biomarker",
+        "label": "Subjective jitteriness and anxiety ratings"
+      },
+      {
+        "id": "disease_n_none_used_for_cognitive_performance_rather_than_disease",
+        "type": "disease",
+        "label": "None — used for cognitive performance rather than disease"
+      },
+      {
         "id": "compound_maoi",
         "type": "compound",
         "label": "MAO inhibitors"
@@ -11802,16 +12288,6 @@
         "id": "pathway_n_dopaminergic_signalling",
         "type": "pathway",
         "label": "Dopaminergic signalling"
-      },
-      {
-        "id": "neurotransmitter_n_norepinephrine",
-        "type": "neurotransmitter",
-        "label": "Norepinephrine"
-      },
-      {
-        "id": "neurotransmitter_n_dopamine",
-        "type": "neurotransmitter",
-        "label": "Dopamine"
       },
       {
         "id": "neurotransmitter_n_phenylethylamine",
@@ -13229,6 +13705,101 @@
         "label": "Chronic musculoskeletal pain (duloxetine)"
       },
       {
+        "id": "compound_spermi",
+        "type": "compound",
+        "label": "Spermidine"
+      },
+      {
+        "id": "target_n_ep300_acetyltransferase_inhibition",
+        "type": "target",
+        "label": "EP300 acetyltransferase (inhibition)"
+      },
+      {
+        "id": "target_n_eif5a_hypusination",
+        "type": "target",
+        "label": "eIF5A hypusination"
+      },
+      {
+        "id": "target_n_autophagy_machinery",
+        "type": "target",
+        "label": "Autophagy machinery"
+      },
+      {
+        "id": "target_n_mitochondrial_function",
+        "type": "target",
+        "label": "Mitochondrial function"
+      },
+      {
+        "id": "target_n_anti_inflammatory_signalling",
+        "type": "target",
+        "label": "Anti-inflammatory signalling"
+      },
+      {
+        "id": "pathway_n_autophagy",
+        "type": "pathway",
+        "label": "Autophagy"
+      },
+      {
+        "id": "pathway_n_polyamine_metabolism",
+        "type": "pathway",
+        "label": "Polyamine metabolism"
+      },
+      {
+        "id": "pathway_n_protein_translation_eif5a_dependent",
+        "type": "pathway",
+        "label": "Protein translation (eIF5A-dependent)"
+      },
+      {
+        "id": "pathway_n_mitochondrial_quality_control",
+        "type": "pathway",
+        "label": "Mitochondrial quality control"
+      },
+      {
+        "id": "organ_n_whole_body_polyamines_are_ubiquitous",
+        "type": "organ",
+        "label": "Whole-body (polyamines are ubiquitous)"
+      },
+      {
+        "id": "organ_n_brain_cognition_trials",
+        "type": "organ",
+        "label": "Brain (cognition trials)"
+      },
+      {
+        "id": "organ_n_heart_cardioprotection_in_animal_models",
+        "type": "organ",
+        "label": "Heart (cardioprotection in animal models)"
+      },
+      {
+        "id": "organ_n_gut_bacterial_production_site",
+        "type": "organ",
+        "label": "Gut (bacterial production site)"
+      },
+      {
+        "id": "biomarker_n_cognitive_test_scores",
+        "type": "biomarker",
+        "label": "Cognitive test scores"
+      },
+      {
+        "id": "biomarker_n_autophagy_markers_research_setting",
+        "type": "biomarker",
+        "label": "Autophagy markers (research setting)"
+      },
+      {
+        "id": "biomarker_n_plasma_and_red_cell_polyamine_levels",
+        "type": "biomarker",
+        "label": "Plasma and red cell polyamine levels"
+      },
+      {
+        "id": "disease_n_age_related_cognitive_decline_trials_largely_null",
+        "type": "disease",
+        "label": "Age-related cognitive decline (trials largely null)"
+      },
+      {
+        "id": "disease_n_cardiovascular_ageing_animal_evidence",
+        "type": "disease",
+        "label": "Cardiovascular ageing (animal evidence)"
+      },
+      {
         "id": "compound_ssri",
         "type": "compound",
         "label": "SSRI antidepressants"
@@ -13499,29 +14070,14 @@
         "label": "Kainate receptor"
       },
       {
-        "id": "pathway_n_glutamatergic_neurotransmission",
-        "type": "pathway",
-        "label": "Glutamatergic neurotransmission"
-      },
-      {
         "id": "pathway_n_gabaergic_tone_indirect",
         "type": "pathway",
         "label": "GABAergic tone (indirect)"
       },
       {
-        "id": "pathway_n_cortical_alpha_oscillation",
-        "type": "pathway",
-        "label": "Cortical alpha oscillation"
-      },
-      {
         "id": "hormone_n_cortisol_attenuated_acute_stress_response_in_some_trials",
         "type": "hormone",
         "label": "Cortisol (attenuated acute stress response in some trials)"
-      },
-      {
-        "id": "biomarker_n_eeg_alpha_power",
-        "type": "biomarker",
-        "label": "EEG alpha power"
       },
       {
         "id": "biomarker_n_salivary_cortisol",
@@ -13742,6 +14298,66 @@
         "id": "organ_n_gut_kynurenine_pathway_activity",
         "type": "organ",
         "label": "Gut (kynurenine pathway activity)"
+      },
+      {
+        "id": "compound_urolith",
+        "type": "compound",
+        "label": "Urolithin A"
+      },
+      {
+        "id": "target_n_mitophagy_pathway",
+        "type": "target",
+        "label": "Mitophagy pathway"
+      },
+      {
+        "id": "target_n_mitochondrial_biogenesis_gene_expression",
+        "type": "target",
+        "label": "Mitochondrial biogenesis gene expression"
+      },
+      {
+        "id": "target_n_skeletal_muscle_mitochondrial_function",
+        "type": "target",
+        "label": "Skeletal muscle mitochondrial function"
+      },
+      {
+        "id": "pathway_n_mitophagy_and_autophagy",
+        "type": "pathway",
+        "label": "Mitophagy and autophagy"
+      },
+      {
+        "id": "organ_n_gut_site_of_production_from_ellagitannins",
+        "type": "organ",
+        "label": "Gut (site of production from ellagitannins)"
+      },
+      {
+        "id": "biomarker_n_muscle_strength_and_endurance_measures",
+        "type": "biomarker",
+        "label": "Muscle strength and endurance measures"
+      },
+      {
+        "id": "biomarker_n_plasma_acylcarnitines_mitochondrial_function_proxy",
+        "type": "biomarker",
+        "label": "Plasma acylcarnitines (mitochondrial function proxy)"
+      },
+      {
+        "id": "biomarker_n_mitochondrial_gene_expression_in_muscle_biopsy_research_setting",
+        "type": "biomarker",
+        "label": "Mitochondrial gene expression in muscle biopsy (research setting)"
+      },
+      {
+        "id": "biomarker_n_c_reactive_protein",
+        "type": "biomarker",
+        "label": "C-reactive protein"
+      },
+      {
+        "id": "disease_n_age_related_muscle_decline_sarcopenia_investigational",
+        "type": "disease",
+        "label": "Age-related muscle decline (sarcopenia, investigational)"
+      },
+      {
+        "id": "disease_n_mitochondrial_dysfunction",
+        "type": "disease",
+        "label": "Mitochondrial dysfunction"
       },
       {
         "id": "compound_vita",
@@ -17101,6 +17717,131 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_lthecaff",
+        "to": "target_n_adenosine_a1_and_a2a_receptors_caffeine_antagonism",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "target_n_ionotropic_glutamate_receptors_theanine_weak_antagonism",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "target_n_cortical_alpha_oscillation",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "target_n_dopaminergic_and_noradrenergic_signalling_disinhibited",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "receptor_n_adenosine_a1_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "receptor_n_adenosine_a2a_receptor",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "receptor_n_nmda_ampa_kainate_receptors_weak",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "pathway_n_adenosine_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "pathway_n_glutamatergic_neurotransmission",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "pathway_n_cortical_alpha_oscillation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "pathway_n_sleep_wake_homeostasis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "neurotransmitter_n_adenosine_antagonised",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "neurotransmitter_n_glutamate_attenuated",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "neurotransmitter_n_dopamine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "neurotransmitter_n_norepinephrine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "neurotransmitter_n_gaba",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "hormone_n_cortisol_caffeine_raises_acutely_theanine_attenuates_the_stress_response",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "organ_n_heart_where_the_attenuation_of_caffeine_s_effect_is_most_measurable",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "organ_n_liver_cyp1a2_metabolism_of_caffeine",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "biomarker_n_attention_and_reaction_time_task_performance",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "biomarker_n_blood_pressure",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "biomarker_n_eeg_alpha_power",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "biomarker_n_subjective_jitteriness_and_anxiety_ratings",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "disease_n_none_used_for_cognitive_performance_rather_than_disease",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_maoi",
         "to": "target_n_monoamine_oxidase_a_mao_a",
         "type": "affects_target"
@@ -18886,6 +19627,101 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_spermi",
+        "to": "target_n_ep300_acetyltransferase_inhibition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "target_n_eif5a_hypusination",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "target_n_autophagy_machinery",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "target_n_mitochondrial_function",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "target_n_anti_inflammatory_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "pathway_n_autophagy",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "pathway_n_polyamine_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "pathway_n_protein_translation_eif5a_dependent",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "pathway_n_mitochondrial_quality_control",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "organ_n_whole_body_polyamines_are_ubiquitous",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "organ_n_brain_cognition_trials",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "organ_n_heart_cardioprotection_in_animal_models",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "organ_n_gut_bacterial_production_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "biomarker_n_cognitive_test_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "biomarker_n_autophagy_markers_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "biomarker_n_plasma_and_red_cell_polyamine_levels",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "biomarker_n_inflammatory_markers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "disease_n_age_related_cognitive_decline_trials_largely_null",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_spermi",
+        "to": "disease_n_cardiovascular_ageing_animal_evidence",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_ssri",
         "to": "target_n_serotonin_transporter_sert",
         "type": "affects_target"
@@ -19536,6 +20372,81 @@
         "type": "affects_organ"
       },
       {
+        "from": "compound_urolith",
+        "to": "target_n_mitophagy_pathway",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "target_n_mitochondrial_biogenesis_gene_expression",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "target_n_skeletal_muscle_mitochondrial_function",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "pathway_n_mitophagy_and_autophagy",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "pathway_n_mitochondrial_quality_control",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "pathway_n_mitochondrial_biogenesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "organ_n_gut_site_of_production_from_ellagitannins",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "biomarker_n_muscle_strength_and_endurance_measures",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "biomarker_n_plasma_acylcarnitines_mitochondrial_function_proxy",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "biomarker_n_mitochondrial_gene_expression_in_muscle_biopsy_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "biomarker_n_c_reactive_protein",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "disease_n_age_related_muscle_decline_sarcopenia_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_urolith",
+        "to": "disease_n_mitochondrial_dysfunction",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_vita",
         "to": "target_n_retinoic_acid_receptor_rar",
         "type": "affects_target"
@@ -20016,6 +20927,11 @@
         "type": "related_compound"
       },
       {
+        "from": "compound_caff",
+        "to": "compound_lthecaff",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_cipro",
         "to": "compound_clarith",
         "type": "related_compound"
@@ -20028,6 +20944,11 @@
       {
         "from": "compound_levo",
         "to": "compound_liothy",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_lthecaff",
+        "to": "compound_thean",
         "type": "related_compound"
       },
       {
@@ -20249,6 +21170,11 @@
       "haystack": "liothyronine (t3) | cytomel | thyroid hormone replacement (synthetic t3) | thyroid | hormone-replacement | t3 | narrow-therapeutic-index | thyroid hormone receptor | thyroid hormone receptor | thyroid hormone signalling | triiodothyronine (t3) | tsh (suppressed via negative feedback) | hypothyroidism (t4-inadequate cases) | treatment-resistant depression (off-label augmentation)"
     },
     {
+      "id": "lthecaff",
+      "name": "Caffeine + L-theanine",
+      "haystack": "caffeine + l-theanine | theanine-caffeine stack | smooth caffeine | combination: adenosine antagonist stimulant + glutamate-analogue anxiolytic | combination | stimulant | anxiolytic | attention | adenosine | alpha-waves | cyp1a2 | sleep-disruption | tested-synergy | adenosine a1 and a2a receptors (caffeine, antagonism) | ionotropic glutamate receptors (theanine, weak antagonism) | cortical alpha oscillation | dopaminergic and noradrenergic signalling (disinhibited) | adenosine a1 receptor | adenosine a2a receptor | nmda/ampa/kainate receptors (weak) | adenosine signalling | glutamatergic neurotransmission | cortical alpha oscillation | sleep-wake homeostasis | adenosine (antagonised) | glutamate (attenuated) | dopamine | norepinephrine | gaba | cortisol (caffeine raises acutely; theanine attenuates the stress response) | none — used for cognitive performance rather than disease"
+    },
+    {
       "id": "maoi",
       "name": "MAO inhibitors",
       "haystack": "mao inhibitors | monoamine oxidase inhibitors | phenelzine | tranylcypromine | isocarboxazid | selegiline | moclobemide | nardil | parnate | emsam | monoamine oxidase inhibitor (maoi) class — non-selective irreversible, selective mao-b, and reversible mao-a (rima) subtypes | maoi | serotonin-syndrome-risk | hypertensive-crisis | tyramine | washout | drug-class | highest-risk | monoamine oxidase-a (mao-a) | monoamine oxidase-b (mao-b) | gut-wall mao-a (governs dietary tyramine handling) | monoamine oxidase metabolism | serotonergic signalling | noradrenergic signalling | dopaminergic signalling | serotonin | norepinephrine | dopamine | phenylethylamine | treatment-resistant major depressive disorder | atypical depression | parkinson's disease (mao-b selective agents)"
@@ -20384,6 +21310,11 @@
       "haystack": "snri antidepressants | serotonin-norepinephrine reuptake inhibitors | venlafaxine | desvenlafaxine | duloxetine | effexor xr | cymbalta | serotonin-norepinephrine reuptake inhibitor (snri) antidepressant class | antidepressant | serotonin | norepinephrine | serotonin-syndrome-risk | blood-pressure | discontinuation-syndrome | drug-class | serotonin transporter (sert/slc6a4) | norepinephrine transporter (net/slc6a2) | cyp2d6 (moderate inhibition — duloxetine) | platelet serotonin uptake | serotonergic signalling | noradrenergic signalling | serotonin reuptake inhibition | descending pain inhibition | platelet aggregation (serotonin-dependent) | serotonin | norepinephrine | antidiuretic hormone (siadh as an adverse effect) | major depressive disorder | generalised anxiety disorder | social anxiety disorder | panic disorder | diabetic peripheral neuropathic pain (duloxetine) | fibromyalgia (duloxetine) | chronic musculoskeletal pain (duloxetine)"
     },
     {
+      "id": "spermi",
+      "name": "Spermidine",
+      "haystack": "spermidine | wheat germ extract spermidine | endogenous polyamine; autophagy inducer | longevity | polyamine | autophagy | ep300 | eif5a | null-human-trials | dietary-achievable | cancer-uncertainty | ep300 acetyltransferase (inhibition) | eif5a hypusination | autophagy machinery | mitochondrial function | anti-inflammatory signalling | autophagy | polyamine metabolism | protein translation (eif5a-dependent) | mitochondrial quality control | age-related cognitive decline (trials largely null) | cardiovascular ageing (animal evidence)"
+    },
+    {
       "id": "ssri",
       "name": "SSRI antidepressants",
       "haystack": "ssri antidepressants | sertraline | fluoxetine | escitalopram | citalopram | paroxetine | selective serotonin reuptake inhibitor (antidepressant) | antidepressant | serotonin | serotonin-syndrome-risk | bleeding-risk | cyp2d6-inhibitor | drug-class | serotonin transporter (sert) | cyp2d6 (paroxetine and fluoxetine are strong inhibitors of it, not substrates) | serotonin receptors (downstream adaptation) | serotonergic neurotransmission | serotonin | major depressive disorder | generalised anxiety disorder | ocd | ptsd | panic disorder"
@@ -20432,6 +21363,11 @@
       "id": "tryp",
       "name": "L-tryptophan",
       "haystack": "l-tryptophan | essential amino acid | amino-acid | serotonin | sleep | serotonin-syndrome-risk | otc | tryptophan hydroxylase (rate-limiting step to serotonin, via 5-htp) | kynurenine pathway enzymes | serotonin synthesis | kynurenine pathway | serotonin"
+    },
+    {
+      "id": "urolith",
+      "name": "Urolithin A",
+      "haystack": "urolithin a | ua | mitopure | gut microbial metabolite of ellagitannins; mitophagy inducer | longevity | mitophagy | mitochondria | gut-microbiome | ellagitannin | muscle-strength | microbiome-dependent | mitophagy pathway | mitochondrial biogenesis gene expression | skeletal muscle mitochondrial function | mitophagy and autophagy | mitochondrial quality control | mitochondrial biogenesis | age-related muscle decline (sarcopenia, investigational) | mitochondrial dysfunction"
     },
     {
       "id": "vita",

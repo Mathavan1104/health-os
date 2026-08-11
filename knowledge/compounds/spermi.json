@@ -1,0 +1,70 @@
+{
+  "id": "spermi",
+  "name": "Spermidine",
+  "aliases": ["wheat germ extract spermidine"],
+  "libraryRef": "spermi",
+  "identifiers": {
+    "pubchemCID": 1102,
+    "molecularFormula": "C7H19N3",
+    "molecularWeight": "145.25",
+    "inchiKey": "ATHGHQPFGPMSJY-UHFFFAOYSA-N",
+    "iupacName": "N'-(3-aminopropyl)butane-1,4-diamine",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Endogenous polyamine; autophagy inducer",
+  "status": "otc",
+  "researchStatus": "A genuine case of strong preclinical evidence and weak human evidence. Spermidine extends lifespan across multiple model organisms and observational human data associates higher dietary intake with lower mortality — but the randomised human trials that exist are small and have largely been NULL on their primary cognitive endpoints, which is a much less favourable picture than the popular longevity framing suggests.",
+  "mechanism": "Induces AUTOPHAGY, the cellular recycling process that clears damaged proteins and organelles, principally by inhibiting the acetyltransferase EP300 and promoting hypusination of eIF5A. Autophagy induction is the mechanism most consistently linked to lifespan extension across species, which is why spermidine is one of the more mechanistically credible longevity candidates. Two important qualifications: it is an ENDOGENOUS polyamine that the body synthesises and that gut bacteria also produce, so supplementation adds to an existing regulated pool rather than introducing something new; and polyamine levels decline with age, which is the premise of supplementing but is a correlation rather than a demonstrated cause of ageing.",
+  "targets": { "primary": ["EP300 acetyltransferase (inhibition)", "eIF5A hypusination"], "secondary": ["Autophagy machinery", "Mitochondrial function", "Anti-inflammatory signalling"] },
+  "receptors": [],
+  "pathways": ["Autophagy", "Polyamine metabolism", "Protein translation (eIF5A-dependent)", "Mitochondrial quality control"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Whole-body (polyamines are ubiquitous)", "Brain (cognition trials)", "Heart (cardioprotection in animal models)", "Gut (bacterial production site)"],
+  "biomarkers": ["Cognitive test scores", "Autophagy markers (research setting)", "Plasma and red cell polyamine levels", "Inflammatory markers"],
+  "diseases": ["Age-related cognitive decline (trials largely null)", "Cardiovascular ageing (animal evidence)"],
+  "effects": {
+    "expected": ["Autophagy induction — well demonstrated preclinically, not directly measurable in a supplementing individual", "Cognitive benefit was NOT demonstrated in the randomised trials conducted to date"],
+    "sideEffects": ["Well tolerated in trials at dietary-equivalent doses", "Mild gastrointestinal effects", "No significant safety signals reported at studied doses"]
+  },
+  "contraindications": ["Active or suspected malignancy warrants caution — see interactions"],
+  "interactions": [
+    "THE CANCER QUESTION IS THE ONE THAT MATTERS AND IT CUTS BOTH WAYS. Polyamines are required for cell proliferation and are elevated in many tumours; polyamine synthesis inhibitors have been investigated as anticancer agents. At the same time, autophagy induction is often protective against cancer initiation. So the theoretical risk in someone with an existing malignancy and the theoretical benefit in a healthy person are BOTH plausible, and neither is settled. That ambiguity is the honest answer, not a reason to pick whichever half suits.",
+    "Caloric restriction and fasting induce autophagy through overlapping pathways — arguably the closest thing to a natural comparator, and free.",
+    "In this app's longevity protocol it sits alongside NMN, urolithin A and CoQ10; all four target cellular maintenance by different routes, and no trial has tested the combination.",
+    "Antibiotics may reduce gut bacterial polyamine production, altering the endogenous contribution.",
+    "No established CYP-mediated drug interactions.",
+    "Dietary sources — wheat germ, aged cheese, natto, mushrooms, legumes — contribute meaningfully, and most supplements are simply concentrated wheat germ extract rather than isolated compound."
+  ],
+  "evidence": {
+    "human": "Randomised trials in older adults with subjective cognitive decline or dementia risk have been small and largely null on primary cognitive endpoints. Observational cohort data associates higher dietary spermidine intake with reduced mortality, which is subject to the usual dietary-pattern confounding. The gap between preclinical promise and human results is the defining feature of this compound's evidence base.",
+    "animal": "Strong and consistent: lifespan extension in yeast, flies, worms and mice, with cardioprotective and neuroprotective effects, all mechanistically tied to autophagy induction.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised for supplemental dosing; it enters a regulated endogenous polyamine pool rather than behaving like a drug with a discrete curve.",
+    "bioavailability": "Absorbed from the gut, though the body also synthesises spermidine and gut bacteria produce it, so supplemental intake is one input among several into a homeostatically controlled pool.",
+    "metabolism": "Polyamine catabolic pathway; interconverted with putrescine and spermine.",
+    "elimination": "Renal, partly as acetylated derivatives."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 1-6 mg/day of spermidine, typically as wheat germ extract — doses within the range achievable from a spermidine-rich diet rather than pharmacological ones.",
+    "notes": "Note the dose scale: these are milligram amounts comparable to dietary intake, not the gram-level pharmacological doses used for many supplements. That makes 'eat more wheat germ, natto, aged cheese and mushrooms' a genuinely reasonable alternative to buying an extract. Expect no perceptible acute effect — the proposed mechanism operates over years and is not something you can feel or measure at home."
+  },
+  "unknowns": [
+    "Whether the striking animal lifespan results translate to humans at all is unknown, and the null cognitive trials are not encouraging on that point.",
+    "Whether supplementation meaningfully raises tissue polyamine levels above what homeostasis maintains is unclear.",
+    "The cancer risk-versus-benefit balance is genuinely unresolved in both directions.",
+    "Optimal dose, duration and whether any human endpoint should be expected to move are all unestablished."
+  ],
+  "safetyNotes": "Well tolerated at dietary-equivalent doses, which is most of what can honestly be said. This is a compound where the preclinical evidence is genuinely impressive and the human evidence is thin and largely null — a gap worth being explicit about rather than papering over with mechanism. The unresolved polyamine-and-cancer question is a real reason for caution in anyone with a malignancy. Given the doses used are achievable from food, dietary sources are a defensible alternative.",
+  "references": [
+    { "title": "Effects of spermidine supplementation on cognition and biomarkers in older adults with subjective cognitive decline: a randomized clinical trial (Alzheimer's Research & Therapy)", "url": "https://pubmed.ncbi.nlm.nih.gov/31039826/", "type": "rct" },
+    { "title": "The positive effect of spermidine in older adults suffering from dementia (Wiener klinische Wochenschrift)", "url": "https://pubmed.ncbi.nlm.nih.gov/33211152/", "type": "rct" },
+    { "title": "Spermidine — PubChem Compound Summary (CID 1102)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1102", "type": "database" }
+  ],
+  "confidence": "low",
+  "tags": ["longevity", "polyamine", "autophagy", "ep300", "eif5a", "null-human-trials", "dietary-achievable", "cancer-uncertainty"],
+  "lastVerified": "2026-08-11"
+}

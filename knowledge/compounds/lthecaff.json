@@ -1,0 +1,65 @@
+{
+  "id": "lthecaff",
+  "name": "Caffeine + L-theanine",
+  "aliases": ["theanine-caffeine stack", "smooth caffeine"],
+  "libraryRef": "lthecaff",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A two-component combination rather than a single chemical entity, so no single PubChem CID applies. Both constituents have their own records and identifiers in this knowledge base — see [[caff]] (CID 2519) and [[thean]] (CID 439378)."
+  },
+  "class": "Combination: adenosine antagonist stimulant + glutamate-analogue anxiolytic",
+  "status": "otc",
+  "researchStatus": "One of the few supplement COMBINATIONS with randomised evidence for the combination itself rather than for its parts separately. Trials support improved attention and reduced susceptibility to distraction, with the pairing more consistently effective than either component alone — which is the specific reason it exists as its own library entry rather than as two.",
+  "mechanism": "The two act on different systems and their side-effect profiles cancel, which is what makes this a genuine pharmacological pairing rather than a marketing bundle. Caffeine antagonises adenosine A1 and A2A receptors, removing the brake on dopaminergic and noradrenergic signalling — producing alertness, and also the jitteriness, raised blood pressure and anxiety that limit its usefulness. L-theanine, a glutamine analogue, weakly antagonises ionotropic glutamate receptors and increases cortical alpha-band activity, the signature of relaxed alertness. Trials show theanine attenuates caffeine's cardiovascular and anxiogenic effects WITHOUT removing the alertness benefit. The result is caffeine's upside with a substantial part of its downside subtracted.",
+  "targets": { "primary": ["Adenosine A1 and A2A receptors (caffeine, antagonism)", "Ionotropic glutamate receptors (theanine, weak antagonism)"], "secondary": ["Cortical alpha oscillation", "Dopaminergic and noradrenergic signalling (disinhibited)"] },
+  "receptors": ["Adenosine A1 receptor", "Adenosine A2A receptor", "NMDA/AMPA/kainate receptors (weak)"],
+  "pathways": ["Adenosine signalling", "Glutamatergic neurotransmission", "Cortical alpha oscillation", "Sleep-wake homeostasis"],
+  "neurotransmitters": ["Adenosine (antagonised)", "Glutamate (attenuated)", "Dopamine", "Norepinephrine", "GABA"],
+  "hormones": ["Cortisol (caffeine raises acutely; theanine attenuates the stress response)"],
+  "organs": ["Brain", "Heart (where the attenuation of caffeine's effect is most measurable)", "Liver (CYP1A2 metabolism of caffeine)"],
+  "biomarkers": ["Attention and reaction-time task performance", "Blood pressure", "EEG alpha power", "Subjective jitteriness and anxiety ratings"],
+  "diseases": ["None — used for cognitive performance rather than disease"],
+  "effects": {
+    "expected": ["Improved attention and reduced distractibility, better evidenced for the combination than for either component alone", "Reduced jitteriness, anxiety and blood-pressure response compared with caffeine alone", "Alertness preserved rather than traded away"],
+    "sideEffects": ["Sleep disruption from the caffeine component — theanine does NOT protect against this", "Caffeine dependence and withdrawal headache", "Headache", "Mild drowsiness at high theanine ratios"]
+  },
+  "contraindications": ["Significant arrhythmia", "Severe anxiety disorders where caffeine reliably worsens symptoms", "Pregnancy at higher caffeine intakes"],
+  "interactions": [
+    "THEANINE FIXES THE JITTERINESS, NOT THE SLEEP DISRUPTION. This is the most important practical point and the most commonly misunderstood: theanine attenuates caffeine's acute anxiogenic and cardiovascular effects, but the adenosine blockade responsible for degrading sleep is untouched. An afternoon dose of this combination still costs you sleep — it just feels smoother while doing it.",
+    "CYP1A2 inhibitors — ciprofloxacin, fluvoxamine — raise the caffeine component substantially, so the effective caffeine dose during such a course is much higher than the label. Theanine will not offset that.",
+    "Stimulant medications stack with the caffeine component on cardiovascular and anxiogenic effects.",
+    "Smoking induces CYP1A2 and roughly halves caffeine's half-life; QUITTING can therefore turn a previously comfortable dose into an excessive one within days.",
+    "Antihypertensives: the two components pull in opposite directions here — caffeine acutely raises blood pressure, theanine lowers it modestly.",
+    "See [[caff]] and [[thean]] for the full interaction profiles of each component; this record covers what is specific to the combination."
+  ],
+  "evidence": {
+    "human": "Randomised trials support improved attention and reduced distractibility from the combination, with EEG alpha-band changes accompanying the behavioural effects. A systematic review of the caffeine and L-theanine combination supports cognitive-enhancing outcomes. The combination is more consistently effective than theanine alone; caffeine alone accounts for much of the alertness effect, with theanine's contribution being attenuation of the downside.",
+    "animal": "Not the primary evidence base; the human combination trials are the relevant literature.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Governed by the caffeine component — around 5 hours typically, but ranging roughly 2-10 hours depending on CYP1A2 activity, smoking status, pregnancy and oral contraceptive use. Theanine is shorter-acting, which means the smoothing effect may fade before the stimulation does.",
+    "bioavailability": "Both components are well absorbed orally, with effects within roughly 30-60 minutes.",
+    "metabolism": "Caffeine via hepatic CYP1A2; theanine hydrolysed to glutamate and ethylamine, largely renally.",
+    "elimination": "Renal for both."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly pair roughly 50-100 mg caffeine with about 100-250 mg L-theanine, giving theanine-to-caffeine ratios of roughly 1:1 to 2:1. Note the caffeine doses studied are modest — comparable to a small coffee rather than a large energy drink.",
+    "notes": "Because theanine is shorter-acting than caffeine, the two do not decay together — the smoothing can wear off while the stimulation continues. Take it in the morning: the sleep cost of the caffeine is unchanged by the theanine, and it is the component with the ~5 hour half-life. If the goal is specifically to blunt caffeine's edge, take them together rather than at different times."
+  },
+  "unknowns": [
+    "The optimal theanine-to-caffeine ratio is not settled; trial ratios vary and direct head-to-head comparisons are limited.",
+    "Whether tolerance develops to theanine's attenuating effect as it does to caffeine's alertness effect is unstudied.",
+    "Whether chronic daily use of the combination confers anything beyond the acute effect is unknown.",
+    "Whether the differing half-lives matter practically — a stimulation tail after the smoothing fades — has not been formally examined."
+  ],
+  "safetyNotes": "Low-risk for most people, and a rare example of a supplement combination whose synergy is actually tested rather than asserted. The one thing worth internalising: theanine makes caffeine feel better, not act more safely on sleep. Adenosine blockade is what degrades sleep architecture, theanine does nothing to it, and a smoother-feeling afternoon dose is still an afternoon dose. Component detail lives in [[caff]] and [[thean]].",
+  "references": [
+    { "title": "L-theanine and caffeine in combination affect human cognition as evidenced by oscillatory alpha-band activity and attention task performance (Journal of Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/18641209/", "type": "rct" },
+    { "title": "The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review (Cureus)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794723/", "type": "systematic_review" },
+    { "title": "The effects of L-theanine, caffeine and their combination on cognition and mood (Biological Psychology)", "url": "https://pubmed.ncbi.nlm.nih.gov/18006208/", "type": "rct" }
+  ],
+  "confidence": "medium",
+  "tags": ["combination", "stimulant", "anxiolytic", "attention", "adenosine", "alpha-waves", "cyp1a2", "sleep-disruption", "tested-synergy"],
+  "lastVerified": "2026-08-11"
+}

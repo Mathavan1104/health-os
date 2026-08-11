@@ -1,0 +1,69 @@
+{
+  "id": "urolith",
+  "name": "Urolithin A",
+  "aliases": ["UA", "Mitopure"],
+  "libraryRef": "urolith",
+  "identifiers": {
+    "pubchemCID": 5488186,
+    "molecularFormula": "C13H8O4",
+    "molecularWeight": "228.20",
+    "inchiKey": "RIUPLDUFZCXCHM-UHFFFAOYSA-N",
+    "iupacName": "3,8-dihydroxybenzo[c]chromen-6-one",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Gut microbial metabolite of ellagitannins; mitophagy inducer",
+  "status": "otc",
+  "researchStatus": "Unusually well-studied for a longevity supplement, with randomised placebo-controlled trials in humans including muscle endurance and strength endpoints. The effects reported are real but modest, and the most recent work in trained athletes found no benefit to running performance — so the picture is 'measurable mitochondrial and strength effects, limited translation to performance' rather than a clean win.",
+  "mechanism": "Induces MITOPHAGY — the selective autophagic clearance of damaged mitochondria — which improves the quality of the mitochondrial pool rather than simply increasing its quantity. This is a genuinely different lever from most ergogenic or metabolic supplements, and it is why the endpoints that move are mitochondrial gene expression and muscle strength rather than acute energy. The compound is NOT present in food: it is produced by gut bacteria from dietary ellagitannins found in pomegranate, walnuts and berries. Direct supplementation exists precisely because that conversion is unreliable.",
+  "targets": { "primary": ["Mitophagy pathway"], "secondary": ["Mitochondrial biogenesis gene expression", "Skeletal muscle mitochondrial function"] },
+  "receptors": [],
+  "pathways": ["Mitophagy and autophagy", "Mitochondrial quality control", "Mitochondrial biogenesis"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Gut (site of production from ellagitannins)", "Liver"],
+  "biomarkers": ["Muscle strength and endurance measures", "Plasma acylcarnitines (mitochondrial function proxy)", "Mitochondrial gene expression in muscle biopsy (research setting)", "C-reactive protein"],
+  "diseases": ["Age-related muscle decline (sarcopenia, investigational)", "Mitochondrial dysfunction"],
+  "effects": {
+    "expected": ["Improved muscle strength in randomised trials in middle-aged and older adults", "Changes in mitochondrial biomarkers including plasma acylcarnitines", "No demonstrated benefit to running performance in trained athletes"],
+    "sideEffects": ["Well tolerated in trials", "Mild gastrointestinal effects", "No significant safety signals reported at studied doses"]
+  },
+  "contraindications": ["None established; long-term data is limited"],
+  "interactions": [
+    "THE MOST IMPORTANT INTERACTION IS WITH YOUR OWN GUT MICROBIOME, NOT WITH A DRUG. Only an estimated minority of people — commonly cited as around 30-40% — harbour the bacteria that convert dietary ellagitannins into urolithin A. That is the entire commercial rationale for direct supplementation: eating pomegranate reliably delivers the precursor, but not the active compound. Anything that disrupts the microbiome, antibiotics above all, plausibly affects endogenous production.",
+    "Antibiotics: by the same logic, a course could reduce endogenous conversion from dietary sources. Direct supplementation bypasses this.",
+    "Exercise is the closest thing to a synergy with an evidence base — both induce mitochondrial adaptation, and trials were conducted in the context of normal activity. Note, though, that the trained-athlete trial found no additional performance benefit.",
+    "No established CYP-mediated drug interactions.",
+    "In this app's longevity protocol it sits alongside NMN, spermidine and CoQ10, all of which target mitochondrial or cellular maintenance through different mechanisms — complementary in principle, though no trial has tested the combination."
+  ],
+  "evidence": {
+    "human": "Randomised placebo-controlled trials report improved muscle endurance and mitochondrial biomarkers, and improved muscle strength and exercise performance in middle-aged adults. A more recent trial in the context of running performance found no benefit, which meaningfully qualifies the performance claim. Trials to date are relatively short and several involve the commercial developer.",
+    "animal": "Substantial preclinical work establishing mitophagy induction and lifespan or healthspan effects in model organisms — this is where the longevity framing originates, and it has not been demonstrated in humans.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Detectable in plasma for many hours after dosing; conjugated forms predominate in circulation.",
+    "bioavailability": "Direct supplementation produces far more consistent plasma levels than relying on dietary ellagitannins, because the gut conversion step is the bottleneck and most people do not perform it efficiently.",
+    "metabolism": "Extensive glucuronidation and sulfation; circulating material is largely conjugated.",
+    "elimination": "Renal and biliary as conjugates."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use around 500-1000 mg/day of urolithin A. Pomegranate juice or extract supplies ellagitannin precursors rather than the compound itself, and is not equivalent at any dose.",
+    "notes": "Effects in trials emerge over months, not weeks. If the goal is mitochondrial quality in an ageing-muscle context the evidence is reasonable; if the goal is athletic performance in an already-trained person, the most relevant trial was null. Buying pomegranate extract instead is not a cheaper substitute unless you happen to be a converter, and there is no routine way to find out whether you are."
+  },
+  "unknowns": [
+    "Whether the mitophagy mechanism produces long-term healthspan benefit in humans, as opposed to short-term biomarker and strength changes, is entirely unestablished.",
+    "Why performance benefits appear in middle-aged and older adults but not in trained athletes is unresolved — it may reflect baseline mitochondrial quality.",
+    "Whether non-converters benefit more from supplementation than converters is plausible but untested.",
+    "Long-term safety beyond trial durations is uncharacterised."
+  ],
+  "safetyNotes": "Well tolerated, with no significant safety signals at studied doses, and better human evidence than most compounds in the longevity category. The realistic expectation is a modest strength and mitochondrial-biomarker effect over months in middle-aged or older adults — not an ergogenic effect in trained athletes, where the relevant trial was null. The microbiome point is the one genuinely useful piece of practical knowledge: most people do not make this compound from food, which is why the supplement exists at all.",
+  "references": [
+    { "title": "Effect of Urolithin A Supplementation on Muscle Endurance and Mitochondrial Health in Older Adults: a randomized clinical trial (JAMA Network Open)", "url": "https://pubmed.ncbi.nlm.nih.gov/35050355/", "type": "rct" },
+    { "title": "Urolithin A improves muscle strength, exercise performance, and biomarkers of mitochondrial health (Cell Reports Medicine)", "url": "https://pubmed.ncbi.nlm.nih.gov/35584623/", "type": "rct" },
+    { "title": "Evaluating the Impact of Urolithin A Supplementation on Running Performance (Sports Medicine)", "url": "https://pubmed.ncbi.nlm.nih.gov/40839339/", "type": "rct" }
+  ],
+  "confidence": "medium",
+  "tags": ["longevity", "mitophagy", "mitochondria", "gut-microbiome", "ellagitannin", "muscle-strength", "microbiome-dependent"],
+  "lastVerified": "2026-08-11"
+}
