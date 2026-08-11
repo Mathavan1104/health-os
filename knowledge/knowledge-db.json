@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 82,
+  "compoundCount": 86,
   "compounds": [
     {
       "id": "agpc",
@@ -5263,6 +5263,529 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "mgmal",
+      "name": "Magnesium malate",
+      "aliases": [
+        "magnesium malate dihydrate"
+      ],
+      "libraryRef": "mgmal",
+      "identifiers": {
+        "pubchemCID": 164748,
+        "molecularFormula": "C4H4MgO5",
+        "molecularWeight": "156.38",
+        "inchiKey": "JFQQIWNDAXACSR-UHFFFAOYSA-L",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Organic magnesium salt; malate-bound",
+      "status": "otc",
+      "researchStatus": "A well-absorbed organic salt with good tolerability. Its distinguishing claim — that the malate anion helps fatigue via the citric acid cycle — is mechanistically reasonable but weakly evidenced in humans, and the fibromyalgia trials most often cited for it are small and dated.",
+      "mechanism": "Magnesium bound to malic acid. As with every magnesium salt, the magnesium itself does the same work: cofactor for Mg-ATP-dependent enzymes, physiological calcium antagonist, voltage-dependent NMDA channel blocker. What is specific here is the anion. Malate is a genuine citric acid cycle intermediate, which is the basis of the fatigue and energy claims — the argument being that supplying a TCA intermediate supports ATP production. That argument is plausible on paper and thin in practice: the cycle is not usually limited by intermediate availability in healthy people, and supplemental malate is a small addition to endogenous flux. Treat the anion benefit as unproven and the magnesium delivery as the real reason to take it.",
+      "targets": {
+        "primary": [
+          "Mg-ATP-dependent enzymes",
+          "NMDA receptor (voltage-dependent channel block)"
+        ],
+        "secondary": [
+          "Citric acid cycle (via the malate anion — mechanistic, weakly evidenced)"
+        ]
+      },
+      "receptors": [
+        "NMDA receptor (channel block)"
+      ],
+      "pathways": [
+        "ATP-dependent metabolism",
+        "Neuromuscular excitability",
+        "Calcium signalling",
+        "Citric acid cycle (malate anion)"
+      ],
+      "neurotransmitters": [
+        "Glutamate (NMDA channel block)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Skeletal muscle",
+        "Nervous system",
+        "Gut (absorption)",
+        "Kidney (regulation)"
+      ],
+      "biomarkers": [
+        "Serum magnesium — a poor indicator of total body status",
+        "RBC magnesium",
+        "Fatigue and pain scores where relevant"
+      ],
+      "diseases": [
+        "Magnesium deficiency",
+        "Fibromyalgia and chronic fatigue (weak, dated evidence)",
+        "Muscle cramps"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of low magnesium status, comparably to other organic salts",
+          "Good tolerability with less laxative effect than citrate or oxide",
+          "Fatigue benefit from the malate anion is not established"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Mild gastrointestinal upset",
+          "Loose stools at high doses, but markedly less than citrate or oxide"
+        ]
+      },
+      "contraindications": [
+        "Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance",
+        "Bowel obstruction",
+        "Myasthenia gravis"
+      ],
+      "interactions": [
+        "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug. Separate by several hours. See [[mgcit]] for the fuller account.",
+        "Other magnesium forms are additive on elemental magnesium and on bowel tolerance; compare elemental figures rather than salt weights.",
+        "Long-term proton pump inhibitor use is associated with hypomagnesaemia.",
+        "Loop and thiazide diuretics increase renal magnesium loss.",
+        "Aminoglycosides, ciclosporin and cisplatin cause renal magnesium wasting.",
+        "Calcium supplements compete for absorption when taken together in large amounts."
+      ],
+      "evidence": {
+        "human": "Comparative absorption work supports organic salts including malate being better absorbed than magnesium oxide. Evidence for the malate anion specifically improving fatigue or fibromyalgia symptoms is limited to small, dated trials and is not compelling on its own.",
+        "animal": "Not the primary evidence base.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not a meaningful figure — magnesium enters a regulated body pool.",
+        "bioavailability": "Good, in line with other organic salts and clearly better than magnesium oxide. Fractional absorption falls as dose rises, so split dosing absorbs more than one large dose.",
+        "metabolism": "Magnesium is not metabolised; the malate anion enters the citric acid cycle.",
+        "elimination": "Renal."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult dietary reference intakes for elemental magnesium are commonly cited around 310-420 mg/day depending on age and sex. Products state either salt weight or elemental content, and confusing the two is the most common error across every magnesium form.",
+        "notes": "A sensible default when magnesium is wanted without a laxative effect and without the price of threonate. If the reason for choosing it is the malate-for-fatigue claim, understand that claim is weak — the good absorption and gentle bowel profile are the defensible reasons."
+      },
+      "unknowns": [
+        "Whether the malate anion contributes anything clinically beyond delivering magnesium is unresolved and probably small.",
+        "Comparative clinical outcomes between organic magnesium salts, as opposed to comparative absorption, are largely unstudied.",
+        "No routinely available test reflects total body magnesium status, which limits how well any form can be targeted."
+      ],
+      "safetyNotes": "Safe with normal kidney function; the meaningful risk is renal impairment. Practically this is one of the better everyday choices — well absorbed, gentle on the bowel, inexpensive relative to threonate. Judge it on those grounds rather than on the energy claim, and remember the chelation timing that applies to every magnesium form.",
+      "references": [
+        {
+          "title": "Comparative Clinical Study on Magnesium Absorption and Side Effects After Oral Intake of Different Magnesium Salts (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39770988/",
+          "type": "rct"
+        },
+        {
+          "title": "Magnesium malate — PubChem Compound Summary (CID 164748)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/164748",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "mineral",
+        "magnesium",
+        "organic-salt",
+        "well-absorbed",
+        "gentle-bowel",
+        "malate",
+        "chelation",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "mgoxide",
+      "name": "Magnesium oxide",
+      "aliases": [
+        "MgO",
+        "magnesia"
+      ],
+      "libraryRef": "mgoxide",
+      "identifiers": {
+        "pubchemCID": 14792,
+        "molecularFormula": "MgO",
+        "molecularWeight": "40.305",
+        "inchiKey": "CPLXHLVBOLITMK-UHFFFAOYSA-N",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Inorganic magnesium salt; osmotic laxative and antacid",
+      "status": "otc",
+      "researchStatus": "The cheapest and most widely sold magnesium form, and the one with the weakest absorption evidence. Comparative absorption studies consistently place inorganic salts below organic ones. Its clinical usefulness is real but narrower than its market share implies: it is a good laxative and antacid and a poor way to correct magnesium status.",
+      "mechanism": "Delivers elemental magnesium, but the salt determines almost everything about what happens. Magnesium oxide is poorly soluble at intestinal pH, so most of a dose stays in the lumen rather than being absorbed. THE HIGH ELEMENTAL PERCENTAGE IS THE TRAP: MgO is about 60% magnesium by weight — the highest of any common form — so a label can advertise a large elemental figure while delivering little to the body. High elemental content and low bioavailability are not contradictory; the magnesium is there, it just does not get absorbed. What remains in the lumen draws water osmotically, which is why the same property that makes it a poor supplement makes it an effective laxative.",
+      "targets": {
+        "primary": [
+          "Intestinal osmotic gradient (laxative effect)",
+          "Gastric acid neutralisation"
+        ],
+        "secondary": [
+          "Mg-ATP-dependent enzymes (via the fraction absorbed)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Osmotic water movement in the bowel",
+        "Gastric acid buffering",
+        "Magnesium homeostasis (weakly)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Gut — where most of a dose remains and acts",
+        "Stomach (antacid use)",
+        "Kidney (regulation of the absorbed fraction)"
+      ],
+      "biomarkers": [
+        "Serum magnesium — a poor indicator of total body status",
+        "Stool form and frequency"
+      ],
+      "diseases": [
+        "Constipation",
+        "Dyspepsia and heartburn (antacid use)",
+        "Magnesium deficiency (poorly suited)"
+      ],
+      "effects": {
+        "expected": [
+          "Reliable laxative effect",
+          "Gastric acid neutralisation",
+          "Comparatively little contribution to magnesium repletion for the elemental dose on the label"
+        ],
+        "sideEffects": [
+          "Diarrhoea and abdominal cramping — often the dose-limiting effect before repletion is achieved",
+          "Hypermagnesaemia in significant renal impairment"
+        ]
+      },
+      "contraindications": [
+        "Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance",
+        "Bowel obstruction",
+        "Myasthenia gravis"
+      ],
+      "interactions": [
+        "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug and looks like treatment failure. Separate by several hours. See [[mgcit]] for the fuller account.",
+        "As an ANTACID it additionally raises gastric pH, which independently reduces absorption of drugs needing an acidic stomach — some antifungals, iron salts and others. This is a second, distinct interaction mechanism that the better-absorbed organic forms do not share.",
+        "Long-term proton pump inhibitor use is associated with hypomagnesaemia, so a PPI in the stack is a reason to attend to magnesium more, not less.",
+        "Loop and thiazide diuretics increase renal magnesium loss.",
+        "Other magnesium forms in the same stack are additive on elemental magnesium and on bowel tolerance — the total is what matters, not each label."
+      ],
+      "evidence": {
+        "human": "Comparative absorption studies place magnesium oxide below organic salts such as citrate, glycinate and malate. Its efficacy as a laxative and antacid is established. Trials attempting repletion with oxide frequently hit bowel tolerance before achieving it.",
+        "animal": "Not the primary evidence base; the relevant comparisons are human absorption studies.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not a meaningful figure — magnesium enters a regulated pool held mostly in bone and intracellular compartments.",
+        "bioavailability": "The lowest of the commonly sold forms, driven by poor solubility at intestinal pH. This is the single fact that should determine whether you buy it.",
+        "metabolism": "Not metabolised; the absorbed fraction joins the mineral pool.",
+        "elimination": "Renal for the absorbed fraction, faecal for the majority that is not."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Sold in large elemental doses precisely because absorption is poor. Adult dietary reference intakes for elemental magnesium are commonly cited around 310-420 mg/day depending on age and sex.",
+        "notes": "CHOOSE IT ON PURPOSE OR NOT AT ALL. If the goal is constipation or heartburn, it is a sensible and cheap choice. If the goal is correcting magnesium status, an organic form — citrate, glycinate, malate — delivers more absorbed magnesium with far less bowel disturbance, and the elemental figure on an oxide label overstates what you will actually get."
+      },
+      "unknowns": [
+        "How much of the absorbed fraction differs between individuals with differing gastric acidity is not well characterised.",
+        "Whether the laxative effect meaningfully limits repletion in practice, or whether people simply tolerate it, is not systematically studied."
+      ],
+      "safetyNotes": "Safe with normal kidney function; the meaningful risk is renal impairment, where magnesium accumulates. The practical point is not safety but suitability: this is the form most likely to be bought for magnesium repletion and least likely to achieve it. Its high elemental percentage on the label is what makes that mistake easy.",
+      "references": [
+        {
+          "title": "Comparative Clinical Study on Magnesium Absorption and Side Effects After Oral Intake of Different Magnesium Salts (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39770988/",
+          "type": "rct"
+        },
+        {
+          "title": "Magnesium oxide — PubChem Compound Summary (CID 14792)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14792",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "mineral",
+        "magnesium",
+        "inorganic-salt",
+        "poor-bioavailability",
+        "laxative",
+        "antacid",
+        "chelation",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "mgtaur",
+      "name": "Magnesium taurate",
+      "aliases": [
+        "magnesium ditaurate",
+        "magnesium taurinate"
+      ],
+      "libraryRef": "mgtaur",
+      "identifiers": {
+        "pubchemCID": 13343447,
+        "molecularFormula": "C4H12MgN2O6S2",
+        "molecularWeight": "272.6",
+        "inchiKey": "YZURQOBSFRVSEB-UHFFFAOYSA-L",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Organic magnesium salt; taurine-bound",
+      "status": "otc",
+      "researchStatus": "The least directly studied of the common magnesium forms. Almost no human trials exist on magnesium taurate as a compound — its cardiovascular positioning rests on a 1996 hypothesis paper about the complementary actions of magnesium and taurine, plus separate evidence for each component individually. That is a legitimate rationale, but it is a hypothesis, not a finding, and the distinction matters here more than for any other magnesium salt.",
+      "mechanism": "Magnesium bound to taurine, and this is the one common magnesium form where the anion is itself a well-studied bioactive compound rather than a carrier. The magnesium does the usual work — Mg-ATP cofactor, physiological calcium antagonist, voltage-dependent NMDA channel block. Taurine independently supports cardiac and vascular function, acts on GABA-A and glycine receptors, and serves as an osmolyte and calcium-handling modulator in cardiomyocytes. The proposed synergy is that both magnesium and taurine dampen intracellular calcium overload and stabilise excitable membranes by different routes — which is coherent, and is the reason this form is marketed for cardiovascular and calming use.",
+      "targets": {
+        "primary": [
+          "Mg-ATP-dependent enzymes",
+          "NMDA receptor (voltage-dependent channel block)"
+        ],
+        "secondary": [
+          "GABA-A and glycine receptors (via taurine)",
+          "Cardiomyocyte calcium handling (via taurine)"
+        ]
+      },
+      "receptors": [
+        "NMDA receptor (channel block)",
+        "GABA-A receptor (taurine)",
+        "Glycine receptor (taurine)"
+      ],
+      "pathways": [
+        "ATP-dependent metabolism",
+        "Neuromuscular excitability",
+        "Calcium signalling and intracellular calcium handling",
+        "Osmoregulation (taurine)"
+      ],
+      "neurotransmitters": [
+        "Glutamate (NMDA channel block)",
+        "GABA (via taurine)",
+        "Glycine (via taurine)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Heart and vasculature",
+        "Nervous system",
+        "Gut (absorption)",
+        "Kidney (regulation)"
+      ],
+      "biomarkers": [
+        "Serum magnesium — a poor indicator of total body status",
+        "RBC magnesium",
+        "Blood pressure"
+      ],
+      "diseases": [
+        "Magnesium deficiency",
+        "Hypertension (adjunct, on component-level evidence)",
+        "Palpitations and arrhythmia (adjunct, weakly evidenced)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of low magnesium status",
+          "Delivers taurine alongside — a genuine second active compound rather than an inert carrier",
+          "Cardiovascular benefit is inferred from the components, not demonstrated for the salt"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Minimal laxative effect — among the gentlest forms on the bowel",
+          "Mild gastrointestinal upset"
+        ]
+      },
+      "contraindications": [
+        "Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance",
+        "Bowel obstruction",
+        "Myasthenia gravis"
+      ],
+      "interactions": [
+        "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug. Separate by several hours. See [[mgcit]] for the fuller account.",
+        "YOU ARE ALSO TAKING TAURINE, AND IT SHOULD BE COUNTED. If taurine is separately in the stack — it has its own record in this library — the totals add. Beta-alanine is relevant too: it competes with taurine for the same TauT transporter, so chronic high-dose beta-alanine may reduce taurine uptake. See [[balan]] and [[taurine]].",
+        "Antihypertensives: both components can modestly lower blood pressure, so the effect is additive.",
+        "Other magnesium forms are additive on elemental magnesium; compare elemental figures rather than salt weights.",
+        "Long-term proton pump inhibitor use is associated with hypomagnesaemia.",
+        "Loop and thiazide diuretics increase renal magnesium loss."
+      ],
+      "evidence": {
+        "human": "Essentially no randomised trials of magnesium taurate itself. The cardiovascular rationale derives from a hypothesis paper on the complementary vascular-protective actions of magnesium and taurine, together with independent evidence for each component. Absorption is presumed comparable to other organic salts rather than demonstrated superior.",
+        "animal": "Animal work exists on magnesium taurate in specific models, including cataract prevention, but does not establish the cardiovascular claims in humans.",
+        "level": "theoretical"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not a meaningful figure — magnesium enters a regulated body pool; taurine enters the amino acid pool.",
+        "bioavailability": "Presumed good, in line with other organic salts, though direct comparative absorption data for this specific salt is sparse compared with citrate, glycinate and oxide.",
+        "metabolism": "Magnesium is not metabolised; taurine enters ordinary taurine metabolism.",
+        "elimination": "Renal."
+      },
+      "dosing": {
+        "rangesFromLiterature": "No trial-established dose for the salt itself. Adult dietary reference intakes for elemental magnesium are commonly cited around 310-420 mg/day depending on age and sex; taurine trials typically use gram-level doses, far above what a magnesium taurate dose supplies.",
+        "notes": "Note the asymmetry: a normal dose delivers a useful amount of magnesium but only a small amount of taurine relative to taurine's own studied doses. If taurine itself is the goal, supplementing taurine directly is far more efficient. Choose this form for gentle, well-tolerated magnesium with a taurine bonus, not as a taurine delivery vehicle."
+      },
+      "unknowns": [
+        "Whether magnesium taurate confers any cardiovascular benefit beyond its components taken separately is untested — the synergy remains a hypothesis.",
+        "Direct comparative absorption against other organic salts is not well characterised.",
+        "Whether the small taurine dose delivered is clinically meaningful at all is doubtful given taurine's own studied dose range."
+      ],
+      "safetyNotes": "Safe with normal kidney function and among the gentlest magnesium forms on the bowel. The honest framing: this is a good, well-tolerated magnesium salt whose distinctive cardiovascular positioning is a coherent hypothesis rather than a demonstrated effect, and whose taurine contribution is small relative to taurine's own effective doses. Both of those are reasons to pick it on tolerability rather than on the marketing.",
+      "references": [
+        {
+          "title": "Complementary vascular-protective actions of magnesium and taurine: a rationale for magnesium taurate (Medical Hypotheses)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8692051/",
+          "type": "review"
+        },
+        {
+          "title": "Magnesium taurate prevents cataractogenesis via restoration of lenticular oxidative damage (Biomedicine & Pharmacotherapy)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27728893/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Magnesium taurate — PubChem Compound Summary (CID 13343447)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/13343447",
+          "type": "database"
+        }
+      ],
+      "confidence": "low",
+      "tags": [
+        "mineral",
+        "magnesium",
+        "organic-salt",
+        "taurine",
+        "cardiovascular-hypothesis",
+        "gentle-bowel",
+        "chelation",
+        "form-comparison",
+        "weak-human-evidence"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "mgthr",
+      "name": "Magnesium L-threonate",
+      "aliases": [
+        "Magtein",
+        "magnesium threonate",
+        "MgT"
+      ],
+      "libraryRef": "mgthr",
+      "identifiers": {
+        "pubchemCID": 45489777,
+        "molecularFormula": "C8H14MgO10",
+        "molecularWeight": "294.50",
+        "inchiKey": "YVJOHOWNFPQSPP-BALCVSAKSA-L",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Organic magnesium salt; marketed for CNS-selective delivery",
+      "status": "otc",
+      "researchStatus": "The most expensive magnesium form and the one whose central claim rests on the thinnest human evidence. The distinguishing assertion — that it raises BRAIN magnesium specifically — comes from rodent work; the human trials that exist are small, short, and frequently conducted on the branded material with commercial involvement. Recent trials report cognitive and sleep outcomes, but independent replication is limited.",
+      "mechanism": "Magnesium bound to L-threonate, a vitamin C metabolite. The proposed and heavily marketed mechanism is superior transport across the blood-brain barrier, raising cerebrospinal fluid magnesium in a way other salts do not — which, if true, would matter because magnesium's neurological role is voltage-dependent NMDA receptor channel block, and raising brain magnesium should dampen excitatory tone and support synaptic plasticity. THE CRITICAL QUALIFICATION: the CSF magnesium elevation was demonstrated in RODENTS. It has not been convincingly shown in humans, and it is the entire basis for the price premium. Per gram it also carries LESS elemental magnesium than cheaper forms, so it is a poor choice for correcting systemic magnesium status.",
+      "targets": {
+        "primary": [
+          "NMDA receptor (voltage-dependent channel block)",
+          "Mg-ATP-dependent enzymes"
+        ],
+        "secondary": [
+          "Synaptic density and plasticity (rodent evidence)"
+        ]
+      },
+      "receptors": [
+        "NMDA receptor (channel block)"
+      ],
+      "pathways": [
+        "ATP-dependent metabolism",
+        "Neuromuscular excitability",
+        "Calcium signalling",
+        "Synaptic plasticity (proposed)"
+      ],
+      "neurotransmitters": [
+        "Glutamate (NMDA channel block)"
+      ],
+      "hormones": [],
+      "organs": [
+        "Brain (the claimed target)",
+        "Gut (absorption)",
+        "Kidney (regulation)"
+      ],
+      "biomarkers": [
+        "Serum magnesium — a poor indicator of total body status",
+        "RBC magnesium",
+        "Cognitive test scores",
+        "Sleep quality measures"
+      ],
+      "diseases": [
+        "Age-associated cognitive decline (investigational)",
+        "Poor sleep quality (investigational)",
+        "Magnesium deficiency (poorly suited — low elemental content)"
+      ],
+      "effects": {
+        "expected": [
+          "Reported improvements in cognitive performance and sleep quality in small trials",
+          "Raised brain magnesium — demonstrated in rodents, NOT established in humans"
+        ],
+        "sideEffects": [
+          "Generally well tolerated with less laxative effect than inorganic salts",
+          "Headache",
+          "Drowsiness",
+          "Gastrointestinal upset"
+        ]
+      },
+      "contraindications": [
+        "Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance",
+        "Bowel obstruction",
+        "Myasthenia gravis"
+      ],
+      "interactions": [
+        "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug. Separate by several hours. See [[mgcit]] for the fuller account.",
+        "OTHER MAGNESIUM FORMS ARE THE INTERACTION THAT ACTUALLY BITES HERE. Because this form is bought for the brain claim rather than for elemental magnesium, it is commonly stacked with magnesium glycinate or citrate — and the totals are additive on both elemental magnesium and bowel tolerance. Check the elemental figure on each label, not the salt weight.",
+        "NMDA antagonists such as memantine share a mechanism in principle; magnesium's own channel block is physiological rather than pharmacological, so this is a mechanistic note rather than a documented clinical interaction.",
+        "Long-term proton pump inhibitor use is associated with hypomagnesaemia.",
+        "Loop and thiazide diuretics increase renal magnesium loss.",
+        "Sedatives: additive drowsiness has been reported, consistent with its evening use."
+      ],
+      "evidence": {
+        "human": "Small randomised trials report improvements in cognitive performance and in sleep quality and daytime functioning, generally using the branded material and often with commercial involvement. Sample sizes are small, durations short, and independent replication limited. The blood-brain-barrier claim itself has not been demonstrated in humans.",
+        "animal": "Rodent studies demonstrate raised cerebrospinal fluid magnesium and increased synaptic density — this is the origin of the entire CNS-selectivity claim and the reason it should be labelled as animal-derived rather than established.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not a meaningful figure — magnesium enters a regulated body pool.",
+        "bioavailability": "Well absorbed as a salt, with less osmotic effect than inorganic forms. But elemental magnesium per gram is LOWER than cheaper salts because the threonate anion is heavy, so a typical dose contributes modestly to systemic magnesium.",
+        "metabolism": "Not metabolised as magnesium; the threonate anion enters ordinary metabolism.",
+        "elimination": "Renal."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use around 1.5-2 g/day of the compound, which supplies substantially less elemental magnesium than the same weight of citrate or oxide. Often split with an evening dose given the sleep findings.",
+        "notes": "READ THE ELEMENTAL FIGURE. A 2 g dose of magnesium L-threonate is not comparable to 2 g of any other salt. If the goal is systemic magnesium repletion, this is an expensive and inefficient way to do it; if the goal is the specific CNS claim, understand that the claim rests on rodent data and small commercial trials."
+      },
+      "unknowns": [
+        "Whether magnesium L-threonate raises brain magnesium in HUMANS is the central open question, and the entire premium depends on it.",
+        "Whether the reported cognitive and sleep effects would survive independent replication without commercial involvement.",
+        "Whether any observed benefit is CNS-specific or simply reflects correcting an underlying magnesium deficiency, which any form would do more cheaply."
+      ],
+      "safetyNotes": "Safe with normal kidney function and better tolerated than inorganic salts. The issue is value rather than risk: this is the costliest magnesium, it delivers less elemental magnesium per gram, and its distinguishing claim is rodent-derived. If someone is magnesium-deficient, a cheaper form corrects that more effectively — and correcting deficiency may account for benefit that gets attributed to brain-selective delivery.",
+      "references": [
+        {
+          "title": "The effects of magnesium L-threonate (Magtein) on cognitive performance: a randomized trial (Frontiers in Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41601871/",
+          "type": "rct"
+        },
+        {
+          "title": "Magnesium-L-threonate improves sleep quality and daytime functioning in adults (Sleep Medicine: X)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39252819/",
+          "type": "rct"
+        },
+        {
+          "title": "Magnesium L-threonate — PubChem Compound Summary (CID 45489777)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/45489777",
+          "type": "database"
+        }
+      ],
+      "confidence": "low",
+      "tags": [
+        "mineral",
+        "magnesium",
+        "organic-salt",
+        "cognition",
+        "sleep",
+        "blood-brain-barrier-claim",
+        "rodent-derived-claim",
+        "low-elemental-content",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "mirab",
@@ -12710,6 +13233,201 @@
         "label": "RBC magnesium (a better marker of status than serum magnesium)"
       },
       {
+        "id": "compound_mgmal",
+        "type": "compound",
+        "label": "Magnesium malate"
+      },
+      {
+        "id": "target_n_citric_acid_cycle_via_the_malate_anion_mechanistic_weakly_evidenced",
+        "type": "target",
+        "label": "Citric acid cycle (via the malate anion — mechanistic, weakly evidenced)"
+      },
+      {
+        "id": "pathway_n_citric_acid_cycle_malate_anion",
+        "type": "pathway",
+        "label": "Citric acid cycle (malate anion)"
+      },
+      {
+        "id": "organ_n_kidney_regulation",
+        "type": "organ",
+        "label": "Kidney (regulation)"
+      },
+      {
+        "id": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status",
+        "type": "biomarker",
+        "label": "Serum magnesium — a poor indicator of total body status"
+      },
+      {
+        "id": "biomarker_n_fatigue_and_pain_scores_where_relevant",
+        "type": "biomarker",
+        "label": "Fatigue and pain scores where relevant"
+      },
+      {
+        "id": "disease_n_fibromyalgia_and_chronic_fatigue_weak_dated_evidence",
+        "type": "disease",
+        "label": "Fibromyalgia and chronic fatigue (weak, dated evidence)"
+      },
+      {
+        "id": "compound_mgoxide",
+        "type": "compound",
+        "label": "Magnesium oxide"
+      },
+      {
+        "id": "target_n_gastric_acid_neutralisation",
+        "type": "target",
+        "label": "Gastric acid neutralisation"
+      },
+      {
+        "id": "target_n_mg_atp_dependent_enzymes_via_the_fraction_absorbed",
+        "type": "target",
+        "label": "Mg-ATP-dependent enzymes (via the fraction absorbed)"
+      },
+      {
+        "id": "pathway_n_osmotic_water_movement_in_the_bowel",
+        "type": "pathway",
+        "label": "Osmotic water movement in the bowel"
+      },
+      {
+        "id": "pathway_n_gastric_acid_buffering",
+        "type": "pathway",
+        "label": "Gastric acid buffering"
+      },
+      {
+        "id": "pathway_n_magnesium_homeostasis_weakly",
+        "type": "pathway",
+        "label": "Magnesium homeostasis (weakly)"
+      },
+      {
+        "id": "organ_n_gut_where_most_of_a_dose_remains_and_acts",
+        "type": "organ",
+        "label": "Gut — where most of a dose remains and acts"
+      },
+      {
+        "id": "organ_n_stomach_antacid_use",
+        "type": "organ",
+        "label": "Stomach (antacid use)"
+      },
+      {
+        "id": "organ_n_kidney_regulation_of_the_absorbed_fraction",
+        "type": "organ",
+        "label": "Kidney (regulation of the absorbed fraction)"
+      },
+      {
+        "id": "biomarker_n_stool_form_and_frequency",
+        "type": "biomarker",
+        "label": "Stool form and frequency"
+      },
+      {
+        "id": "disease_n_dyspepsia_and_heartburn_antacid_use",
+        "type": "disease",
+        "label": "Dyspepsia and heartburn (antacid use)"
+      },
+      {
+        "id": "disease_n_magnesium_deficiency_poorly_suited",
+        "type": "disease",
+        "label": "Magnesium deficiency (poorly suited)"
+      },
+      {
+        "id": "compound_mgtaur",
+        "type": "compound",
+        "label": "Magnesium taurate"
+      },
+      {
+        "id": "target_n_gaba_a_and_glycine_receptors_via_taurine",
+        "type": "target",
+        "label": "GABA-A and glycine receptors (via taurine)"
+      },
+      {
+        "id": "target_n_cardiomyocyte_calcium_handling_via_taurine",
+        "type": "target",
+        "label": "Cardiomyocyte calcium handling (via taurine)"
+      },
+      {
+        "id": "receptor_n_gaba_a_receptor_taurine",
+        "type": "receptor",
+        "label": "GABA-A receptor (taurine)"
+      },
+      {
+        "id": "receptor_n_glycine_receptor_taurine",
+        "type": "receptor",
+        "label": "Glycine receptor (taurine)"
+      },
+      {
+        "id": "pathway_n_calcium_signalling_and_intracellular_calcium_handling",
+        "type": "pathway",
+        "label": "Calcium signalling and intracellular calcium handling"
+      },
+      {
+        "id": "pathway_n_osmoregulation_taurine",
+        "type": "pathway",
+        "label": "Osmoregulation (taurine)"
+      },
+      {
+        "id": "neurotransmitter_n_gaba_via_taurine",
+        "type": "neurotransmitter",
+        "label": "GABA (via taurine)"
+      },
+      {
+        "id": "neurotransmitter_n_glycine_via_taurine",
+        "type": "neurotransmitter",
+        "label": "Glycine (via taurine)"
+      },
+      {
+        "id": "organ_n_heart_and_vasculature",
+        "type": "organ",
+        "label": "Heart and vasculature"
+      },
+      {
+        "id": "disease_n_hypertension_adjunct_on_component_level_evidence",
+        "type": "disease",
+        "label": "Hypertension (adjunct, on component-level evidence)"
+      },
+      {
+        "id": "disease_n_palpitations_and_arrhythmia_adjunct_weakly_evidenced",
+        "type": "disease",
+        "label": "Palpitations and arrhythmia (adjunct, weakly evidenced)"
+      },
+      {
+        "id": "compound_mgthr",
+        "type": "compound",
+        "label": "Magnesium L-threonate"
+      },
+      {
+        "id": "target_n_synaptic_density_and_plasticity_rodent_evidence",
+        "type": "target",
+        "label": "Synaptic density and plasticity (rodent evidence)"
+      },
+      {
+        "id": "pathway_n_synaptic_plasticity_proposed",
+        "type": "pathway",
+        "label": "Synaptic plasticity (proposed)"
+      },
+      {
+        "id": "organ_n_brain_the_claimed_target",
+        "type": "organ",
+        "label": "Brain (the claimed target)"
+      },
+      {
+        "id": "biomarker_n_cognitive_test_scores",
+        "type": "biomarker",
+        "label": "Cognitive test scores"
+      },
+      {
+        "id": "disease_n_age_associated_cognitive_decline_investigational",
+        "type": "disease",
+        "label": "Age-associated cognitive decline (investigational)"
+      },
+      {
+        "id": "disease_n_poor_sleep_quality_investigational",
+        "type": "disease",
+        "label": "Poor sleep quality (investigational)"
+      },
+      {
+        "id": "disease_n_magnesium_deficiency_poorly_suited_low_elemental_content",
+        "type": "disease",
+        "label": "Magnesium deficiency (poorly suited — low elemental content)"
+      },
+      {
         "id": "compound_mirab",
         "type": "compound",
         "label": "Mirabegron"
@@ -13773,11 +14491,6 @@
         "id": "organ_n_gut_bacterial_production_site",
         "type": "organ",
         "label": "Gut (bacterial production site)"
-      },
-      {
-        "id": "biomarker_n_cognitive_test_scores",
-        "type": "biomarker",
-        "label": "Cognitive test scores"
       },
       {
         "id": "biomarker_n_autophagy_markers_research_setting",
@@ -18367,6 +19080,386 @@
         "type": "affects_biomarker"
       },
       {
+        "from": "compound_mgmal",
+        "to": "target_n_mg_atp_dependent_enzymes",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "target_n_nmda_receptor_voltage_dependent_channel_block",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "target_n_citric_acid_cycle_via_the_malate_anion_mechanistic_weakly_evidenced",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "receptor_n_nmda_receptor_channel_block",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "pathway_n_atp_dependent_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "pathway_n_neuromuscular_excitability",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "pathway_n_calcium_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "pathway_n_citric_acid_cycle_malate_anion",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "neurotransmitter_n_glutamate_nmda_channel_block",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "organ_n_nervous_system",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "organ_n_gut_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "organ_n_kidney_regulation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "biomarker_n_rbc_magnesium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "biomarker_n_fatigue_and_pain_scores_where_relevant",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "disease_n_magnesium_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "disease_n_fibromyalgia_and_chronic_fatigue_weak_dated_evidence",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "disease_n_muscle_cramps",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "target_n_intestinal_osmotic_gradient_laxative_effect",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "target_n_gastric_acid_neutralisation",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "target_n_mg_atp_dependent_enzymes_via_the_fraction_absorbed",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "pathway_n_osmotic_water_movement_in_the_bowel",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "pathway_n_gastric_acid_buffering",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "pathway_n_magnesium_homeostasis_weakly",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "organ_n_gut_where_most_of_a_dose_remains_and_acts",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "organ_n_stomach_antacid_use",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "organ_n_kidney_regulation_of_the_absorbed_fraction",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "biomarker_n_stool_form_and_frequency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "disease_n_constipation",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "disease_n_dyspepsia_and_heartburn_antacid_use",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgoxide",
+        "to": "disease_n_magnesium_deficiency_poorly_suited",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "target_n_mg_atp_dependent_enzymes",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "target_n_nmda_receptor_voltage_dependent_channel_block",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "target_n_gaba_a_and_glycine_receptors_via_taurine",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "target_n_cardiomyocyte_calcium_handling_via_taurine",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "receptor_n_nmda_receptor_channel_block",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "receptor_n_gaba_a_receptor_taurine",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "receptor_n_glycine_receptor_taurine",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "pathway_n_atp_dependent_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "pathway_n_neuromuscular_excitability",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "pathway_n_calcium_signalling_and_intracellular_calcium_handling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "pathway_n_osmoregulation_taurine",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "neurotransmitter_n_glutamate_nmda_channel_block",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "neurotransmitter_n_gaba_via_taurine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "neurotransmitter_n_glycine_via_taurine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "organ_n_heart_and_vasculature",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "organ_n_nervous_system",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "organ_n_gut_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "organ_n_kidney_regulation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "biomarker_n_rbc_magnesium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "biomarker_n_blood_pressure",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "disease_n_magnesium_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "disease_n_hypertension_adjunct_on_component_level_evidence",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "disease_n_palpitations_and_arrhythmia_adjunct_weakly_evidenced",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "target_n_nmda_receptor_voltage_dependent_channel_block",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "target_n_mg_atp_dependent_enzymes",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "target_n_synaptic_density_and_plasticity_rodent_evidence",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "receptor_n_nmda_receptor_channel_block",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "pathway_n_atp_dependent_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "pathway_n_neuromuscular_excitability",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "pathway_n_calcium_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "pathway_n_synaptic_plasticity_proposed",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "neurotransmitter_n_glutamate_nmda_channel_block",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "organ_n_brain_the_claimed_target",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "organ_n_gut_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "organ_n_kidney_regulation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "biomarker_n_serum_magnesium_a_poor_indicator_of_total_body_status",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "biomarker_n_rbc_magnesium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "biomarker_n_cognitive_test_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "biomarker_n_sleep_quality_measures",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "disease_n_age_associated_cognitive_decline_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "disease_n_poor_sleep_quality_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mgthr",
+        "to": "disease_n_magnesium_deficiency_poorly_suited_low_elemental_content",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_mirab",
         "to": "target_n_beta_3_adrenergic_receptor",
         "type": "affects_target"
@@ -20972,6 +22065,36 @@
         "type": "related_compound"
       },
       {
+        "from": "compound_mgcit",
+        "to": "compound_mgmal",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "compound_mgtaur",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_mgcit",
+        "to": "compound_mgthr",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "compound_mgtaur",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_mgmal",
+        "to": "compound_mgthr",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_mgtaur",
+        "to": "compound_mgthr",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_noopept",
         "to": "compound_oxirac",
         "type": "related_compound"
@@ -21208,6 +22331,26 @@
       "id": "mggly",
       "name": "Magnesium glycinate",
       "haystack": "magnesium glycinate | magnesium bisglycinate | chelated mineral (magnesium bound to two glycine molecules) | mineral | nmda | sleep | chelated | otc | nmda receptor (voltage-dependent channel block) | glycine receptor (via the glycine component) | nmda receptor | glutamatergic signalling (dampened) | thermoregulatory sleep onset (via glycine) | glutamate (antagonised)"
+    },
+    {
+      "id": "mgmal",
+      "name": "Magnesium malate",
+      "haystack": "magnesium malate | magnesium malate dihydrate | organic magnesium salt; malate-bound | mineral | magnesium | organic-salt | well-absorbed | gentle-bowel | malate | chelation | form-comparison | mg-atp-dependent enzymes | nmda receptor (voltage-dependent channel block) | citric acid cycle (via the malate anion — mechanistic, weakly evidenced) | nmda receptor (channel block) | atp-dependent metabolism | neuromuscular excitability | calcium signalling | citric acid cycle (malate anion) | glutamate (nmda channel block) | magnesium deficiency | fibromyalgia and chronic fatigue (weak, dated evidence) | muscle cramps"
+    },
+    {
+      "id": "mgoxide",
+      "name": "Magnesium oxide",
+      "haystack": "magnesium oxide | mgo | magnesia | inorganic magnesium salt; osmotic laxative and antacid | mineral | magnesium | inorganic-salt | poor-bioavailability | laxative | antacid | chelation | form-comparison | intestinal osmotic gradient (laxative effect) | gastric acid neutralisation | mg-atp-dependent enzymes (via the fraction absorbed) | osmotic water movement in the bowel | gastric acid buffering | magnesium homeostasis (weakly) | constipation | dyspepsia and heartburn (antacid use) | magnesium deficiency (poorly suited)"
+    },
+    {
+      "id": "mgtaur",
+      "name": "Magnesium taurate",
+      "haystack": "magnesium taurate | magnesium ditaurate | magnesium taurinate | organic magnesium salt; taurine-bound | mineral | magnesium | organic-salt | taurine | cardiovascular-hypothesis | gentle-bowel | chelation | form-comparison | weak-human-evidence | mg-atp-dependent enzymes | nmda receptor (voltage-dependent channel block) | gaba-a and glycine receptors (via taurine) | cardiomyocyte calcium handling (via taurine) | nmda receptor (channel block) | gaba-a receptor (taurine) | glycine receptor (taurine) | atp-dependent metabolism | neuromuscular excitability | calcium signalling and intracellular calcium handling | osmoregulation (taurine) | glutamate (nmda channel block) | gaba (via taurine) | glycine (via taurine) | magnesium deficiency | hypertension (adjunct, on component-level evidence) | palpitations and arrhythmia (adjunct, weakly evidenced)"
+    },
+    {
+      "id": "mgthr",
+      "name": "Magnesium L-threonate",
+      "haystack": "magnesium l-threonate | magtein | magnesium threonate | mgt | organic magnesium salt; marketed for cns-selective delivery | mineral | magnesium | organic-salt | cognition | sleep | blood-brain-barrier-claim | rodent-derived-claim | low-elemental-content | form-comparison | nmda receptor (voltage-dependent channel block) | mg-atp-dependent enzymes | synaptic density and plasticity (rodent evidence) | nmda receptor (channel block) | atp-dependent metabolism | neuromuscular excitability | calcium signalling | synaptic plasticity (proposed) | glutamate (nmda channel block) | age-associated cognitive decline (investigational) | poor sleep quality (investigational) | magnesium deficiency (poorly suited — low elemental content)"
     },
     {
       "id": "mirab",

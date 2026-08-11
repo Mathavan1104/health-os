@@ -1,0 +1,67 @@
+{
+  "id": "mgmal",
+  "name": "Magnesium malate",
+  "aliases": ["magnesium malate dihydrate"],
+  "libraryRef": "mgmal",
+  "identifiers": {
+    "pubchemCID": 164748,
+    "molecularFormula": "C4H4MgO5",
+    "molecularWeight": "156.38",
+    "inchiKey": "JFQQIWNDAXACSR-UHFFFAOYSA-L",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Organic magnesium salt; malate-bound",
+  "status": "otc",
+  "researchStatus": "A well-absorbed organic salt with good tolerability. Its distinguishing claim — that the malate anion helps fatigue via the citric acid cycle — is mechanistically reasonable but weakly evidenced in humans, and the fibromyalgia trials most often cited for it are small and dated.",
+  "mechanism": "Magnesium bound to malic acid. As with every magnesium salt, the magnesium itself does the same work: cofactor for Mg-ATP-dependent enzymes, physiological calcium antagonist, voltage-dependent NMDA channel blocker. What is specific here is the anion. Malate is a genuine citric acid cycle intermediate, which is the basis of the fatigue and energy claims — the argument being that supplying a TCA intermediate supports ATP production. That argument is plausible on paper and thin in practice: the cycle is not usually limited by intermediate availability in healthy people, and supplemental malate is a small addition to endogenous flux. Treat the anion benefit as unproven and the magnesium delivery as the real reason to take it.",
+  "targets": { "primary": ["Mg-ATP-dependent enzymes", "NMDA receptor (voltage-dependent channel block)"], "secondary": ["Citric acid cycle (via the malate anion — mechanistic, weakly evidenced)"] },
+  "receptors": ["NMDA receptor (channel block)"],
+  "pathways": ["ATP-dependent metabolism", "Neuromuscular excitability", "Calcium signalling", "Citric acid cycle (malate anion)"],
+  "neurotransmitters": ["Glutamate (NMDA channel block)"],
+  "hormones": [],
+  "organs": ["Skeletal muscle", "Nervous system", "Gut (absorption)", "Kidney (regulation)"],
+  "biomarkers": ["Serum magnesium — a poor indicator of total body status", "RBC magnesium", "Fatigue and pain scores where relevant"],
+  "diseases": ["Magnesium deficiency", "Fibromyalgia and chronic fatigue (weak, dated evidence)", "Muscle cramps"],
+  "effects": {
+    "expected": ["Correction of low magnesium status, comparably to other organic salts", "Good tolerability with less laxative effect than citrate or oxide", "Fatigue benefit from the malate anion is not established"],
+    "sideEffects": ["Generally well tolerated", "Mild gastrointestinal upset", "Loose stools at high doses, but markedly less than citrate or oxide"]
+  },
+  "contraindications": ["Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance", "Bowel obstruction", "Myasthenia gravis"],
+  "interactions": [
+    "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug. Separate by several hours. See [[mgcit]] for the fuller account.",
+    "Other magnesium forms are additive on elemental magnesium and on bowel tolerance; compare elemental figures rather than salt weights.",
+    "Long-term proton pump inhibitor use is associated with hypomagnesaemia.",
+    "Loop and thiazide diuretics increase renal magnesium loss.",
+    "Aminoglycosides, ciclosporin and cisplatin cause renal magnesium wasting.",
+    "Calcium supplements compete for absorption when taken together in large amounts."
+  ],
+  "evidence": {
+    "human": "Comparative absorption work supports organic salts including malate being better absorbed than magnesium oxide. Evidence for the malate anion specifically improving fatigue or fibromyalgia symptoms is limited to small, dated trials and is not compelling on its own.",
+    "animal": "Not the primary evidence base.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful figure — magnesium enters a regulated body pool.",
+    "bioavailability": "Good, in line with other organic salts and clearly better than magnesium oxide. Fractional absorption falls as dose rises, so split dosing absorbs more than one large dose.",
+    "metabolism": "Magnesium is not metabolised; the malate anion enters the citric acid cycle.",
+    "elimination": "Renal."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult dietary reference intakes for elemental magnesium are commonly cited around 310-420 mg/day depending on age and sex. Products state either salt weight or elemental content, and confusing the two is the most common error across every magnesium form.",
+    "notes": "A sensible default when magnesium is wanted without a laxative effect and without the price of threonate. If the reason for choosing it is the malate-for-fatigue claim, understand that claim is weak — the good absorption and gentle bowel profile are the defensible reasons."
+  },
+  "unknowns": [
+    "Whether the malate anion contributes anything clinically beyond delivering magnesium is unresolved and probably small.",
+    "Comparative clinical outcomes between organic magnesium salts, as opposed to comparative absorption, are largely unstudied.",
+    "No routinely available test reflects total body magnesium status, which limits how well any form can be targeted."
+  ],
+  "safetyNotes": "Safe with normal kidney function; the meaningful risk is renal impairment. Practically this is one of the better everyday choices — well absorbed, gentle on the bowel, inexpensive relative to threonate. Judge it on those grounds rather than on the energy claim, and remember the chelation timing that applies to every magnesium form.",
+  "references": [
+    { "title": "Comparative Clinical Study on Magnesium Absorption and Side Effects After Oral Intake of Different Magnesium Salts (Nutrients)", "url": "https://pubmed.ncbi.nlm.nih.gov/39770988/", "type": "rct" },
+    { "title": "Magnesium malate — PubChem Compound Summary (CID 164748)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/164748", "type": "database" }
+  ],
+  "confidence": "medium",
+  "tags": ["mineral", "magnesium", "organic-salt", "well-absorbed", "gentle-bowel", "malate", "chelation", "form-comparison"],
+  "lastVerified": "2026-08-11"
+}

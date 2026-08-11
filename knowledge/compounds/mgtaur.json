@@ -1,0 +1,68 @@
+{
+  "id": "mgtaur",
+  "name": "Magnesium taurate",
+  "aliases": ["magnesium ditaurate", "magnesium taurinate"],
+  "libraryRef": "mgtaur",
+  "identifiers": {
+    "pubchemCID": 13343447,
+    "molecularFormula": "C4H12MgN2O6S2",
+    "molecularWeight": "272.6",
+    "inchiKey": "YZURQOBSFRVSEB-UHFFFAOYSA-L",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Organic magnesium salt; taurine-bound",
+  "status": "otc",
+  "researchStatus": "The least directly studied of the common magnesium forms. Almost no human trials exist on magnesium taurate as a compound — its cardiovascular positioning rests on a 1996 hypothesis paper about the complementary actions of magnesium and taurine, plus separate evidence for each component individually. That is a legitimate rationale, but it is a hypothesis, not a finding, and the distinction matters here more than for any other magnesium salt.",
+  "mechanism": "Magnesium bound to taurine, and this is the one common magnesium form where the anion is itself a well-studied bioactive compound rather than a carrier. The magnesium does the usual work — Mg-ATP cofactor, physiological calcium antagonist, voltage-dependent NMDA channel block. Taurine independently supports cardiac and vascular function, acts on GABA-A and glycine receptors, and serves as an osmolyte and calcium-handling modulator in cardiomyocytes. The proposed synergy is that both magnesium and taurine dampen intracellular calcium overload and stabilise excitable membranes by different routes — which is coherent, and is the reason this form is marketed for cardiovascular and calming use.",
+  "targets": { "primary": ["Mg-ATP-dependent enzymes", "NMDA receptor (voltage-dependent channel block)"], "secondary": ["GABA-A and glycine receptors (via taurine)", "Cardiomyocyte calcium handling (via taurine)"] },
+  "receptors": ["NMDA receptor (channel block)", "GABA-A receptor (taurine)", "Glycine receptor (taurine)"],
+  "pathways": ["ATP-dependent metabolism", "Neuromuscular excitability", "Calcium signalling and intracellular calcium handling", "Osmoregulation (taurine)"],
+  "neurotransmitters": ["Glutamate (NMDA channel block)", "GABA (via taurine)", "Glycine (via taurine)"],
+  "hormones": [],
+  "organs": ["Heart and vasculature", "Nervous system", "Gut (absorption)", "Kidney (regulation)"],
+  "biomarkers": ["Serum magnesium — a poor indicator of total body status", "RBC magnesium", "Blood pressure"],
+  "diseases": ["Magnesium deficiency", "Hypertension (adjunct, on component-level evidence)", "Palpitations and arrhythmia (adjunct, weakly evidenced)"],
+  "effects": {
+    "expected": ["Correction of low magnesium status", "Delivers taurine alongside — a genuine second active compound rather than an inert carrier", "Cardiovascular benefit is inferred from the components, not demonstrated for the salt"],
+    "sideEffects": ["Generally well tolerated", "Minimal laxative effect — among the gentlest forms on the bowel", "Mild gastrointestinal upset"]
+  },
+  "contraindications": ["Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance", "Bowel obstruction", "Myasthenia gravis"],
+  "interactions": [
+    "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug. Separate by several hours. See [[mgcit]] for the fuller account.",
+    "YOU ARE ALSO TAKING TAURINE, AND IT SHOULD BE COUNTED. If taurine is separately in the stack — it has its own record in this library — the totals add. Beta-alanine is relevant too: it competes with taurine for the same TauT transporter, so chronic high-dose beta-alanine may reduce taurine uptake. See [[balan]] and [[taurine]].",
+    "Antihypertensives: both components can modestly lower blood pressure, so the effect is additive.",
+    "Other magnesium forms are additive on elemental magnesium; compare elemental figures rather than salt weights.",
+    "Long-term proton pump inhibitor use is associated with hypomagnesaemia.",
+    "Loop and thiazide diuretics increase renal magnesium loss."
+  ],
+  "evidence": {
+    "human": "Essentially no randomised trials of magnesium taurate itself. The cardiovascular rationale derives from a hypothesis paper on the complementary vascular-protective actions of magnesium and taurine, together with independent evidence for each component. Absorption is presumed comparable to other organic salts rather than demonstrated superior.",
+    "animal": "Animal work exists on magnesium taurate in specific models, including cataract prevention, but does not establish the cardiovascular claims in humans.",
+    "level": "theoretical"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful figure — magnesium enters a regulated body pool; taurine enters the amino acid pool.",
+    "bioavailability": "Presumed good, in line with other organic salts, though direct comparative absorption data for this specific salt is sparse compared with citrate, glycinate and oxide.",
+    "metabolism": "Magnesium is not metabolised; taurine enters ordinary taurine metabolism.",
+    "elimination": "Renal."
+  },
+  "dosing": {
+    "rangesFromLiterature": "No trial-established dose for the salt itself. Adult dietary reference intakes for elemental magnesium are commonly cited around 310-420 mg/day depending on age and sex; taurine trials typically use gram-level doses, far above what a magnesium taurate dose supplies.",
+    "notes": "Note the asymmetry: a normal dose delivers a useful amount of magnesium but only a small amount of taurine relative to taurine's own studied doses. If taurine itself is the goal, supplementing taurine directly is far more efficient. Choose this form for gentle, well-tolerated magnesium with a taurine bonus, not as a taurine delivery vehicle."
+  },
+  "unknowns": [
+    "Whether magnesium taurate confers any cardiovascular benefit beyond its components taken separately is untested — the synergy remains a hypothesis.",
+    "Direct comparative absorption against other organic salts is not well characterised.",
+    "Whether the small taurine dose delivered is clinically meaningful at all is doubtful given taurine's own studied dose range."
+  ],
+  "safetyNotes": "Safe with normal kidney function and among the gentlest magnesium forms on the bowel. The honest framing: this is a good, well-tolerated magnesium salt whose distinctive cardiovascular positioning is a coherent hypothesis rather than a demonstrated effect, and whose taurine contribution is small relative to taurine's own effective doses. Both of those are reasons to pick it on tolerability rather than on the marketing.",
+  "references": [
+    { "title": "Complementary vascular-protective actions of magnesium and taurine: a rationale for magnesium taurate (Medical Hypotheses)", "url": "https://pubmed.ncbi.nlm.nih.gov/8692051/", "type": "review" },
+    { "title": "Magnesium taurate prevents cataractogenesis via restoration of lenticular oxidative damage (Biomedicine & Pharmacotherapy)", "url": "https://pubmed.ncbi.nlm.nih.gov/27728893/", "type": "primary_study" },
+    { "title": "Magnesium taurate — PubChem Compound Summary (CID 13343447)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/13343447", "type": "database" }
+  ],
+  "confidence": "low",
+  "tags": ["mineral", "magnesium", "organic-salt", "taurine", "cardiovascular-hypothesis", "gentle-bowel", "chelation", "form-comparison", "weak-human-evidence"],
+  "lastVerified": "2026-08-11"
+}

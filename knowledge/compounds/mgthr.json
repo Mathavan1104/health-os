@@ -1,0 +1,68 @@
+{
+  "id": "mgthr",
+  "name": "Magnesium L-threonate",
+  "aliases": ["Magtein", "magnesium threonate", "MgT"],
+  "libraryRef": "mgthr",
+  "identifiers": {
+    "pubchemCID": 45489777,
+    "molecularFormula": "C8H14MgO10",
+    "molecularWeight": "294.50",
+    "inchiKey": "YVJOHOWNFPQSPP-BALCVSAKSA-L",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Organic magnesium salt; marketed for CNS-selective delivery",
+  "status": "otc",
+  "researchStatus": "The most expensive magnesium form and the one whose central claim rests on the thinnest human evidence. The distinguishing assertion — that it raises BRAIN magnesium specifically — comes from rodent work; the human trials that exist are small, short, and frequently conducted on the branded material with commercial involvement. Recent trials report cognitive and sleep outcomes, but independent replication is limited.",
+  "mechanism": "Magnesium bound to L-threonate, a vitamin C metabolite. The proposed and heavily marketed mechanism is superior transport across the blood-brain barrier, raising cerebrospinal fluid magnesium in a way other salts do not — which, if true, would matter because magnesium's neurological role is voltage-dependent NMDA receptor channel block, and raising brain magnesium should dampen excitatory tone and support synaptic plasticity. THE CRITICAL QUALIFICATION: the CSF magnesium elevation was demonstrated in RODENTS. It has not been convincingly shown in humans, and it is the entire basis for the price premium. Per gram it also carries LESS elemental magnesium than cheaper forms, so it is a poor choice for correcting systemic magnesium status.",
+  "targets": { "primary": ["NMDA receptor (voltage-dependent channel block)", "Mg-ATP-dependent enzymes"], "secondary": ["Synaptic density and plasticity (rodent evidence)"] },
+  "receptors": ["NMDA receptor (channel block)"],
+  "pathways": ["ATP-dependent metabolism", "Neuromuscular excitability", "Calcium signalling", "Synaptic plasticity (proposed)"],
+  "neurotransmitters": ["Glutamate (NMDA channel block)"],
+  "hormones": [],
+  "organs": ["Brain (the claimed target)", "Gut (absorption)", "Kidney (regulation)"],
+  "biomarkers": ["Serum magnesium — a poor indicator of total body status", "RBC magnesium", "Cognitive test scores", "Sleep quality measures"],
+  "diseases": ["Age-associated cognitive decline (investigational)", "Poor sleep quality (investigational)", "Magnesium deficiency (poorly suited — low elemental content)"],
+  "effects": {
+    "expected": ["Reported improvements in cognitive performance and sleep quality in small trials", "Raised brain magnesium — demonstrated in rodents, NOT established in humans"],
+    "sideEffects": ["Generally well tolerated with less laxative effect than inorganic salts", "Headache", "Drowsiness", "Gastrointestinal upset"]
+  },
+  "contraindications": ["Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance", "Bowel obstruction", "Myasthenia gravis"],
+  "interactions": [
+    "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug. Separate by several hours. See [[mgcit]] for the fuller account.",
+    "OTHER MAGNESIUM FORMS ARE THE INTERACTION THAT ACTUALLY BITES HERE. Because this form is bought for the brain claim rather than for elemental magnesium, it is commonly stacked with magnesium glycinate or citrate — and the totals are additive on both elemental magnesium and bowel tolerance. Check the elemental figure on each label, not the salt weight.",
+    "NMDA antagonists such as memantine share a mechanism in principle; magnesium's own channel block is physiological rather than pharmacological, so this is a mechanistic note rather than a documented clinical interaction.",
+    "Long-term proton pump inhibitor use is associated with hypomagnesaemia.",
+    "Loop and thiazide diuretics increase renal magnesium loss.",
+    "Sedatives: additive drowsiness has been reported, consistent with its evening use."
+  ],
+  "evidence": {
+    "human": "Small randomised trials report improvements in cognitive performance and in sleep quality and daytime functioning, generally using the branded material and often with commercial involvement. Sample sizes are small, durations short, and independent replication limited. The blood-brain-barrier claim itself has not been demonstrated in humans.",
+    "animal": "Rodent studies demonstrate raised cerebrospinal fluid magnesium and increased synaptic density — this is the origin of the entire CNS-selectivity claim and the reason it should be labelled as animal-derived rather than established.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful figure — magnesium enters a regulated body pool.",
+    "bioavailability": "Well absorbed as a salt, with less osmotic effect than inorganic forms. But elemental magnesium per gram is LOWER than cheaper salts because the threonate anion is heavy, so a typical dose contributes modestly to systemic magnesium.",
+    "metabolism": "Not metabolised as magnesium; the threonate anion enters ordinary metabolism.",
+    "elimination": "Renal."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use around 1.5-2 g/day of the compound, which supplies substantially less elemental magnesium than the same weight of citrate or oxide. Often split with an evening dose given the sleep findings.",
+    "notes": "READ THE ELEMENTAL FIGURE. A 2 g dose of magnesium L-threonate is not comparable to 2 g of any other salt. If the goal is systemic magnesium repletion, this is an expensive and inefficient way to do it; if the goal is the specific CNS claim, understand that the claim rests on rodent data and small commercial trials."
+  },
+  "unknowns": [
+    "Whether magnesium L-threonate raises brain magnesium in HUMANS is the central open question, and the entire premium depends on it.",
+    "Whether the reported cognitive and sleep effects would survive independent replication without commercial involvement.",
+    "Whether any observed benefit is CNS-specific or simply reflects correcting an underlying magnesium deficiency, which any form would do more cheaply."
+  ],
+  "safetyNotes": "Safe with normal kidney function and better tolerated than inorganic salts. The issue is value rather than risk: this is the costliest magnesium, it delivers less elemental magnesium per gram, and its distinguishing claim is rodent-derived. If someone is magnesium-deficient, a cheaper form corrects that more effectively — and correcting deficiency may account for benefit that gets attributed to brain-selective delivery.",
+  "references": [
+    { "title": "The effects of magnesium L-threonate (Magtein) on cognitive performance: a randomized trial (Frontiers in Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/41601871/", "type": "rct" },
+    { "title": "Magnesium-L-threonate improves sleep quality and daytime functioning in adults (Sleep Medicine: X)", "url": "https://pubmed.ncbi.nlm.nih.gov/39252819/", "type": "rct" },
+    { "title": "Magnesium L-threonate — PubChem Compound Summary (CID 45489777)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/45489777", "type": "database" }
+  ],
+  "confidence": "low",
+  "tags": ["mineral", "magnesium", "organic-salt", "cognition", "sleep", "blood-brain-barrier-claim", "rodent-derived-claim", "low-elemental-content", "form-comparison"],
+  "lastVerified": "2026-08-11"
+}

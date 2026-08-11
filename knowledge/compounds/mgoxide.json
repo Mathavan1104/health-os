@@ -1,0 +1,65 @@
+{
+  "id": "mgoxide",
+  "name": "Magnesium oxide",
+  "aliases": ["MgO", "magnesia"],
+  "libraryRef": "mgoxide",
+  "identifiers": {
+    "pubchemCID": 14792,
+    "molecularFormula": "MgO",
+    "molecularWeight": "40.305",
+    "inchiKey": "CPLXHLVBOLITMK-UHFFFAOYSA-N",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Inorganic magnesium salt; osmotic laxative and antacid",
+  "status": "otc",
+  "researchStatus": "The cheapest and most widely sold magnesium form, and the one with the weakest absorption evidence. Comparative absorption studies consistently place inorganic salts below organic ones. Its clinical usefulness is real but narrower than its market share implies: it is a good laxative and antacid and a poor way to correct magnesium status.",
+  "mechanism": "Delivers elemental magnesium, but the salt determines almost everything about what happens. Magnesium oxide is poorly soluble at intestinal pH, so most of a dose stays in the lumen rather than being absorbed. THE HIGH ELEMENTAL PERCENTAGE IS THE TRAP: MgO is about 60% magnesium by weight — the highest of any common form — so a label can advertise a large elemental figure while delivering little to the body. High elemental content and low bioavailability are not contradictory; the magnesium is there, it just does not get absorbed. What remains in the lumen draws water osmotically, which is why the same property that makes it a poor supplement makes it an effective laxative.",
+  "targets": { "primary": ["Intestinal osmotic gradient (laxative effect)", "Gastric acid neutralisation"], "secondary": ["Mg-ATP-dependent enzymes (via the fraction absorbed)"] },
+  "receptors": [],
+  "pathways": ["Osmotic water movement in the bowel", "Gastric acid buffering", "Magnesium homeostasis (weakly)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Gut — where most of a dose remains and acts", "Stomach (antacid use)", "Kidney (regulation of the absorbed fraction)"],
+  "biomarkers": ["Serum magnesium — a poor indicator of total body status", "Stool form and frequency"],
+  "diseases": ["Constipation", "Dyspepsia and heartburn (antacid use)", "Magnesium deficiency (poorly suited)"],
+  "effects": {
+    "expected": ["Reliable laxative effect", "Gastric acid neutralisation", "Comparatively little contribution to magnesium repletion for the elemental dose on the label"],
+    "sideEffects": ["Diarrhoea and abdominal cramping — often the dose-limiting effect before repletion is achieved", "Hypermagnesaemia in significant renal impairment"]
+  },
+  "contraindications": ["Severe renal impairment, where magnesium accumulates because the kidney regulates magnesium balance", "Bowel obstruction", "Myasthenia gravis"],
+  "interactions": [
+    "CHELATION IS SHARED BY EVERY MAGNESIUM FORM AND IS A TIMING PROBLEM, NOT A CONTRAINDICATION. Magnesium binds tetracyclines, fluoroquinolones (including ciprofloxacin), bisphosphonates and levothyroxine in the gut, blocking their absorption — the harm lands on the OTHER drug and looks like treatment failure. Separate by several hours. See [[mgcit]] for the fuller account.",
+    "As an ANTACID it additionally raises gastric pH, which independently reduces absorption of drugs needing an acidic stomach — some antifungals, iron salts and others. This is a second, distinct interaction mechanism that the better-absorbed organic forms do not share.",
+    "Long-term proton pump inhibitor use is associated with hypomagnesaemia, so a PPI in the stack is a reason to attend to magnesium more, not less.",
+    "Loop and thiazide diuretics increase renal magnesium loss.",
+    "Other magnesium forms in the same stack are additive on elemental magnesium and on bowel tolerance — the total is what matters, not each label."
+  ],
+  "evidence": {
+    "human": "Comparative absorption studies place magnesium oxide below organic salts such as citrate, glycinate and malate. Its efficacy as a laxative and antacid is established. Trials attempting repletion with oxide frequently hit bowel tolerance before achieving it.",
+    "animal": "Not the primary evidence base; the relevant comparisons are human absorption studies.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful figure — magnesium enters a regulated pool held mostly in bone and intracellular compartments.",
+    "bioavailability": "The lowest of the commonly sold forms, driven by poor solubility at intestinal pH. This is the single fact that should determine whether you buy it.",
+    "metabolism": "Not metabolised; the absorbed fraction joins the mineral pool.",
+    "elimination": "Renal for the absorbed fraction, faecal for the majority that is not."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Sold in large elemental doses precisely because absorption is poor. Adult dietary reference intakes for elemental magnesium are commonly cited around 310-420 mg/day depending on age and sex.",
+    "notes": "CHOOSE IT ON PURPOSE OR NOT AT ALL. If the goal is constipation or heartburn, it is a sensible and cheap choice. If the goal is correcting magnesium status, an organic form — citrate, glycinate, malate — delivers more absorbed magnesium with far less bowel disturbance, and the elemental figure on an oxide label overstates what you will actually get."
+  },
+  "unknowns": [
+    "How much of the absorbed fraction differs between individuals with differing gastric acidity is not well characterised.",
+    "Whether the laxative effect meaningfully limits repletion in practice, or whether people simply tolerate it, is not systematically studied."
+  ],
+  "safetyNotes": "Safe with normal kidney function; the meaningful risk is renal impairment, where magnesium accumulates. The practical point is not safety but suitability: this is the form most likely to be bought for magnesium repletion and least likely to achieve it. Its high elemental percentage on the label is what makes that mistake easy.",
+  "references": [
+    { "title": "Comparative Clinical Study on Magnesium Absorption and Side Effects After Oral Intake of Different Magnesium Salts (Nutrients)", "url": "https://pubmed.ncbi.nlm.nih.gov/39770988/", "type": "rct" },
+    { "title": "Magnesium oxide — PubChem Compound Summary (CID 14792)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14792", "type": "database" }
+  ],
+  "confidence": "high",
+  "tags": ["mineral", "magnesium", "inorganic-salt", "poor-bioavailability", "laxative", "antacid", "chelation", "form-comparison"],
+  "lastVerified": "2026-08-11"
+}
