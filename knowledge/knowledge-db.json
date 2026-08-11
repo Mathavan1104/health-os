@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 86,
+  "compoundCount": 88,
   "compounds": [
     {
       "id": "agpc",
@@ -5894,6 +5894,141 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "mk4",
+      "name": "Vitamin K2 (MK-4)",
+      "aliases": [
+        "menaquinone-4",
+        "menatetrenone",
+        "MK-4"
+      ],
+      "libraryRef": "mk4",
+      "identifiers": {
+        "pubchemCID": 5282367,
+        "molecularFormula": "C31H40O2",
+        "molecularWeight": "444.6",
+        "inchiKey": "DKHGMERMDICWDU-GHDNBGIDSA-N",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Fat-soluble vitamin (menaquinone); short-chain vitamin K2",
+      "status": "otc",
+      "researchStatus": "Approved as a prescription osteoporosis treatment in Japan at high dose (45 mg/day), which is the origin of most of its trial evidence — and that dose is roughly 500 times what typical supplements provide. Lower-dose trials report improvements in bone metabolism markers, but extrapolating the Japanese osteoporosis outcome data down to a 1.5 mg supplement is not justified.",
+      "mechanism": "A menaquinone, so like all vitamin K forms it is the cofactor for gamma-glutamyl carboxylase, which carboxylates Gla proteins so they can bind calcium — osteocalcin in bone and matrix Gla protein in arterial wall. WHAT SEPARATES MK-4 FROM MK-7 IS KINETICS, NOT FUNCTION. MK-4 has a very short half-life (a few hours) and does not accumulate in serum, so it produces sharp peaks and requires multiple daily doses to sustain carboxylation. MK-7's long isoprenoid side chain gives it a half-life of days and steady serum levels from one daily dose. Both reach extrahepatic tissue that [[vitk1]] largely does not — that is the K1-versus-K2 division — but between the two K2 forms the practical question is dosing frequency. MK-4 is also produced endogenously by tissue conversion from K1 and other menaquinones, which MK-7 is not.",
+      "targets": {
+        "primary": [
+          "Gamma-glutamyl carboxylase"
+        ],
+        "secondary": [
+          "Osteocalcin (bone Gla protein)",
+          "Matrix Gla protein (arterial wall)",
+          "Steroid and xenobiotic receptor SXR/PXR (reported, MK-4 specific)"
+        ]
+      },
+      "receptors": [
+        "SXR/PXR (nuclear receptor, reported for MK-4)"
+      ],
+      "pathways": [
+        "Vitamin K cycle",
+        "Gamma-carboxylation of Gla proteins",
+        "Bone mineralisation",
+        "Vascular calcification inhibition"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Bone",
+        "Arterial wall",
+        "Liver",
+        "Gut (absorption)"
+      ],
+      "biomarkers": [
+        "Undercarboxylated osteocalcin (ucOC) — the most responsive marker",
+        "Bone turnover markers",
+        "Bone mineral density",
+        "INR if anticoagulated"
+      ],
+      "diseases": [
+        "Osteoporosis (prescription indication in Japan at 45 mg/day)",
+        "Vascular calcification (investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced undercarboxylated osteocalcin, indicating improved Gla protein carboxylation",
+          "Improved bone metabolism markers in low-dose trials",
+          "Fracture reduction evidence comes from the 45 mg pharmacological dose, not from supplement doses"
+        ],
+        "sideEffects": [
+          "Well tolerated",
+          "Gastrointestinal upset at the high pharmacological doses",
+          "No established toxicity at supplemental intakes"
+        ]
+      },
+      "contraindications": [
+        "Warfarin therapy without prescriber involvement — see interactions"
+      ],
+      "interactions": [
+        "WARFARIN: all vitamin K forms oppose warfarin by supplying the cofactor it depletes, and the practical instruction is CONSISTENCY rather than avoidance — see [[vitk1]] for the full account. The K2 forms matter here because they are the ones people add as supplements without thinking of them as vitamin K, which is exactly how an INR destabilises unexpectedly.",
+        "Direct oral anticoagulants do NOT work through the vitamin K cycle, so this interaction does not apply to them.",
+        "VITAMIN D IS THE DELIBERATE PAIRING AND THE RATIONALE IS SOUND: vitamin D increases calcium absorption while vitamin K directs where that calcium is deposited, by carboxylating osteocalcin and matrix Gla protein. The concern that high-dose vitamin D without adequate K promotes soft-tissue calcification is mechanistically coherent, though not firmly demonstrated in humans. This app's library carries [[vitd]].",
+        "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake of all fat-soluble vitamins.",
+        "Take with dietary fat; absorption is substantially better with a fat-containing meal.",
+        "Other vitamin K forms in the stack are additive on total vitamin K activity — [[vitk1]] and [[vitk2]] both count."
+      ],
+      "evidence": {
+        "human": "Japanese trials at the 45 mg/day pharmacological dose support bone outcomes, and that dose underpins its prescription status there. Low-dose trials (around 1.5 mg/day) report improvements in bone metabolism indices and undercarboxylated osteocalcin, but not fracture outcomes. The gap between the pharmacological and supplemental dose ranges is the central caveat and is often elided in marketing.",
+        "animal": "Supports the Gla protein carboxylation mechanism and the SXR/PXR activity reported specifically for MK-4.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "SHORT — a few hours, with little serum accumulation. This is the defining practical difference from MK-7 and the reason MK-4 protocols use multiple daily doses while MK-7 works once daily.",
+        "bioavailability": "Absorbed with dietary fat. Serum MK-4 rises only transiently even after large doses, which is why single daily supplemental dosing sustains carboxylation less well than MK-7 does.",
+        "metabolism": "Endogenously produced by tissue conversion from phylloquinone and other menaquinones; recycled through the vitamin K epoxide reductase cycle.",
+        "elimination": "Biliary and urinary as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Japanese osteoporosis treatment uses 45 mg/day in divided doses. Supplement products typically supply around 1.5 mg — roughly a 30-fold difference, and about 500-fold below the treatment dose when compared per dose.",
+        "notes": "MIND THE DOSE GAP. Fracture-outcome evidence comes from 45 mg/day, and a 1.5 mg supplement is a different intervention wearing the same name. Given the short half-life, split dosing suits MK-4 while MK-7 does not need it — so if once-daily convenience matters, MK-7 is the better-matched form."
+      },
+      "unknowns": [
+        "Whether supplemental-dose MK-4 produces any clinical benefit, as opposed to biomarker change, is not established.",
+        "Whether the Japanese osteoporosis results generalise to non-Japanese populations and to non-osteoporotic people is unresolved.",
+        "The clinical significance of MK-4's reported SXR/PXR activity is unclear.",
+        "How much endogenous conversion from K1 contributes to tissue MK-4 is not well quantified."
+      ],
+      "safetyNotes": "Well tolerated with no established toxicity at supplemental intakes, and no upper limit set for vitamin K. Two things worth carrying: the fracture evidence belongs to a pharmacological dose far above what supplements contain, and any vitamin K form interacts with warfarin, where the correct instruction is steady intake and prescriber involvement rather than avoidance. If the aim is sustained carboxylation from one daily dose, [[vitk2]] (MK-7) fits the kinetics better.",
+      "references": [
+        {
+          "title": "Low-dose vitamin K2 (MK-4) supplementation for 12 months improves bone metabolism (Journal of Bone and Mineral Metabolism)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23702931/",
+          "type": "rct"
+        },
+        {
+          "title": "Effect of low dose vitamin K2 (MK-4) supplementation on bio-indices in postmenopausal Japanese women (Journal of Nutritional Science and Vitaminology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19352059/",
+          "type": "rct"
+        },
+        {
+          "title": "Menaquinone-4 — PubChem Compound Summary (CID 5282367)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5282367",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "vitamin",
+        "fat-soluble",
+        "vitamin-k2",
+        "menaquinone",
+        "bone",
+        "osteocalcin",
+        "short-half-life",
+        "dose-gap",
+        "warfarin-interaction",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "mk677",
       "name": "MK-677 (Ibutamoren)",
       "aliases": [],
@@ -9679,6 +9814,125 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "vitk1",
+      "name": "Vitamin K1",
+      "aliases": [
+        "phylloquinone",
+        "phytonadione",
+        "phytomenadione"
+      ],
+      "libraryRef": "vitk1",
+      "identifiers": {
+        "pubchemCID": 5284607,
+        "molecularFormula": "C31H46O2",
+        "molecularWeight": "450.7",
+        "inchiKey": "MBWXNTAXLNYFJB-NKFFZRIASA-N",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Fat-soluble vitamin (naphthoquinone); hepatic coagulation cofactor",
+      "status": "otc",
+      "researchStatus": "An established essential nutrient with an unambiguous role in coagulation, and the reference form used clinically — phytonadione is the pharmaceutical agent given to reverse warfarin and to prevent haemorrhagic disease of the newborn. Its supplemental use for bone or vascular health is far weaker than K2's, and the reason is distribution rather than potency.",
+      "mechanism": "The obligatory cofactor for gamma-glutamyl carboxylase, the enzyme that carboxylates glutamate residues on vitamin K-dependent proteins so they can bind calcium. In the LIVER those proteins are clotting factors II, VII, IX and X — which is why K1 governs coagulation. THE DEFINING FACT ABOUT K1 VERSUS K2 IS TISSUE DISTRIBUTION, NOT FUNCTION: K1 is cleared rapidly and preferentially by the liver, so it is very effective at supporting clotting and comparatively poor at reaching extrahepatic tissues like bone and arterial wall, where osteocalcin and matrix Gla protein need carboxylating. Same enzyme, same chemistry — different destination. That single difference explains the entire K1/K2 division of labour.",
+      "targets": {
+        "primary": [
+          "Gamma-glutamyl carboxylase"
+        ],
+        "secondary": [
+          "Vitamin K epoxide reductase (VKOR) cycle",
+          "Clotting factors II, VII, IX, X"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Vitamin K cycle",
+        "Coagulation cascade",
+        "Gamma-carboxylation of Gla proteins"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver — the dominant site of K1 uptake and action",
+        "Gut (absorption; also bacterial synthesis of menaquinones)"
+      ],
+      "biomarkers": [
+        "Prothrombin time / INR",
+        "PIVKA-II (undercarboxylated prothrombin)",
+        "Plasma phylloquinone"
+      ],
+      "diseases": [
+        "Vitamin K deficiency bleeding",
+        "Warfarin over-anticoagulation (as reversal agent)",
+        "Malabsorption states"
+      ],
+      "effects": {
+        "expected": [
+          "Normal coagulation factor carboxylation",
+          "Reversal of warfarin effect at pharmacological doses",
+          "Little effect on bone or vascular Gla proteins compared with K2"
+        ],
+        "sideEffects": [
+          "Very well tolerated orally",
+          "Anaphylactoid reactions reported with rapid intravenous administration — a hospital concern, not an oral supplement one"
+        ]
+      },
+      "contraindications": [
+        "Warfarin therapy without prescriber involvement — not because K1 is dangerous, but because CHANGING intake destabilises anticoagulation"
+      ],
+      "interactions": [
+        "WARFARIN IS THE INTERACTION, AND THE USUAL FRAMING OF IT IS WRONG. Warfarin works by inhibiting vitamin K recycling, so K1 directly opposes it — but the clinically important variable is CONSISTENCY, not avoidance. Wildly fluctuating intake destabilises INR far more than a steady high or steady low intake does. Advising someone on warfarin to avoid greens is common and unhelpful; advising them to eat a consistent amount is correct. This app flags warfarin + vitamin K as critical, and that flag should be read as 'do not change intake without your prescriber', not 'never consume'.",
+        "Direct oral anticoagulants (apixaban, rivaroxaban, dabigatran) do NOT work through vitamin K, so this interaction does not apply to them — a distinction frequently missed.",
+        "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake of all fat-soluble vitamins including K1.",
+        "Broad-spectrum antibiotics can reduce gut bacterial menaquinone production, which matters more in someone already marginal.",
+        "Take with dietary fat — absorption is substantially better with a fat-containing meal.",
+        "See [[vitk2]] and [[mk4]] for the menaquinone forms, which reach extrahepatic tissue that K1 largely does not."
+      ],
+      "evidence": {
+        "human": "Its role in coagulation is settled, and pharmaceutical phytonadione is standard care for warfarin reversal and newborn prophylaxis. The interaction between dietary vitamin K intake and anticoagulation stability is documented, supporting consistency of intake as the practical target. Evidence for K1 supplementation improving bone or cardiovascular outcomes is weak relative to the menaquinones.",
+        "animal": "Not the primary evidence base; the human clinical literature is decisive.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "SHORT — on the order of a couple of hours. This is the practical difference from MK-7, whose half-life is measured in days, and it means K1 produces sharp, transient peaks rather than sustained carboxylation support.",
+        "bioavailability": "Absorption from supplements is better than from leafy greens, where K1 is bound in plant chloroplast membranes; taking it with fat improves uptake substantially either way.",
+        "metabolism": "Hepatic; recycled through the vitamin K epoxide reductase cycle, which is the step warfarin blocks.",
+        "elimination": "Biliary and urinary as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adequate intake figures for adults are commonly cited around 90-120 mcg/day, readily achievable from leafy green vegetables. Pharmacological reversal doses are far higher and are a clinical decision.",
+        "notes": "Dietary K1 from greens is abundant and cheap, so supplementation is rarely needed for coagulation in people eating normally. If the goal is bone or arterial Gla protein carboxylation, K1 is the wrong tool — the menaquinones reach those tissues and K1 largely does not. Anyone on warfarin should aim for STEADY intake rather than avoidance, and change nothing without their prescriber."
+      },
+      "unknowns": [
+        "Whether higher K1 intake confers any bone or cardiovascular benefit independent of the menaquinones remains poorly supported.",
+        "How much gut bacterial menaquinone production contributes to human vitamin K status is not well quantified.",
+        "Optimal intake for extrahepatic carboxylation, as opposed to coagulation, is not established for any K form."
+      ],
+      "safetyNotes": "Very safe as an oral nutrient with no established toxicity at dietary or supplemental intakes, and no upper limit set. The entire clinical weight of this compound sits on the warfarin relationship — and the correct instruction there is consistency, not avoidance. Note also that the interaction does not apply to direct oral anticoagulants, which do not work through the vitamin K cycle.",
+      "references": [
+        {
+          "title": "Interaction Between Dietary Vitamin K Intake and Anticoagulation by Vitamin K Antagonists (Medicine, Baltimore)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26962786/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Vitamin K1 (phylloquinone) — PubChem Compound Summary (CID 5284607)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284607",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "fat-soluble",
+        "coagulation",
+        "warfarin-interaction",
+        "gamma-carboxylation",
+        "hepatic-distribution",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "vitk2",
@@ -13473,6 +13727,86 @@
         "label": "Overactive bladder"
       },
       {
+        "id": "compound_mk4",
+        "type": "compound",
+        "label": "Vitamin K2 (MK-4)"
+      },
+      {
+        "id": "target_n_gamma_glutamyl_carboxylase",
+        "type": "target",
+        "label": "Gamma-glutamyl carboxylase"
+      },
+      {
+        "id": "target_n_osteocalcin_bone_gla_protein",
+        "type": "target",
+        "label": "Osteocalcin (bone Gla protein)"
+      },
+      {
+        "id": "target_n_matrix_gla_protein_arterial_wall",
+        "type": "target",
+        "label": "Matrix Gla protein (arterial wall)"
+      },
+      {
+        "id": "target_n_steroid_and_xenobiotic_receptor_sxr_pxr_reported_mk_4_specific",
+        "type": "target",
+        "label": "Steroid and xenobiotic receptor SXR/PXR (reported, MK-4 specific)"
+      },
+      {
+        "id": "receptor_n_sxr_pxr_nuclear_receptor_reported_for_mk_4",
+        "type": "receptor",
+        "label": "SXR/PXR (nuclear receptor, reported for MK-4)"
+      },
+      {
+        "id": "pathway_n_vitamin_k_cycle",
+        "type": "pathway",
+        "label": "Vitamin K cycle"
+      },
+      {
+        "id": "pathway_n_gamma_carboxylation_of_gla_proteins",
+        "type": "pathway",
+        "label": "Gamma-carboxylation of Gla proteins"
+      },
+      {
+        "id": "pathway_n_vascular_calcification_inhibition",
+        "type": "pathway",
+        "label": "Vascular calcification inhibition"
+      },
+      {
+        "id": "organ_n_arterial_wall",
+        "type": "organ",
+        "label": "Arterial wall"
+      },
+      {
+        "id": "biomarker_n_undercarboxylated_osteocalcin_ucoc_the_most_responsive_marker",
+        "type": "biomarker",
+        "label": "Undercarboxylated osteocalcin (ucOC) — the most responsive marker"
+      },
+      {
+        "id": "biomarker_n_bone_turnover_markers",
+        "type": "biomarker",
+        "label": "Bone turnover markers"
+      },
+      {
+        "id": "biomarker_n_bone_mineral_density",
+        "type": "biomarker",
+        "label": "Bone mineral density"
+      },
+      {
+        "id": "biomarker_n_inr_if_anticoagulated",
+        "type": "biomarker",
+        "label": "INR if anticoagulated"
+      },
+      {
+        "id": "disease_n_osteoporosis_prescription_indication_in_japan_at_45_mg_day",
+        "type": "disease",
+        "label": "Osteoporosis (prescription indication in Japan at 45 mg/day)"
+      },
+      {
+        "id": "disease_n_vascular_calcification_investigational",
+        "type": "disease",
+        "label": "Vascular calcification (investigational)"
+      },
+      {
         "id": "compound_mk677",
         "type": "compound",
         "label": "MK-677 (Ibutamoren)"
@@ -15323,6 +15657,66 @@
         "label": "Osteoporosis/osteomalacia (deficiency-related)"
       },
       {
+        "id": "compound_vitk1",
+        "type": "compound",
+        "label": "Vitamin K1"
+      },
+      {
+        "id": "target_n_vitamin_k_epoxide_reductase_vkor_cycle",
+        "type": "target",
+        "label": "Vitamin K epoxide reductase (VKOR) cycle"
+      },
+      {
+        "id": "target_n_clotting_factors_ii_vii_ix_x",
+        "type": "target",
+        "label": "Clotting factors II, VII, IX, X"
+      },
+      {
+        "id": "pathway_n_coagulation_cascade",
+        "type": "pathway",
+        "label": "Coagulation cascade"
+      },
+      {
+        "id": "organ_n_liver_the_dominant_site_of_k1_uptake_and_action",
+        "type": "organ",
+        "label": "Liver — the dominant site of K1 uptake and action"
+      },
+      {
+        "id": "organ_n_gut_absorption_also_bacterial_synthesis_of_menaquinones",
+        "type": "organ",
+        "label": "Gut (absorption; also bacterial synthesis of menaquinones)"
+      },
+      {
+        "id": "biomarker_n_prothrombin_time_inr",
+        "type": "biomarker",
+        "label": "Prothrombin time / INR"
+      },
+      {
+        "id": "biomarker_n_pivka_ii_undercarboxylated_prothrombin",
+        "type": "biomarker",
+        "label": "PIVKA-II (undercarboxylated prothrombin)"
+      },
+      {
+        "id": "biomarker_n_plasma_phylloquinone",
+        "type": "biomarker",
+        "label": "Plasma phylloquinone"
+      },
+      {
+        "id": "disease_n_vitamin_k_deficiency_bleeding",
+        "type": "disease",
+        "label": "Vitamin K deficiency bleeding"
+      },
+      {
+        "id": "disease_n_warfarin_over_anticoagulation_as_reversal_agent",
+        "type": "disease",
+        "label": "Warfarin over-anticoagulation (as reversal agent)"
+      },
+      {
+        "id": "disease_n_malabsorption_states",
+        "type": "disease",
+        "label": "Malabsorption states"
+      },
+      {
         "id": "compound_vitk2",
         "type": "compound",
         "label": "Vitamin K2 (MK-7)"
@@ -15346,11 +15740,6 @@
         "id": "pathway_n_vitamin_k_dependent_protein_carboxylation",
         "type": "pathway",
         "label": "Vitamin K-dependent protein carboxylation"
-      },
-      {
-        "id": "pathway_n_vascular_calcification_inhibition",
-        "type": "pathway",
-        "label": "Vascular calcification inhibition"
       },
       {
         "id": "organ_n_vasculature",
@@ -19505,6 +19894,101 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_mk4",
+        "to": "target_n_gamma_glutamyl_carboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "target_n_osteocalcin_bone_gla_protein",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "target_n_matrix_gla_protein_arterial_wall",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "target_n_steroid_and_xenobiotic_receptor_sxr_pxr_reported_mk_4_specific",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "receptor_n_sxr_pxr_nuclear_receptor_reported_for_mk_4",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "pathway_n_vitamin_k_cycle",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "pathway_n_gamma_carboxylation_of_gla_proteins",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "pathway_n_bone_mineralisation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "pathway_n_vascular_calcification_inhibition",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "organ_n_bone",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "organ_n_arterial_wall",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "organ_n_gut_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "biomarker_n_undercarboxylated_osteocalcin_ucoc_the_most_responsive_marker",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "biomarker_n_bone_turnover_markers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "biomarker_n_bone_mineral_density",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "biomarker_n_inr_if_anticoagulated",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "disease_n_osteoporosis_prescription_indication_in_japan_at_45_mg_day",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "disease_n_vascular_calcification_investigational",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_mk677",
         "to": "target_n_ghrelin_receptor_ghs_r",
         "type": "affects_target"
@@ -21815,6 +22299,76 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_vitk1",
+        "to": "target_n_gamma_glutamyl_carboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "target_n_vitamin_k_epoxide_reductase_vkor_cycle",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "target_n_clotting_factors_ii_vii_ix_x",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "pathway_n_vitamin_k_cycle",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "pathway_n_coagulation_cascade",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "pathway_n_gamma_carboxylation_of_gla_proteins",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "organ_n_liver_the_dominant_site_of_k1_uptake_and_action",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "organ_n_gut_absorption_also_bacterial_synthesis_of_menaquinones",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "biomarker_n_prothrombin_time_inr",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "biomarker_n_pivka_ii_undercarboxylated_prothrombin",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "biomarker_n_plasma_phylloquinone",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "disease_n_vitamin_k_deficiency_bleeding",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "disease_n_warfarin_over_anticoagulation_as_reversal_agent",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vitk1",
+        "to": "disease_n_malabsorption_states",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_vitk2",
         "to": "target_n_gamma_glutamyl_carboxylase_cofactor",
         "type": "affects_target"
@@ -22095,6 +22649,16 @@
         "type": "related_compound"
       },
       {
+        "from": "compound_mk4",
+        "to": "compound_vitk1",
+        "type": "related_compound"
+      },
+      {
+        "from": "compound_mk4",
+        "to": "compound_vitk2",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_noopept",
         "to": "compound_oxirac",
         "type": "related_compound"
@@ -22358,6 +22922,11 @@
       "haystack": "mirabegron | myrbetriq | beta-3 adrenergic receptor agonist | beta-3-agonist | overactive-bladder | cyp2d6-inhibitor | brown-fat | beta-3 adrenergic receptor | cyp2d6 (as an inhibitor of this enzyme, not a target of it) | beta-3 adrenergic receptor | adrenergic signalling | non-shivering thermogenesis (brown adipose tissue, research interest) | overactive bladder"
     },
     {
+      "id": "mk4",
+      "name": "Vitamin K2 (MK-4)",
+      "haystack": "vitamin k2 (mk-4) | menaquinone-4 | menatetrenone | mk-4 | fat-soluble vitamin (menaquinone); short-chain vitamin k2 | vitamin | fat-soluble | vitamin-k2 | menaquinone | bone | osteocalcin | short-half-life | dose-gap | warfarin-interaction | form-comparison | gamma-glutamyl carboxylase | osteocalcin (bone gla protein) | matrix gla protein (arterial wall) | steroid and xenobiotic receptor sxr/pxr (reported, mk-4 specific) | sxr/pxr (nuclear receptor, reported for mk-4) | vitamin k cycle | gamma-carboxylation of gla proteins | bone mineralisation | vascular calcification inhibition | osteoporosis (prescription indication in japan at 45 mg/day) | vascular calcification (investigational)"
+    },
+    {
       "id": "mk677",
       "name": "MK-677 (Ibutamoren)",
       "haystack": "mk-677 (ibutamoren) | orally active, non-peptide ghrelin receptor agonist (growth hormone secretagogue) | ghrelin-agonist | growth-hormone | igf-1 | discontinued | cardiac-safety-signal | wada-banned | ghrelin receptor (ghs-r) | ghrelin receptor (ghs-r) | gh/igf-1 axis | appetite regulation | growth hormone | igf-1 | ghrelin (receptor agonism)"
@@ -22526,6 +23095,11 @@
       "id": "vitd",
       "name": "Vitamin D3",
       "haystack": "vitamin d3 | cholecalciferol | secosteroid prohormone | vitamin | fat-soluble | bone-health | well-studied | otc | vitamin d receptor | vitamin d receptor (nuclear) | calcium/phosphate absorption | rankl-mediated bone resorption | calcitriol (active metabolite) | parathyroid hormone (regulated inversely) | vitamin d deficiency | osteoporosis/osteomalacia (deficiency-related)"
+    },
+    {
+      "id": "vitk1",
+      "name": "Vitamin K1",
+      "haystack": "vitamin k1 | phylloquinone | phytonadione | phytomenadione | fat-soluble vitamin (naphthoquinone); hepatic coagulation cofactor | vitamin | fat-soluble | coagulation | warfarin-interaction | gamma-carboxylation | hepatic-distribution | form-comparison | gamma-glutamyl carboxylase | vitamin k epoxide reductase (vkor) cycle | clotting factors ii, vii, ix, x | vitamin k cycle | coagulation cascade | gamma-carboxylation of gla proteins | vitamin k deficiency bleeding | warfarin over-anticoagulation (as reversal agent) | malabsorption states"
     },
     {
       "id": "vitk2",

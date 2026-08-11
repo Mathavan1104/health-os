@@ -1,0 +1,69 @@
+{
+  "id": "mk4",
+  "name": "Vitamin K2 (MK-4)",
+  "aliases": ["menaquinone-4", "menatetrenone", "MK-4"],
+  "libraryRef": "mk4",
+  "identifiers": {
+    "pubchemCID": 5282367,
+    "molecularFormula": "C31H40O2",
+    "molecularWeight": "444.6",
+    "inchiKey": "DKHGMERMDICWDU-GHDNBGIDSA-N",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Fat-soluble vitamin (menaquinone); short-chain vitamin K2",
+  "status": "otc",
+  "researchStatus": "Approved as a prescription osteoporosis treatment in Japan at high dose (45 mg/day), which is the origin of most of its trial evidence — and that dose is roughly 500 times what typical supplements provide. Lower-dose trials report improvements in bone metabolism markers, but extrapolating the Japanese osteoporosis outcome data down to a 1.5 mg supplement is not justified.",
+  "mechanism": "A menaquinone, so like all vitamin K forms it is the cofactor for gamma-glutamyl carboxylase, which carboxylates Gla proteins so they can bind calcium — osteocalcin in bone and matrix Gla protein in arterial wall. WHAT SEPARATES MK-4 FROM MK-7 IS KINETICS, NOT FUNCTION. MK-4 has a very short half-life (a few hours) and does not accumulate in serum, so it produces sharp peaks and requires multiple daily doses to sustain carboxylation. MK-7's long isoprenoid side chain gives it a half-life of days and steady serum levels from one daily dose. Both reach extrahepatic tissue that [[vitk1]] largely does not — that is the K1-versus-K2 division — but between the two K2 forms the practical question is dosing frequency. MK-4 is also produced endogenously by tissue conversion from K1 and other menaquinones, which MK-7 is not.",
+  "targets": { "primary": ["Gamma-glutamyl carboxylase"], "secondary": ["Osteocalcin (bone Gla protein)", "Matrix Gla protein (arterial wall)", "Steroid and xenobiotic receptor SXR/PXR (reported, MK-4 specific)"] },
+  "receptors": ["SXR/PXR (nuclear receptor, reported for MK-4)"],
+  "pathways": ["Vitamin K cycle", "Gamma-carboxylation of Gla proteins", "Bone mineralisation", "Vascular calcification inhibition"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone", "Arterial wall", "Liver", "Gut (absorption)"],
+  "biomarkers": ["Undercarboxylated osteocalcin (ucOC) — the most responsive marker", "Bone turnover markers", "Bone mineral density", "INR if anticoagulated"],
+  "diseases": ["Osteoporosis (prescription indication in Japan at 45 mg/day)", "Vascular calcification (investigational)"],
+  "effects": {
+    "expected": ["Reduced undercarboxylated osteocalcin, indicating improved Gla protein carboxylation", "Improved bone metabolism markers in low-dose trials", "Fracture reduction evidence comes from the 45 mg pharmacological dose, not from supplement doses"],
+    "sideEffects": ["Well tolerated", "Gastrointestinal upset at the high pharmacological doses", "No established toxicity at supplemental intakes"]
+  },
+  "contraindications": ["Warfarin therapy without prescriber involvement — see interactions"],
+  "interactions": [
+    "WARFARIN: all vitamin K forms oppose warfarin by supplying the cofactor it depletes, and the practical instruction is CONSISTENCY rather than avoidance — see [[vitk1]] for the full account. The K2 forms matter here because they are the ones people add as supplements without thinking of them as vitamin K, which is exactly how an INR destabilises unexpectedly.",
+    "Direct oral anticoagulants do NOT work through the vitamin K cycle, so this interaction does not apply to them.",
+    "VITAMIN D IS THE DELIBERATE PAIRING AND THE RATIONALE IS SOUND: vitamin D increases calcium absorption while vitamin K directs where that calcium is deposited, by carboxylating osteocalcin and matrix Gla protein. The concern that high-dose vitamin D without adequate K promotes soft-tissue calcification is mechanistically coherent, though not firmly demonstrated in humans. This app's library carries [[vitd]].",
+    "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake of all fat-soluble vitamins.",
+    "Take with dietary fat; absorption is substantially better with a fat-containing meal.",
+    "Other vitamin K forms in the stack are additive on total vitamin K activity — [[vitk1]] and [[vitk2]] both count."
+  ],
+  "evidence": {
+    "human": "Japanese trials at the 45 mg/day pharmacological dose support bone outcomes, and that dose underpins its prescription status there. Low-dose trials (around 1.5 mg/day) report improvements in bone metabolism indices and undercarboxylated osteocalcin, but not fracture outcomes. The gap between the pharmacological and supplemental dose ranges is the central caveat and is often elided in marketing.",
+    "animal": "Supports the Gla protein carboxylation mechanism and the SXR/PXR activity reported specifically for MK-4.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "SHORT — a few hours, with little serum accumulation. This is the defining practical difference from MK-7 and the reason MK-4 protocols use multiple daily doses while MK-7 works once daily.",
+    "bioavailability": "Absorbed with dietary fat. Serum MK-4 rises only transiently even after large doses, which is why single daily supplemental dosing sustains carboxylation less well than MK-7 does.",
+    "metabolism": "Endogenously produced by tissue conversion from phylloquinone and other menaquinones; recycled through the vitamin K epoxide reductase cycle.",
+    "elimination": "Biliary and urinary as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Japanese osteoporosis treatment uses 45 mg/day in divided doses. Supplement products typically supply around 1.5 mg — roughly a 30-fold difference, and about 500-fold below the treatment dose when compared per dose.",
+    "notes": "MIND THE DOSE GAP. Fracture-outcome evidence comes from 45 mg/day, and a 1.5 mg supplement is a different intervention wearing the same name. Given the short half-life, split dosing suits MK-4 while MK-7 does not need it — so if once-daily convenience matters, MK-7 is the better-matched form."
+  },
+  "unknowns": [
+    "Whether supplemental-dose MK-4 produces any clinical benefit, as opposed to biomarker change, is not established.",
+    "Whether the Japanese osteoporosis results generalise to non-Japanese populations and to non-osteoporotic people is unresolved.",
+    "The clinical significance of MK-4's reported SXR/PXR activity is unclear.",
+    "How much endogenous conversion from K1 contributes to tissue MK-4 is not well quantified."
+  ],
+  "safetyNotes": "Well tolerated with no established toxicity at supplemental intakes, and no upper limit set for vitamin K. Two things worth carrying: the fracture evidence belongs to a pharmacological dose far above what supplements contain, and any vitamin K form interacts with warfarin, where the correct instruction is steady intake and prescriber involvement rather than avoidance. If the aim is sustained carboxylation from one daily dose, [[vitk2]] (MK-7) fits the kinetics better.",
+  "references": [
+    { "title": "Low-dose vitamin K2 (MK-4) supplementation for 12 months improves bone metabolism (Journal of Bone and Mineral Metabolism)", "url": "https://pubmed.ncbi.nlm.nih.gov/23702931/", "type": "rct" },
+    { "title": "Effect of low dose vitamin K2 (MK-4) supplementation on bio-indices in postmenopausal Japanese women (Journal of Nutritional Science and Vitaminology)", "url": "https://pubmed.ncbi.nlm.nih.gov/19352059/", "type": "rct" },
+    { "title": "Menaquinone-4 — PubChem Compound Summary (CID 5282367)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5282367", "type": "database" }
+  ],
+  "confidence": "medium",
+  "tags": ["vitamin", "fat-soluble", "vitamin-k2", "menaquinone", "bone", "osteocalcin", "short-half-life", "dose-gap", "warfarin-interaction", "form-comparison"],
+  "lastVerified": "2026-08-11"
+}

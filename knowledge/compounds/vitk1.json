@@ -1,0 +1,67 @@
+{
+  "id": "vitk1",
+  "name": "Vitamin K1",
+  "aliases": ["phylloquinone", "phytonadione", "phytomenadione"],
+  "libraryRef": "vitk1",
+  "identifiers": {
+    "pubchemCID": 5284607,
+    "molecularFormula": "C31H46O2",
+    "molecularWeight": "450.7",
+    "inchiKey": "MBWXNTAXLNYFJB-NKFFZRIASA-N",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Fat-soluble vitamin (naphthoquinone); hepatic coagulation cofactor",
+  "status": "otc",
+  "researchStatus": "An established essential nutrient with an unambiguous role in coagulation, and the reference form used clinically — phytonadione is the pharmaceutical agent given to reverse warfarin and to prevent haemorrhagic disease of the newborn. Its supplemental use for bone or vascular health is far weaker than K2's, and the reason is distribution rather than potency.",
+  "mechanism": "The obligatory cofactor for gamma-glutamyl carboxylase, the enzyme that carboxylates glutamate residues on vitamin K-dependent proteins so they can bind calcium. In the LIVER those proteins are clotting factors II, VII, IX and X — which is why K1 governs coagulation. THE DEFINING FACT ABOUT K1 VERSUS K2 IS TISSUE DISTRIBUTION, NOT FUNCTION: K1 is cleared rapidly and preferentially by the liver, so it is very effective at supporting clotting and comparatively poor at reaching extrahepatic tissues like bone and arterial wall, where osteocalcin and matrix Gla protein need carboxylating. Same enzyme, same chemistry — different destination. That single difference explains the entire K1/K2 division of labour.",
+  "targets": { "primary": ["Gamma-glutamyl carboxylase"], "secondary": ["Vitamin K epoxide reductase (VKOR) cycle", "Clotting factors II, VII, IX, X"] },
+  "receptors": [],
+  "pathways": ["Vitamin K cycle", "Coagulation cascade", "Gamma-carboxylation of Gla proteins"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver — the dominant site of K1 uptake and action", "Gut (absorption; also bacterial synthesis of menaquinones)"],
+  "biomarkers": ["Prothrombin time / INR", "PIVKA-II (undercarboxylated prothrombin)", "Plasma phylloquinone"],
+  "diseases": ["Vitamin K deficiency bleeding", "Warfarin over-anticoagulation (as reversal agent)", "Malabsorption states"],
+  "effects": {
+    "expected": ["Normal coagulation factor carboxylation", "Reversal of warfarin effect at pharmacological doses", "Little effect on bone or vascular Gla proteins compared with K2"],
+    "sideEffects": ["Very well tolerated orally", "Anaphylactoid reactions reported with rapid intravenous administration — a hospital concern, not an oral supplement one"]
+  },
+  "contraindications": ["Warfarin therapy without prescriber involvement — not because K1 is dangerous, but because CHANGING intake destabilises anticoagulation"],
+  "interactions": [
+    "WARFARIN IS THE INTERACTION, AND THE USUAL FRAMING OF IT IS WRONG. Warfarin works by inhibiting vitamin K recycling, so K1 directly opposes it — but the clinically important variable is CONSISTENCY, not avoidance. Wildly fluctuating intake destabilises INR far more than a steady high or steady low intake does. Advising someone on warfarin to avoid greens is common and unhelpful; advising them to eat a consistent amount is correct. This app flags warfarin + vitamin K as critical, and that flag should be read as 'do not change intake without your prescriber', not 'never consume'.",
+    "Direct oral anticoagulants (apixaban, rivaroxaban, dabigatran) do NOT work through vitamin K, so this interaction does not apply to them — a distinction frequently missed.",
+    "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake of all fat-soluble vitamins including K1.",
+    "Broad-spectrum antibiotics can reduce gut bacterial menaquinone production, which matters more in someone already marginal.",
+    "Take with dietary fat — absorption is substantially better with a fat-containing meal.",
+    "See [[vitk2]] and [[mk4]] for the menaquinone forms, which reach extrahepatic tissue that K1 largely does not."
+  ],
+  "evidence": {
+    "human": "Its role in coagulation is settled, and pharmaceutical phytonadione is standard care for warfarin reversal and newborn prophylaxis. The interaction between dietary vitamin K intake and anticoagulation stability is documented, supporting consistency of intake as the practical target. Evidence for K1 supplementation improving bone or cardiovascular outcomes is weak relative to the menaquinones.",
+    "animal": "Not the primary evidence base; the human clinical literature is decisive.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "SHORT — on the order of a couple of hours. This is the practical difference from MK-7, whose half-life is measured in days, and it means K1 produces sharp, transient peaks rather than sustained carboxylation support.",
+    "bioavailability": "Absorption from supplements is better than from leafy greens, where K1 is bound in plant chloroplast membranes; taking it with fat improves uptake substantially either way.",
+    "metabolism": "Hepatic; recycled through the vitamin K epoxide reductase cycle, which is the step warfarin blocks.",
+    "elimination": "Biliary and urinary as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adequate intake figures for adults are commonly cited around 90-120 mcg/day, readily achievable from leafy green vegetables. Pharmacological reversal doses are far higher and are a clinical decision.",
+    "notes": "Dietary K1 from greens is abundant and cheap, so supplementation is rarely needed for coagulation in people eating normally. If the goal is bone or arterial Gla protein carboxylation, K1 is the wrong tool — the menaquinones reach those tissues and K1 largely does not. Anyone on warfarin should aim for STEADY intake rather than avoidance, and change nothing without their prescriber."
+  },
+  "unknowns": [
+    "Whether higher K1 intake confers any bone or cardiovascular benefit independent of the menaquinones remains poorly supported.",
+    "How much gut bacterial menaquinone production contributes to human vitamin K status is not well quantified.",
+    "Optimal intake for extrahepatic carboxylation, as opposed to coagulation, is not established for any K form."
+  ],
+  "safetyNotes": "Very safe as an oral nutrient with no established toxicity at dietary or supplemental intakes, and no upper limit set. The entire clinical weight of this compound sits on the warfarin relationship — and the correct instruction there is consistency, not avoidance. Note also that the interaction does not apply to direct oral anticoagulants, which do not work through the vitamin K cycle.",
+  "references": [
+    { "title": "Interaction Between Dietary Vitamin K Intake and Anticoagulation by Vitamin K Antagonists (Medicine, Baltimore)", "url": "https://pubmed.ncbi.nlm.nih.gov/26962786/", "type": "systematic_review" },
+    { "title": "Vitamin K1 (phylloquinone) — PubChem Compound Summary (CID 5284607)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284607", "type": "database" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "fat-soluble", "coagulation", "warfarin-interaction", "gamma-carboxylation", "hepatic-distribution", "form-comparison"],
+  "lastVerified": "2026-08-11"
+}
