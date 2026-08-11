@@ -32,6 +32,9 @@ export function createGraphEngine(canvas, opts) {
   let cam = { x: 0, y: 0, scale: 1 };
   let hoverId = null, selectedId = null, dragNode = null, dragged = false;
   let panStart = null;
+  /* Once the user pans/zooms/drags, stop auto-framing — refitting under
+     someone mid-inspection would yank the view out from under them. */
+  let userAdjusted = false;
   const particles = []; // {edge, t, speed}
 
   /** Loads a new dataset and (re)seeds a physics-ready node list. Positions
@@ -54,7 +57,7 @@ export function createGraphEngine(canvas, opts) {
       const e = edges[(i * 7) % edges.length];
       particles.push({ edge: e, t: Math.random(), speed: 0.09 + Math.random() * 0.10 });
     }
-    settled = false; settleFrames = 0;
+    settled = false; settleFrames = 0; userAdjusted = false;
     if (opts2.focusId) focusOn(opts2.focusId, true);
   }
 
@@ -98,7 +101,35 @@ export function createGraphEngine(canvas, opts) {
       maxV = Math.max(maxV, Math.abs(n.vx) + Math.abs(n.vy));
     }
     if (maxV < 0.05) settleFrames++; else settleFrames = 0;
-    settled = settleFrames > 30;
+    if (settleFrames > 30 && !settled) {
+      settled = true;
+      // First time the layout comes to rest, frame it. Without this the
+      // graph keeps whatever scale it started at, and a larger corpus
+      // simply spills past the canvas edges with labels clipped — which is
+      // exactly what happened when the corpus grew from 374 to 584 nodes.
+      if (!userAdjusted) fitToView();
+    }
+  }
+
+  /** Fits every node inside the viewport with padding, accounting for the
+   *  legend strip along the top so nodes don't render underneath it. */
+  function fitToView() {
+    if (!nodes.length || !W || !H) return;
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    for (const n of nodes) {
+      if (n.x < minX) minX = n.x; if (n.x > maxX) maxX = n.x;
+      if (n.y < minY) minY = n.y; if (n.y > maxY) maxY = n.y;
+    }
+    // padX is generous because labels are drawn CENTRED on their node and
+    // extend well past it — fitting to node coordinates alone clips long
+    // names like "Cardarine (GW-501516)" at the edges.
+    const padX = 120, padTop = 78, padBottom = 46;   // padTop clears the legend
+    const gw = Math.max(1, maxX - minX), gh = Math.max(1, maxY - minY);
+    const s = Math.min((W - padX * 2) / gw, (H - padTop - padBottom) / gh);
+    cam.scale = Math.max(0.12, Math.min(1.6, s));
+    cam.x = -(minX + maxX) / 2;
+    // bias the centre down slightly so the top padding is respected
+    cam.y = -(minY + maxY) / 2 + ((padTop - padBottom) / 2) / cam.scale;
   }
 
   function focusOn(id, instant) {
@@ -118,6 +149,12 @@ export function createGraphEngine(canvas, opts) {
       canvas.width = w * dpr; canvas.height = h * dpr;
     }
     W = w; H = h;
+  }
+  /** Minimum node degree required to earn a standing label. Rises with
+   *  corpus size and falls as the user zooms in. */
+  function labelMinDeg() {
+    const base = nodes.length > 700 ? 8 : nodes.length > 450 ? 6 : nodes.length > 250 ? 4 : 3;
+    return Math.max(2, Math.round(base / Math.max(0.5, cam.scale)));
   }
   function worldToScreen(x, y) { return [W / 2 + (x + cam.x) * cam.scale, H / 2 + (y + cam.y) * cam.scale]; }
   function screenToWorld(x, y) { return [(x - W / 2) / cam.scale - cam.x, (y - H / 2) / cam.scale - cam.y]; }
@@ -164,7 +201,11 @@ export function createGraphEngine(canvas, opts) {
       if (isSel || isHover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.4; ctx.stroke(); }
       ctx.globalAlpha = 1;
 
-      if ((cam.scale > 0.55 && n.deg >= 3) || isHover || isSel) {
+      /* Label budget scales with corpus size: on a large graph only the
+         genuinely well-connected hubs get a standing label, otherwise
+         hundreds of labels overlap into noise. Zooming in lowers the bar,
+         and hover/selection always wins. */
+      if ((cam.scale > 0.55 && n.deg >= labelMinDeg()) || isHover || isSel) {
         ctx.font = (isSel ? 600 : 500) + ' ' + Math.max(9, 10.5 * Math.sqrt(cam.scale)) + 'px system-ui,sans-serif';
         ctx.fillStyle = dim ? 'rgba(200,210,220,0.28)' : 'rgba(235,240,245,0.92)';
         ctx.textAlign = 'center';
@@ -188,7 +229,7 @@ export function createGraphEngine(canvas, opts) {
   function onDown(e) {
     const { node, wx, wy } = pick(e.clientX, e.clientY);
     dragged = false;
-    if (node) { dragNode = node; node.fx = wx; node.fy = wy; }
+    if (node) { dragNode = node; node.fx = wx; node.fy = wy; userAdjusted = true; }
     else panStart = { x: e.clientX, y: e.clientY, camX: cam.x, camY: cam.y };
   }
   function onMove(e) {
@@ -198,7 +239,7 @@ export function createGraphEngine(canvas, opts) {
       const [wx, wy] = screenToWorld(e.clientX - rect.left, e.clientY - rect.top);
       dragNode.fx = wx; dragNode.fy = wy;
     } else if (panStart) {
-      dragged = true;
+      dragged = true; userAdjusted = true;
       cam.x = panStart.camX + (e.clientX - panStart.x) / cam.scale;
       cam.y = panStart.camY + (e.clientY - panStart.y) / cam.scale;
     } else {
@@ -214,6 +255,7 @@ export function createGraphEngine(canvas, opts) {
   }
   function onWheel(e) {
     e.preventDefault();
+    userAdjusted = true;
     const rect = canvas.getBoundingClientRect();
     const before = screenToWorld(e.clientX - rect.left, e.clientY - rect.top);
     cam.scale = Math.min(3.2, Math.max(0.18, cam.scale * (1 - Math.sign(e.deltaY) * 0.1)));
@@ -250,7 +292,7 @@ export function createGraphEngine(canvas, opts) {
   }
   function start() { if (running) return; running = true; last = 0; raf = requestAnimationFrame(frame); }
   function stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
-  function resetView() { cam = { x: 0, y: 0, scale: 1 }; selectedId = null; }
+  function resetView() { selectedId = null; userAdjusted = false; camFlight = null; fitToView(); }
   function dispose() {
     stop();
     canvas.removeEventListener('pointerdown', onDown);

@@ -83,7 +83,7 @@ import {
   mcSchedule, mcRun, mcPaint, renderMC, renderHypo, renderCouncil, renderDiscover, jvAsk2
 } from './ui/views/engines.js';
 import { renderKnowledgeBase, kbOpen, kbBack, kbSetQuery, kbShowShared,
-  kbSetView, kbGraphReset, kbGraphFocusCompound } from './ui/views/knowledge-base.js';
+  kbSetView, kbGraphReset, kbGraphFocusCompound, kbSetGraphMode } from './ui/views/knowledge-base.js';
 import { loadKnowledgeBase, kbCount, kbHas } from './data/knowledge-base.js';
 import { renderBodyExplorer, bxSelect, bxSelectGland, bxZoomCell } from './ui/views/body-explorer.js';
 import { renderSimulations, simSetMode, simToggle, simNext, simPrev, simGoTo,

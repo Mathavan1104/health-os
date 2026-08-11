@@ -17,6 +17,7 @@ import { RMQ } from '../fx.js';
 UI.kbQuery = UI.kbQuery || '';
 UI.kbSel = UI.kbSel || null;
 UI.kbView = UI.kbView || 'list';
+UI.kbGraphMode = UI.kbGraphMode || 'shared';
 
 let graphEngine = null, graphCanvas = null;
 
@@ -84,7 +85,15 @@ export function renderKnowledgeBase(){
       (UI.kbQuery ? '<span class="pill" onclick="kbSetQuery(\'\')">clear</span>' : '') +
     '</div>' +
     '<div class="hint">Matching runs across every structured field — targets, receptors, pathways, neurotransmitters, hormones, organs, diseases and tags — so a mechanism query finds compounds whose name never mentions it. Filler words are ignored, so “show every PPARδ agonist” and “PPARδ” behave the same.</div>'
-    : '<div class="hint" style="margin-top:12px">Every node and edge below is derived automatically from the structured records — nothing is hand-placed. Drag to reposition, scroll to zoom, click a node to focus it and see what it connects to.</div>') +
+    : '<div class="pills" style="margin:12px 0 0">' +
+        '<span class="pill' + (UI.kbGraphMode !== 'all' ? ' on' : '') + '" onclick="kbSetGraphMode(\'shared\')">Shared connections</span>' +
+        '<span class="pill' + (UI.kbGraphMode === 'all' ? ' on' : '') + '" onclick="kbSetGraphMode(\'all\')">Everything</span>' +
+      '</div>' +
+      '<div class="hint">Every node and edge is derived automatically from the structured records — nothing is hand-placed. Drag to reposition, scroll to zoom, click a node to focus it. ' +
+      (UI.kbGraphMode === 'all'
+        ? 'Showing all nodes, including the ~80% that connect to only one compound — complete, but most of them carry no relational information.'
+        : 'Showing only nodes shared by two or more compounds, which is where the actual structure is; single-compound attributes are hidden as noise.') +
+      '</div>') +
     '</div>' +
 
     (UI.kbView === 'graph' ? renderGraphStage() : renderListPanel());
@@ -126,6 +135,24 @@ function renderGraphStage(){
     '</div>';
 }
 
+/** In the derived graph roughly 80% of nodes are degree-1 leaves — an
+ *  attribute touched by exactly one compound. They tell you nothing about
+ *  relationships between compounds and simply crowd the canvas, so the
+ *  default view keeps only nodes that are actually SHARED (degree >= 2),
+ *  which is where all the real structure lives. 'all' remains available
+ *  for completeness. */
+function graphData(){
+  const g = kbGraph();
+  if (UI.kbGraphMode === 'all') return g;
+  const deg = {};
+  for (const e of g.edges){ deg[e.from] = (deg[e.from] || 0) + 1; deg[e.to] = (deg[e.to] || 0) + 1; }
+  const keep = new Set(g.nodes.filter(n => (deg[n.id] || 0) >= 2).map(n => n.id));
+  return {
+    nodes: g.nodes.filter(n => keep.has(n.id)),
+    edges: g.edges.filter(e => keep.has(e.from) && keep.has(e.to))
+  };
+}
+
 function mountGraph(){
   graphCanvas = $('#gxCanvas'); if (!graphCanvas) return;
   if (!graphEngine){
@@ -135,7 +162,7 @@ function mountGraph(){
       onHover: () => {}
     });
   }
-  graphEngine.setData(kbGraph());
+  graphEngine.setData(graphData());
   graphEngine.start();
 }
 function stopGraph(){ if (graphEngine) graphEngine.stop(); }
@@ -303,6 +330,7 @@ export function kbOpen(id){ stopGraph(); UI.kbSel = id; renderKnowledgeBase(); w
 export function kbBack(){ UI.kbSel = null; renderKnowledgeBase(); window.scrollTo(0, 0); }
 export function kbSetQuery(q){ UI.kbQuery = q; UI.kbSel = null; renderKnowledgeBase(); }
 export function kbSetView(v){ UI.kbView = v; renderKnowledgeBase(); }
+export function kbSetGraphMode(m){ UI.kbGraphMode = m; renderKnowledgeBase(); }
 export function kbGraphReset(){ if (graphEngine){ graphEngine.resetView(); renderGraphSide(null); } }
 export function kbGraphFocusCompound(id){
   if (!graphEngine) return;
