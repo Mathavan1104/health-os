@@ -52,9 +52,17 @@ function validate(record, schema, file) {
   if (!Array.isArray(record.references) || record.references.length < 1) {
     errors.push('references must be a non-empty array — if truly nothing was verifiable, that itself belongs in evidence.human/animal as text, not an empty refs array');
   } else {
+    /* The reference `type` enum existed in the schema from the start but was
+       never actually checked here, so three out-of-vocabulary values drifted
+       in unnoticed ("label", "systematic_review", "rct"). An unenforced enum
+       is just a comment. */
+    const refTypes = schema.properties?.references?.items?.properties?.type?.enum;
     record.references.forEach((r, i) => {
       if (!r.url || !/^https?:\/\//.test(r.url)) errors.push(`references[${i}] has a missing/invalid url`);
       if (!r.title) errors.push(`references[${i}] missing title`);
+      if (refTypes && r.type && !refTypes.includes(r.type)) {
+        errors.push(`references[${i}].type "${r.type}" not in ${JSON.stringify(refTypes)}`);
+      }
     });
   }
   if (errors.length) console.warn(`  ! ${file}: ${errors.join('; ')}`);

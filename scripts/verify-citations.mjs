@@ -83,18 +83,31 @@ function topicTerms(rec){
 /* Titles carrying a bot challenge are not evidence about the topic either
    way — they mean the page was never seen. Treated as inconclusive, the
    same as an HTTP-level block. */
-const CHALLENGE_TITLE = /recaptcha|checking your browser|just a moment|are you a robot|access denied|attention required/i;
+const CHALLENGE_TITLE = /recaptcha|checking your browser|just a moment|are you a robot|access denied|attention required|client challenge/i;
 
-function titleMatches(title, terms){
-  if (!title) return null;                           // no title recovered — unknown, not a failure
-  if (CHALLENGE_TITLE.test(title)) return null;      // bot wall, not an off-topic page
-  const t = title.toLowerCase();
-  // Match on a singular stem so "Benzodiazepines" still matches a title
-  // reading "benzodiazepine drug class". Plural mismatch is the single most
-  // common way a correct citation would otherwise be flagged.
+/**
+ * Weak topic check against the title AND the fetched body excerpt.
+ *
+ * Title alone is too strict. Papers name compounds formally while records
+ * name them colloquially — "CoQ10" vs "coenzyme Q10", "NSAIDs" vs
+ * "Nonsteroidal Anti-Inflammatory Drugs", "9-ME-BC" vs
+ * "9-methyl-beta-carboline" — and every one of those reads as off-topic on
+ * a title match. Running it title-only produced 16 false positives against
+ * 2 real problems, which is a ratio that trains you to ignore the warning.
+ *
+ * Searching the body excerpt as well fixes that without weakening the
+ * signal that matters: a monograph on corticosteroids does not mention
+ * rhodiola anywhere, and an atlas of health care does not mention bacopa.
+ * Genuinely wrong pages stay caught; formal-nomenclature matches clear.
+ */
+function topicMatches(title, body, terms){
+  if (title && CHALLENGE_TITLE.test(title)) return null;   // bot wall — page never seen
+  const hay = ((title || '') + ' ' + (body || '')).toLowerCase();
+  if (!hay.trim()) return null;                            // nothing recovered — unknown
+  // Singular stem so "Benzodiazepines" still matches "benzodiazepine drug class".
   return terms.some(term => {
     const stem = term.replace(/s$/, '');
-    return t.includes(term) || (stem.length >= 5 && t.includes(stem));
+    return hay.includes(term) || (stem.length >= 5 && hay.includes(stem));
   });
 }
 
@@ -107,13 +120,27 @@ async function check(url, terms){
        HEAD response has no body to read it from. Range-limited so this
        stays nearly as cheap as the HEAD it replaces. */
     const res = await fetch(url, { method: 'GET', redirect: 'follow', signal: ctrl.signal,
-      headers: { 'User-Agent': UA, Range: 'bytes=0-8192' } });
+      headers: { 'User-Agent': UA, Range: 'bytes=0-32768' } });
     const verdict = classify(res.status, res.url);
     let title = null, topic = null;
     if (verdict === 'ok'){
-      const html = await res.text().catch(() => '');
-      title = (html.match(/<title[^>]*>([^<]{0,200})/i) || [, ''])[1].replace(/\s+/g, ' ').trim() || null;
-      topic = titleMatches(title, terms);
+      /* PDFs are exempt from the topic check, not failed by it. A PDF has no
+         <title> and its text is inside a compressed stream, so the compound
+         name is unfindable in the raw bytes — every FDA label in the corpus
+         got flagged off-topic on the first run for that reason alone, which
+         is 14 false positives from one unhandled content type. Unknown is
+         the honest verdict; parsing PDFs is not worth a dependency here. */
+      const ctype = res.headers.get('content-type') || '';
+      if (/pdf/i.test(ctype) || /\.pdf($|\?)/i.test(url)){
+        topic = null;
+      } else {
+        const html = await res.text().catch(() => '');
+        title = (html.match(/<title[^>]*>([^<]{0,200})/i) || [, ''])[1].replace(/\s+/g, ' ').trim() || null;
+        // Strip tags so a compound name inside markup still counts as a mention,
+        // and so attribute noise (urls, class names) does not create false hits.
+        const body = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ');
+        topic = topicMatches(title, body, terms);
+      }
     }
     return { status: res.status, verdict, finalUrl: res.url, title, topic };
   } catch (e) {
@@ -145,6 +172,7 @@ async function main(){
           suspects.push({ id: rec.id, url: ref.url, title: r.title });
           console.log('  SUSPECT ' + line);
           console.log('           page title: ' + r.title);
+          console.log('           (compound is not named in the title or the first 32KB of the page)');
         } else {
           console.log('  ok   ' + line);
         }

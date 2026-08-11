@@ -210,7 +210,7 @@
         {
           "title": "ZYLOPRIM (allopurinol) — FDA label via DailyMed (NLM)",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=342832b5-1a32-4bea-bc49-ab0fd152154e",
-          "type": "label"
+          "type": "regulatory_label"
         }
       ],
       "confidence": "high",
@@ -1470,7 +1470,7 @@
         {
           "title": "CIPRO (ciprofloxacin) — FDA label via DailyMed (NLM)",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0",
-          "type": "label"
+          "type": "regulatory_label"
         }
       ],
       "confidence": "high",
@@ -1735,7 +1735,7 @@
         {
           "title": "BIAXIN (clarithromycin) — FDA label via DailyMed (NLM)",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e899f4a-a2e9-445c-a0ed-6ad811e997e6",
-          "type": "label"
+          "type": "regulatory_label"
         }
       ],
       "confidence": "high",
@@ -1857,7 +1857,7 @@
         {
           "title": "PLAVIX (clopidogrel) — FDA label via DailyMed (NLM)",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227",
-          "type": "label"
+          "type": "regulatory_label"
         }
       ],
       "confidence": "high",
@@ -1984,7 +1984,7 @@
         {
           "title": "COLCRYS (colchicine) — FDA label via DailyMed (NLM)",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7",
-          "type": "label"
+          "type": "regulatory_label"
         }
       ],
       "confidence": "high",
@@ -2416,7 +2416,7 @@
         {
           "title": "Notice of Concern: McCoy AT et al. (2013), J Pharmacol Exp Ther (PubMed)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/34551989/",
-          "type": "regulatory_label"
+          "type": "research_integrity_notice"
         }
       ],
       "confidence": "low",

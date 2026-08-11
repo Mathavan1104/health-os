@@ -19,19 +19,39 @@
   "status": "research_chemical",
   "researchStatus": "Preclinical only. No human trials of any kind have been conducted. Developed at Washington State University as an orally active, metabolically stabilised angiotensin IV analogue. Sold exclusively as an unregulated research chemical.",
   "mechanism": "A stabilised analogue of angiotensin IV that potentiates hepatocyte growth factor (HGF) signalling through the c-Met receptor tyrosine kinase — rather than acting on classical angiotensin receptors. In rodent models this potentiation of HGF/c-Met signalling drove hippocampal spinogenesis and synaptogenesis, and the procognitive effect in a water-maze learning task was blocked by an HGF antagonist, which is the evidence the original authors used to argue the synaptogenic and procognitive effects share this one mechanism.",
-  "targets": { "primary": ["c-Met receptor (via HGF potentiation)"], "secondary": ["Hepatocyte growth factor (HGF)"] },
-  "receptors": ["c-Met"],
-  "pathways": ["HGF/c-Met signalling", "Synaptogenesis"],
+  "targets": {
+    "primary": [
+      "c-Met receptor (via HGF potentiation)"
+    ],
+    "secondary": [
+      "Hepatocyte growth factor (HGF)"
+    ]
+  },
+  "receptors": [
+    "c-Met"
+  ],
+  "pathways": [
+    "HGF/c-Met signalling",
+    "Synaptogenesis"
+  ],
   "neurotransmitters": [],
   "hormones": [],
-  "organs": ["Brain"],
+  "organs": [
+    "Brain"
+  ],
   "biomarkers": [],
   "diseases": [],
   "effects": {
-    "expected": ["Improved spatial learning and memory in rodent models (Morris water maze, radial arm maze)"],
-    "sideEffects": ["Unknown in humans — no human data exists"]
+    "expected": [
+      "Improved spatial learning and memory in rodent models (Morris water maze, radial arm maze)"
+    ],
+    "sideEffects": [
+      "Unknown in humans — no human data exists"
+    ]
   },
-  "contraindications": ["No established human dose or safety profile exists at all"],
+  "contraindications": [
+    "No established human dose or safety profile exists at all"
+  ],
   "interactions": [],
   "evidence": {
     "human": "None. Zero human trials of any kind have been conducted.",
@@ -44,14 +64,35 @@
     "metabolism": "Unknown in humans.",
     "elimination": "Unknown in humans."
   },
-  "dosing": { "rangesFromLiterature": "No established human dose exists.", "notes": "Any dosing information circulating online is extrapolated from rodent studies, not derived from human data." },
-  "unknowns": ["Human dose, bioavailability, brain penetration, and safety are all completely uncharacterised.", "Whether c-Met potentiation carries oncogenic risk in humans — c-Met is a pathway heavily implicated in cancer biology, which is the specific, mechanistic reason for caution here rather than a generic disclaimer.", "Whether the underlying foundational research will be further corrected or retracted, given the Notice of Concern and the retraction of closely related papers from the same lab."],
+  "dosing": {
+    "rangesFromLiterature": "No established human dose exists.",
+    "notes": "Any dosing information circulating online is extrapolated from rodent studies, not derived from human data."
+  },
+  "unknowns": [
+    "Human dose, bioavailability, brain penetration, and safety are all completely uncharacterised.",
+    "Whether c-Met potentiation carries oncogenic risk in humans — c-Met is a pathway heavily implicated in cancer biology, which is the specific, mechanistic reason for caution here rather than a generic disclaimer.",
+    "Whether the underlying foundational research will be further corrected or retracted, given the Notice of Concern and the retraction of closely related papers from the same lab."
+  ],
   "safetyNotes": "Beyond the complete absence of human safety data, the research-integrity history of the foundational studies is itself a safety-relevant fact: this is not simply 'unstudied in humans', it is 'built on animal research that is now under a cloud, with sibling papers already retracted'. Anyone considering this compound should weigh that history alongside the oncogenic-signalling concern from the c-Met mechanism itself.",
   "references": [
-    { "title": "Evaluation of Metabolically Stabilized Angiotensin IV Analogs as Procognitive/Antidementia Agents (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/23055539/", "type": "primary_study" },
-    { "title": "Notice of Concern: McCoy AT et al. (2013), J Pharmacol Exp Ther (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/34551989/", "type": "regulatory_label" }
+    {
+      "title": "Evaluation of Metabolically Stabilized Angiotensin IV Analogs as Procognitive/Antidementia Agents (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23055539/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Notice of Concern: McCoy AT et al. (2013), J Pharmacol Exp Ther (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34551989/",
+      "type": "research_integrity_notice"
+    }
   ],
   "confidence": "low",
-  "tags": ["peptide", "research-chemical", "c-met", "no-human-data", "research-integrity-concern"],
+  "tags": [
+    "peptide",
+    "research-chemical",
+    "c-met",
+    "no-human-data",
+    "research-integrity-concern"
+  ],
   "lastVerified": "2026-08-05"
 }

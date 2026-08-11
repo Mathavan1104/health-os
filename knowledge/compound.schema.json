@@ -99,7 +99,7 @@
         "properties": {
           "title": { "type": "string" },
           "url": { "type": "string", "format": "uri" },
-          "type": { "type": "string", "enum": ["primary_study", "review", "meta_analysis", "regulatory_label", "clinical_guideline", "database", "case_report", "news_or_advocacy"] }
+          "type": { "type": "string", "enum": ["rct", "meta_analysis", "systematic_review", "clinical_guideline", "primary_study", "review", "regulatory_label", "database", "case_report", "research_integrity_notice", "news_or_advocacy"], "description": "Ordered to mirror the evidence hierarchy in CLAUDE.md, strongest first. `systematic_review` and `rct` are distinct from the generic `review`/`primary_study` because that hierarchy treats them as distinct tiers. `research_integrity_notice` covers retractions and expressions/notices of concern — these are not regulatory labels, and mistyping one as a label buries the single most important fact about the source." }
         }
       },
       "description": "Every URL here must be one actually returned by a real search/fetch during authoring. Never invent a plausible-looking citation. Fewer real references beats a padded list."

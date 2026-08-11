@@ -110,7 +110,7 @@
     {
       "title": "COLCRYS (colchicine) — FDA label via DailyMed (NLM)",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ecaa34e-1bed-49a5-b97c-a8f8c0d885a7",
-      "type": "label"
+      "type": "regulatory_label"
     }
   ],
   "confidence": "high",
