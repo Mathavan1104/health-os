@@ -1,0 +1,63 @@
+{
+  "id": "boswel",
+  "name": "Boswellia serrata",
+  "aliases": ["Indian frankincense", "salai guggul", "boswellic acids", "5-Loxin", "AKBA"],
+  "libraryRef": "boswel",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "An oleogum resin extract rather than a single chemical entity, so no single PubChem CID applies. Products are standardised to boswellic acids — most often to AKBA (3-O-acetyl-11-keto-beta-boswellic acid), which does have its own CID — but total boswellic acid content and the AKBA fraction differ widely between extracts, and AKBA is present at only a few percent of total boswellic acids in unenriched material."
+  },
+  "class": "Oleogum resin extract (Burseraceae); 5-lipoxygenase inhibitor",
+  "status": "otc",
+  "researchStatus": "Among the better-supported botanicals for osteoarthritis, with randomised trials and systematic reviews showing symptomatic benefit and some evidence of faster onset than comparator supplements. As with most botanicals, trials are modest in size, use varying standardised extracts, and are frequently industry-funded.",
+  "mechanism": "Distinctive among anti-inflammatory supplements because it acts on a DIFFERENT arm of the eicosanoid pathway from NSAIDs. Boswellic acids — AKBA in particular — inhibit 5-lipoxygenase, blocking leukotriene synthesis, whereas NSAIDs inhibit cyclooxygenase and block prostaglandins. That is the mechanistic basis for combining it with COX-directed agents rather than duplicating them, and also why it lacks the gastric and renal profile that COX inhibition produces. Additional reported actions include inhibition of cathepsin G and of NF-kB signalling.",
+  "targets": { "primary": ["5-lipoxygenase (5-LOX)"], "secondary": ["Cathepsin G", "NF-kB signalling", "Microsomal prostaglandin E synthase-1 (reported)"] },
+  "receptors": [],
+  "pathways": ["Leukotriene synthesis (arachidonic acid, 5-LOX arm)", "NF-kB inflammatory signalling"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Joints and cartilage", "Gut", "Airways (studied in asthma)", "Liver (metabolism)"],
+  "biomarkers": ["WOMAC and other osteoarthritis symptom and function scores", "Inflammatory markers", "Cartilage-degrading enzyme activity (research setting)"],
+  "diseases": ["Knee osteoarthritis", "Inflammatory bowel disease (investigational)", "Asthma (investigational)"],
+  "effects": {
+    "expected": ["Reduced pain and improved function in knee osteoarthritis, with onset reported within weeks", "Anti-inflammatory action complementary to, rather than duplicative of, COX inhibitors"],
+    "sideEffects": ["Generally well tolerated", "Gastrointestinal upset, nausea, acid reflux", "Diarrhoea", "Skin rash (uncommon)"]
+  },
+  "contraindications": ["Pregnancy — traditionally regarded as an emmenagogue and not established as safe", "Caution in autoimmune disease given immunomodulatory activity"],
+  "interactions": [
+    "IT DOES NOT DUPLICATE NSAIDS, WHICH IS THE PRACTICALLY USEFUL POINT. Because it works on 5-LOX rather than COX, combining it with an NSAID targets two arms of the same pathway rather than stacking one mechanism — and it does not add COX-mediated gastric or renal risk. Some trials have used it as an NSAID-sparing agent for that reason.",
+    "CURCUMIN is the most common deliberate pairing and both appear together in trials of combination products; this app's joint protocol contains both. The combination is reasonable, but note curcumin brings its own antiplatelet and piperine-related interactions that boswellia does not.",
+    "Some evidence indicates CYP inhibition, which would raise levels of a range of medications; this is not well quantified in humans and should be treated as an open question rather than a specific documented interaction.",
+    "Immunosuppressants: theoretical opposition given immunomodulatory activity.",
+    "Anticoagulants and antiplatelets: a theoretical additive bleeding concern is sometimes cited, but the evidence for meaningful antiplatelet activity is weaker than for curcumin or fish oil — worth noting as uncertain rather than asserting."
+  ],
+  "evidence": {
+    "human": "Randomised trials and systematic reviews support symptomatic improvement in knee osteoarthritis, including trials of standardised oleogum resin extracts and comparative-effectiveness analyses against other supplements. Evidence in inflammatory bowel disease and asthma is preliminary. Trials are generally small and extract-specific.",
+    "animal": "Substantial animal and in-vitro work establishing 5-LOX inhibition and anti-inflammatory effects, which is where the mechanistic account originates.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised for the whole extract; individual boswellic acids have been studied separately and differ substantially from one another.",
+    "bioavailability": "Poor and highly variable between boswellic acids. AKBA — the constituent with the strongest 5-LOX activity — is notably poorly absorbed, which is why enhanced-absorption and AKBA-enriched formulations exist and why extract standardisation matters more than total milligrams. Absorption improves with a fatty meal.",
+    "metabolism": "Hepatic; incompletely characterised for the extract as a whole.",
+    "elimination": "Not well characterised."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 100-500 mg/day of extract standardised to a stated boswellic acid or AKBA content. The standardisation figure is the meaningful number — extracts vary widely in AKBA fraction, and an unenriched extract at the same milligram dose is not equivalent.",
+    "notes": "Take with a fat-containing meal, since absorption is poor and lipophilic. Onset in trials is typically within a few weeks rather than requiring months. When comparing products, read the AKBA percentage rather than the total extract weight."
+  },
+  "unknowns": [
+    "Which boswellic acid or combination drives the clinical effect is not settled, despite AKBA carrying most of the mechanistic attention.",
+    "How much evidence transfers between differently standardised extracts is unclear.",
+    "Long-term safety beyond the duration of published trials is not characterised.",
+    "The extent of clinically relevant CYP inhibition in humans is unquantified."
+  ],
+  "safetyNotes": "Well tolerated, with the main issue being gastrointestinal. The genuinely useful pharmacological point is the 5-LOX mechanism: it is complementary to NSAIDs rather than redundant with them, and it does not carry COX-mediated gastric or renal risk. Avoid in pregnancy. Read the AKBA standardisation, because the milligram figure on the front of the bottle is close to uninformative on its own.",
+  "references": [
+    { "title": "Efficacy of Extracts of Oleogum Resin of Boswellia in the Treatment of Knee Osteoarthritis (Phytotherapy Research)", "url": "https://pubmed.ncbi.nlm.nih.gov/39314013/", "type": "systematic_review" },
+    { "title": "Comparative Effectiveness of Nutritional Supplements in the Treatment of Knee Osteoarthritis (Nutrients)", "url": "https://pubmed.ncbi.nlm.nih.gov/40806131/", "type": "meta_analysis" }
+  ],
+  "confidence": "medium",
+  "tags": ["botanical", "anti-inflammatory", "5-lox", "leukotriene", "osteoarthritis", "akba", "nsaid-complementary", "poor-bioavailability"],
+  "lastVerified": "2026-08-11"
+}

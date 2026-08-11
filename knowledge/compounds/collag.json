@@ -1,0 +1,63 @@
+{
+  "id": "collag",
+  "name": "Collagen peptides",
+  "aliases": ["hydrolysed collagen", "collagen hydrolysate", "gelatin hydrolysate"],
+  "libraryRef": "collag",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "An enzymatically hydrolysed protein — a heterogeneous mixture of peptides of varying length and sequence, not a single chemical entity, so no PubChem CID applies. Individual bioactive dipeptides such as prolyl-hydroxyproline do have CIDs, but a product is characterised by molecular weight distribution and source tissue rather than by any one molecule."
+  },
+  "class": "Hydrolysed structural protein; connective-tissue substrate",
+  "status": "otc",
+  "researchStatus": "Randomised trials support modest effects on skin elasticity and on joint and tendon outcomes, though the literature is heavily industry-funded and effect sizes are small. The mechanism is more interesting than the effect size: hydrolysis is not simply a digestion shortcut, since specific di- and tripeptides survive intact into circulation.",
+  "mechanism": "Two distinct accounts, and the difference matters. The naive one — 'eat collagen, build collagen' — is wrong, because dietary protein is broken to amino acids and the body does not route them preferentially back to connective tissue. The supported account is that hydrolysis yields specific small peptides, notably prolyl-hydroxyproline and hydroxyprolyl-glycine, which are absorbed INTACT rather than fully digested, appear measurably in plasma, and appear to act as signalling molecules that stimulate fibroblast activity and matrix synthesis. That signalling role, not the amino acid content, is why hydrolysate is studied where whole protein is not. Glycine, proline and hydroxyproline supply is a secondary contribution — and note glycine already has its own record here.",
+  "targets": { "primary": ["Fibroblasts (signalling via absorbed collagen-derived peptides)"], "secondary": ["Collagen and extracellular matrix synthesis", "Amino acid supply — glycine, proline, hydroxyproline"] },
+  "receptors": [],
+  "pathways": ["Collagen biosynthesis", "Extracellular matrix remodelling", "Peptide transport (PEPT1)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skin", "Tendons and ligaments", "Cartilage and joints", "Bone", "Gut (absorption)"],
+  "biomarkers": ["Skin elasticity and hydration measures", "Joint pain and function scores", "Plasma prolyl-hydroxyproline (research setting)", "Tendon cross-sectional area and stiffness"],
+  "diseases": ["Skin ageing", "Osteoarthritis and joint discomfort", "Tendinopathy (adjunct to loading)"],
+  "effects": {
+    "expected": ["Small improvements in skin elasticity and hydration in randomised trials", "Modest joint pain reduction over months", "Possible support for tendon adaptation WHEN combined with mechanical loading"],
+    "sideEffects": ["Generally very well tolerated", "Mild gastrointestinal upset or fullness", "Unpleasant taste in some preparations"]
+  },
+  "contraindications": ["Allergy to the source species — bovine, porcine, marine or eggshell membrane; marine collagen is a genuine concern for fish or shellfish allergy"],
+  "interactions": [
+    "VITAMIN C IS THE FUNCTIONAL PAIRING AND IT IS NOT MARKETING. Prolyl and lysyl hydroxylases require ascorbate as a cofactor to cross-link collagen; without adequate vitamin C, the substrate cannot be properly assembled. This app's joint protocol already pairs the two, and vitamin C has its own record here.",
+    "TIMING RELATIVE TO LOADING IS THE OTHER HALF. The tendon and ligament evidence comes from protocols taking collagen or gelatin plus vitamin C roughly an hour BEFORE mechanical loading, on the rationale that circulating peptide availability should coincide with the loading stimulus. Taken at a random time of day, the tendon rationale largely disappears — this is a scheduling requirement, not a dosing one.",
+    "No meaningful pharmacokinetic drug interactions: it is a food protein handled by ordinary digestion, not by hepatic drug-metabolising enzymes.",
+    "As a protein source it contributes to total protein intake, which is worth counting if protein is being tracked.",
+    "Marine collagen and shellfish or fish allergy is the one genuine safety interaction."
+  ],
+  "evidence": {
+    "human": "Randomised double-blind trials support improvements in skin elasticity and hydration, particularly in combination with vitamin C. Trials of gelatin plus vitamin C before intermittent activity report increased markers of collagen synthesis. Joint and tendon outcomes are supported but with small effect sizes, short durations and substantial industry funding across the literature.",
+    "animal": "Supports peptide absorption and fibroblast stimulation; the human absorption data on prolyl-hydroxyproline is the stronger evidence.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful single figure — it enters the amino acid and peptide pool. Absorbed collagen-derived dipeptides peak in plasma within a couple of hours and clear over several.",
+    "bioavailability": "Well absorbed. The pharmacologically interesting part is that a fraction is absorbed as intact di- and tripeptides via peptide transporters, rather than being fully hydrolysed to free amino acids — which is exactly what distinguishes hydrolysate from eating a steak.",
+    "metabolism": "Ordinary protein and peptide metabolism.",
+    "elimination": "Metabolic; consumed as substrate rather than excreted."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Skin trials commonly use roughly 2.5-10 g/day. Tendon and joint protocols typically use around 10-15 g of collagen or gelatin with vitamin C, taken about an hour before loading.",
+    "notes": "Consistency over months matters more than dose — trials generally run 8-24 weeks before effects appear. For tendon and ligament goals the pre-loading timing is the whole rationale; for skin, timing appears not to matter. It is an incomplete protein (no tryptophan), so it should not displace complete protein from the diet."
+  },
+  "unknowns": [
+    "How much of the reported benefit reflects collagen-specific peptide signalling versus simply added protein and glycine is not cleanly separated in most trials.",
+    "The heavy industry funding across this literature makes effect sizes hard to take at face value.",
+    "Whether different source tissues (bovine, marine, chicken) or molecular weight distributions differ clinically is largely unstudied despite being marketed on.",
+    "Optimal dose and duration are not established."
+  ],
+  "safetyNotes": "One of the safest entries in this library — a food protein with no meaningful drug interactions and excellent tolerability. The realistic expectation is a small effect over months, not a structural transformation. Two things determine whether it does anything: adequate vitamin C, since the cross-linking enzymes require it, and for tendon goals, taking it about an hour before loading rather than at an arbitrary time.",
+  "references": [
+    { "title": "The Effects of Dietary Supplementation with Collagen and Vitamin C and Their Combination on skin outcomes (Nutrients)", "url": "https://pubmed.ncbi.nlm.nih.gov/38931263/", "type": "systematic_review" },
+    { "title": "Vitamin C-enriched gelatin supplementation before intermittent activity augments collagen synthesis (American Journal of Clinical Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/27852613/", "type": "rct" }
+  ],
+  "confidence": "medium",
+  "tags": ["protein", "connective-tissue", "skin", "tendon", "vitamin-c-dependent", "timing-dependent", "industry-funded-literature"],
+  "lastVerified": "2026-08-11"
+}

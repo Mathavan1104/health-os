@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-11",
-  "compoundCount": 69,
+  "compoundCount": 74,
   "compounds": [
     {
       "id": "agpc",
@@ -913,6 +913,128 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "boswel",
+      "name": "Boswellia serrata",
+      "aliases": [
+        "Indian frankincense",
+        "salai guggul",
+        "boswellic acids",
+        "5-Loxin",
+        "AKBA"
+      ],
+      "libraryRef": "boswel",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "An oleogum resin extract rather than a single chemical entity, so no single PubChem CID applies. Products are standardised to boswellic acids — most often to AKBA (3-O-acetyl-11-keto-beta-boswellic acid), which does have its own CID — but total boswellic acid content and the AKBA fraction differ widely between extracts, and AKBA is present at only a few percent of total boswellic acids in unenriched material."
+      },
+      "class": "Oleogum resin extract (Burseraceae); 5-lipoxygenase inhibitor",
+      "status": "otc",
+      "researchStatus": "Among the better-supported botanicals for osteoarthritis, with randomised trials and systematic reviews showing symptomatic benefit and some evidence of faster onset than comparator supplements. As with most botanicals, trials are modest in size, use varying standardised extracts, and are frequently industry-funded.",
+      "mechanism": "Distinctive among anti-inflammatory supplements because it acts on a DIFFERENT arm of the eicosanoid pathway from NSAIDs. Boswellic acids — AKBA in particular — inhibit 5-lipoxygenase, blocking leukotriene synthesis, whereas NSAIDs inhibit cyclooxygenase and block prostaglandins. That is the mechanistic basis for combining it with COX-directed agents rather than duplicating them, and also why it lacks the gastric and renal profile that COX inhibition produces. Additional reported actions include inhibition of cathepsin G and of NF-kB signalling.",
+      "targets": {
+        "primary": [
+          "5-lipoxygenase (5-LOX)"
+        ],
+        "secondary": [
+          "Cathepsin G",
+          "NF-kB signalling",
+          "Microsomal prostaglandin E synthase-1 (reported)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Leukotriene synthesis (arachidonic acid, 5-LOX arm)",
+        "NF-kB inflammatory signalling"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Joints and cartilage",
+        "Gut",
+        "Airways (studied in asthma)",
+        "Liver (metabolism)"
+      ],
+      "biomarkers": [
+        "WOMAC and other osteoarthritis symptom and function scores",
+        "Inflammatory markers",
+        "Cartilage-degrading enzyme activity (research setting)"
+      ],
+      "diseases": [
+        "Knee osteoarthritis",
+        "Inflammatory bowel disease (investigational)",
+        "Asthma (investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced pain and improved function in knee osteoarthritis, with onset reported within weeks",
+          "Anti-inflammatory action complementary to, rather than duplicative of, COX inhibitors"
+        ],
+        "sideEffects": [
+          "Generally well tolerated",
+          "Gastrointestinal upset, nausea, acid reflux",
+          "Diarrhoea",
+          "Skin rash (uncommon)"
+        ]
+      },
+      "contraindications": [
+        "Pregnancy — traditionally regarded as an emmenagogue and not established as safe",
+        "Caution in autoimmune disease given immunomodulatory activity"
+      ],
+      "interactions": [
+        "IT DOES NOT DUPLICATE NSAIDS, WHICH IS THE PRACTICALLY USEFUL POINT. Because it works on 5-LOX rather than COX, combining it with an NSAID targets two arms of the same pathway rather than stacking one mechanism — and it does not add COX-mediated gastric or renal risk. Some trials have used it as an NSAID-sparing agent for that reason.",
+        "CURCUMIN is the most common deliberate pairing and both appear together in trials of combination products; this app's joint protocol contains both. The combination is reasonable, but note curcumin brings its own antiplatelet and piperine-related interactions that boswellia does not.",
+        "Some evidence indicates CYP inhibition, which would raise levels of a range of medications; this is not well quantified in humans and should be treated as an open question rather than a specific documented interaction.",
+        "Immunosuppressants: theoretical opposition given immunomodulatory activity.",
+        "Anticoagulants and antiplatelets: a theoretical additive bleeding concern is sometimes cited, but the evidence for meaningful antiplatelet activity is weaker than for curcumin or fish oil — worth noting as uncertain rather than asserting."
+      ],
+      "evidence": {
+        "human": "Randomised trials and systematic reviews support symptomatic improvement in knee osteoarthritis, including trials of standardised oleogum resin extracts and comparative-effectiveness analyses against other supplements. Evidence in inflammatory bowel disease and asthma is preliminary. Trials are generally small and extract-specific.",
+        "animal": "Substantial animal and in-vitro work establishing 5-LOX inhibition and anti-inflammatory effects, which is where the mechanistic account originates.",
+        "level": "systematic_review"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not well characterised for the whole extract; individual boswellic acids have been studied separately and differ substantially from one another.",
+        "bioavailability": "Poor and highly variable between boswellic acids. AKBA — the constituent with the strongest 5-LOX activity — is notably poorly absorbed, which is why enhanced-absorption and AKBA-enriched formulations exist and why extract standardisation matters more than total milligrams. Absorption improves with a fatty meal.",
+        "metabolism": "Hepatic; incompletely characterised for the extract as a whole.",
+        "elimination": "Not well characterised."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 100-500 mg/day of extract standardised to a stated boswellic acid or AKBA content. The standardisation figure is the meaningful number — extracts vary widely in AKBA fraction, and an unenriched extract at the same milligram dose is not equivalent.",
+        "notes": "Take with a fat-containing meal, since absorption is poor and lipophilic. Onset in trials is typically within a few weeks rather than requiring months. When comparing products, read the AKBA percentage rather than the total extract weight."
+      },
+      "unknowns": [
+        "Which boswellic acid or combination drives the clinical effect is not settled, despite AKBA carrying most of the mechanistic attention.",
+        "How much evidence transfers between differently standardised extracts is unclear.",
+        "Long-term safety beyond the duration of published trials is not characterised.",
+        "The extent of clinically relevant CYP inhibition in humans is unquantified."
+      ],
+      "safetyNotes": "Well tolerated, with the main issue being gastrointestinal. The genuinely useful pharmacological point is the 5-LOX mechanism: it is complementary to NSAIDs rather than redundant with them, and it does not carry COX-mediated gastric or renal risk. Avoid in pregnancy. Read the AKBA standardisation, because the milligram figure on the front of the bottle is close to uninformative on its own.",
+      "references": [
+        {
+          "title": "Efficacy of Extracts of Oleogum Resin of Boswellia in the Treatment of Knee Osteoarthritis (Phytotherapy Research)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39314013/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Comparative Effectiveness of Nutritional Supplements in the Treatment of Knee Osteoarthritis (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40806131/",
+          "type": "meta_analysis"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "botanical",
+        "anti-inflammatory",
+        "5-lox",
+        "leukotriene",
+        "osteoarthritis",
+        "akba",
+        "nsaid-complementary",
+        "poor-bioavailability"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "bpc157",
@@ -2001,6 +2123,126 @@
       "lastVerified": "2026-08-11"
     },
     {
+      "id": "collag",
+      "name": "Collagen peptides",
+      "aliases": [
+        "hydrolysed collagen",
+        "collagen hydrolysate",
+        "gelatin hydrolysate"
+      ],
+      "libraryRef": "collag",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "An enzymatically hydrolysed protein — a heterogeneous mixture of peptides of varying length and sequence, not a single chemical entity, so no PubChem CID applies. Individual bioactive dipeptides such as prolyl-hydroxyproline do have CIDs, but a product is characterised by molecular weight distribution and source tissue rather than by any one molecule."
+      },
+      "class": "Hydrolysed structural protein; connective-tissue substrate",
+      "status": "otc",
+      "researchStatus": "Randomised trials support modest effects on skin elasticity and on joint and tendon outcomes, though the literature is heavily industry-funded and effect sizes are small. The mechanism is more interesting than the effect size: hydrolysis is not simply a digestion shortcut, since specific di- and tripeptides survive intact into circulation.",
+      "mechanism": "Two distinct accounts, and the difference matters. The naive one — 'eat collagen, build collagen' — is wrong, because dietary protein is broken to amino acids and the body does not route them preferentially back to connective tissue. The supported account is that hydrolysis yields specific small peptides, notably prolyl-hydroxyproline and hydroxyprolyl-glycine, which are absorbed INTACT rather than fully digested, appear measurably in plasma, and appear to act as signalling molecules that stimulate fibroblast activity and matrix synthesis. That signalling role, not the amino acid content, is why hydrolysate is studied where whole protein is not. Glycine, proline and hydroxyproline supply is a secondary contribution — and note glycine already has its own record here.",
+      "targets": {
+        "primary": [
+          "Fibroblasts (signalling via absorbed collagen-derived peptides)"
+        ],
+        "secondary": [
+          "Collagen and extracellular matrix synthesis",
+          "Amino acid supply — glycine, proline, hydroxyproline"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Collagen biosynthesis",
+        "Extracellular matrix remodelling",
+        "Peptide transport (PEPT1)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Skin",
+        "Tendons and ligaments",
+        "Cartilage and joints",
+        "Bone",
+        "Gut (absorption)"
+      ],
+      "biomarkers": [
+        "Skin elasticity and hydration measures",
+        "Joint pain and function scores",
+        "Plasma prolyl-hydroxyproline (research setting)",
+        "Tendon cross-sectional area and stiffness"
+      ],
+      "diseases": [
+        "Skin ageing",
+        "Osteoarthritis and joint discomfort",
+        "Tendinopathy (adjunct to loading)"
+      ],
+      "effects": {
+        "expected": [
+          "Small improvements in skin elasticity and hydration in randomised trials",
+          "Modest joint pain reduction over months",
+          "Possible support for tendon adaptation WHEN combined with mechanical loading"
+        ],
+        "sideEffects": [
+          "Generally very well tolerated",
+          "Mild gastrointestinal upset or fullness",
+          "Unpleasant taste in some preparations"
+        ]
+      },
+      "contraindications": [
+        "Allergy to the source species — bovine, porcine, marine or eggshell membrane; marine collagen is a genuine concern for fish or shellfish allergy"
+      ],
+      "interactions": [
+        "VITAMIN C IS THE FUNCTIONAL PAIRING AND IT IS NOT MARKETING. Prolyl and lysyl hydroxylases require ascorbate as a cofactor to cross-link collagen; without adequate vitamin C, the substrate cannot be properly assembled. This app's joint protocol already pairs the two, and vitamin C has its own record here.",
+        "TIMING RELATIVE TO LOADING IS THE OTHER HALF. The tendon and ligament evidence comes from protocols taking collagen or gelatin plus vitamin C roughly an hour BEFORE mechanical loading, on the rationale that circulating peptide availability should coincide with the loading stimulus. Taken at a random time of day, the tendon rationale largely disappears — this is a scheduling requirement, not a dosing one.",
+        "No meaningful pharmacokinetic drug interactions: it is a food protein handled by ordinary digestion, not by hepatic drug-metabolising enzymes.",
+        "As a protein source it contributes to total protein intake, which is worth counting if protein is being tracked.",
+        "Marine collagen and shellfish or fish allergy is the one genuine safety interaction."
+      ],
+      "evidence": {
+        "human": "Randomised double-blind trials support improvements in skin elasticity and hydration, particularly in combination with vitamin C. Trials of gelatin plus vitamin C before intermittent activity report increased markers of collagen synthesis. Joint and tendon outcomes are supported but with small effect sizes, short durations and substantial industry funding across the literature.",
+        "animal": "Supports peptide absorption and fibroblast stimulation; the human absorption data on prolyl-hydroxyproline is the stronger evidence.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not a meaningful single figure — it enters the amino acid and peptide pool. Absorbed collagen-derived dipeptides peak in plasma within a couple of hours and clear over several.",
+        "bioavailability": "Well absorbed. The pharmacologically interesting part is that a fraction is absorbed as intact di- and tripeptides via peptide transporters, rather than being fully hydrolysed to free amino acids — which is exactly what distinguishes hydrolysate from eating a steak.",
+        "metabolism": "Ordinary protein and peptide metabolism.",
+        "elimination": "Metabolic; consumed as substrate rather than excreted."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Skin trials commonly use roughly 2.5-10 g/day. Tendon and joint protocols typically use around 10-15 g of collagen or gelatin with vitamin C, taken about an hour before loading.",
+        "notes": "Consistency over months matters more than dose — trials generally run 8-24 weeks before effects appear. For tendon and ligament goals the pre-loading timing is the whole rationale; for skin, timing appears not to matter. It is an incomplete protein (no tryptophan), so it should not displace complete protein from the diet."
+      },
+      "unknowns": [
+        "How much of the reported benefit reflects collagen-specific peptide signalling versus simply added protein and glycine is not cleanly separated in most trials.",
+        "The heavy industry funding across this literature makes effect sizes hard to take at face value.",
+        "Whether different source tissues (bovine, marine, chicken) or molecular weight distributions differ clinically is largely unstudied despite being marketed on.",
+        "Optimal dose and duration are not established."
+      ],
+      "safetyNotes": "One of the safest entries in this library — a food protein with no meaningful drug interactions and excellent tolerability. The realistic expectation is a small effect over months, not a structural transformation. Two things determine whether it does anything: adequate vitamin C, since the cross-linking enzymes require it, and for tendon goals, taking it about an hour before loading rather than at an arbitrary time.",
+      "references": [
+        {
+          "title": "The Effects of Dietary Supplementation with Collagen and Vitamin C and Their Combination on skin outcomes (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38931263/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Vitamin C-enriched gelatin supplementation before intermittent activity augments collagen synthesis (American Journal of Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27852613/",
+          "type": "rct"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "protein",
+        "connective-tissue",
+        "skin",
+        "tendon",
+        "vitamin-c-dependent",
+        "timing-dependent",
+        "industry-funded-literature"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "coq10",
       "name": "CoQ10 / Ubiquinol",
       "aliases": [
@@ -2332,6 +2574,141 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "curcu",
+      "name": "Curcumin",
+      "aliases": [
+        "diferuloylmethane",
+        "turmeric extract",
+        "Curcuma longa extract"
+      ],
+      "libraryRef": "curcu",
+      "identifiers": {
+        "pubchemCID": 969516,
+        "molecularFormula": "C21H20O6",
+        "molecularWeight": "368.4",
+        "inchiKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+        "iupacName": "(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-11"
+      },
+      "class": "Polyphenol (curcuminoid); anti-inflammatory",
+      "status": "otc",
+      "researchStatus": "Enormously studied and correspondingly contested. Randomised trials and meta-analyses support a real effect on knee osteoarthritis symptoms, which is its best-evidenced use. Against that, curcumin is a textbook PAINS compound — a Pan-Assay INterference compound that produces false positives across many in-vitro assay formats — so a large fraction of the mechanistic literature claiming dozens of molecular targets should be read with genuine scepticism rather than as an unusually versatile drug.",
+      "mechanism": "The honest summary is that the anti-inflammatory effect is real and the mechanism is not settled. Reported actions include inhibition of NF-kB signalling, COX-2 and lipoxygenase, and modulation of Nrf2 antioxidant signalling. The interpretive caution matters: curcumin's chemistry — metal chelation, redox cycling, membrane disruption, fluorescence interference and covalent reactivity — makes it register as active in assays regardless of genuine target engagement, and its extremely poor systemic bioavailability means plasma concentrations after oral dosing are far below those used in most cell studies. So a mechanism demonstrated in vitro does not establish that it operates in a person taking a capsule.",
+      "targets": {
+        "primary": [
+          "NF-kB signalling (reported)",
+          "COX-2 (reported)"
+        ],
+        "secondary": [
+          "Nrf2 antioxidant signalling",
+          "Lipoxygenase",
+          "Numerous additional targets reported in vitro, many likely assay artefacts"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "NF-kB inflammatory signalling",
+        "Arachidonic acid / eicosanoid pathway",
+        "Nrf2 antioxidant response"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Joints (site of the best-evidenced effect)",
+        "Gut (site of most of the actual exposure)",
+        "Liver (metabolism and rare hepatotoxicity)",
+        "Platelets"
+      ],
+      "biomarkers": [
+        "CRP and other inflammatory markers",
+        "WOMAC and other osteoarthritis symptom scores",
+        "Liver enzymes"
+      ],
+      "diseases": [
+        "Knee osteoarthritis",
+        "Inflammatory conditions (broadly, with weaker evidence)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced pain and improved function in knee osteoarthritis, with effect sizes broadly comparable to NSAIDs in some trials",
+          "Modest reductions in circulating inflammatory markers"
+        ],
+        "sideEffects": [
+          "Gastrointestinal upset, nausea, diarrhoea",
+          "Hepatotoxicity — rare but documented, with a signal concentrated in high-bioavailability formulations",
+          "Increased bleeding tendency at high doses",
+          "Iron absorption interference with chronic high intake"
+        ]
+      },
+      "contraindications": [
+        "Gallstones or biliary obstruction (it stimulates gallbladder contraction)",
+        "Active liver disease",
+        "Discontinue before surgery given antiplatelet activity",
+        "Iron deficiency, where chelation works against treatment"
+      ],
+      "interactions": [
+        "BLEEDING RISK IS THE INTERACTION MOST LIKELY TO MATTER IN A REAL STACK. Curcumin has antiplatelet activity and adds to warfarin, clopidogrel, aspirin, NSAIDs, fish oil, ginkgo and vitamin E. Individually modest; the problem is that supplement stacks routinely contain several of these at once, and the risk is additive.",
+        "THE BIOAVAILABILITY ENHANCERS ARE THEMSELVES THE INTERACTION. Piperine (black pepper extract) is added to most products specifically to raise curcumin absorption by inhibiting glucuronidation — but piperine also inhibits CYP3A4 and P-glycoprotein, so it raises levels of OTHER drugs too. A product marketed on absorption is, pharmacologically, a product containing a metabolic inhibitor, and that is rarely stated on the label.",
+        "Curcumin itself inhibits CYP3A4, CYP2C9 and P-glycoprotein in vitro, which could raise exposure to a range of medications; how much this matters at achievable oral doses is not well quantified.",
+        "Iron: curcumin chelates iron and chronic high intake has been associated with reduced iron status — relevant if iron is also in the stack, where it works directly against the supplement's purpose.",
+        "Antidiabetic agents: possible additive glucose lowering.",
+        "Chemotherapy: interactions are plausible in both directions and this is a supervised-only situation, not a self-managed one.",
+        "Note the specific stack conflict this app can surface: curcumin appears in the joint protocol alongside omega-3, and both carry antiplatelet activity."
+      ],
+      "evidence": {
+        "human": "Meta-analyses and randomised trials support symptomatic benefit in knee osteoarthritis, including Bayesian network meta-analysis and systematic reviews of Curcuma longa extract in arthritis. Evidence across the many other proposed indications is substantially weaker and often rests on mechanistic or in-vitro work. Hepatotoxicity case reports exist, concentrated in enhanced-absorption products.",
+        "animal": "Extensive, but interpretation is limited by the same PAINS and bioavailability problems that affect the in-vitro literature.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short. Rapidly conjugated to glucuronide and sulfate metabolites, so the parent compound barely persists.",
+        "bioavailability": "EXTREMELY LOW — this is the defining pharmacological fact about curcumin. Poor absorption, rapid first-pass glucuronidation and fast elimination mean unenhanced oral curcumin reaches plasma concentrations orders of magnitude below those used in cell studies. Whether much of the systemic mechanistic literature applies to a person swallowing a capsule is genuinely unresolved, and it is one reason the gut may be where most real activity occurs.",
+        "metabolism": "Extensive intestinal and hepatic glucuronidation and sulfation; also reduced to tetrahydrocurcumin.",
+        "elimination": "Predominantly faecal, with a smaller urinary component as conjugates."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Osteoarthritis trials commonly use roughly 500-1500 mg/day of curcuminoids, frequently as an enhanced-absorption formulation. Because formulations differ by an order of magnitude in absorption, the milligram figure alone is close to meaningless without knowing the delivery system.",
+        "notes": "Taken with a fat-containing meal, since it is lipophilic. Be aware that 'high absorption' formulations are not simply better versions of the same product — they change the exposure profile substantially, and the hepatotoxicity signal is concentrated among them. Stop well before planned surgery given the antiplatelet effect."
+      },
+      "unknowns": [
+        "How much of the extensive mechanistic literature reflects genuine target engagement rather than PAINS assay interference is a serious and unresolved question, not a footnote.",
+        "Whether systemic effects occur at achievable oral exposures, or whether the real action is local in the gut, is not settled.",
+        "Why hepatotoxicity clusters in enhanced-absorption products — whether it is the higher exposure, the excipients, or the enhancer itself — is not established.",
+        "Long-term safety of chronic high-dose enhanced-absorption use is uncharacterised."
+      ],
+      "safetyNotes": "Two things are worth carrying away. First, the osteoarthritis evidence is genuine, and it is a much narrower claim than the 'anti-inflammatory for everything' framing the compound usually attracts — that framing rests on in-vitro work of questionable relevance given both PAINS interference and near-zero bioavailability. Second, the piperine in most products is not an inert helper: it inhibits CYP3A4 and P-glycoprotein, so a curcumin supplement can raise the levels of unrelated prescription medicines.",
+      "references": [
+        {
+          "title": "Efficacy and safety of curcumin therapy for knee osteoarthritis: a Bayesian network meta-analysis (Journal of Ethnopharmacology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38036015/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: a systematic review (Frontiers in Immunology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35935936/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Curcumin — PubChem Compound Summary (CID 969516)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/969516",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "polyphenol",
+        "anti-inflammatory",
+        "osteoarthritis",
+        "poor-bioavailability",
+        "pains-compound",
+        "piperine",
+        "antiplatelet",
+        "hepatotoxicity"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "dihexa",
       "name": "Dihexa",
       "aliases": [
@@ -2428,6 +2805,123 @@
         "research-integrity-concern"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "elder",
+      "name": "Elderberry",
+      "aliases": [
+        "Sambucus nigra",
+        "black elder",
+        "sambucus",
+        "Sambucol"
+      ],
+      "libraryRef": "elder",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A fruit extract rather than a single chemical entity, so no single PubChem CID applies. Products are characterised by anthocyanin content — principally cyanidin-3-glucoside and cyanidin-3-sambubioside, each with its own CID — but no single anthocyanin represents the extract, and commercial preparations differ widely in concentration and standardisation."
+      },
+      "class": "Anthocyanin-rich fruit extract (Adoxaceae); immune and antiviral adjunct",
+      "status": "otc",
+      "researchStatus": "Meta-analysis of randomised trials supports reduced duration and severity of upper respiratory symptoms when started at symptom onset. The evidence base is genuinely modest — few trials, small samples, several using one commercial preparation — and a widely circulated safety concern about cytokine effects in severe respiratory illness remains theoretical rather than demonstrated.",
+      "mechanism": "Not fully established. The two proposed accounts are direct antiviral activity — anthocyanins and other constituents binding viral glycoproteins and interfering with host cell entry, shown mainly in vitro against influenza — and immunomodulation, with increased inflammatory cytokine production reported in cell studies. Those two accounts sit in tension, and the tension is the reason the safety debate exists: a compound that both hinders viral entry AND raises cytokine output would be helpful early and potentially unhelpful in a hyperinflammatory phase. Neither the benefit mechanism nor the harm mechanism is established in humans.",
+      "targets": {
+        "primary": [
+          "Viral entry / haemagglutinin binding (in vitro)"
+        ],
+        "secondary": [
+          "Cytokine production (reported in vitro)",
+          "Antioxidant activity via anthocyanins"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Innate immune signalling",
+        "Cytokine production",
+        "Antioxidant defence"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Upper respiratory tract",
+        "Immune system",
+        "Gut (site of cyanogenic glycoside risk in raw material)"
+      ],
+      "biomarkers": [
+        "Symptom duration and severity scores",
+        "Inflammatory cytokines (research setting)"
+      ],
+      "diseases": [
+        "Upper respiratory tract infection",
+        "Influenza-like illness"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced duration and severity of upper respiratory symptoms when started at onset — the only reasonably evidenced use",
+          "No established prophylactic benefit from year-round dosing"
+        ],
+        "sideEffects": [
+          "Generally well tolerated in properly prepared commercial products",
+          "Gastrointestinal upset",
+          "SEVERE nausea, vomiting and cyanide-related toxicity from RAW or improperly prepared berries, leaves, bark or stems"
+        ]
+      },
+      "contraindications": [
+        "Raw or unprocessed elderberry, leaves, bark and stems — these contain cyanogenic glycosides and have caused documented poisoning outbreaks",
+        "Autoimmune disease and immunosuppressant therapy warrant caution given immunostimulant activity",
+        "Not established as safe in pregnancy"
+      ],
+      "interactions": [
+        "IMMUNOSUPPRESSANTS ARE THE INTERACTION THAT MATTERS. Elderberry's proposed immunostimulant activity is pharmacologically opposed to immunosuppressive therapy, which is directly relevant to transplant recipients and to anyone on treatment for autoimmune disease. The mechanism is not firmly established, but the direction of the concern is coherent enough to avoid the combination without medical advice.",
+        "Diuretics: elderberry has mild diuretic activity, which may be additive.",
+        "Antidiabetic agents: possible additive glucose lowering has been reported.",
+        "THE CYTOKINE CONCERN IS THEORETICAL AND SHOULD BE LABELLED AS SUCH. Widely circulated warnings that elderberry could worsen a cytokine storm in severe respiratory illness rest on in-vitro cytokine data, not on human evidence of harm. It is a plausible mechanistic worry, not a demonstrated one — and treating it as established is as much a misrepresentation as ignoring it.",
+        "No significant CYP-mediated interactions are established."
+      ],
+      "evidence": {
+        "human": "A meta-analysis of randomised placebo-controlled trials supports reduced upper respiratory symptom duration when supplementation begins at symptom onset. Individual randomised trials in influenza report shortened symptom duration; a later emergency-department trial in influenza did not replicate the benefit, which is a genuine inconsistency in the literature rather than a footnote. Total trial numbers and sample sizes remain small.",
+        "animal": "In-vitro and animal work supports antiviral activity against influenza and immunomodulatory effects; this is where both the benefit and the safety hypotheses originate.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Anthocyanins are rapidly absorbed and rapidly cleared, with short plasma residence.",
+        "bioavailability": "Anthocyanin bioavailability is low, and much of the material reaches the colon where it is metabolised by gut bacteria to phenolic acids — so the compounds circulating after a dose are largely microbial metabolites rather than the anthocyanins on the label.",
+        "metabolism": "Extensive glucuronidation and sulfation, plus substantial colonic microbial metabolism.",
+        "elimination": "Renal and faecal, largely as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use standardised syrup or extract preparations dosed several times daily for a short course at symptom onset, typically continued for a few days to about two weeks.",
+        "notes": "Start at symptom onset — the evidence is for treatment, not prevention, and this app's immune protocol is deliberately framed as short-course rather than year-round. Only ever use properly prepared commercial products: raw berries, leaves, bark and stems contain cyanogenic glycosides and have caused poisoning outbreaks. Cooking or commercial processing removes this."
+      },
+      "unknowns": [
+        "Whether the benefit is antiviral, immunomodulatory or largely placebo is not resolved, and trials conflict.",
+        "Whether the in-vitro cytokine findings translate into any real risk during severe respiratory illness is unknown in either direction.",
+        "Optimal dose, preparation and standardisation are not established.",
+        "Whether results transfer between commercial preparations is unclear, given several trials used one specific product."
+      ],
+      "safetyNotes": "Safe as a properly prepared commercial product, and the realistic claim is narrow: started at symptom onset, it may modestly shorten an upper respiratory illness. Two genuine cautions. Raw or home-prepared elderberry material is toxic — cyanogenic glycosides have caused documented poisoning. And the immunostimulant activity is a real reason for people on immunosuppressants to avoid it. The cytokine-storm warning circulating online is a theoretical extrapolation from cell studies, and this record labels it as such rather than repeating it as fact.",
+      "references": [
+        {
+          "title": "Black elderberry (Sambucus nigra) supplementation effectively treats upper respiratory symptoms: a meta-analysis of randomized, controlled clinical trials (Complementary Therapies in Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30670267/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Elderberry Extract Outpatient Influenza Treatment for Emergency Room Patients: a randomized trial (Journal of General Internal Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32929634/",
+          "type": "rct"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "botanical",
+        "anthocyanin",
+        "antiviral",
+        "immune",
+        "short-course",
+        "cyanogenic-glycoside-risk",
+        "immunosuppressant-caution"
+      ],
+      "lastVerified": "2026-08-11"
     },
     {
       "id": "enclo",
@@ -5564,6 +6058,131 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "psyll",
+      "name": "Psyllium husk",
+      "aliases": [
+        "ispaghula",
+        "Plantago ovata husk",
+        "Metamucil"
+      ],
+      "libraryRef": "psyll",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A structural plant polysaccharide — a heterogeneous arabinoxylan gel-forming fibre from the seed husk of Plantago ovata, not a single chemical entity, so no PubChem CID applies. It is characterised by gel-forming capacity, viscosity and fermentability rather than by a molecular formula."
+      },
+      "class": "Soluble gel-forming, non-fermented dietary fibre (arabinoxylan)",
+      "status": "otc",
+      "researchStatus": "Among the best-evidenced supplements in this entire library, and unusual in carrying an authorised health claim for cholesterol lowering. Meta-analyses support effects on LDL cholesterol, glycaemic control and both constipation and diarrhoea, with a mechanism that is straightforwardly physical rather than pharmacological.",
+      "mechanism": "Physical, not pharmacological — which is why it is so reliable and so free of drug-like risks. Psyllium forms a viscous gel in water and, critically, is LARGELY NON-FERMENTED by colonic bacteria, unlike inulin, FOS or beta-glucan. That distinction explains almost everything about it: the gel survives intact through the colon, so it retains water and normalises stool form in BOTH directions — bulking and softening in constipation, firming by absorbing excess water in diarrhoea — and it does so without producing the gas and bloating that fermentable fibres cause. The same viscosity slows gastric emptying and nutrient absorption (blunting glucose excursions) and binds bile acids, forcing hepatic cholesterol into new bile acid synthesis and lowering LDL.",
+      "targets": {
+        "primary": [
+          "Intestinal lumen viscosity (physical)",
+          "Bile acid binding and excretion"
+        ],
+        "secondary": [
+          "Gastric emptying rate",
+          "Glucose absorption kinetics"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Bile acid enterohepatic circulation",
+        "Cholesterol biosynthesis (upregulated in response to bile acid loss)",
+        "Postprandial glucose handling"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Gut — small intestine and colon",
+        "Liver (bile acid and cholesterol handling)"
+      ],
+      "biomarkers": [
+        "LDL cholesterol",
+        "Total cholesterol",
+        "HbA1c and postprandial glucose",
+        "Stool form (Bristol scale) and frequency"
+      ],
+      "diseases": [
+        "Constipation",
+        "Diarrhoea and irritable bowel syndrome",
+        "Hypercholesterolaemia",
+        "Type 2 diabetes (glycaemic adjunct)"
+      ],
+      "effects": {
+        "expected": [
+          "Reduced LDL and total cholesterol — dose-dependent and reproducible",
+          "Improved glycaemic control, with effect size proportional to how poor control was at baseline",
+          "Normalised stool form in both constipation and diarrhoea",
+          "Increased satiety"
+        ],
+        "sideEffects": [
+          "Bloating and gas — notably LESS than fermentable fibres, because it is not fermented",
+          "Abdominal fullness",
+          "OESOPHAGEAL OR INTESTINAL OBSTRUCTION if taken with insufficient fluid",
+          "Rare allergic reactions, including occupational sensitisation"
+        ]
+      },
+      "contraindications": [
+        "Bowel obstruction or suspected obstruction",
+        "Oesophageal stricture or difficulty swallowing",
+        "Faecal impaction",
+        "Known psyllium allergy"
+      ],
+      "interactions": [
+        "IT DELAYS OR REDUCES ABSORPTION OF ESSENTIALLY EVERY ORAL MEDICATION TAKEN WITH IT, AND THIS IS THE ONLY INTERACTION THAT REALLY MATTERS. A viscous gel in the gut lumen is a physical barrier — it does not care what the drug is. Levothyroxine, carbamazepine, lithium, digoxin, warfarin, metformin and others are all affected, and the failure mode is UNDERTREATMENT of that drug, which is easily misread as the drug not working.",
+        "The mitigation is timing, not avoidance: separate other oral medications and supplements by several hours. Given this app already flags chelation-based timing conflicts for magnesium and iron, psyllium belongs in the same mental category — a scheduling constraint rather than a contraindication.",
+        "Antidiabetic agents and insulin: the glucose-lowering effect is additive and genuine, so doses may need review rather than the combination being avoided.",
+        "Lipid-lowering drugs: additive LDL reduction, which is a deliberate and useful combination.",
+        "Fat-soluble vitamins and minerals: absorption may be modestly reduced with high chronic intake.",
+        "FLUID IS NOT OPTIONAL. Taken with too little water it can swell and obstruct the oesophagus or bowel — the one genuine acute hazard of this compound."
+      ],
+      "evidence": {
+        "human": "Meta-analyses of randomised trials support LDL and total cholesterol reduction, and glycaemic improvement proportional to baseline loss of control. Its dual action on stool form in both constipation and diarrhoea is well characterised and follows directly from its gel-forming, non-fermented properties. The cholesterol effect is sufficiently established to underpin an authorised health claim.",
+        "animal": "Not the primary evidence base; the mechanism is physical and the human evidence is extensive.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not applicable — it is not absorbed. It transits the gut and is excreted, acting entirely within the lumen.",
+        "bioavailability": "Zero by design. There is no systemic exposure, which is precisely why it has no systemic toxicity and why its interactions are all absorption-timing effects rather than pharmacokinetic ones.",
+        "metabolism": "Largely resistant to colonic fermentation — the property that distinguishes it from inulin, FOS and beta-glucan and gives it a much better gas and bloating profile.",
+        "elimination": "Faecal, essentially intact."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials commonly use roughly 5-15 g/day of husk, often split across doses. Cholesterol trials generally sit at the higher end; stool-form benefits appear at lower intakes.",
+        "notes": "TAKE WITH A FULL GLASS OF WATER, EVERY TIME — this is a safety requirement, not a suggestion, because the gel can obstruct if underhydrated. Start low and increase over a week or two to let the gut adapt. Separate from all other oral medication and supplements by several hours. Consistency matters more than dose for stool regularity."
+      },
+      "unknowns": [
+        "Optimal dose for cardiovascular outcomes as opposed to LDL numbers is not established.",
+        "Long-term effects on micronutrient status at high chronic intake are not well characterised.",
+        "How much the gut microbiome adapts over years of use is largely unstudied, given the fibre is mostly non-fermented."
+      ],
+      "safetyNotes": "Unusually favourable for this library: a physical, non-absorbed agent with a large randomised evidence base and no systemic toxicity. Two rules make it safe and effective. Always take it with plenty of fluid — obstruction from underhydrated psyllium is the one real acute hazard. And separate it in time from every other oral medication, because a viscous gel blocks absorption indiscriminately, and the resulting harm shows up as the OTHER drug silently underperforming.",
+      "references": [
+        {
+          "title": "Psyllium fiber improves glycemic control proportional to loss of glycemic control: a meta-analysis of randomized controlled trials (American Journal of Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26561625/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Psyllium is a natural nonfermented gel-forming fiber that is effective for weight loss and metabolic health (Journal of the American Association of Nurse Practitioners)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37163454/",
+          "type": "review"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "fibre",
+        "gut",
+        "non-fermented",
+        "cholesterol",
+        "glycaemic-control",
+        "supplement-timing",
+        "absorption-barrier",
+        "hydration-required"
+      ],
+      "lastVerified": "2026-08-11"
+    },
+    {
       "id": "rhodi",
       "name": "Rhodiola rosea",
       "aliases": [
@@ -8418,6 +9037,91 @@
         "label": "Type 2 diabetes (glucose control, studied extensively)"
       },
       {
+        "id": "compound_boswel",
+        "type": "compound",
+        "label": "Boswellia serrata"
+      },
+      {
+        "id": "target_n_5_lipoxygenase_5_lox",
+        "type": "target",
+        "label": "5-lipoxygenase (5-LOX)"
+      },
+      {
+        "id": "target_n_cathepsin_g",
+        "type": "target",
+        "label": "Cathepsin G"
+      },
+      {
+        "id": "target_n_nf_kb_signalling",
+        "type": "target",
+        "label": "NF-kB signalling"
+      },
+      {
+        "id": "target_n_microsomal_prostaglandin_e_synthase_1_reported",
+        "type": "target",
+        "label": "Microsomal prostaglandin E synthase-1 (reported)"
+      },
+      {
+        "id": "pathway_n_leukotriene_synthesis_arachidonic_acid_5_lox_arm",
+        "type": "pathway",
+        "label": "Leukotriene synthesis (arachidonic acid, 5-LOX arm)"
+      },
+      {
+        "id": "pathway_n_nf_kb_inflammatory_signalling",
+        "type": "pathway",
+        "label": "NF-kB inflammatory signalling"
+      },
+      {
+        "id": "organ_n_joints_and_cartilage",
+        "type": "organ",
+        "label": "Joints and cartilage"
+      },
+      {
+        "id": "organ_n_gut",
+        "type": "organ",
+        "label": "Gut"
+      },
+      {
+        "id": "organ_n_airways_studied_in_asthma",
+        "type": "organ",
+        "label": "Airways (studied in asthma)"
+      },
+      {
+        "id": "organ_n_liver_metabolism",
+        "type": "organ",
+        "label": "Liver (metabolism)"
+      },
+      {
+        "id": "biomarker_n_womac_and_other_osteoarthritis_symptom_and_function_scores",
+        "type": "biomarker",
+        "label": "WOMAC and other osteoarthritis symptom and function scores"
+      },
+      {
+        "id": "biomarker_n_inflammatory_markers",
+        "type": "biomarker",
+        "label": "Inflammatory markers"
+      },
+      {
+        "id": "biomarker_n_cartilage_degrading_enzyme_activity_research_setting",
+        "type": "biomarker",
+        "label": "Cartilage-degrading enzyme activity (research setting)"
+      },
+      {
+        "id": "disease_n_knee_osteoarthritis",
+        "type": "disease",
+        "label": "Knee osteoarthritis"
+      },
+      {
+        "id": "disease_n_inflammatory_bowel_disease_investigational",
+        "type": "disease",
+        "label": "Inflammatory bowel disease (investigational)"
+      },
+      {
+        "id": "disease_n_asthma_investigational",
+        "type": "disease",
+        "label": "Asthma (investigational)"
+      },
+      {
         "id": "compound_bpc157",
         "type": "compound",
         "label": "BPC-157"
@@ -9133,6 +9837,96 @@
         "label": "Atherosclerotic cardiovascular disease (low-dose indication)"
       },
       {
+        "id": "compound_collag",
+        "type": "compound",
+        "label": "Collagen peptides"
+      },
+      {
+        "id": "target_n_fibroblasts_signalling_via_absorbed_collagen_derived_peptides",
+        "type": "target",
+        "label": "Fibroblasts (signalling via absorbed collagen-derived peptides)"
+      },
+      {
+        "id": "target_n_collagen_and_extracellular_matrix_synthesis",
+        "type": "target",
+        "label": "Collagen and extracellular matrix synthesis"
+      },
+      {
+        "id": "target_n_amino_acid_supply_glycine_proline_hydroxyproline",
+        "type": "target",
+        "label": "Amino acid supply — glycine, proline, hydroxyproline"
+      },
+      {
+        "id": "pathway_n_collagen_biosynthesis",
+        "type": "pathway",
+        "label": "Collagen biosynthesis"
+      },
+      {
+        "id": "pathway_n_extracellular_matrix_remodelling",
+        "type": "pathway",
+        "label": "Extracellular matrix remodelling"
+      },
+      {
+        "id": "pathway_n_peptide_transport_pept1",
+        "type": "pathway",
+        "label": "Peptide transport (PEPT1)"
+      },
+      {
+        "id": "organ_n_tendons_and_ligaments",
+        "type": "organ",
+        "label": "Tendons and ligaments"
+      },
+      {
+        "id": "organ_n_cartilage_and_joints",
+        "type": "organ",
+        "label": "Cartilage and joints"
+      },
+      {
+        "id": "organ_n_bone",
+        "type": "organ",
+        "label": "Bone"
+      },
+      {
+        "id": "organ_n_gut_absorption",
+        "type": "organ",
+        "label": "Gut (absorption)"
+      },
+      {
+        "id": "biomarker_n_skin_elasticity_and_hydration_measures",
+        "type": "biomarker",
+        "label": "Skin elasticity and hydration measures"
+      },
+      {
+        "id": "biomarker_n_joint_pain_and_function_scores",
+        "type": "biomarker",
+        "label": "Joint pain and function scores"
+      },
+      {
+        "id": "biomarker_n_plasma_prolyl_hydroxyproline_research_setting",
+        "type": "biomarker",
+        "label": "Plasma prolyl-hydroxyproline (research setting)"
+      },
+      {
+        "id": "biomarker_n_tendon_cross_sectional_area_and_stiffness",
+        "type": "biomarker",
+        "label": "Tendon cross-sectional area and stiffness"
+      },
+      {
+        "id": "disease_n_skin_ageing",
+        "type": "disease",
+        "label": "Skin ageing"
+      },
+      {
+        "id": "disease_n_osteoarthritis_and_joint_discomfort",
+        "type": "disease",
+        "label": "Osteoarthritis and joint discomfort"
+      },
+      {
+        "id": "disease_n_tendinopathy_adjunct_to_loading",
+        "type": "disease",
+        "label": "Tendinopathy (adjunct to loading)"
+      },
+      {
         "id": "compound_coq10",
         "type": "compound",
         "label": "CoQ10 / Ubiquinol"
@@ -9238,11 +10032,6 @@
         "label": "Adrenal cortex (functional atrophy)"
       },
       {
-        "id": "organ_n_bone",
-        "type": "organ",
-        "label": "Bone"
-      },
-      {
         "id": "organ_n_pancreas_liver_glucose_metabolism",
         "type": "organ",
         "label": "Pancreas/liver (glucose metabolism)"
@@ -9318,6 +10107,71 @@
         "label": "Serum creatinine (rises without reflecting kidney damage — a lab-interpretation caveat, not a safety signal)"
       },
       {
+        "id": "compound_curcu",
+        "type": "compound",
+        "label": "Curcumin"
+      },
+      {
+        "id": "target_n_nf_kb_signalling_reported",
+        "type": "target",
+        "label": "NF-kB signalling (reported)"
+      },
+      {
+        "id": "target_n_cox_2_reported",
+        "type": "target",
+        "label": "COX-2 (reported)"
+      },
+      {
+        "id": "target_n_lipoxygenase",
+        "type": "target",
+        "label": "Lipoxygenase"
+      },
+      {
+        "id": "target_n_numerous_additional_targets_reported_in_vitro_many_likely_assay_artefacts",
+        "type": "target",
+        "label": "Numerous additional targets reported in vitro, many likely assay artefacts"
+      },
+      {
+        "id": "pathway_n_arachidonic_acid_eicosanoid_pathway",
+        "type": "pathway",
+        "label": "Arachidonic acid / eicosanoid pathway"
+      },
+      {
+        "id": "pathway_n_nrf2_antioxidant_response",
+        "type": "pathway",
+        "label": "Nrf2 antioxidant response"
+      },
+      {
+        "id": "organ_n_joints_site_of_the_best_evidenced_effect",
+        "type": "organ",
+        "label": "Joints (site of the best-evidenced effect)"
+      },
+      {
+        "id": "organ_n_gut_site_of_most_of_the_actual_exposure",
+        "type": "organ",
+        "label": "Gut (site of most of the actual exposure)"
+      },
+      {
+        "id": "organ_n_liver_metabolism_and_rare_hepatotoxicity",
+        "type": "organ",
+        "label": "Liver (metabolism and rare hepatotoxicity)"
+      },
+      {
+        "id": "biomarker_n_crp_and_other_inflammatory_markers",
+        "type": "biomarker",
+        "label": "CRP and other inflammatory markers"
+      },
+      {
+        "id": "biomarker_n_womac_and_other_osteoarthritis_symptom_scores",
+        "type": "biomarker",
+        "label": "WOMAC and other osteoarthritis symptom scores"
+      },
+      {
+        "id": "disease_n_inflammatory_conditions_broadly_with_weaker_evidence",
+        "type": "disease",
+        "label": "Inflammatory conditions (broadly, with weaker evidence)"
+      },
+      {
         "id": "compound_dihexa",
         "type": "compound",
         "label": "Dihexa"
@@ -9346,6 +10200,66 @@
         "id": "pathway_n_synaptogenesis",
         "type": "pathway",
         "label": "Synaptogenesis"
+      },
+      {
+        "id": "compound_elder",
+        "type": "compound",
+        "label": "Elderberry"
+      },
+      {
+        "id": "target_n_viral_entry_haemagglutinin_binding_in_vitro",
+        "type": "target",
+        "label": "Viral entry / haemagglutinin binding (in vitro)"
+      },
+      {
+        "id": "target_n_cytokine_production_reported_in_vitro",
+        "type": "target",
+        "label": "Cytokine production (reported in vitro)"
+      },
+      {
+        "id": "target_n_antioxidant_activity_via_anthocyanins",
+        "type": "target",
+        "label": "Antioxidant activity via anthocyanins"
+      },
+      {
+        "id": "pathway_n_innate_immune_signalling",
+        "type": "pathway",
+        "label": "Innate immune signalling"
+      },
+      {
+        "id": "pathway_n_cytokine_production",
+        "type": "pathway",
+        "label": "Cytokine production"
+      },
+      {
+        "id": "organ_n_upper_respiratory_tract",
+        "type": "organ",
+        "label": "Upper respiratory tract"
+      },
+      {
+        "id": "organ_n_gut_site_of_cyanogenic_glycoside_risk_in_raw_material",
+        "type": "organ",
+        "label": "Gut (site of cyanogenic glycoside risk in raw material)"
+      },
+      {
+        "id": "biomarker_n_symptom_duration_and_severity_scores",
+        "type": "biomarker",
+        "label": "Symptom duration and severity scores"
+      },
+      {
+        "id": "biomarker_n_inflammatory_cytokines_research_setting",
+        "type": "biomarker",
+        "label": "Inflammatory cytokines (research setting)"
+      },
+      {
+        "id": "disease_n_upper_respiratory_tract_infection",
+        "type": "disease",
+        "label": "Upper respiratory tract infection"
+      },
+      {
+        "id": "disease_n_influenza_like_illness",
+        "type": "disease",
+        "label": "Influenza-like illness"
       },
       {
         "id": "compound_enclo",
@@ -9486,11 +10400,6 @@
         "id": "pathway_n_glutathione_biosynthesis",
         "type": "pathway",
         "label": "Glutathione biosynthesis"
-      },
-      {
-        "id": "pathway_n_collagen_biosynthesis",
-        "type": "pathway",
-        "label": "Collagen biosynthesis"
       },
       {
         "id": "pathway_n_bile_acid_conjugation",
@@ -9956,11 +10865,6 @@
         "id": "neurotransmitter_n_phenylethylamine",
         "type": "neurotransmitter",
         "label": "Phenylethylamine"
-      },
-      {
-        "id": "organ_n_gut",
-        "type": "organ",
-        "label": "Gut"
       },
       {
         "id": "organ_n_cardiovascular_system",
@@ -11003,6 +11907,91 @@
         "label": "Clostridium difficile-associated diarrhoea prevention (strain-specific)"
       },
       {
+        "id": "compound_psyll",
+        "type": "compound",
+        "label": "Psyllium husk"
+      },
+      {
+        "id": "target_n_intestinal_lumen_viscosity_physical",
+        "type": "target",
+        "label": "Intestinal lumen viscosity (physical)"
+      },
+      {
+        "id": "target_n_bile_acid_binding_and_excretion",
+        "type": "target",
+        "label": "Bile acid binding and excretion"
+      },
+      {
+        "id": "target_n_gastric_emptying_rate",
+        "type": "target",
+        "label": "Gastric emptying rate"
+      },
+      {
+        "id": "target_n_glucose_absorption_kinetics",
+        "type": "target",
+        "label": "Glucose absorption kinetics"
+      },
+      {
+        "id": "pathway_n_bile_acid_enterohepatic_circulation",
+        "type": "pathway",
+        "label": "Bile acid enterohepatic circulation"
+      },
+      {
+        "id": "pathway_n_cholesterol_biosynthesis_upregulated_in_response_to_bile_acid_loss",
+        "type": "pathway",
+        "label": "Cholesterol biosynthesis (upregulated in response to bile acid loss)"
+      },
+      {
+        "id": "pathway_n_postprandial_glucose_handling",
+        "type": "pathway",
+        "label": "Postprandial glucose handling"
+      },
+      {
+        "id": "organ_n_gut_small_intestine_and_colon",
+        "type": "organ",
+        "label": "Gut — small intestine and colon"
+      },
+      {
+        "id": "organ_n_liver_bile_acid_and_cholesterol_handling",
+        "type": "organ",
+        "label": "Liver (bile acid and cholesterol handling)"
+      },
+      {
+        "id": "biomarker_n_ldl_cholesterol",
+        "type": "biomarker",
+        "label": "LDL cholesterol"
+      },
+      {
+        "id": "biomarker_n_total_cholesterol",
+        "type": "biomarker",
+        "label": "Total cholesterol"
+      },
+      {
+        "id": "biomarker_n_hba1c_and_postprandial_glucose",
+        "type": "biomarker",
+        "label": "HbA1c and postprandial glucose"
+      },
+      {
+        "id": "biomarker_n_stool_form_bristol_scale_and_frequency",
+        "type": "biomarker",
+        "label": "Stool form (Bristol scale) and frequency"
+      },
+      {
+        "id": "disease_n_diarrhoea_and_irritable_bowel_syndrome",
+        "type": "disease",
+        "label": "Diarrhoea and irritable bowel syndrome"
+      },
+      {
+        "id": "disease_n_hypercholesterolaemia",
+        "type": "disease",
+        "label": "Hypercholesterolaemia"
+      },
+      {
+        "id": "disease_n_type_2_diabetes_glycaemic_adjunct",
+        "type": "disease",
+        "label": "Type 2 diabetes (glycaemic adjunct)"
+      },
+      {
         "id": "compound_rhodi",
         "type": "compound",
         "label": "Rhodiola rosea"
@@ -11386,11 +12375,6 @@
         "id": "organ_n_skeletal_muscle_site_of_the_main_adverse_effect",
         "type": "organ",
         "label": "Skeletal muscle (site of the main adverse effect)"
-      },
-      {
-        "id": "biomarker_n_ldl_cholesterol",
-        "type": "biomarker",
-        "label": "LDL cholesterol"
       },
       {
         "id": "biomarker_n_creatine_kinase_if_muscle_symptoms_occur",
@@ -12785,6 +13769,86 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_boswel",
+        "to": "target_n_5_lipoxygenase_5_lox",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "target_n_cathepsin_g",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "target_n_nf_kb_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "target_n_microsomal_prostaglandin_e_synthase_1_reported",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "pathway_n_leukotriene_synthesis_arachidonic_acid_5_lox_arm",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "pathway_n_nf_kb_inflammatory_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "organ_n_joints_and_cartilage",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "organ_n_gut",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "organ_n_airways_studied_in_asthma",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "organ_n_liver_metabolism",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "biomarker_n_womac_and_other_osteoarthritis_symptom_and_function_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "biomarker_n_inflammatory_markers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "biomarker_n_cartilage_degrading_enzyme_activity_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "disease_n_knee_osteoarthritis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "disease_n_inflammatory_bowel_disease_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_boswel",
+        "to": "disease_n_asthma_investigational",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_bpc157",
         "to": "target_n_vegfr2_proposed",
         "type": "affects_target"
@@ -13565,6 +14629,96 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_collag",
+        "to": "target_n_fibroblasts_signalling_via_absorbed_collagen_derived_peptides",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_collag",
+        "to": "target_n_collagen_and_extracellular_matrix_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_collag",
+        "to": "target_n_amino_acid_supply_glycine_proline_hydroxyproline",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_collag",
+        "to": "pathway_n_collagen_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_collag",
+        "to": "pathway_n_extracellular_matrix_remodelling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_collag",
+        "to": "pathway_n_peptide_transport_pept1",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_collag",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_collag",
+        "to": "organ_n_tendons_and_ligaments",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_collag",
+        "to": "organ_n_cartilage_and_joints",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_collag",
+        "to": "organ_n_bone",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_collag",
+        "to": "organ_n_gut_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_collag",
+        "to": "biomarker_n_skin_elasticity_and_hydration_measures",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_collag",
+        "to": "biomarker_n_joint_pain_and_function_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_collag",
+        "to": "biomarker_n_plasma_prolyl_hydroxyproline_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_collag",
+        "to": "biomarker_n_tendon_cross_sectional_area_and_stiffness",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_collag",
+        "to": "disease_n_skin_ageing",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_collag",
+        "to": "disease_n_osteoarthritis_and_joint_discomfort",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_collag",
+        "to": "disease_n_tendinopathy_adjunct_to_loading",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_coq10",
         "to": "target_n_mitochondrial_electron_transport_chain_complexes_i_iii",
         "type": "affects_target"
@@ -13765,6 +14919,91 @@
         "type": "affects_biomarker"
       },
       {
+        "from": "compound_curcu",
+        "to": "target_n_nf_kb_signalling_reported",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "target_n_cox_2_reported",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "target_n_nrf2_antioxidant_signalling",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "target_n_lipoxygenase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "target_n_numerous_additional_targets_reported_in_vitro_many_likely_assay_artefacts",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "pathway_n_nf_kb_inflammatory_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "pathway_n_arachidonic_acid_eicosanoid_pathway",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "pathway_n_nrf2_antioxidant_response",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "organ_n_joints_site_of_the_best_evidenced_effect",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "organ_n_gut_site_of_most_of_the_actual_exposure",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "organ_n_liver_metabolism_and_rare_hepatotoxicity",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "organ_n_platelets",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "biomarker_n_crp_and_other_inflammatory_markers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "biomarker_n_womac_and_other_osteoarthritis_symptom_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "biomarker_n_liver_enzymes",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "disease_n_knee_osteoarthritis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_curcu",
+        "to": "disease_n_inflammatory_conditions_broadly_with_weaker_evidence",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_dihexa",
         "to": "target_n_c_met_receptor_via_hgf_potentiation",
         "type": "affects_target"
@@ -13793,6 +15032,71 @@
         "from": "compound_dihexa",
         "to": "organ_n_brain",
         "type": "affects_organ"
+      },
+      {
+        "from": "compound_elder",
+        "to": "target_n_viral_entry_haemagglutinin_binding_in_vitro",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_elder",
+        "to": "target_n_cytokine_production_reported_in_vitro",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_elder",
+        "to": "target_n_antioxidant_activity_via_anthocyanins",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_elder",
+        "to": "pathway_n_innate_immune_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_elder",
+        "to": "pathway_n_cytokine_production",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_elder",
+        "to": "pathway_n_antioxidant_defence",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_elder",
+        "to": "organ_n_upper_respiratory_tract",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_elder",
+        "to": "organ_n_immune_system",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_elder",
+        "to": "organ_n_gut_site_of_cyanogenic_glycoside_risk_in_raw_material",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_elder",
+        "to": "biomarker_n_symptom_duration_and_severity_scores",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_elder",
+        "to": "biomarker_n_inflammatory_cytokines_research_setting",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_elder",
+        "to": "disease_n_upper_respiratory_tract_infection",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_elder",
+        "to": "disease_n_influenza_like_illness",
+        "type": "affects_disease"
       },
       {
         "from": "compound_enclo",
@@ -15720,6 +17024,91 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_psyll",
+        "to": "target_n_intestinal_lumen_viscosity_physical",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "target_n_bile_acid_binding_and_excretion",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "target_n_gastric_emptying_rate",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "target_n_glucose_absorption_kinetics",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "pathway_n_bile_acid_enterohepatic_circulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "pathway_n_cholesterol_biosynthesis_upregulated_in_response_to_bile_acid_loss",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "pathway_n_postprandial_glucose_handling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "organ_n_gut_small_intestine_and_colon",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "organ_n_liver_bile_acid_and_cholesterol_handling",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "biomarker_n_ldl_cholesterol",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "biomarker_n_total_cholesterol",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "biomarker_n_hba1c_and_postprandial_glucose",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "biomarker_n_stool_form_bristol_scale_and_frequency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "disease_n_constipation",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "disease_n_diarrhoea_and_irritable_bowel_syndrome",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "disease_n_hypercholesterolaemia",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_psyll",
+        "to": "disease_n_type_2_diabetes_glycaemic_adjunct",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_rhodi",
         "to": "target_n_monoamine_oxidase_inhibition",
         "type": "affects_target"
@@ -17175,6 +18564,11 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_ashwa",
+        "to": "compound_curcu",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_cipro",
         "to": "compound_clarith",
         "type": "related_compound"
@@ -17268,6 +18662,11 @@
       "haystack": "berberine | isoquinoline alkaloid | ampk | glucose-lowering | cyp3a4-inhibitor | drug-level-effect | otc | ampk (activation) | ldl receptor (upregulation) | cyp3a4 (inhibition) | p-glycoprotein (inhibition) | ampk signalling | hepatic gluconeogenesis (reduced) | gut microbiota modulation | insulin (sensitivity improved) | type 2 diabetes (glucose control, studied extensively)"
     },
     {
+      "id": "boswel",
+      "name": "Boswellia serrata",
+      "haystack": "boswellia serrata | indian frankincense | salai guggul | boswellic acids | 5-loxin | akba | oleogum resin extract (burseraceae); 5-lipoxygenase inhibitor | botanical | anti-inflammatory | 5-lox | leukotriene | osteoarthritis | akba | nsaid-complementary | poor-bioavailability | 5-lipoxygenase (5-lox) | cathepsin g | nf-kb signalling | microsomal prostaglandin e synthase-1 (reported) | leukotriene synthesis (arachidonic acid, 5-lox arm) | nf-kb inflammatory signalling | knee osteoarthritis | inflammatory bowel disease (investigational) | asthma (investigational)"
+    },
+    {
       "id": "bpc157",
       "name": "BPC-157",
       "haystack": "bpc-157 | body protection compound 157 | synthetic partial-sequence peptide (pentadecapeptide) | peptide | research-chemical | no-human-data | regulatory-grey-zone | wada-banned | vegfr2 (proposed) | vegfr2 | angiogenesis | growth-factor-mediated tissue repair"
@@ -17313,6 +18712,11 @@
       "haystack": "colchicine | colcrys | mitigare | lodoco | microtubule polymerisation inhibitor (anti-inflammatory alkaloid) | gout | anti-inflammatory | tubulin | nlrp3 | cyp3a4 | p-glycoprotein | narrow-therapeutic-index | critical-interaction | tubulin | nlrp3 inflammasome | neutrophil chemotaxis and adhesion | microtubule assembly | nlrp3 inflammasome / il-1beta release | neutrophil migration | gout flare | familial mediterranean fever | pericarditis | atherosclerotic cardiovascular disease (low-dose indication)"
     },
     {
+      "id": "collag",
+      "name": "Collagen peptides",
+      "haystack": "collagen peptides | hydrolysed collagen | collagen hydrolysate | gelatin hydrolysate | hydrolysed structural protein; connective-tissue substrate | protein | connective-tissue | skin | tendon | vitamin-c-dependent | timing-dependent | industry-funded-literature | fibroblasts (signalling via absorbed collagen-derived peptides) | collagen and extracellular matrix synthesis | amino acid supply — glycine, proline, hydroxyproline | collagen biosynthesis | extracellular matrix remodelling | peptide transport (pept1) | skin ageing | osteoarthritis and joint discomfort | tendinopathy (adjunct to loading)"
+    },
+    {
       "id": "coq10",
       "name": "CoQ10 / Ubiquinol",
       "haystack": "coq10 / ubiquinol | ubiquinone | ubiquinol | lipid-soluble quinone (mitochondrial electron carrier) | mitochondrial | statin-myopathy | antioxidant | contested-evidence | otc | mitochondrial electron transport chain (complexes i–iii) | mitochondrial electron transport | mevalonate pathway (shared with statin mechanism) | statin-associated muscle symptoms (studied, mixed results) | heart failure (studied)"
@@ -17328,9 +18732,19 @@
       "haystack": "creatine monohydrate | amino acid derivative / phosphagen system substrate | sports-nutrition | phosphocreatine | otc | well-studied | creatinine-lab-caveat | creatine kinase / phosphocreatine system | atp-phosphocreatine energy buffering"
     },
     {
+      "id": "curcu",
+      "name": "Curcumin",
+      "haystack": "curcumin | diferuloylmethane | turmeric extract | curcuma longa extract | polyphenol (curcuminoid); anti-inflammatory | polyphenol | anti-inflammatory | osteoarthritis | poor-bioavailability | pains-compound | piperine | antiplatelet | hepatotoxicity | nf-kb signalling (reported) | cox-2 (reported) | nrf2 antioxidant signalling | lipoxygenase | numerous additional targets reported in vitro, many likely assay artefacts | nf-kb inflammatory signalling | arachidonic acid / eicosanoid pathway | nrf2 antioxidant response | knee osteoarthritis | inflammatory conditions (broadly, with weaker evidence)"
+    },
+    {
       "id": "dihexa",
       "name": "Dihexa",
       "haystack": "dihexa | n-hexanoic-tyr-ile-(6) aminohexanoic amide | angiotensin iv-derived peptide (hgf/c-met potentiator) | peptide | research-chemical | c-met | no-human-data | research-integrity-concern | c-met receptor (via hgf potentiation) | hepatocyte growth factor (hgf) | c-met | hgf/c-met signalling | synaptogenesis"
+    },
+    {
+      "id": "elder",
+      "name": "Elderberry",
+      "haystack": "elderberry | sambucus nigra | black elder | sambucus | sambucol | anthocyanin-rich fruit extract (adoxaceae); immune and antiviral adjunct | botanical | anthocyanin | antiviral | immune | short-course | cyanogenic-glycoside-risk | immunosuppressant-caution | viral entry / haemagglutinin binding (in vitro) | cytokine production (reported in vitro) | antioxidant activity via anthocyanins | innate immune signalling | cytokine production | antioxidant defence | upper respiratory tract infection | influenza-like illness"
     },
     {
       "id": "enclo",
@@ -17471,6 +18885,11 @@
       "id": "probio",
       "name": "Probiotics",
       "haystack": "probiotics | multi-strain | category: live microorganism supplements (not a single pharmacological agent) | gut-microbiome | strain-specific | not-a-single-compound | otc | gut microbiota modulation | immune/mucosal barrier signalling | antibiotic-associated diarrhoea (strain-specific) | clostridium difficile-associated diarrhoea prevention (strain-specific)"
+    },
+    {
+      "id": "psyll",
+      "name": "Psyllium husk",
+      "haystack": "psyllium husk | ispaghula | plantago ovata husk | metamucil | soluble gel-forming, non-fermented dietary fibre (arabinoxylan) | fibre | gut | non-fermented | cholesterol | glycaemic-control | supplement-timing | absorption-barrier | hydration-required | intestinal lumen viscosity (physical) | bile acid binding and excretion | gastric emptying rate | glucose absorption kinetics | bile acid enterohepatic circulation | cholesterol biosynthesis (upregulated in response to bile acid loss) | postprandial glucose handling | constipation | diarrhoea and irritable bowel syndrome | hypercholesterolaemia | type 2 diabetes (glycaemic adjunct)"
     },
     {
       "id": "rhodi",

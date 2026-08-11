@@ -1,0 +1,71 @@
+{
+  "id": "curcu",
+  "name": "Curcumin",
+  "aliases": ["diferuloylmethane", "turmeric extract", "Curcuma longa extract"],
+  "libraryRef": "curcu",
+  "identifiers": {
+    "pubchemCID": 969516,
+    "molecularFormula": "C21H20O6",
+    "molecularWeight": "368.4",
+    "inchiKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+    "iupacName": "(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-11"
+  },
+  "class": "Polyphenol (curcuminoid); anti-inflammatory",
+  "status": "otc",
+  "researchStatus": "Enormously studied and correspondingly contested. Randomised trials and meta-analyses support a real effect on knee osteoarthritis symptoms, which is its best-evidenced use. Against that, curcumin is a textbook PAINS compound — a Pan-Assay INterference compound that produces false positives across many in-vitro assay formats — so a large fraction of the mechanistic literature claiming dozens of molecular targets should be read with genuine scepticism rather than as an unusually versatile drug.",
+  "mechanism": "The honest summary is that the anti-inflammatory effect is real and the mechanism is not settled. Reported actions include inhibition of NF-kB signalling, COX-2 and lipoxygenase, and modulation of Nrf2 antioxidant signalling. The interpretive caution matters: curcumin's chemistry — metal chelation, redox cycling, membrane disruption, fluorescence interference and covalent reactivity — makes it register as active in assays regardless of genuine target engagement, and its extremely poor systemic bioavailability means plasma concentrations after oral dosing are far below those used in most cell studies. So a mechanism demonstrated in vitro does not establish that it operates in a person taking a capsule.",
+  "targets": { "primary": ["NF-kB signalling (reported)", "COX-2 (reported)"], "secondary": ["Nrf2 antioxidant signalling", "Lipoxygenase", "Numerous additional targets reported in vitro, many likely assay artefacts"] },
+  "receptors": [],
+  "pathways": ["NF-kB inflammatory signalling", "Arachidonic acid / eicosanoid pathway", "Nrf2 antioxidant response"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Joints (site of the best-evidenced effect)", "Gut (site of most of the actual exposure)", "Liver (metabolism and rare hepatotoxicity)", "Platelets"],
+  "biomarkers": ["CRP and other inflammatory markers", "WOMAC and other osteoarthritis symptom scores", "Liver enzymes"],
+  "diseases": ["Knee osteoarthritis", "Inflammatory conditions (broadly, with weaker evidence)"],
+  "effects": {
+    "expected": ["Reduced pain and improved function in knee osteoarthritis, with effect sizes broadly comparable to NSAIDs in some trials", "Modest reductions in circulating inflammatory markers"],
+    "sideEffects": ["Gastrointestinal upset, nausea, diarrhoea", "Hepatotoxicity — rare but documented, with a signal concentrated in high-bioavailability formulations", "Increased bleeding tendency at high doses", "Iron absorption interference with chronic high intake"]
+  },
+  "contraindications": ["Gallstones or biliary obstruction (it stimulates gallbladder contraction)", "Active liver disease", "Discontinue before surgery given antiplatelet activity", "Iron deficiency, where chelation works against treatment"],
+  "interactions": [
+    "BLEEDING RISK IS THE INTERACTION MOST LIKELY TO MATTER IN A REAL STACK. Curcumin has antiplatelet activity and adds to warfarin, clopidogrel, aspirin, NSAIDs, fish oil, ginkgo and vitamin E. Individually modest; the problem is that supplement stacks routinely contain several of these at once, and the risk is additive.",
+    "THE BIOAVAILABILITY ENHANCERS ARE THEMSELVES THE INTERACTION. Piperine (black pepper extract) is added to most products specifically to raise curcumin absorption by inhibiting glucuronidation — but piperine also inhibits CYP3A4 and P-glycoprotein, so it raises levels of OTHER drugs too. A product marketed on absorption is, pharmacologically, a product containing a metabolic inhibitor, and that is rarely stated on the label.",
+    "Curcumin itself inhibits CYP3A4, CYP2C9 and P-glycoprotein in vitro, which could raise exposure to a range of medications; how much this matters at achievable oral doses is not well quantified.",
+    "Iron: curcumin chelates iron and chronic high intake has been associated with reduced iron status — relevant if iron is also in the stack, where it works directly against the supplement's purpose.",
+    "Antidiabetic agents: possible additive glucose lowering.",
+    "Chemotherapy: interactions are plausible in both directions and this is a supervised-only situation, not a self-managed one.",
+    "Note the specific stack conflict this app can surface: curcumin appears in the joint protocol alongside omega-3, and both carry antiplatelet activity."
+  ],
+  "evidence": {
+    "human": "Meta-analyses and randomised trials support symptomatic benefit in knee osteoarthritis, including Bayesian network meta-analysis and systematic reviews of Curcuma longa extract in arthritis. Evidence across the many other proposed indications is substantially weaker and often rests on mechanistic or in-vitro work. Hepatotoxicity case reports exist, concentrated in enhanced-absorption products.",
+    "animal": "Extensive, but interpretation is limited by the same PAINS and bioavailability problems that affect the in-vitro literature.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short. Rapidly conjugated to glucuronide and sulfate metabolites, so the parent compound barely persists.",
+    "bioavailability": "EXTREMELY LOW — this is the defining pharmacological fact about curcumin. Poor absorption, rapid first-pass glucuronidation and fast elimination mean unenhanced oral curcumin reaches plasma concentrations orders of magnitude below those used in cell studies. Whether much of the systemic mechanistic literature applies to a person swallowing a capsule is genuinely unresolved, and it is one reason the gut may be where most real activity occurs.",
+    "metabolism": "Extensive intestinal and hepatic glucuronidation and sulfation; also reduced to tetrahydrocurcumin.",
+    "elimination": "Predominantly faecal, with a smaller urinary component as conjugates."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Osteoarthritis trials commonly use roughly 500-1500 mg/day of curcuminoids, frequently as an enhanced-absorption formulation. Because formulations differ by an order of magnitude in absorption, the milligram figure alone is close to meaningless without knowing the delivery system.",
+    "notes": "Taken with a fat-containing meal, since it is lipophilic. Be aware that 'high absorption' formulations are not simply better versions of the same product — they change the exposure profile substantially, and the hepatotoxicity signal is concentrated among them. Stop well before planned surgery given the antiplatelet effect."
+  },
+  "unknowns": [
+    "How much of the extensive mechanistic literature reflects genuine target engagement rather than PAINS assay interference is a serious and unresolved question, not a footnote.",
+    "Whether systemic effects occur at achievable oral exposures, or whether the real action is local in the gut, is not settled.",
+    "Why hepatotoxicity clusters in enhanced-absorption products — whether it is the higher exposure, the excipients, or the enhancer itself — is not established.",
+    "Long-term safety of chronic high-dose enhanced-absorption use is uncharacterised."
+  ],
+  "safetyNotes": "Two things are worth carrying away. First, the osteoarthritis evidence is genuine, and it is a much narrower claim than the 'anti-inflammatory for everything' framing the compound usually attracts — that framing rests on in-vitro work of questionable relevance given both PAINS interference and near-zero bioavailability. Second, the piperine in most products is not an inert helper: it inhibits CYP3A4 and P-glycoprotein, so a curcumin supplement can raise the levels of unrelated prescription medicines.",
+  "references": [
+    { "title": "Efficacy and safety of curcumin therapy for knee osteoarthritis: a Bayesian network meta-analysis (Journal of Ethnopharmacology)", "url": "https://pubmed.ncbi.nlm.nih.gov/38036015/", "type": "meta_analysis" },
+    { "title": "Efficacy and Safety of Curcumin and Curcuma longa Extract in the Treatment of Arthritis: a systematic review (Frontiers in Immunology)", "url": "https://pubmed.ncbi.nlm.nih.gov/35935936/", "type": "systematic_review" },
+    { "title": "Curcumin — PubChem Compound Summary (CID 969516)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/969516", "type": "database" }
+  ],
+  "confidence": "medium",
+  "tags": ["polyphenol", "anti-inflammatory", "osteoarthritis", "poor-bioavailability", "pains-compound", "piperine", "antiplatelet", "hepatotoxicity"],
+  "lastVerified": "2026-08-11"
+}

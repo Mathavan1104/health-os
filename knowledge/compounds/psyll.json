@@ -1,0 +1,63 @@
+{
+  "id": "psyll",
+  "name": "Psyllium husk",
+  "aliases": ["ispaghula", "Plantago ovata husk", "Metamucil"],
+  "libraryRef": "psyll",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A structural plant polysaccharide — a heterogeneous arabinoxylan gel-forming fibre from the seed husk of Plantago ovata, not a single chemical entity, so no PubChem CID applies. It is characterised by gel-forming capacity, viscosity and fermentability rather than by a molecular formula."
+  },
+  "class": "Soluble gel-forming, non-fermented dietary fibre (arabinoxylan)",
+  "status": "otc",
+  "researchStatus": "Among the best-evidenced supplements in this entire library, and unusual in carrying an authorised health claim for cholesterol lowering. Meta-analyses support effects on LDL cholesterol, glycaemic control and both constipation and diarrhoea, with a mechanism that is straightforwardly physical rather than pharmacological.",
+  "mechanism": "Physical, not pharmacological — which is why it is so reliable and so free of drug-like risks. Psyllium forms a viscous gel in water and, critically, is LARGELY NON-FERMENTED by colonic bacteria, unlike inulin, FOS or beta-glucan. That distinction explains almost everything about it: the gel survives intact through the colon, so it retains water and normalises stool form in BOTH directions — bulking and softening in constipation, firming by absorbing excess water in diarrhoea — and it does so without producing the gas and bloating that fermentable fibres cause. The same viscosity slows gastric emptying and nutrient absorption (blunting glucose excursions) and binds bile acids, forcing hepatic cholesterol into new bile acid synthesis and lowering LDL.",
+  "targets": { "primary": ["Intestinal lumen viscosity (physical)", "Bile acid binding and excretion"], "secondary": ["Gastric emptying rate", "Glucose absorption kinetics"] },
+  "receptors": [],
+  "pathways": ["Bile acid enterohepatic circulation", "Cholesterol biosynthesis (upregulated in response to bile acid loss)", "Postprandial glucose handling"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Gut — small intestine and colon", "Liver (bile acid and cholesterol handling)"],
+  "biomarkers": ["LDL cholesterol", "Total cholesterol", "HbA1c and postprandial glucose", "Stool form (Bristol scale) and frequency"],
+  "diseases": ["Constipation", "Diarrhoea and irritable bowel syndrome", "Hypercholesterolaemia", "Type 2 diabetes (glycaemic adjunct)"],
+  "effects": {
+    "expected": ["Reduced LDL and total cholesterol — dose-dependent and reproducible", "Improved glycaemic control, with effect size proportional to how poor control was at baseline", "Normalised stool form in both constipation and diarrhoea", "Increased satiety"],
+    "sideEffects": ["Bloating and gas — notably LESS than fermentable fibres, because it is not fermented", "Abdominal fullness", "OESOPHAGEAL OR INTESTINAL OBSTRUCTION if taken with insufficient fluid", "Rare allergic reactions, including occupational sensitisation"]
+  },
+  "contraindications": ["Bowel obstruction or suspected obstruction", "Oesophageal stricture or difficulty swallowing", "Faecal impaction", "Known psyllium allergy"],
+  "interactions": [
+    "IT DELAYS OR REDUCES ABSORPTION OF ESSENTIALLY EVERY ORAL MEDICATION TAKEN WITH IT, AND THIS IS THE ONLY INTERACTION THAT REALLY MATTERS. A viscous gel in the gut lumen is a physical barrier — it does not care what the drug is. Levothyroxine, carbamazepine, lithium, digoxin, warfarin, metformin and others are all affected, and the failure mode is UNDERTREATMENT of that drug, which is easily misread as the drug not working.",
+    "The mitigation is timing, not avoidance: separate other oral medications and supplements by several hours. Given this app already flags chelation-based timing conflicts for magnesium and iron, psyllium belongs in the same mental category — a scheduling constraint rather than a contraindication.",
+    "Antidiabetic agents and insulin: the glucose-lowering effect is additive and genuine, so doses may need review rather than the combination being avoided.",
+    "Lipid-lowering drugs: additive LDL reduction, which is a deliberate and useful combination.",
+    "Fat-soluble vitamins and minerals: absorption may be modestly reduced with high chronic intake.",
+    "FLUID IS NOT OPTIONAL. Taken with too little water it can swell and obstruct the oesophagus or bowel — the one genuine acute hazard of this compound."
+  ],
+  "evidence": {
+    "human": "Meta-analyses of randomised trials support LDL and total cholesterol reduction, and glycaemic improvement proportional to baseline loss of control. Its dual action on stool form in both constipation and diarrhoea is well characterised and follows directly from its gel-forming, non-fermented properties. The cholesterol effect is sufficiently established to underpin an authorised health claim.",
+    "animal": "Not the primary evidence base; the mechanism is physical and the human evidence is extensive.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not applicable — it is not absorbed. It transits the gut and is excreted, acting entirely within the lumen.",
+    "bioavailability": "Zero by design. There is no systemic exposure, which is precisely why it has no systemic toxicity and why its interactions are all absorption-timing effects rather than pharmacokinetic ones.",
+    "metabolism": "Largely resistant to colonic fermentation — the property that distinguishes it from inulin, FOS and beta-glucan and gives it a much better gas and bloating profile.",
+    "elimination": "Faecal, essentially intact."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use roughly 5-15 g/day of husk, often split across doses. Cholesterol trials generally sit at the higher end; stool-form benefits appear at lower intakes.",
+    "notes": "TAKE WITH A FULL GLASS OF WATER, EVERY TIME — this is a safety requirement, not a suggestion, because the gel can obstruct if underhydrated. Start low and increase over a week or two to let the gut adapt. Separate from all other oral medication and supplements by several hours. Consistency matters more than dose for stool regularity."
+  },
+  "unknowns": [
+    "Optimal dose for cardiovascular outcomes as opposed to LDL numbers is not established.",
+    "Long-term effects on micronutrient status at high chronic intake are not well characterised.",
+    "How much the gut microbiome adapts over years of use is largely unstudied, given the fibre is mostly non-fermented."
+  ],
+  "safetyNotes": "Unusually favourable for this library: a physical, non-absorbed agent with a large randomised evidence base and no systemic toxicity. Two rules make it safe and effective. Always take it with plenty of fluid — obstruction from underhydrated psyllium is the one real acute hazard. And separate it in time from every other oral medication, because a viscous gel blocks absorption indiscriminately, and the resulting harm shows up as the OTHER drug silently underperforming.",
+  "references": [
+    { "title": "Psyllium fiber improves glycemic control proportional to loss of glycemic control: a meta-analysis of randomized controlled trials (American Journal of Clinical Nutrition)", "url": "https://pubmed.ncbi.nlm.nih.gov/26561625/", "type": "meta_analysis" },
+    { "title": "Psyllium is a natural nonfermented gel-forming fiber that is effective for weight loss and metabolic health (Journal of the American Association of Nurse Practitioners)", "url": "https://pubmed.ncbi.nlm.nih.gov/37163454/", "type": "review" }
+  ],
+  "confidence": "high",
+  "tags": ["fibre", "gut", "non-fermented", "cholesterol", "glycaemic-control", "supplement-timing", "absorption-barrier", "hydration-required"],
+  "lastVerified": "2026-08-11"
+}

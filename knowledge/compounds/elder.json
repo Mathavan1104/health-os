@@ -1,0 +1,67 @@
+{
+  "id": "elder",
+  "name": "Elderberry",
+  "aliases": ["Sambucus nigra", "black elder", "sambucus", "Sambucol"],
+  "libraryRef": "elder",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A fruit extract rather than a single chemical entity, so no single PubChem CID applies. Products are characterised by anthocyanin content — principally cyanidin-3-glucoside and cyanidin-3-sambubioside, each with its own CID — but no single anthocyanin represents the extract, and commercial preparations differ widely in concentration and standardisation."
+  },
+  "class": "Anthocyanin-rich fruit extract (Adoxaceae); immune and antiviral adjunct",
+  "status": "otc",
+  "researchStatus": "Meta-analysis of randomised trials supports reduced duration and severity of upper respiratory symptoms when started at symptom onset. The evidence base is genuinely modest — few trials, small samples, several using one commercial preparation — and a widely circulated safety concern about cytokine effects in severe respiratory illness remains theoretical rather than demonstrated.",
+  "mechanism": "Not fully established. The two proposed accounts are direct antiviral activity — anthocyanins and other constituents binding viral glycoproteins and interfering with host cell entry, shown mainly in vitro against influenza — and immunomodulation, with increased inflammatory cytokine production reported in cell studies. Those two accounts sit in tension, and the tension is the reason the safety debate exists: a compound that both hinders viral entry AND raises cytokine output would be helpful early and potentially unhelpful in a hyperinflammatory phase. Neither the benefit mechanism nor the harm mechanism is established in humans.",
+  "targets": { "primary": ["Viral entry / haemagglutinin binding (in vitro)"], "secondary": ["Cytokine production (reported in vitro)", "Antioxidant activity via anthocyanins"] },
+  "receptors": [],
+  "pathways": ["Innate immune signalling", "Cytokine production", "Antioxidant defence"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Upper respiratory tract", "Immune system", "Gut (site of cyanogenic glycoside risk in raw material)"],
+  "biomarkers": ["Symptom duration and severity scores", "Inflammatory cytokines (research setting)"],
+  "diseases": ["Upper respiratory tract infection", "Influenza-like illness"],
+  "effects": {
+    "expected": ["Reduced duration and severity of upper respiratory symptoms when started at onset — the only reasonably evidenced use", "No established prophylactic benefit from year-round dosing"],
+    "sideEffects": ["Generally well tolerated in properly prepared commercial products", "Gastrointestinal upset", "SEVERE nausea, vomiting and cyanide-related toxicity from RAW or improperly prepared berries, leaves, bark or stems"]
+  },
+  "contraindications": [
+    "Raw or unprocessed elderberry, leaves, bark and stems — these contain cyanogenic glycosides and have caused documented poisoning outbreaks",
+    "Autoimmune disease and immunosuppressant therapy warrant caution given immunostimulant activity",
+    "Not established as safe in pregnancy"
+  ],
+  "interactions": [
+    "IMMUNOSUPPRESSANTS ARE THE INTERACTION THAT MATTERS. Elderberry's proposed immunostimulant activity is pharmacologically opposed to immunosuppressive therapy, which is directly relevant to transplant recipients and to anyone on treatment for autoimmune disease. The mechanism is not firmly established, but the direction of the concern is coherent enough to avoid the combination without medical advice.",
+    "Diuretics: elderberry has mild diuretic activity, which may be additive.",
+    "Antidiabetic agents: possible additive glucose lowering has been reported.",
+    "THE CYTOKINE CONCERN IS THEORETICAL AND SHOULD BE LABELLED AS SUCH. Widely circulated warnings that elderberry could worsen a cytokine storm in severe respiratory illness rest on in-vitro cytokine data, not on human evidence of harm. It is a plausible mechanistic worry, not a demonstrated one — and treating it as established is as much a misrepresentation as ignoring it.",
+    "No significant CYP-mediated interactions are established."
+  ],
+  "evidence": {
+    "human": "A meta-analysis of randomised placebo-controlled trials supports reduced upper respiratory symptom duration when supplementation begins at symptom onset. Individual randomised trials in influenza report shortened symptom duration; a later emergency-department trial in influenza did not replicate the benefit, which is a genuine inconsistency in the literature rather than a footnote. Total trial numbers and sample sizes remain small.",
+    "animal": "In-vitro and animal work supports antiviral activity against influenza and immunomodulatory effects; this is where both the benefit and the safety hypotheses originate.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Anthocyanins are rapidly absorbed and rapidly cleared, with short plasma residence.",
+    "bioavailability": "Anthocyanin bioavailability is low, and much of the material reaches the colon where it is metabolised by gut bacteria to phenolic acids — so the compounds circulating after a dose are largely microbial metabolites rather than the anthocyanins on the label.",
+    "metabolism": "Extensive glucuronidation and sulfation, plus substantial colonic microbial metabolism.",
+    "elimination": "Renal and faecal, largely as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials commonly use standardised syrup or extract preparations dosed several times daily for a short course at symptom onset, typically continued for a few days to about two weeks.",
+    "notes": "Start at symptom onset — the evidence is for treatment, not prevention, and this app's immune protocol is deliberately framed as short-course rather than year-round. Only ever use properly prepared commercial products: raw berries, leaves, bark and stems contain cyanogenic glycosides and have caused poisoning outbreaks. Cooking or commercial processing removes this."
+  },
+  "unknowns": [
+    "Whether the benefit is antiviral, immunomodulatory or largely placebo is not resolved, and trials conflict.",
+    "Whether the in-vitro cytokine findings translate into any real risk during severe respiratory illness is unknown in either direction.",
+    "Optimal dose, preparation and standardisation are not established.",
+    "Whether results transfer between commercial preparations is unclear, given several trials used one specific product."
+  ],
+  "safetyNotes": "Safe as a properly prepared commercial product, and the realistic claim is narrow: started at symptom onset, it may modestly shorten an upper respiratory illness. Two genuine cautions. Raw or home-prepared elderberry material is toxic — cyanogenic glycosides have caused documented poisoning. And the immunostimulant activity is a real reason for people on immunosuppressants to avoid it. The cytokine-storm warning circulating online is a theoretical extrapolation from cell studies, and this record labels it as such rather than repeating it as fact.",
+  "references": [
+    { "title": "Black elderberry (Sambucus nigra) supplementation effectively treats upper respiratory symptoms: a meta-analysis of randomized, controlled clinical trials (Complementary Therapies in Medicine)", "url": "https://pubmed.ncbi.nlm.nih.gov/30670267/", "type": "meta_analysis" },
+    { "title": "Elderberry Extract Outpatient Influenza Treatment for Emergency Room Patients: a randomized trial (Journal of General Internal Medicine)", "url": "https://pubmed.ncbi.nlm.nih.gov/32929634/", "type": "rct" }
+  ],
+  "confidence": "medium",
+  "tags": ["botanical", "anthocyanin", "antiviral", "immune", "short-course", "cyanogenic-glycoside-risk", "immunosuppressant-caution"],
+  "lastVerified": "2026-08-11"
+}
