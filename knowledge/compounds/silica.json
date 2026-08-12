@@ -1,0 +1,146 @@
+{
+  "id": "silica",
+  "name": "Silicon",
+  "aliases": [
+    "orthosilicic acid",
+    "silicic acid",
+    "choline-stabilised orthosilicic acid (ch-OSA)",
+    "monomethylsilanetriol (MMST)",
+    "colloidal silica",
+    "silicon dioxide",
+    "bamboo extract",
+    "horsetail extract"
+  ],
+  "libraryRef": "silica",
+  "identifiers": {
+    "pubchemCID": 14942,
+    "molecularFormula": "H4O4Si",
+    "molecularWeight": "96.11",
+    "smiles": "O[Si](O)(O)O",
+    "inchiKey": "RMAQACBXLXPBSY-UHFFFAOYSA-N",
+    "iupacName": "silicic acid",
+    "source": "PubChem PUG REST (orthosilicic acid — the monomeric species that is actually absorbed from the gut. Most products sold as 'silica', 'silicon dioxide' or 'bamboo extract' are polymerised or particulate silica, a different chemical species with its own CID and far lower absorption, so this CID describes the absorbable form rather than the contents of a typical capsule.)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Ultratrace element; supplemented either as monomeric orthosilicic acid or as polymerised/particulate silica",
+  "status": "otc",
+  "researchStatus": "Silicon has a plausible but unproven role in connective tissue and bone. There is NO established human deficiency syndrome, no recognised deficiency state to correct, and no formally set dietary requirement in most frameworks — the 2024 umbrella review below refers to a commonly cited intake figure of 25 mg/day, which is a reference point rather than a demonstrated requirement. The human trial base is a small number of small randomised trials, most of them using one proprietary form (choline-stabilised orthosilicic acid) and several with commercial involvement, reporting surrogate endpoints rather than fractures or clinical outcomes. This is a modest, low-stakes supplement and this record is deliberately sized to match. The nearest comparison in this library is [[boron]]: another trace element with a mechanistically appealing bone story and a thin human evidence base.",
+  "mechanism": "THE MECHANISM IS INFERRED FROM ANIMAL AND IN VITRO WORK RATHER THAN DEMONSTRATED IN HUMANS, and that should be read into every claim below. Silicon is absorbed only as orthosilicic acid, Si(OH)4, a small uncharged monomer; polymerised silica must first depolymerise in the gut to be taken up at all. Once absorbed it is proposed to participate in the early stages of bone matrix formation and in the synthesis and crosslinking of collagen and glycosaminoglycans in connective tissue — the animal observation that ch-OSA raised dermal hydroxyproline is the usual mechanistic anchor. No silicon-specific receptor, transporter or enzyme requirement has been identified in humans, which is precisely why no deficiency syndrome has ever been defined. Note that the established cofactor for collagen hydroxylation is ascorbate, not silicon — see [[vitc]].",
+  "targets": {
+    "primary": ["Bone matrix formation (proposed)", "Collagen synthesis and crosslinking (proposed)"],
+    "secondary": ["Glycosaminoglycan synthesis in connective tissue", "Hydroxyproline content of dermal connective tissue (animal observation)"]
+  },
+  "receptors": [],
+  "pathways": ["Collagen type I formation", "Bone mineralisation and matrix deposition", "Connective tissue turnover"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone", "Skin", "Hair and nails", "Connective tissue", "Kidney (the route of elimination)"],
+  "biomarkers": [
+    "Serum silicon — rises measurably with supplementation but has no established reference range for adequacy",
+    "Urinary silicon excretion — the standard measure of absorption in the kinetic studies",
+    "PINP (type I collagen formation marker) — the only marker that reached significance in the osteopenia trial",
+    "CTX-I (bone resorption marker)",
+    "Bone mineral density by DEXA"
+  ],
+  "diseases": ["Osteopenia and osteoporosis (studied only as an add-on, never alone)", "Photodamaged skin", "Brittle hair and nails"],
+  "effects": {
+    "expected": [
+      "A measurable rise in serum silicon, which confirms absorption and nothing more",
+      "In one 12-month randomised trial in osteopenic women, an increase in the bone collagen formation marker PINP when added to calcium and vitamin D3 — with no significant change in lumbar spine BMD and no clear dose response",
+      "In two small randomised trials in women, improvements in skin surface and mechanical measures and in self-rated hair and nail brittleness over 20 weeks",
+      "No demonstrated effect on fractures, and no trial has tested silicon alone against placebo for a hard clinical endpoint"
+    ],
+    "sideEffects": [
+      "Essentially none reported at supplemental doses; the osteopenia trial recorded no supplement-related adverse events and biochemistry stayed within normal range",
+      "Occasional mild gastrointestinal complaints, as with any mineral supplement"
+    ]
+  },
+  "contraindications": [
+    "No absolute contraindication identified at supplemental doses",
+    "Significant renal impairment warrants caution on general principles, since absorbed silicon is cleared renally and clearance is the only route out — this is precautionary reasoning, not a documented harm"
+  ],
+  "interactions": [
+    "THYROID: NO INTERACTION HAS BEEN DEMONSTRATED, AND THE ABSENCE IS THE FINDING. PubMed searches for silicon supplementation and thyroid function, and for silicon dioxide as an excipient affecting levothyroxine absorption, returned no indexed studies in this session. Silicon has no known role in thyroid hormone synthesis, unlike iodine ([[iodine]]) or selenium ([[selen]]). The only sensible handling is the generic one applied to every mineral in this library: take it well away from [[levo]] or [[liothy]], several hours at minimum, because levothyroxine absorption is disturbed by mineral loads generally and a stable replacement dose is not worth risking for a supplement this marginal. Note separately that silicon dioxide is a routine tablet excipient, including in levothyroxine products — that exposure is unavoidable, is not what a silicon supplement adds, and has no evidence of interfering with absorption.",
+    "CALCIUM AND VITAMIN D ARE THE BACKGROUND, NOT THE COMPARATOR. The single bone trial gave every arm 1000 mg calcium and 20 mcg vitamin D3 and randomised ch-OSA on top, so its result is 'silicon adds something to an adequate calcium/D regimen', not 'silicon builds bone'. If [[calcium]] and [[vitd]] are not already adequate, silicon is the wrong thing to be adding.",
+    "COLLAGEN SUPPLEMENTS overlap with silicon in rationale rather than in mechanism — see [[collag]]. Both are sold for skin, hair and connective tissue, both rest on collagen-related reasoning, and neither has strong human outcome data. Taking both does not compound a demonstrated effect; the actually-established requirement for collagen hydroxylation is vitamin C ([[vitc]]).",
+    "MAGNESIUM TRISILICATE ANTACIDS are technically a large silicon source but a poor one: absorption from them was about 4%, and antacids are independently a classic disruptor of levothyroxine absorption. Do not treat an antacid as a silicon supplement.",
+    "DIET DOMINATES THE DOSE. Absorption from alcohol-free beer was measured at around 64% and from green beans around 44%, against 17% for ch-OSA and 1% for colloidal silica. A person eating plants and grains is already absorbing more silicon than a small capsule delivers, which caps how much a supplement can plausibly change."
+  ],
+  "evidence": {
+    "human": "Small randomised placebo-controlled trials exist and are the top of the evidence base, but they are small, surrogate-endpoint, and concentrated on one proprietary form. The largest is a 12-month trial in 136 completers with spine T-score < -1.5, in which ch-OSA at 3, 6 or 12 mg Si/day added to calcium plus vitamin D3 significantly raised PINP at the 6 and 12 mg doses without a clear dose response, left lumbar spine BMD unchanged, and reached significance at the femoral neck only in a post-hoc subgroup. Two dermatological trials (n=50 and similar, 10 mg Si/day, 20 weeks) reported improvements in skin surface and mechanical parameters and in hair and nail brittleness; the 2005 skin trial carries a published erratum for a dosage error in the article text, which is worth knowing before quoting its numbers. Observationally, dietary silicon intake was positively associated with bone mineral density in men and premenopausal women in the Framingham Offspring cohort — an association, in a nutrient whose intake tracks whole-food and beer consumption, so confounding is the obvious alternative explanation. No fracture outcomes, no deficiency syndrome, no trial of silicon alone against placebo for a clinical endpoint.",
+    "animal": "This is where most of the literature lives, and it does not translate cleanly. A 2024 umbrella review that deliberately EXCLUDED human subjects found silicon consistently influenced bone and mineral metabolism in animals at around 139 mg Si/kg body weight/day, and stated that this is likely unfeasible to attain in humans. In other words, the dose at which the animal effect is reliable is roughly three orders of magnitude above what a human supplement supplies. Earlier work in ovariectomised rats reported partial prevention of long-term femoral bone loss with ch-OSA.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short. Serum silicon peaks within roughly 0.5-4 hours depending on the form and returns toward baseline as it is excreted; there is no meaningful storage pool being loaded.",
+    "bioavailability": "THE FORM DECIDES ALMOST EVERYTHING. In a single controlled comparison of eight sources, absorption measured by urinary excretion was about 64% for monomethylsilanetriol and alcohol-free beer, 44% for green beans, 43% for an orthosilicic acid solution, 17% for choline-stabilised orthosilicic acid, 4% for bananas and for magnesium trisilicate antacid, and 1% for colloidal silica. The ordering follows chemistry rather than marketing: monomeric silicates are absorbed readily, and particulate silicates get worse as polymerisation increases.",
+    "metabolism": "Not metabolised in any conventional sense — orthosilicic acid is absorbed and excreted as such.",
+    "elimination": "Renal, which is why urinary silicon is used to quantify absorption."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Human trials used 3, 6 and 12 mg Si/day as ch-OSA over 12 months for bone markers, and 10 mg Si/day as ch-OSA over 20 weeks for skin, hair and nails. The 2024 umbrella review cites a current human silicon intake reference figure of 25 mg/day. The library entry's 5-20 mg daily sits inside the studied range.",
+    "notes": "READ THE FORM ON THE LABEL BEFORE READING THE DOSE. The trials that exist used choline-stabilised orthosilicic acid, and a bamboo or horsetail extract capsule is not the same product — those supply largely polymerised silica, and the measured absorption of colloidal silica was 1% against 17% for ch-OSA. A 'mg of silicon' on two different labels can therefore differ enormously in what actually reaches the blood, so trial results do not transfer between forms. Note also the counterintuitive detail in the absorption data: plain orthosilicic acid solution was absorbed better (43%) than the choline-stabilised version (17%), so ch-OSA is the best-studied form rather than the best-absorbed one. Take it away from levothyroxine as a matter of routine, and do not expect a measurable outcome — this is a low-yield addition, not a corrective."
+  },
+  "unknowns": [
+    "Whether silicon is essential for humans at all is unresolved; no deficiency syndrome, no defined requirement, no identified silicon-dependent enzyme.",
+    "Whether the PINP signal in the osteopenia trial reflects anything that would show up as fewer fractures is untested, and the absent dose response weakens the inference.",
+    "Whether any of the ch-OSA results transfer to bamboo extract, horsetail or silicon dioxide products has never been tested — this is the single biggest practical gap.",
+    "The Framingham association could plausibly be confounded by overall diet quality, since silicon intake tracks whole grains, vegetables and beer.",
+    "The brief for this record suggested ch-OSA is the absorbable species; the measured data are more specific than that — ch-OSA is well absorbed relative to particulate silica but less well absorbed than plain orthosilicic acid or monomethylsilanetriol, so 'the form most trials used' and 'the form best absorbed' are not the same answer.",
+    "Several of the human trials share authors with, or were supported by, the developers of the proprietary ch-OSA form, which is worth weighing against their small effect sizes."
+  ],
+  "safetyNotes": "SILICOSIS IS ABOUT INHALED CRYSTALLINE SILICA DUST AND HAS NOTHING TO DO WITH ORAL SILICON — that conflation is the most common error made about this element, and the occupational lung literature should not be read across to a capsule. Oral silicon at supplemental doses is genuinely unremarkable: the 12-month bone trial recorded no supplement-related adverse events with biochemistry staying in range, and there is no manufactured warning to give here. Silicon dioxide is also a ubiquitous food and tablet excipient, so background exposure is already routine. The honest risk framing is not toxicity but futility — the plausible upside is small, the evidence is thin, and the money is better spent on the things with actual outcome data. If there is a caution worth keeping, it is renal: absorbed silicon leaves only through the kidney, so significant renal impairment is a reason for restraint on principle.",
+  "references": [
+    {
+      "title": "Silicon Supplementation for Bone Health: An Umbrella Review Attempting to Translate from Animals to Humans (Nutrients)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38337624/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Choline-stabilized orthosilicic acid supplementation as an adjunct to calcium/vitamin D3 stimulates markers of bone formation in osteopenic females: a randomized, placebo-controlled trial (BMC Musculoskeletal Disorders)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18547426/",
+      "type": "rct"
+    },
+    {
+      "title": "The comparative absorption of silicon from different foods and food supplements (British Journal of Nutrition)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19356271/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Effect of oral intake of choline-stabilized orthosilicic acid on skin, nails and hair in women with photodamaged skin (Archives of Dermatological Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16205932/",
+      "type": "rct"
+    },
+    {
+      "title": "Effect of oral intake of choline-stabilized orthosilicic acid on hair tensile strength and morphology in women with fine hair (Archives of Dermatological Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17960402/",
+      "type": "rct"
+    },
+    {
+      "title": "Dietary silicon intake is positively associated with bone mineral density in men and premenopausal women of the Framingham Offspring cohort (Journal of Bone and Mineral Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14969400/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Orthosilicic acid — PubChem Compound Summary (CID 14942)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14942",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "mineral",
+    "ultratrace-element",
+    "bone",
+    "collagen",
+    "connective-tissue",
+    "form-comparison",
+    "bioavailability",
+    "ch-osa",
+    "orthosilicic-acid",
+    "no-deficiency-syndrome",
+    "low-stakes",
+    "silicosis-is-inhaled-not-oral"
+  ],
+  "lastVerified": "2026-08-12"
+}

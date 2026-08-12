@@ -1,0 +1,172 @@
+{
+  "id": "chrom",
+  "name": "Chromium picolinate",
+  "aliases": [
+    "chromium(III) picolinate",
+    "chromium(III) tris(picolinate)",
+    "CrPic",
+    "Chromax",
+    "CAS 14639-25-9"
+  ],
+  "libraryRef": "chrom",
+  "identifiers": {
+    "pubchemCID": 151932,
+    "molecularFormula": "C18H12CrN3O6",
+    "molecularWeight": "418.3",
+    "smiles": "C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].[Cr+3]",
+    "inchiKey": "CBDQOLKNTOMMTL-UHFFFAOYSA-K",
+    "iupacName": "chromium(3+);tris(pyridine-2-carboxylate)",
+    "source": "PubChem PUG REST (the 1:3 trivalent chromium / picolinic acid chelate that is actually sold as a supplement, not elemental chromium and not the inorganic chloride or nicotinate salts — the ligand matters here because it carries its own separate safety literature)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Trivalent chromium chelate; nutritional supplement marketed for glucose handling and body composition",
+  "status": "otc",
+  "researchStatus": "Widely sold and extensively trialled, and the trials have largely not delivered. A Cochrane review of chromium picolinate in overweight and obese adults concluded there is no reliable evidence on which to base decisions about its efficacy or safety. Meta-analyses of glycaemic endpoints disagree with each other. More striking, and underappreciated: chromium's status as an essential nutrient is itself disputed. The European Food Safety Authority has set no reference values for chromium, the Nordic Nutrition Recommendations carried no recommendation in 2012, and the 2023 scoping review commissioned for the current NNR concluded that no strong evidence justifies a recommendation for chromium intake at all. Human deficiency is essentially confined to long-term parenteral nutrition, and there is still no validated way to measure chromium status.",
+  "mechanism": "THE MECHANISM IS PROPOSED RATHER THAN DEMONSTRATED IN HUMANS, WHICH IS THE ROOT OF THE EVIDENCE PROBLEM. Trivalent chromium is hypothesised to be incorporated into a low-molecular-weight oligopeptide, chromodulin, which on binding chromium is proposed to amplify insulin receptor tyrosine kinase activity and so potentiate downstream insulin signalling. This is a coherent biochemical story and it is what every supplement label is implicitly citing, but it has never been tied to a measured clinical effect of reliable size in humans, and the absence of a validated status biomarker means there is no way to show that a supplemented person moved from an insufficient state to a sufficient one. The picolinate ligand is not inert packaging: it is a chelator chosen to improve absorption of an otherwise poorly absorbed metal, and it is the picolinate complex specifically, not chromium as an element, that the in-vitro genotoxicity work below concerns.",
+  "targets": {
+    "primary": [
+      "Insulin receptor tyrosine kinase (proposed potentiation via chromodulin)"
+    ],
+    "secondary": [
+      "Chromodulin / low-molecular-weight chromium-binding substance",
+      "Transferrin (the proposed transport route for absorbed Cr(III), which is also why iron competition is raised)"
+    ]
+  },
+  "receptors": ["Insulin receptor (indirect, proposed)"],
+  "pathways": [
+    "Insulin receptor signalling / IRS-PI3K-Akt (theoretical amplification)",
+    "Glucose uptake and GLUT4 trafficking (theoretical)",
+    "Carbohydrate and lipid metabolism"
+  ],
+  "neurotransmitters": [],
+  "hormones": ["Insulin", "Thyroxine (T4) — via an absorption interaction, not an endocrine one"],
+  "organs": ["Skeletal muscle", "Liver", "Adipose tissue", "Kidney (route of elimination)", "Small intestine (site of the levothyroxine interaction)"],
+  "biomarkers": [
+    "Fasting glucose",
+    "HbA1c",
+    "Fasting insulin / HOMA-IR",
+    "TSH and free T4 — worth rechecking if chromium is started, stopped or re-timed while on thyroid hormone replacement",
+    "Serum or urinary chromium is NOT a usable status marker: the 2023 Nordic review states plainly that methods for evaluating chromium status are lacking"
+  ],
+  "diseases": [
+    "Type 2 diabetes and impaired glucose tolerance (studied, results inconsistent)",
+    "Overweight and obesity (studied, no reliable evidence)",
+    "Atypical depression with carbohydrate craving (studied, primary endpoints negative)",
+    "Chromium deficiency in long-term parenteral nutrition (the only setting where human deficiency is well described)"
+  ],
+  "effects": {
+    "expected": [
+      "Small and inconsistent changes in glycaemic indices; a 2020 meta-analysis of 28 studies in type 2 diabetes reported pooled reductions in fasting glucose, insulin, HbA1c and HOMA-IR, but with heterogeneity of I-squared 99.8% for fasting glucose, which makes the pooled figure close to uninterpretable rather than reassuring",
+      "A 2002 meta-analysis of randomised trials found NO effect on glucose or insulin in non-diabetic subjects and judged the diabetic data inconclusive, with the single positive signal driven by one Chinese trial",
+      "Body weight: the Cochrane review pooled six trials (392 participants) and found a mean difference of -1.1 kg (95% CI -1.7 to -0.4) over 12-16 weeks, which the reviewers themselves described as of debatable clinical relevance and graded as low-quality evidence, with no dose gradient across 200, 400, 500 and 1000 mcg",
+      "Carbohydrate craving: the largest randomised trial (113 adults with atypical depression, 600 mcg/day elemental chromium) MISSED both primary endpoints. The craving findings that get quoted are secondary item-level and subgroup analyses within a negative trial, which is a weak basis for the claim as marketed"
+    ],
+    "sideEffects": [
+      "Generally well tolerated at supplement doses in the trials reviewed; the Cochrane review noted that only three of nine trials reported adverse events at all, with serious events in both chromium and placebo arms and low-quality evidence overall",
+      "Hypoglycaemia when combined with glucose-lowering drugs — the practically important adverse effect, and one of stacking rather than of the compound alone",
+      "Reduced levothyroxine absorption when taken together (see interactions)",
+      "Gastrointestinal upset reported anecdotally"
+    ]
+  },
+  "contraindications": [
+    "Renal impairment — chromium is cleared renally and there is no established safe supplemental dose when clearance is reduced. Treat this as a precaution rather than a documented harm; none of the sources in this record establish a threshold.",
+    "Not a substitute for glucose-lowering therapy in diagnosed diabetes; using it as one is the meaningful risk",
+    "Pregnancy and breastfeeding at supplemental (as opposed to dietary) doses, on the general grounds that no reference intake exists and no safety data were identified"
+  ],
+  "interactions": [
+    "READ THIS ONE FIRST GIVEN THIS PROFILE: CHROMIUM PICOLINATE MEASURABLY REDUCES LEVOTHYROXINE ABSORPTION. In a controlled crossover study in seven volunteers, co-administering chromium picolinate with 1 mg of levothyroxine significantly reduced the area under the serum thyroxine concentration curve over six hours, and the authors' explicit recommendation was that patients separate the two by several hours. This is a physical binding problem in the gut lumen, not a hormonal one, so it is entirely fixable by timing — but it is invisible without it, showing up only as a creeping TSH on a dose that used to be stable. It puts chromium in the same handling category as [[iron]], [[calcium]] and the other divalent minerals in this library: take thyroid hormone on an empty stomach and put the mineral several hours away. Applies to [[levo]] and, by the same lumenal mechanism, is worth assuming for [[liothy]] even though liothyronine was not the drug tested.",
+    "STACKED HYPOGLYCAEMIA IS THE LIVE RISK IN THIS APP. Insulin and sulfonylureas lower glucose by mechanisms that do not compete with chromium's proposed one, so any real effect adds on top of them rather than overlapping. The same logic applies to the other glucose-lowering supplements in this library — [[berber]], which has genuinely substantial glycaemic effects, and [[ala]] — and the risk of a three- or four-way stack is not that any single agent is potent but that the combined drop is unmonitored. If you take insulin or a sulfonylurea, this is a glucose-monitoring change, not a footnote.",
+    "IRON: absorbed Cr(III) is thought to be transported on transferrin, which is the basis for the concern that high-dose chromium and iron compete. The interaction is mechanistic and not well quantified in humans, so treat it as a reason to separate doses rather than as an established depletion risk. See [[iron]].",
+    "Antacids, proton pump inhibitors and other agents that raise gastric pH plausibly reduce absorption of the chelate, as they do for other supplemental minerals; this is inference from mineral pharmacology rather than a chromium-specific finding. See [[ppi]].",
+    "NSAIDs have been suggested to increase chromium absorption. Mechanistic and not something to rely on in either direction. See [[nsaid]].",
+    "No interaction with thyroid hormone SYNTHESIS is implied here — unlike [[iodine]] or [[selen]], chromium has no role in the thyroid axis itself. The entire thyroid relevance is the absorption timing above, which is precisely why it gets overlooked."
+  ],
+  "evidence": {
+    "human": "Substantial randomised literature that mostly fails to converge. Glycaemia: a 2002 meta-analysis of RCTs found no effect on glucose or insulin in non-diabetic people and called the diabetic data inconclusive; a 2020 systematic review and meta-analysis of 28 studies in type 2 diabetes reported statistically significant pooled reductions in fasting glucose, insulin, HbA1c and HOMA-IR, but with I-squared of 99.8% for fasting glucose and 89.9% for HOMA-IR — heterogeneity at that level means the trials are not measuring the same thing and the pooled estimate should not be read as an expected effect. Body composition: the Cochrane review of chromium picolinate in overweight and obese adults found a -1.1 kg difference of debatable clinical relevance on low-quality evidence, no dose-response, and concluded there is no reliable evidence to inform decisions about efficacy or safety. Cravings: the largest RCT was negative on both primary endpoints. Nutritionally, the 2023 Nordic scoping review notes that EFSA set no reference values, that chromium's essentiality is disputed, and that no strong evidence justifies a recommendation for intake.",
+    "animal": "Chromium picolinate given by intraperitoneal injection to mice up to 3 mg/kg produced no increase in micronucleated erythrocytes and no DNA damage in lymphocytes or hepatocytes. Rodent and cell work also underpins the chromodulin hypothesis, but it has not translated into a reliable human effect.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established for the supplement in a form worth quoting; no reliable human half-life figure was found in the sources used for this record, and the absence of a validated status marker means kinetics are poorly pinned down generally.",
+    "bioavailability": "Absorption of trivalent chromium is low. The picolinate chelate is used specifically because chelation is expected to improve uptake relative to inorganic chromium salts; controlled human comparative bioavailability data were not identified for this record, so treat the superiority claim as a formulation rationale rather than a demonstrated fact.",
+    "metabolism": "Not extensively metabolised as such; Cr(III) is thought to be transported bound to transferrin. Note that supplements and diet supply TRIVALENT chromium — hexavalent chromium, the established carcinogen, is an occupational inhalation and contaminated-water exposure, not what is in a capsule, and conflating the two is a common error in both directions.",
+    "elimination": "Predominantly urinary, which is why reduced renal clearance is the relevant precaution."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials pooled by Cochrane used 200, 400, 500 and 1000 mcg of chromium picolinate, with no dose gradient detectable across that range. The atypical-depression RCT used 600 mcg/day of elemental chromium supplied as chromium picolinate. This matches the 200-1,000 mcg/day range in the personal-stack entry. There is no official reference intake to anchor against: EFSA has set no reference values and the Nordic Nutrition Recommendations give none, and the 2023 review notes that intakes of this magnitude cannot be reached by diet at all.",
+    "notes": "TIMING IS THE ONLY PART OF THIS ENTRY THAT IS UNAMBIGUOUSLY ACTIONABLE. Take it several hours away from levothyroxine — practically, thyroid hormone on waking and chromium with an evening meal. Beyond that: because no dose-response was demonstrable across a five-fold range, going higher has no support, and because the pooled effects are small and heterogeneous, this is a supplement to trial against your own fasting glucose and HbA1c rather than to take on faith. If those markers do not move over a few months, the honest conclusion is that it is not doing anything for you. If you take insulin or a sulfonylurea, or stack it with [[berber]] or [[ala]], monitor glucose rather than assuming the additions are trivial."
+  },
+  "unknowns": [
+    "Whether chromium is an essential nutrient for humans at all is genuinely disputed; deficiency outside long-term parenteral nutrition is not well described, and no authority in the sources here sets a reference intake.",
+    "There is no validated biomarker of chromium status, which means no trial can confirm it enrolled deficient people — a plausible explanation for why results scatter so badly, and an unfalsifiable one.",
+    "Whether the chromodulin/insulin-receptor mechanism operates at nutritionally or supplementally achievable concentrations in humans is not established.",
+    "The extreme heterogeneity in the positive glycaemic meta-analysis is unexplained; it is not clear whether a real effect exists in some subgroup or whether the pooled result reflects trial quality and publication bias.",
+    "The clinical significance of the in-vitro picolinate genotoxicity findings at chronic human supplement doses is unresolved in both directions.",
+    "The levothyroxine interaction was characterised acutely in seven volunteers; the magnitude of the effect on steady-state TSH during chronic co-administration was not established by that study."
+  ],
+  "safetyNotes": "Two separate safety threads, and they should not be blurred together. First, the practical one: additive glucose lowering with insulin, sulfonylureas, [[berber]] and [[ala]], plus the levothyroxine absorption interaction, which for a thyroidectomy or post-RAI profile is the single most consequential line in this record — an unexplained TSH drift on a stable levothyroxine dose is much more likely to come from a badly timed mineral than from anything glandular, because there is no gland left to blame. Second, the picolinate ligand itself: chromium(III) tris(picolinate) is mutagenic at the HPRT locus in Chinese hamster ovary cells and cleaves DNA in cell-free systems, which is CELL-LEVEL EVIDENCE and must be labelled as such. A later evaluation in mammalian cells found DNA damage only in human lymphocytes exposed to 500 micromolar in the absence of serum, and no genotoxic effect in mice in vivo or in any other condition tested, concluding that the effect appears only under non-physiological conditions. The honest reading is that the ligand carries a real in-vitro signal that has not been shown to matter in intact animals or people — neither a clean bill of health nor a reason for alarm. Given that the efficacy case is weak on its own terms, the sensible response to an unresolved cell-level question is not to worry about it but to ask whether the supplement is earning its place at all.",
+  "references": [
+    {
+      "title": "New medications which decrease levothyroxine absorption.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17725434/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Chromium picolinate supplementation for overweight or obese adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24293292/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Effects of chromium supplementation on glycemic control in patients with type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32730903/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Glucose and insulin responses to dietary chromium supplements: a meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12081828/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Chromium - a scoping review for Nordic Nutrition Recommendations 2023.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38084146/",
+      "type": "review"
+    },
+    {
+      "title": "A double-blind, placebo-controlled, exploratory trial of chromium picolinate in atypical depression: effect on carbohydrate craving.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16184071/",
+      "type": "rct"
+    },
+    {
+      "title": "Chromium(III) tris(picolinate) is mutagenic at the hypoxanthine (guanine) phosphoribosyltransferase locus in Chinese hamster ovary cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11719098/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Evaluation of the potential genotoxicity of chromium picolinate in mammalian cells in vivo and in vitro.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17418471/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Chromium picolinate — PubChem Compound Summary (CID 151932)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/151932",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "chromium",
+    "trivalent-chromium",
+    "insulin-signalling",
+    "glycaemic-control",
+    "weak-inconsistent-evidence",
+    "levothyroxine-absorption",
+    "thyroid-dose-timing",
+    "stacked-hypoglycaemia",
+    "picolinate-ligand",
+    "cell-level-genotoxicity",
+    "essentiality-disputed",
+    "no-validated-status-marker"
+  ],
+  "lastVerified": "2026-08-12"
+}

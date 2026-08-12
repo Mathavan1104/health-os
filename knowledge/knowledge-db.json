@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-12",
-  "compoundCount": 98,
+  "compoundCount": 103,
   "compounds": [
     {
       "id": "agpc",
@@ -1451,6 +1451,183 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "boron",
+      "name": "Boron",
+      "aliases": [
+        "boric acid",
+        "sodium borate",
+        "borax",
+        "boron citrate",
+        "boron glycinate",
+        "calcium fructoborate"
+      ],
+      "libraryRef": "boron",
+      "identifiers": {
+        "pubchemCID": 7628,
+        "molecularFormula": "BH3O3",
+        "molecularWeight": "61.84",
+        "smiles": "B(O)(O)O",
+        "inchiKey": "KGBXLFKZBHKPEV-UHFFFAOYSA-N",
+        "iupacName": "boric acid",
+        "source": "PubChem PUG REST (boric acid — supplements are sold as sodium borate, boron citrate, boron glycinate or calcium fructoborate, but because of the high pKa of boric acid the toxicological literature reports that ingested inorganic borates exist in the body almost exclusively as non-dissociated boric acid, so this is the species that actually circulates regardless of which salt was swallowed)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Trace element (metalloid); supplemented as an inorganic borate or an organic boron complex",
+      "status": "otc",
+      "researchStatus": "BORON IS NOT ESTABLISHED AS AN ESSENTIAL NUTRIENT FOR HUMANS, AND THAT REFRAMES EVERYTHING BELOW. No estimated average requirement and no dietary reference intake have been set for it; the only number authorities have set is an upper limit — a tolerable upper intake level of 20 mg/day for adults aged 18 and over. There is no defined human boron deficiency syndrome, no accepted status marker for clinical use, and no population that is routinely diagnosed as boron-deficient. Everything sold on the testosterone claim therefore rests not on correcting a deficit but on a small number of short human studies in small numbers of people, described honestly below.",
+      "mechanism": "No single human boron-dependent enzyme or receptor has been identified — this is the central gap, and it is why the mechanism section is shorter than the marketing. Boron forms reversible ester bonds with cis-hydroxyl groups on sugars, NAD+, S-adenosylmethionine and similar diol-containing molecules, which is the chemical basis for every proposed biological role, but the step from that chemistry to a demonstrated human function has not been made. The hormonal claim rests on an observed fall in sex hormone binding globulin with a corresponding rise in the free fraction of testosterone, i.e. a redistribution between bound and free hormone rather than any evidence of increased gonadal production. The mineral claims come from balance studies where boron reduced urinary calcium and magnesium excretion, and from animal work showing boron's effects are largest when the diet is already deficient in vitamin D or magnesium — pointing to a modulatory or rescue role rather than an independent one.",
+      "targets": {
+        "primary": [
+          "No identified human boron-dependent enzyme or receptor"
+        ],
+        "secondary": [
+          "Sex hormone binding globulin (SHBG) — concentration lowered in a small human study",
+          "Renal handling of calcium and magnesium (urinary excretion reduced in metabolic-ward studies)",
+          "Diol-containing biomolecules (NAD+, SAM) via reversible borate ester formation — chemistry established, physiological consequence not"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Steroid hormone binding and free-fraction distribution",
+        "Calcium, magnesium and phosphorus balance",
+        "Vitamin D metabolism (interaction observed under deficiency)",
+        "Inflammatory cytokine signalling (hsCRP, TNF-alpha — single small study)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [
+        "Testosterone (total and free)",
+        "Estradiol",
+        "Dihydrotestosterone",
+        "Cortisol",
+        "SHBG (a binding protein, not a hormone, but the actual endpoint that moved)"
+      ],
+      "organs": [
+        "Bone",
+        "Kidney (elimination and mineral handling)",
+        "Liver (SHBG synthesis)",
+        "Testes"
+      ],
+      "biomarkers": [
+        "SHBG — the endpoint the whole testosterone claim rests on, and the one worth measuring before and after",
+        "Total and free/calculated free testosterone",
+        "Estradiol — direction of effect differed between the two key human studies, see unknowns",
+        "25-hydroxyvitamin D",
+        "Serum or RBC magnesium",
+        "Urinary calcium",
+        "TSH and free T4 if on thyroid replacement — not because boron moves them, but because thyroid status is a far larger driver of SHBG than boron is and will otherwise confound the reading"
+      ],
+      "diseases": [
+        "Osteopenia and osteoporosis (proposed, not demonstrated)",
+        "Osteoarthritis (proposed)",
+        "No recognised boron deficiency disease exists"
+      ],
+      "effects": {
+        "expected": [
+          "A fall in SHBG and a corresponding rise in free testosterone — reported in eight healthy men after one week at 10 mg/day, uncontrolled",
+          "Reduced urinary calcium and magnesium excretion — reported in twelve postmenopausal women in a metabolic ward at 3 mg/day after prolonged low-boron intake",
+          "Reduced hsCRP and TNF-alpha in that same eight-man study",
+          "No demonstrated effect on any clinical outcome — bone density, fracture, strength, body composition and libido have not been shown to change in controlled trials"
+        ],
+        "sideEffects": [
+          "Generally well tolerated at 3-10 mg/day; no consistent adverse effect pattern reported at supplement doses",
+          "Gastrointestinal upset at higher intakes",
+          "Effects at genuinely toxic exposures belong to gram-scale boric acid ingestion, a poisoning scenario several orders of magnitude away from a milligram supplement — see safetyNotes"
+        ]
+      },
+      "contraindications": [
+        "Pregnancy and attempted conception — precautionary. Human occupational data are reassuring, but developmental toxicity is documented in animals at high dose and there is no reason to take a non-essential nutrient with no demonstrated benefit during pregnancy.",
+        "Significant renal impairment — mechanistic caution, since elimination is renal and there is no established safe accumulation threshold.",
+        "Hormone-sensitive cancer — theoretical, on the basis that serum estradiol rose in the postmenopausal metabolic-ward study; no clinical data address this either way."
+      ],
+      "interactions": [
+        "THYROID FIRST, BECAUSE OF WHAT BORON IS SOLD FOR. No human trial of boron on thyroid function or on thyroid hormone absorption was identified — searches for boron and TSH return nothing relevant, and that absence is the honest finding. But the SHBG endpoint that boron is marketed on is powerfully thyroid-dependent, which matters enormously here. In seven healthy men given low-dose T3 for 63 days on a metabolic ward, SHBG rose about 150% (18.0 to 44.9 nmol/L) and total testosterone rose 42%, while FREE testosterone did not change. So anyone whose [[levo]] or [[liothy]] dose is being titrated — or who is deliberately TSH-suppressed after thyroidectomy or radioactive iodine — is already moving SHBG and total testosterone by an amount that dwarfs anything a 3-10 mg boron dose has been shown to do. If you add boron during a thyroid dose change and your numbers move, thyroid is by far the more likely cause. Establish a stable thyroid dose first, then test boron against that baseline, or the experiment is uninterpretable.",
+        "LEVOTHYROXINE ABSORPTION: THE RISK IS THE VEHICLE, NOT THE BORON. Boron itself has no documented interaction with levothyroxine absorption, and 3 mg of anything is too small a mass to chelate meaningfully. The practical hazard is that boron is very often sold inside a bone or multimineral formula containing calcium, iron, magnesium or zinc, all of which do impair levothyroxine uptake. Check what else is in the capsule and keep the whole product away from the levothyroxine dose. See [[calcium]], [[iron]] and [[levo]].",
+        "VITAMIN D: THE EFFECT LOOKS LIKE RESCUE UNDER DEFICIENCY, NOT ENHANCEMENT WHEN REPLETE. In rats fed a vitamin D-deprived diet, added dietary boron improved apparent balance of calcium, magnesium and phosphorus — animal work, and with high variability the authors attributed to residual vitamin D stores. The one human report of vitamin D rising after boron was a secondary observation in an eight-man uncontrolled study. Nothing shows boron adds anything in a vitamin D-replete person. See [[vitd]] and [[vitd2]].",
+        "MAGNESIUM: THE INTERACTION IS REAL BUT RUNS THE OTHER WAY FROM THE MARKETING. In the postmenopausal metabolic-ward study, boron reduced urinary magnesium excretion and its effects were more marked in the women eating a LOW-magnesium diet. That is retention under depletion, not the 'boosts magnesium absorption' claim commonly repeated. If magnesium is the actual goal, supplement magnesium — see [[mgcit]] and [[mggly]].",
+        "TESTOSTERONE THERAPY AND ENCLOMIPHENE: BORON IS NOT A WEAKER VERSION OF EITHER. [[trt]] supplies exogenous androgen and suppresses LH and FSH; [[enclo]] raises LH and FSH to drive endogenous production. Boron does neither — the only human hormonal finding is a shift in binding protein. Worse, that shift is an interpretive trap: lowering SHBG raises calculated free testosterone and can raise measured free testosterone without production changing at all, so a boron 'response' on a free-T calculation is exactly what you would see from a binding-protein change with no gonadal effect. Measure SHBG alongside, or the number means nothing.",
+        "CALCIUM AND BONE: reduced urinary calcium excretion is the most reproducible human finding, and it is a balance-study endpoint, not a bone-density or fracture endpoint. See [[calcium]].",
+        "ALCOHOL AND OTHER RENALLY CLEARED LOADS: no specific interaction is documented; the general point is that boron is cleared renally and nothing about that clearance has been characterised well enough to predict interactions."
+      ],
+      "evidence": {
+        "human": "SMALL, SHORT, AND MOSTLY IN VERY SMALL NUMBERS OF PEOPLE — the SHBG and testosterone story rests on a handful of small trials, and saying so plainly is the most useful thing this record does. The two load-bearing studies: (1) Nielsen 1987, twelve postmenopausal women aged 48-82 housed in a metabolic unit, given 3 mg/day boron after 119 days on a conventional diet supplying about 0.25 mg/day — boron markedly reduced urinary calcium and magnesium excretion and markedly elevated serum 17-beta-estradiol and testosterone, with effects more marked when dietary magnesium was low. (2) Naghii 2011, eight healthy male volunteers given 10 mg/day for one week — SHBG, hsCRP and TNF-alpha fell within six hours, and at day 7 mean plasma free testosterone had increased while estradiol DECREASED. Neither is a randomised placebo-controlled trial: the first is a depletion-repletion balance study in a deliberately boron-depleted group, the second is an uncontrolled before-and-after series in eight men whose own authors describe it as the first human report of a free testosterone increase. No controlled trial demonstrating a clinical outcome — bone density, fracture, strength, body composition, sexual function — was identified. On reproductive safety, occupational cohorts in boron-rich regions of China, Turkey and Argentina are essentially negative for reproductive toxicity, with blood boron in the most heavily exposed workers still well below the levels equivalent to animal no-effect doses.",
+        "animal": "Rat, mouse and dog studies show dose-dependent testicular toxicity — inhibited spermiation at lower doses and reduced epididymal sperm counts at higher doses. LABEL THIS AS ANIMAL WORK: the no-observed-adverse-effect level for male fertility in orally fed Sprague Dawley rats was evaluated at 17.5 mg boron/kg bodyweight/day, and for developmental effects in pregnant rats at 9.6 mg/kg/day, with fetal skeletal effects above that. Those are roughly 400-fold and 200-fold above a 3 mg/day human supplement on a crude per-kilogram basis, a comparison that ignores the non-linearity of interspecies scaling but conveys the size of the gap. Separately, rats on a vitamin D-deprived diet showed better calcium, magnesium and phosphorus balance with supplemental boron, which is the origin of the boron-vitamin D story.",
+        "level": "observational"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not established from the sources verified here. Plasma boron rises measurably within hours of a 10-11.6 mg oral dose, so absorption is fast; the toxicology literature works from blood boron biomonitoring rather than from a stated half-life.",
+        "bioavailability": "Rapid and apparently near-complete from the gut for soluble borates; the choice of salt determines little, since what circulates is undissociated boric acid either way.",
+        "metabolism": "Not metabolised in the conventional sense — boron is not transformed to another element, and inorganic borates exist in the body almost exclusively as non-dissociated boric acid because of its high pKa.",
+        "elimination": "Predominantly renal. Blood boron is the preferred exposure metric in occupational and environmental studies, which is the basis of the human safety comparisons above."
+      },
+      "dosing": {
+        "rangesFromLiterature": "3 mg/day is the dose used in the postmenopausal metabolic-ward study and the dose above which one widely cited review states boron's benefits do not appear in any study conducted to date. 10 mg/day for one week is the dose in the eight-man hormone study. The tolerable upper intake level for adults aged 18 and over is 20 mg/day. No EAR or DRI exists, because boron is not classified as essential.",
+        "notes": "Short courses at 3 mg/day sit comfortably inside the upper limit with a wide margin, which is why this is a low-risk thing to try — but low risk is not the same as likely to work, and no controlled trial has shown a clinical outcome change. If you are testing it, test it properly: hold thyroid dose stable, measure SHBG together with total and free testosterone before and after, and treat a free-testosterone move with no SHBG move as suspect. The dietary route reaches similar intakes — boron is concentrated in fruit, nuts, legumes and wine — so a diet already rich in those makes supplementation less interesting. Do not exceed the 20 mg/day upper limit, and there is no rationale for chasing higher doses, since nothing in the literature shows the effects scaling with dose."
+      },
+      "unknowns": [
+        "No human boron-dependent enzyme, transporter or receptor has been identified, so there is no mechanism to build a dose-response on.",
+        "The direction of the estradiol effect differs between the two key human studies — it rose in boron-depleted postmenopausal women and fell in supplemented young men. The personal-stack summary describes boron as raising estradiol, which matches the first study and not the second; which result generalises to a supplemented, non-depleted adult is unresolved.",
+        "Whether the SHBG fall persists beyond one week, or adapts away, has not been tested — every hormonal observation comes from studies of a week or less.",
+        "Whether any of the hormonal or mineral-balance changes translate into a clinical outcome is entirely untested.",
+        "Whether the observed effects depend on prior boron depletion. Both key studies were done in populations plausibly low in boron or magnesium, which is exactly the setting where a null result in a replete person would be expected.",
+        "Human elimination half-life and any accumulation behaviour on chronic daily dosing are not characterised in the sources verified here."
+      ],
+      "safetyNotes": "THE SAFETY FRAMING THAT MATTERS: boron is unusually safe at supplement doses and the alarming toxicology belongs to a different scale of exposure entirely. Ingested borates circulate as boric acid — the same chemical species used industrially and as an insecticide — and gram-quantity ingestion of boric acid products is a genuine poisoning, but a 3 mg supplement is three orders of magnitude away from that and the two should not be conflated in either direction. The reproductive-toxicity signal that gets quoted is animal work: dose-dependent testicular toxicity in rats, mice and dogs, with the male-fertility no-effect level in rats at 17.5 mg/kg/day and the developmental no-effect level in pregnant rats at 9.6 mg/kg/day. In humans, the only meaningful exposure data come from people living or working in boron-rich areas of China, Turkey and Argentina, and those studies are essentially negative — blood boron even in the most heavily exposed workers stays below the levels corresponding to the animal no-effect doses. The practical limits are therefore simple: stay at or below 20 mg/day, treat 3 mg/day as the dose with the most support, skip it in pregnancy on precautionary grounds, and be careful in renal impairment since clearance is renal. The bigger caution is not toxicological but interpretive — the benefit is far less established than the safety, and a compound that is safe and does nothing is still a compound that does nothing.",
+      "references": [
+        {
+          "title": "Effect of dietary boron on mineral, estrogen, and testosterone metabolism in postmenopausal women. (FASEB J, 1987)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3678698/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Comparative effects of daily and weekly boron supplementation on plasma steroid hormones and proinflammatory cytokines. (J Trace Elem Med Biol, 2011)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21129941/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Effects of boron compounds on human reproduction. (Arch Toxicol, 2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32170343/",
+          "type": "review"
+        },
+        {
+          "title": "Effects of experimentally induced mild hyperthyroidism on growth hormone and insulin secretion and sex steroid levels in healthy young men. (Metabolism, 1997)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9439537/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Effects of dietary boron in rats fed a vitamin D-deficient diet. (Environ Health Perspect, 1994)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7889882/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Nothing Boring About Boron. (Integr Med (Encinitas), 2015)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26770156/",
+          "type": "review"
+        },
+        {
+          "title": "Boric Acid — PubChem Compound Summary (CID 7628)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/7628",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "mineral",
+        "trace-element",
+        "boric-acid",
+        "not-established-as-essential",
+        "no-deficiency-syndrome",
+        "shbg",
+        "free-testosterone",
+        "small-trials",
+        "upper-intake-limit-20mg",
+        "animal-reproductive-toxicity",
+        "vitamin-d-interaction",
+        "magnesium-interaction",
+        "bone"
+      ],
+      "lastVerified": "2026-08-12"
+    },
+    {
       "id": "boswel",
       "name": "Boswellia serrata",
       "aliases": [
@@ -2190,6 +2367,189 @@
         "contested-evidence"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "chrom",
+      "name": "Chromium picolinate",
+      "aliases": [
+        "chromium(III) picolinate",
+        "chromium(III) tris(picolinate)",
+        "CrPic",
+        "Chromax",
+        "CAS 14639-25-9"
+      ],
+      "libraryRef": "chrom",
+      "identifiers": {
+        "pubchemCID": 151932,
+        "molecularFormula": "C18H12CrN3O6",
+        "molecularWeight": "418.3",
+        "smiles": "C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].[Cr+3]",
+        "inchiKey": "CBDQOLKNTOMMTL-UHFFFAOYSA-K",
+        "iupacName": "chromium(3+);tris(pyridine-2-carboxylate)",
+        "source": "PubChem PUG REST (the 1:3 trivalent chromium / picolinic acid chelate that is actually sold as a supplement, not elemental chromium and not the inorganic chloride or nicotinate salts — the ligand matters here because it carries its own separate safety literature)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Trivalent chromium chelate; nutritional supplement marketed for glucose handling and body composition",
+      "status": "otc",
+      "researchStatus": "Widely sold and extensively trialled, and the trials have largely not delivered. A Cochrane review of chromium picolinate in overweight and obese adults concluded there is no reliable evidence on which to base decisions about its efficacy or safety. Meta-analyses of glycaemic endpoints disagree with each other. More striking, and underappreciated: chromium's status as an essential nutrient is itself disputed. The European Food Safety Authority has set no reference values for chromium, the Nordic Nutrition Recommendations carried no recommendation in 2012, and the 2023 scoping review commissioned for the current NNR concluded that no strong evidence justifies a recommendation for chromium intake at all. Human deficiency is essentially confined to long-term parenteral nutrition, and there is still no validated way to measure chromium status.",
+      "mechanism": "THE MECHANISM IS PROPOSED RATHER THAN DEMONSTRATED IN HUMANS, WHICH IS THE ROOT OF THE EVIDENCE PROBLEM. Trivalent chromium is hypothesised to be incorporated into a low-molecular-weight oligopeptide, chromodulin, which on binding chromium is proposed to amplify insulin receptor tyrosine kinase activity and so potentiate downstream insulin signalling. This is a coherent biochemical story and it is what every supplement label is implicitly citing, but it has never been tied to a measured clinical effect of reliable size in humans, and the absence of a validated status biomarker means there is no way to show that a supplemented person moved from an insufficient state to a sufficient one. The picolinate ligand is not inert packaging: it is a chelator chosen to improve absorption of an otherwise poorly absorbed metal, and it is the picolinate complex specifically, not chromium as an element, that the in-vitro genotoxicity work below concerns.",
+      "targets": {
+        "primary": [
+          "Insulin receptor tyrosine kinase (proposed potentiation via chromodulin)"
+        ],
+        "secondary": [
+          "Chromodulin / low-molecular-weight chromium-binding substance",
+          "Transferrin (the proposed transport route for absorbed Cr(III), which is also why iron competition is raised)"
+        ]
+      },
+      "receptors": [
+        "Insulin receptor (indirect, proposed)"
+      ],
+      "pathways": [
+        "Insulin receptor signalling / IRS-PI3K-Akt (theoretical amplification)",
+        "Glucose uptake and GLUT4 trafficking (theoretical)",
+        "Carbohydrate and lipid metabolism"
+      ],
+      "neurotransmitters": [],
+      "hormones": [
+        "Insulin",
+        "Thyroxine (T4) — via an absorption interaction, not an endocrine one"
+      ],
+      "organs": [
+        "Skeletal muscle",
+        "Liver",
+        "Adipose tissue",
+        "Kidney (route of elimination)",
+        "Small intestine (site of the levothyroxine interaction)"
+      ],
+      "biomarkers": [
+        "Fasting glucose",
+        "HbA1c",
+        "Fasting insulin / HOMA-IR",
+        "TSH and free T4 — worth rechecking if chromium is started, stopped or re-timed while on thyroid hormone replacement",
+        "Serum or urinary chromium is NOT a usable status marker: the 2023 Nordic review states plainly that methods for evaluating chromium status are lacking"
+      ],
+      "diseases": [
+        "Type 2 diabetes and impaired glucose tolerance (studied, results inconsistent)",
+        "Overweight and obesity (studied, no reliable evidence)",
+        "Atypical depression with carbohydrate craving (studied, primary endpoints negative)",
+        "Chromium deficiency in long-term parenteral nutrition (the only setting where human deficiency is well described)"
+      ],
+      "effects": {
+        "expected": [
+          "Small and inconsistent changes in glycaemic indices; a 2020 meta-analysis of 28 studies in type 2 diabetes reported pooled reductions in fasting glucose, insulin, HbA1c and HOMA-IR, but with heterogeneity of I-squared 99.8% for fasting glucose, which makes the pooled figure close to uninterpretable rather than reassuring",
+          "A 2002 meta-analysis of randomised trials found NO effect on glucose or insulin in non-diabetic subjects and judged the diabetic data inconclusive, with the single positive signal driven by one Chinese trial",
+          "Body weight: the Cochrane review pooled six trials (392 participants) and found a mean difference of -1.1 kg (95% CI -1.7 to -0.4) over 12-16 weeks, which the reviewers themselves described as of debatable clinical relevance and graded as low-quality evidence, with no dose gradient across 200, 400, 500 and 1000 mcg",
+          "Carbohydrate craving: the largest randomised trial (113 adults with atypical depression, 600 mcg/day elemental chromium) MISSED both primary endpoints. The craving findings that get quoted are secondary item-level and subgroup analyses within a negative trial, which is a weak basis for the claim as marketed"
+        ],
+        "sideEffects": [
+          "Generally well tolerated at supplement doses in the trials reviewed; the Cochrane review noted that only three of nine trials reported adverse events at all, with serious events in both chromium and placebo arms and low-quality evidence overall",
+          "Hypoglycaemia when combined with glucose-lowering drugs — the practically important adverse effect, and one of stacking rather than of the compound alone",
+          "Reduced levothyroxine absorption when taken together (see interactions)",
+          "Gastrointestinal upset reported anecdotally"
+        ]
+      },
+      "contraindications": [
+        "Renal impairment — chromium is cleared renally and there is no established safe supplemental dose when clearance is reduced. Treat this as a precaution rather than a documented harm; none of the sources in this record establish a threshold.",
+        "Not a substitute for glucose-lowering therapy in diagnosed diabetes; using it as one is the meaningful risk",
+        "Pregnancy and breastfeeding at supplemental (as opposed to dietary) doses, on the general grounds that no reference intake exists and no safety data were identified"
+      ],
+      "interactions": [
+        "READ THIS ONE FIRST GIVEN THIS PROFILE: CHROMIUM PICOLINATE MEASURABLY REDUCES LEVOTHYROXINE ABSORPTION. In a controlled crossover study in seven volunteers, co-administering chromium picolinate with 1 mg of levothyroxine significantly reduced the area under the serum thyroxine concentration curve over six hours, and the authors' explicit recommendation was that patients separate the two by several hours. This is a physical binding problem in the gut lumen, not a hormonal one, so it is entirely fixable by timing — but it is invisible without it, showing up only as a creeping TSH on a dose that used to be stable. It puts chromium in the same handling category as [[iron]], [[calcium]] and the other divalent minerals in this library: take thyroid hormone on an empty stomach and put the mineral several hours away. Applies to [[levo]] and, by the same lumenal mechanism, is worth assuming for [[liothy]] even though liothyronine was not the drug tested.",
+        "STACKED HYPOGLYCAEMIA IS THE LIVE RISK IN THIS APP. Insulin and sulfonylureas lower glucose by mechanisms that do not compete with chromium's proposed one, so any real effect adds on top of them rather than overlapping. The same logic applies to the other glucose-lowering supplements in this library — [[berber]], which has genuinely substantial glycaemic effects, and [[ala]] — and the risk of a three- or four-way stack is not that any single agent is potent but that the combined drop is unmonitored. If you take insulin or a sulfonylurea, this is a glucose-monitoring change, not a footnote.",
+        "IRON: absorbed Cr(III) is thought to be transported on transferrin, which is the basis for the concern that high-dose chromium and iron compete. The interaction is mechanistic and not well quantified in humans, so treat it as a reason to separate doses rather than as an established depletion risk. See [[iron]].",
+        "Antacids, proton pump inhibitors and other agents that raise gastric pH plausibly reduce absorption of the chelate, as they do for other supplemental minerals; this is inference from mineral pharmacology rather than a chromium-specific finding. See [[ppi]].",
+        "NSAIDs have been suggested to increase chromium absorption. Mechanistic and not something to rely on in either direction. See [[nsaid]].",
+        "No interaction with thyroid hormone SYNTHESIS is implied here — unlike [[iodine]] or [[selen]], chromium has no role in the thyroid axis itself. The entire thyroid relevance is the absorption timing above, which is precisely why it gets overlooked."
+      ],
+      "evidence": {
+        "human": "Substantial randomised literature that mostly fails to converge. Glycaemia: a 2002 meta-analysis of RCTs found no effect on glucose or insulin in non-diabetic people and called the diabetic data inconclusive; a 2020 systematic review and meta-analysis of 28 studies in type 2 diabetes reported statistically significant pooled reductions in fasting glucose, insulin, HbA1c and HOMA-IR, but with I-squared of 99.8% for fasting glucose and 89.9% for HOMA-IR — heterogeneity at that level means the trials are not measuring the same thing and the pooled estimate should not be read as an expected effect. Body composition: the Cochrane review of chromium picolinate in overweight and obese adults found a -1.1 kg difference of debatable clinical relevance on low-quality evidence, no dose-response, and concluded there is no reliable evidence to inform decisions about efficacy or safety. Cravings: the largest RCT was negative on both primary endpoints. Nutritionally, the 2023 Nordic scoping review notes that EFSA set no reference values, that chromium's essentiality is disputed, and that no strong evidence justifies a recommendation for intake.",
+        "animal": "Chromium picolinate given by intraperitoneal injection to mice up to 3 mg/kg produced no increase in micronucleated erythrocytes and no DNA damage in lymphocytes or hepatocytes. Rodent and cell work also underpins the chromodulin hypothesis, but it has not translated into a reliable human effect.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not established for the supplement in a form worth quoting; no reliable human half-life figure was found in the sources used for this record, and the absence of a validated status marker means kinetics are poorly pinned down generally.",
+        "bioavailability": "Absorption of trivalent chromium is low. The picolinate chelate is used specifically because chelation is expected to improve uptake relative to inorganic chromium salts; controlled human comparative bioavailability data were not identified for this record, so treat the superiority claim as a formulation rationale rather than a demonstrated fact.",
+        "metabolism": "Not extensively metabolised as such; Cr(III) is thought to be transported bound to transferrin. Note that supplements and diet supply TRIVALENT chromium — hexavalent chromium, the established carcinogen, is an occupational inhalation and contaminated-water exposure, not what is in a capsule, and conflating the two is a common error in both directions.",
+        "elimination": "Predominantly urinary, which is why reduced renal clearance is the relevant precaution."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials pooled by Cochrane used 200, 400, 500 and 1000 mcg of chromium picolinate, with no dose gradient detectable across that range. The atypical-depression RCT used 600 mcg/day of elemental chromium supplied as chromium picolinate. This matches the 200-1,000 mcg/day range in the personal-stack entry. There is no official reference intake to anchor against: EFSA has set no reference values and the Nordic Nutrition Recommendations give none, and the 2023 review notes that intakes of this magnitude cannot be reached by diet at all.",
+        "notes": "TIMING IS THE ONLY PART OF THIS ENTRY THAT IS UNAMBIGUOUSLY ACTIONABLE. Take it several hours away from levothyroxine — practically, thyroid hormone on waking and chromium with an evening meal. Beyond that: because no dose-response was demonstrable across a five-fold range, going higher has no support, and because the pooled effects are small and heterogeneous, this is a supplement to trial against your own fasting glucose and HbA1c rather than to take on faith. If those markers do not move over a few months, the honest conclusion is that it is not doing anything for you. If you take insulin or a sulfonylurea, or stack it with [[berber]] or [[ala]], monitor glucose rather than assuming the additions are trivial."
+      },
+      "unknowns": [
+        "Whether chromium is an essential nutrient for humans at all is genuinely disputed; deficiency outside long-term parenteral nutrition is not well described, and no authority in the sources here sets a reference intake.",
+        "There is no validated biomarker of chromium status, which means no trial can confirm it enrolled deficient people — a plausible explanation for why results scatter so badly, and an unfalsifiable one.",
+        "Whether the chromodulin/insulin-receptor mechanism operates at nutritionally or supplementally achievable concentrations in humans is not established.",
+        "The extreme heterogeneity in the positive glycaemic meta-analysis is unexplained; it is not clear whether a real effect exists in some subgroup or whether the pooled result reflects trial quality and publication bias.",
+        "The clinical significance of the in-vitro picolinate genotoxicity findings at chronic human supplement doses is unresolved in both directions.",
+        "The levothyroxine interaction was characterised acutely in seven volunteers; the magnitude of the effect on steady-state TSH during chronic co-administration was not established by that study."
+      ],
+      "safetyNotes": "Two separate safety threads, and they should not be blurred together. First, the practical one: additive glucose lowering with insulin, sulfonylureas, [[berber]] and [[ala]], plus the levothyroxine absorption interaction, which for a thyroidectomy or post-RAI profile is the single most consequential line in this record — an unexplained TSH drift on a stable levothyroxine dose is much more likely to come from a badly timed mineral than from anything glandular, because there is no gland left to blame. Second, the picolinate ligand itself: chromium(III) tris(picolinate) is mutagenic at the HPRT locus in Chinese hamster ovary cells and cleaves DNA in cell-free systems, which is CELL-LEVEL EVIDENCE and must be labelled as such. A later evaluation in mammalian cells found DNA damage only in human lymphocytes exposed to 500 micromolar in the absence of serum, and no genotoxic effect in mice in vivo or in any other condition tested, concluding that the effect appears only under non-physiological conditions. The honest reading is that the ligand carries a real in-vitro signal that has not been shown to matter in intact animals or people — neither a clean bill of health nor a reason for alarm. Given that the efficacy case is weak on its own terms, the sensible response to an unresolved cell-level question is not to worry about it but to ask whether the supplement is earning its place at all.",
+      "references": [
+        {
+          "title": "New medications which decrease levothyroxine absorption.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17725434/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Chromium picolinate supplementation for overweight or obese adults.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24293292/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Effects of chromium supplementation on glycemic control in patients with type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32730903/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Glucose and insulin responses to dietary chromium supplements: a meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12081828/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Chromium - a scoping review for Nordic Nutrition Recommendations 2023.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38084146/",
+          "type": "review"
+        },
+        {
+          "title": "A double-blind, placebo-controlled, exploratory trial of chromium picolinate in atypical depression: effect on carbohydrate craving.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16184071/",
+          "type": "rct"
+        },
+        {
+          "title": "Chromium(III) tris(picolinate) is mutagenic at the hypoxanthine (guanine) phosphoribosyltransferase locus in Chinese hamster ovary cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11719098/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Evaluation of the potential genotoxicity of chromium picolinate in mammalian cells in vivo and in vitro.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17418471/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Chromium picolinate — PubChem Compound Summary (CID 151932)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/151932",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "mineral",
+        "chromium",
+        "trivalent-chromium",
+        "insulin-signalling",
+        "glycaemic-control",
+        "weak-inconsistent-evidence",
+        "levothyroxine-absorption",
+        "thyroid-dose-timing",
+        "stacked-hypoglycaemia",
+        "picolinate-ligand",
+        "cell-level-genotoxicity",
+        "essentiality-disputed",
+        "no-validated-status-marker"
+      ],
+      "lastVerified": "2026-08-12"
     },
     {
       "id": "cipro",
@@ -7562,6 +7922,181 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "molyb",
+      "name": "Molybdenum",
+      "aliases": [
+        "molybdate",
+        "sodium molybdate",
+        "ammonium molybdate",
+        "Mo"
+      ],
+      "libraryRef": "molyb",
+      "identifiers": {
+        "pubchemCID": 61424,
+        "molecularFormula": "MoNa2O4",
+        "molecularWeight": "205.93",
+        "smiles": "[O-][Mo](=O)(=O)[O-].[Na+].[Na+]",
+        "inchiKey": "TVXXNOYZHKPKGW-UHFFFAOYSA-N",
+        "iupacName": "disodium;dioxido(dioxo)molybdenum",
+        "source": "PubChem PUG REST (sodium molybdate — the species actually used in supplements and in parenteral nutrition additives; the absorbed and biologically relevant form is the molybdate anion MoO4(2-), not the metal. Elemental molybdenum is CID 23932, formula Mo, MW 95.95, and is NOT what is swallowed)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Essential trace element; metal component of the molybdopterin (molybdenum) cofactor",
+      "status": "otc",
+      "researchStatus": "Genuinely essential and almost never worth supplementing. Molybdenum is required for four human enzymes, yet ordinary diets — legumes, grains, nuts, organ meat, and drinking water in most regions — supply well above requirement, and acquired deficiency in a person eating food has essentially never been documented. The one convincing human case of acquired deficiency arose during prolonged total parenteral nutrition. The devastating molybdenum-related diseases are INBORN ERRORS of cofactor synthesis, not deficiency states, and cannot be treated with dietary molybdenum. Meanwhile the most clinically consequential thing molybdenum does in medicine is act as a copper-stripping drug in the form of tetrathiomolybdate.",
+      "mechanism": "MOLYBDENUM DOES NOTHING AS A FREE ION — it is only active once inserted into a pyranopterin scaffold to form the molybdenum cofactor (Moco), and it is the cofactor, not the metal, that enzymes use. Moco enables four human molybdoenzymes: sulfite oxidase, which oxidises sulfite to sulfate and is the one whose loss is lethal; xanthine oxidoreductase, which converts hypoxanthine to xanthine to urate and is therefore the final step of purine breakdown; aldehyde oxidase, which oxidises aldehydes and a range of nitrogen heterocycles; and the mitochondrial amidoxime-reducing component. Two consequences follow directly from that list. Because xanthine oxidase is a molybdoenzyme, molybdenum sits at the same node that allopurinol inhibits — see [[allopu]] — which is the mechanism behind the uric-acid caution rather than a vague warning. Because aldehyde oxidase clears drug molecules, molybdenum status is upstream of one of the non-CYP drug-metabolising routes; that link is mechanistic and has not been shown to matter at the level of supplement dosing. Separately, molybdenum in its tetrathiomolybdate form binds copper avidly, which is the basis of both its therapeutic use as a chelator and its risk as a copper antagonist.",
+      "targets": {
+        "primary": [
+          "Sulfite oxidase (sulfite to sulfate)",
+          "Xanthine oxidoreductase (hypoxanthine to xanthine to urate)",
+          "Aldehyde oxidase"
+        ],
+        "secondary": [
+          "Mitochondrial amidoxime-reducing component (mARC)",
+          "Copper (as tetrathiomolybdate — a binding partner, not an enzyme)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Molybdenum cofactor (molybdopterin) biosynthesis",
+        "Sulfur amino acid catabolism and sulfite detoxification",
+        "Purine degradation to uric acid",
+        "Non-CYP xenobiotic oxidation via aldehyde oxidase",
+        "Copper homeostasis (antagonised)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver",
+        "Kidney",
+        "Small intestine",
+        "Brain (site of injury in cofactor deficiency)"
+      ],
+      "biomarkers": [
+        "Plasma molybdenum — unusually informative for a trace mineral: it tracks both low and high dietary intake within about two weeks, which is not true of most minerals",
+        "Serum urate — low in genetic cofactor or xanthine oxidase deficiency because urate cannot be made; the theoretical concern with high supplemental intake runs the other way",
+        "Serum copper and ceruloplasmin — the labs that matter if molybdenum is taken at high dose for any length of time",
+        "Urinary sulfite and S-sulfocysteine (diagnostic in sulfite oxidase / cofactor deficiency, not in ordinary nutrition)"
+      ],
+      "diseases": [
+        "Molybdenum cofactor deficiency (inborn error)",
+        "Isolated sulfite oxidase deficiency (inborn error)",
+        "Hereditary xanthinuria",
+        "Acquired molybdenum deficiency during long-term parenteral nutrition",
+        "Wilson disease (as the target of tetrathiomolybdate, not of nutritional molybdenum)"
+      ],
+      "effects": {
+        "expected": [
+          "In a person eating ordinary food: no detectable effect, because requirement is already met. A controlled feeding study kept young men on 22 mcg/day for 102 days and produced no signs of deficiency at all, with the minimum requirement estimated at roughly 25 mcg/day or less",
+          "In genuine deficiency — a state confined in practice to prolonged parenteral nutrition without trace-element provision — molybdate replacement reverses the syndrome",
+          "No effect whatsoever on the inborn cofactor-synthesis disorders, since those patients cannot build the cofactor no matter how much metal is supplied"
+        ],
+        "sideEffects": [
+          "Nothing consistently reported at nutritional doses of tens to low hundreds of micrograms",
+          "COPPER DEPLETION at sustained high intake — the same antagonism exploited therapeutically by tetrathiomolybdate",
+          "Theoretically, increased urate production via xanthine oxidase; a gout-like syndrome has been described in a high-molybdenum region but the evidence is old and observational"
+        ]
+      },
+      "contraindications": [
+        "Existing copper deficiency, or any condition being managed by copper repletion — high-dose molybdenum works directly against it",
+        "There is no established contraindication at nutritional doses; the meaningful cautions are all dose-dependent rather than categorical"
+      ],
+      "interactions": [
+        "THE COPPER ANTAGONISM IS THE ONE FACT WORTH KNOWING, AND IT IS NOT A THEORY — it is a licensed drug mechanism. Tetrathiomolybdate binds copper and blocks its absorption and its availability to proteins, and it has been tested head-to-head against trientine in a double-blind trial in the neurologic presentation of Wilson disease specifically as a copper-lowering agent. That is the same chemistry that makes chronic high-dose molybdenum a copper-depletion risk; the difference between the medicine and the hazard is the dose and the intent. Anyone taking both should treat them as opposing, not complementary — see [[copper]]. The strong evidence sits at pharmacological doses and in ruminants, where thiomolybdates form readily in the gut; whether ordinary supplement doses meaningfully move human copper status is much less clear.",
+        "ALLOPURINOL AND MOLYBDENUM ACT ON THE SAME ENZYME FROM OPPOSITE SIDES. Allopurinol inhibits xanthine oxidase to lower urate; molybdenum is the metal that xanthine oxidase requires to work. This does not make molybdenum a reason to change urate-lowering therapy, but it is why anyone managing gout should not be taking multi-milligram molybdenum, and it is the mechanism the usual warning leaves out. See [[allopu]].",
+        "ALDEHYDE OXIDASE SUBSTRATES: aldehyde oxidase is a molybdoenzyme and clears a number of drug molecules outside the cytochrome P450 system. The inference that molybdenum status could therefore influence their clearance is mechanistic only — no human study identified shows supplemental molybdenum changing the pharmacokinetics of any drug, and this should be read as a reason to understand the pathway rather than to act on it.",
+        "THYROID — WHAT ACTUALLY MATTERS HERE IS THE VEHICLE, NOT THE MINERAL. No established interaction between molybdenum and thyroid function, thyroid hormone synthesis or TSH was identified, and molybdenum is not one of the minerals known to bind levothyroxine in the gut. The practical risk is that molybdenum is almost never sold on its own: it arrives inside a multimineral that also contains calcium, iron and magnesium, and those DO impair levothyroxine absorption. Keep any such product several hours away from the dose and judge the result by TSH and free T4 rather than by assumption. See [[levo]], [[calcium]], [[iron]] and [[mgcit]].",
+        "HIGH DIETARY SULFATE AND SULFUR COMPOUNDS compete with molybdate for the same transport, which is part of why molybdenum status is difficult to move by diet alone in either direction.",
+        "TUNGSTEN is the classic experimental molybdenum antagonist, displacing it from the cofactor; this is a laboratory tool rather than a nutritional concern."
+      ],
+      "evidence": {
+        "human": "The essentiality of molybdenum is beyond dispute — the enzymology is established and the inborn cofactor deficiencies are fatal or severely disabling. The case for SUPPLEMENTING it is close to empty. A stable-isotope depletion-repletion study in young men found molybdenum efficiently absorbed at both low and high intakes, urinary excretion rising with intake, turnover slowing when intake was low, and no signs of deficiency after 102 days on 22 mcg/day, leading the authors to estimate the minimum requirement at around 25 mcg/day or possibly less. A companion study showed plasma molybdenum tracks intake across a wide range within about two weeks. The only convincing human case of acquired deficiency is a single 1981 report of amino acid intolerance during prolonged total parenteral nutrition that reversed with molybdate. No controlled human trial identified shows any benefit from molybdenum supplementation in a person with adequate dietary intake — the absence is the finding. The strongest human trial evidence involving molybdenum is not nutritional at all: it is the randomised comparison of ammonium tetrathiomolybdate against trientine as a copper-lowering treatment in Wilson disease.",
+        "animal": "Ruminant work is where the molybdenum-copper antagonism was first characterised and remains most convincing: thiomolybdates formed in the rumen precipitate copper and produce frank copper deficiency in grazing animals. Animal data also underpin the commonly cited upper intake level, since no human toxicity threshold has been established from trials.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "No single clean figure. Isotope work shows turnover slows markedly when dietary intake is low and accelerates when it is high, so the body regulates molybdenum mainly by adjusting excretion rather than absorption. Plasma concentration responds to a change in intake within roughly two weeks.",
+        "bioavailability": "High. Molybdate is efficiently absorbed from the gut at both low and high intakes, which is unusual among trace minerals and is precisely why absorption is not the regulated step.",
+        "metabolism": "Not metabolised as such — the absorbed molybdate is inserted into the pyranopterin scaffold to form the molybdenum cofactor, which is then delivered to the apoenzymes. That insertion step is where the inborn errors break.",
+        "elimination": "Predominantly urinary, and urinary output rises as intake rises; some biliary loss."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult reference intakes are commonly cited at 45 mcg/day, with a tolerable upper intake commonly cited around 2000 mcg (2 mg)/day. Controlled feeding work puts the minimum requirement lower still, at approximately 25 mcg/day or possibly less. Typical supplement products supply 45-150 mcg. For scale, a metabolic study fed intakes from 22 up to 1490 mcg/day and used plasma molybdenum to track the difference.",
+        "notes": "THE HONEST RECOMMENDATION IS USUALLY 'DON'T'. Ordinary diets exceed the requirement comfortably, no deficiency has been convincingly shown in people eating food, and there is no trial showing benefit from adding more. If it is taken anyway — most often because it is a component of a multimineral rather than a deliberate choice — a nutritional dose in the 45-150 mcg range is unremarkable and there is no reason to exceed it. Multi-milligram intakes are where the copper antagonism and the urate concern become real, and they buy nothing. The legitimate exception is long-term parenteral nutrition, where trace-element provision including molybdenum is a clinical decision made by the team managing it, not a self-care one."
+      },
+      "unknowns": [
+        "Whether supplemental molybdenum measurably raises serum urate in humans is not established by any trial identified. The mechanism is sound — xanthine oxidase is the molybdoenzyme that makes urate — but the frequently repeated report of a gout-like illness at multi-milligram intakes rests on old observational data from a high-molybdenum region and was not confirmed during the sourcing of this record.",
+        "The dose at which molybdenum begins to compromise human copper status is unknown. The antagonism is certain at pharmacological tetrathiomolybdate doses and in ruminants; the extrapolation down to supplement doses in humans is an inference, not a measurement.",
+        "The basis and adequacy of the commonly cited 2 mg/day upper intake was not independently verified here; no human toxicity threshold appears to have been established by trial.",
+        "Whether marginal molybdenum status has any subclinical consequence — on sulfite handling, on drug clearance via aldehyde oxidase, on anything — is untested, largely because a marginal state has proven so hard to produce.",
+        "No molybdenum-thyroid relationship was identified in either direction; the handful of studies pairing the two are environmental multi-metal exposure analyses rather than anything that would support or refute an effect."
+      ],
+      "safetyNotes": "Molybdenum is a real cofactor that almost nobody needs to buy. Requirement is around 25-45 mcg/day, ordinary food supplies more than that, and 102 days on a deliberately depleted 22 mcg/day diet failed to produce a single sign of deficiency in healthy men — which is the clearest statement available that this is not a gap needing filling. Keep two distinctions straight. First, the catastrophic molybdenum diseases are inborn errors of COFACTOR SYNTHESIS: those patients cannot assemble the molybdopterin scaffold, so supplying more metal does nothing, and their existence is not an argument for supplementation by anyone. Second, high-dose molybdenum is not a stronger version of a nutrient, it is a copper-stripping agent — tetrathiomolybdate is used clinically for exactly that purpose in Wilson disease, and the same chemistry is what makes sustained multi-milligram intake a copper-depletion risk rather than a theoretical one. Stay at nutritional doses or skip it, and if a multimineral is the actual source, remember it brings calcium, iron and magnesium with it, which is the part that matters for levothyroxine timing.",
+      "references": [
+        {
+          "title": "Treatment of Wilson disease with ammonium tetrathiomolybdate: IV. Comparison of tetrathiomolybdate and trientine in a double-blind study of treatment of the neurologic presentation of Wilson disease (Arch Neurol)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16606763/",
+          "type": "rct"
+        },
+        {
+          "title": "ESPEN micronutrient guideline (Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35365361/",
+          "type": "clinical_guideline"
+        },
+        {
+          "title": "Parenteral trace element provision: recent clinical research and practical conclusions (European Journal of Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27049031/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Molybdenum absorption, excretion, and retention studied with stable isotopes in young men during depletion and repletion (American Journal of Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7733035/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Plasma molybdenum reflects dietary molybdenum intake (Journal of Nutritional Biochemistry)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14972348/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Amino acid intolerance during prolonged total parenteral nutrition reversed by molybdate therapy (American Journal of Clinical Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6795919/",
+          "type": "case_report"
+        },
+        {
+          "title": "Molybdenum Cofactor Deficiency in Humans (Molecules)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36296488/",
+          "type": "review"
+        },
+        {
+          "title": "Molybdenum's Role as an Essential Element in Enzymes Catabolizing Redox Reactions: A Review (Biomolecules)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39062583/",
+          "type": "review"
+        },
+        {
+          "title": "Sodium molybdate — PubChem Compound Summary (CID 61424)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/61424",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "mineral",
+        "trace-element",
+        "essential-cofactor",
+        "molybdopterin",
+        "sulfite-oxidase",
+        "xanthine-oxidase",
+        "aldehyde-oxidase",
+        "copper-antagonist",
+        "tetrathiomolybdate",
+        "rarely-deficient",
+        "inborn-error",
+        "supplementation-usually-unnecessary"
+      ],
+      "lastVerified": "2026-08-12"
+    },
+    {
       "id": "nineme",
       "name": "9-Me-BC",
       "aliases": [
@@ -9454,6 +9989,172 @@
         "not-fda-approved"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "silica",
+      "name": "Silicon",
+      "aliases": [
+        "orthosilicic acid",
+        "silicic acid",
+        "choline-stabilised orthosilicic acid (ch-OSA)",
+        "monomethylsilanetriol (MMST)",
+        "colloidal silica",
+        "silicon dioxide",
+        "bamboo extract",
+        "horsetail extract"
+      ],
+      "libraryRef": "silica",
+      "identifiers": {
+        "pubchemCID": 14942,
+        "molecularFormula": "H4O4Si",
+        "molecularWeight": "96.11",
+        "smiles": "O[Si](O)(O)O",
+        "inchiKey": "RMAQACBXLXPBSY-UHFFFAOYSA-N",
+        "iupacName": "silicic acid",
+        "source": "PubChem PUG REST (orthosilicic acid — the monomeric species that is actually absorbed from the gut. Most products sold as 'silica', 'silicon dioxide' or 'bamboo extract' are polymerised or particulate silica, a different chemical species with its own CID and far lower absorption, so this CID describes the absorbable form rather than the contents of a typical capsule.)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Ultratrace element; supplemented either as monomeric orthosilicic acid or as polymerised/particulate silica",
+      "status": "otc",
+      "researchStatus": "Silicon has a plausible but unproven role in connective tissue and bone. There is NO established human deficiency syndrome, no recognised deficiency state to correct, and no formally set dietary requirement in most frameworks — the 2024 umbrella review below refers to a commonly cited intake figure of 25 mg/day, which is a reference point rather than a demonstrated requirement. The human trial base is a small number of small randomised trials, most of them using one proprietary form (choline-stabilised orthosilicic acid) and several with commercial involvement, reporting surrogate endpoints rather than fractures or clinical outcomes. This is a modest, low-stakes supplement and this record is deliberately sized to match. The nearest comparison in this library is [[boron]]: another trace element with a mechanistically appealing bone story and a thin human evidence base.",
+      "mechanism": "THE MECHANISM IS INFERRED FROM ANIMAL AND IN VITRO WORK RATHER THAN DEMONSTRATED IN HUMANS, and that should be read into every claim below. Silicon is absorbed only as orthosilicic acid, Si(OH)4, a small uncharged monomer; polymerised silica must first depolymerise in the gut to be taken up at all. Once absorbed it is proposed to participate in the early stages of bone matrix formation and in the synthesis and crosslinking of collagen and glycosaminoglycans in connective tissue — the animal observation that ch-OSA raised dermal hydroxyproline is the usual mechanistic anchor. No silicon-specific receptor, transporter or enzyme requirement has been identified in humans, which is precisely why no deficiency syndrome has ever been defined. Note that the established cofactor for collagen hydroxylation is ascorbate, not silicon — see [[vitc]].",
+      "targets": {
+        "primary": [
+          "Bone matrix formation (proposed)",
+          "Collagen synthesis and crosslinking (proposed)"
+        ],
+        "secondary": [
+          "Glycosaminoglycan synthesis in connective tissue",
+          "Hydroxyproline content of dermal connective tissue (animal observation)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Collagen type I formation",
+        "Bone mineralisation and matrix deposition",
+        "Connective tissue turnover"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Bone",
+        "Skin",
+        "Hair and nails",
+        "Connective tissue",
+        "Kidney (the route of elimination)"
+      ],
+      "biomarkers": [
+        "Serum silicon — rises measurably with supplementation but has no established reference range for adequacy",
+        "Urinary silicon excretion — the standard measure of absorption in the kinetic studies",
+        "PINP (type I collagen formation marker) — the only marker that reached significance in the osteopenia trial",
+        "CTX-I (bone resorption marker)",
+        "Bone mineral density by DEXA"
+      ],
+      "diseases": [
+        "Osteopenia and osteoporosis (studied only as an add-on, never alone)",
+        "Photodamaged skin",
+        "Brittle hair and nails"
+      ],
+      "effects": {
+        "expected": [
+          "A measurable rise in serum silicon, which confirms absorption and nothing more",
+          "In one 12-month randomised trial in osteopenic women, an increase in the bone collagen formation marker PINP when added to calcium and vitamin D3 — with no significant change in lumbar spine BMD and no clear dose response",
+          "In two small randomised trials in women, improvements in skin surface and mechanical measures and in self-rated hair and nail brittleness over 20 weeks",
+          "No demonstrated effect on fractures, and no trial has tested silicon alone against placebo for a hard clinical endpoint"
+        ],
+        "sideEffects": [
+          "Essentially none reported at supplemental doses; the osteopenia trial recorded no supplement-related adverse events and biochemistry stayed within normal range",
+          "Occasional mild gastrointestinal complaints, as with any mineral supplement"
+        ]
+      },
+      "contraindications": [
+        "No absolute contraindication identified at supplemental doses",
+        "Significant renal impairment warrants caution on general principles, since absorbed silicon is cleared renally and clearance is the only route out — this is precautionary reasoning, not a documented harm"
+      ],
+      "interactions": [
+        "THYROID: NO INTERACTION HAS BEEN DEMONSTRATED, AND THE ABSENCE IS THE FINDING. PubMed searches for silicon supplementation and thyroid function, and for silicon dioxide as an excipient affecting levothyroxine absorption, returned no indexed studies in this session. Silicon has no known role in thyroid hormone synthesis, unlike iodine ([[iodine]]) or selenium ([[selen]]). The only sensible handling is the generic one applied to every mineral in this library: take it well away from [[levo]] or [[liothy]], several hours at minimum, because levothyroxine absorption is disturbed by mineral loads generally and a stable replacement dose is not worth risking for a supplement this marginal. Note separately that silicon dioxide is a routine tablet excipient, including in levothyroxine products — that exposure is unavoidable, is not what a silicon supplement adds, and has no evidence of interfering with absorption.",
+        "CALCIUM AND VITAMIN D ARE THE BACKGROUND, NOT THE COMPARATOR. The single bone trial gave every arm 1000 mg calcium and 20 mcg vitamin D3 and randomised ch-OSA on top, so its result is 'silicon adds something to an adequate calcium/D regimen', not 'silicon builds bone'. If [[calcium]] and [[vitd]] are not already adequate, silicon is the wrong thing to be adding.",
+        "COLLAGEN SUPPLEMENTS overlap with silicon in rationale rather than in mechanism — see [[collag]]. Both are sold for skin, hair and connective tissue, both rest on collagen-related reasoning, and neither has strong human outcome data. Taking both does not compound a demonstrated effect; the actually-established requirement for collagen hydroxylation is vitamin C ([[vitc]]).",
+        "MAGNESIUM TRISILICATE ANTACIDS are technically a large silicon source but a poor one: absorption from them was about 4%, and antacids are independently a classic disruptor of levothyroxine absorption. Do not treat an antacid as a silicon supplement.",
+        "DIET DOMINATES THE DOSE. Absorption from alcohol-free beer was measured at around 64% and from green beans around 44%, against 17% for ch-OSA and 1% for colloidal silica. A person eating plants and grains is already absorbing more silicon than a small capsule delivers, which caps how much a supplement can plausibly change."
+      ],
+      "evidence": {
+        "human": "Small randomised placebo-controlled trials exist and are the top of the evidence base, but they are small, surrogate-endpoint, and concentrated on one proprietary form. The largest is a 12-month trial in 136 completers with spine T-score < -1.5, in which ch-OSA at 3, 6 or 12 mg Si/day added to calcium plus vitamin D3 significantly raised PINP at the 6 and 12 mg doses without a clear dose response, left lumbar spine BMD unchanged, and reached significance at the femoral neck only in a post-hoc subgroup. Two dermatological trials (n=50 and similar, 10 mg Si/day, 20 weeks) reported improvements in skin surface and mechanical parameters and in hair and nail brittleness; the 2005 skin trial carries a published erratum for a dosage error in the article text, which is worth knowing before quoting its numbers. Observationally, dietary silicon intake was positively associated with bone mineral density in men and premenopausal women in the Framingham Offspring cohort — an association, in a nutrient whose intake tracks whole-food and beer consumption, so confounding is the obvious alternative explanation. No fracture outcomes, no deficiency syndrome, no trial of silicon alone against placebo for a clinical endpoint.",
+        "animal": "This is where most of the literature lives, and it does not translate cleanly. A 2024 umbrella review that deliberately EXCLUDED human subjects found silicon consistently influenced bone and mineral metabolism in animals at around 139 mg Si/kg body weight/day, and stated that this is likely unfeasible to attain in humans. In other words, the dose at which the animal effect is reliable is roughly three orders of magnitude above what a human supplement supplies. Earlier work in ovariectomised rats reported partial prevention of long-term femoral bone loss with ch-OSA.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short. Serum silicon peaks within roughly 0.5-4 hours depending on the form and returns toward baseline as it is excreted; there is no meaningful storage pool being loaded.",
+        "bioavailability": "THE FORM DECIDES ALMOST EVERYTHING. In a single controlled comparison of eight sources, absorption measured by urinary excretion was about 64% for monomethylsilanetriol and alcohol-free beer, 44% for green beans, 43% for an orthosilicic acid solution, 17% for choline-stabilised orthosilicic acid, 4% for bananas and for magnesium trisilicate antacid, and 1% for colloidal silica. The ordering follows chemistry rather than marketing: monomeric silicates are absorbed readily, and particulate silicates get worse as polymerisation increases.",
+        "metabolism": "Not metabolised in any conventional sense — orthosilicic acid is absorbed and excreted as such.",
+        "elimination": "Renal, which is why urinary silicon is used to quantify absorption."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Human trials used 3, 6 and 12 mg Si/day as ch-OSA over 12 months for bone markers, and 10 mg Si/day as ch-OSA over 20 weeks for skin, hair and nails. The 2024 umbrella review cites a current human silicon intake reference figure of 25 mg/day. The library entry's 5-20 mg daily sits inside the studied range.",
+        "notes": "READ THE FORM ON THE LABEL BEFORE READING THE DOSE. The trials that exist used choline-stabilised orthosilicic acid, and a bamboo or horsetail extract capsule is not the same product — those supply largely polymerised silica, and the measured absorption of colloidal silica was 1% against 17% for ch-OSA. A 'mg of silicon' on two different labels can therefore differ enormously in what actually reaches the blood, so trial results do not transfer between forms. Note also the counterintuitive detail in the absorption data: plain orthosilicic acid solution was absorbed better (43%) than the choline-stabilised version (17%), so ch-OSA is the best-studied form rather than the best-absorbed one. Take it away from levothyroxine as a matter of routine, and do not expect a measurable outcome — this is a low-yield addition, not a corrective."
+      },
+      "unknowns": [
+        "Whether silicon is essential for humans at all is unresolved; no deficiency syndrome, no defined requirement, no identified silicon-dependent enzyme.",
+        "Whether the PINP signal in the osteopenia trial reflects anything that would show up as fewer fractures is untested, and the absent dose response weakens the inference.",
+        "Whether any of the ch-OSA results transfer to bamboo extract, horsetail or silicon dioxide products has never been tested — this is the single biggest practical gap.",
+        "The Framingham association could plausibly be confounded by overall diet quality, since silicon intake tracks whole grains, vegetables and beer.",
+        "The brief for this record suggested ch-OSA is the absorbable species; the measured data are more specific than that — ch-OSA is well absorbed relative to particulate silica but less well absorbed than plain orthosilicic acid or monomethylsilanetriol, so 'the form most trials used' and 'the form best absorbed' are not the same answer.",
+        "Several of the human trials share authors with, or were supported by, the developers of the proprietary ch-OSA form, which is worth weighing against their small effect sizes."
+      ],
+      "safetyNotes": "SILICOSIS IS ABOUT INHALED CRYSTALLINE SILICA DUST AND HAS NOTHING TO DO WITH ORAL SILICON — that conflation is the most common error made about this element, and the occupational lung literature should not be read across to a capsule. Oral silicon at supplemental doses is genuinely unremarkable: the 12-month bone trial recorded no supplement-related adverse events with biochemistry staying in range, and there is no manufactured warning to give here. Silicon dioxide is also a ubiquitous food and tablet excipient, so background exposure is already routine. The honest risk framing is not toxicity but futility — the plausible upside is small, the evidence is thin, and the money is better spent on the things with actual outcome data. If there is a caution worth keeping, it is renal: absorbed silicon leaves only through the kidney, so significant renal impairment is a reason for restraint on principle.",
+      "references": [
+        {
+          "title": "Silicon Supplementation for Bone Health: An Umbrella Review Attempting to Translate from Animals to Humans (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38337624/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Choline-stabilized orthosilicic acid supplementation as an adjunct to calcium/vitamin D3 stimulates markers of bone formation in osteopenic females: a randomized, placebo-controlled trial (BMC Musculoskeletal Disorders)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18547426/",
+          "type": "rct"
+        },
+        {
+          "title": "The comparative absorption of silicon from different foods and food supplements (British Journal of Nutrition)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19356271/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Effect of oral intake of choline-stabilized orthosilicic acid on skin, nails and hair in women with photodamaged skin (Archives of Dermatological Research)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16205932/",
+          "type": "rct"
+        },
+        {
+          "title": "Effect of oral intake of choline-stabilized orthosilicic acid on hair tensile strength and morphology in women with fine hair (Archives of Dermatological Research)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17960402/",
+          "type": "rct"
+        },
+        {
+          "title": "Dietary silicon intake is positively associated with bone mineral density in men and premenopausal women of the Framingham Offspring cohort (Journal of Bone and Mineral Research)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14969400/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Orthosilicic acid — PubChem Compound Summary (CID 14942)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14942",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "mineral",
+        "ultratrace-element",
+        "bone",
+        "collagen",
+        "connective-tissue",
+        "form-comparison",
+        "bioavailability",
+        "ch-osa",
+        "orthosilicic-acid",
+        "no-deficiency-syndrome",
+        "low-stakes",
+        "silicosis-is-inhaled-not-oral"
+      ],
+      "lastVerified": "2026-08-12"
     },
     {
       "id": "snri",
@@ -12040,6 +12741,182 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "zincpic",
+      "name": "Zinc picolinate vs gluconate vs acetate",
+      "aliases": [
+        "zinc picolinate",
+        "zinc gluconate",
+        "zinc acetate",
+        "zinc sulfate",
+        "zinc citrate",
+        "zinc bisglycinate",
+        "zinc oxide",
+        "zinc salt form comparison"
+      ],
+      "libraryRef": "zincpic",
+      "identifiers": {
+        "pubchemCID": 9904746,
+        "molecularFormula": "C12H8N2O4Zn",
+        "molecularWeight": "309.6",
+        "smiles": "C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].[Zn+2]",
+        "inchiKey": "NHVUUBRKFZWXRN-UHFFFAOYSA-L",
+        "iupacName": "zinc bis(pyridine-2-carboxylate)",
+        "source": "PubChem PUG REST (the CID is ZINC PICOLINATE specifically, the first form named in this record's title; this record covers seven species and each was resolved separately in the same session — gluconate CID 443445 / 455.7, acetate CID 11192 / 183.5, sulfate CID 24424 / 161.4, citrate CID 11023 / 574.3, bisglycinate CID 151910 / 213.5, oxide CID 3007857 / 81.4. Elemental zinc itself is CID 23994 and lives in [[zinc]].)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Mineral form comparison — inorganic salts, organic acid salts and amino-acid chelates of zinc",
+      "status": "otc",
+      "researchStatus": "All of these forms are freely sold OTC and none is a distinct drug; the zinc ion they deliver is identical. What differs between them is settled chemistry (how much elemental zinc a milligram of the compound contains), thin and old clinical pharmacology (how well each is absorbed), and one genuinely form-specific clinical claim (zinc acetate lozenges for common-cold duration) whose evidence is real, small, contested, and attached to a route of administration rather than to a salt. The comparative absorption literature is far thinner than the marketing implies: no modern isotopic study identified here compares picolinate or bisglycinate head-to-head against anything.",
+      "mechanism": "THE COUNTER-ION CHANGES THREE THINGS AND NOTHING ELSE. First, the elemental fraction — how many milligrams of actual zinc sit inside a milligram of the compound, which is pure stoichiometry and varies almost sixfold across these forms. Second, aqueous solubility and therefore fractional absorption in the small intestine, where the water-soluble salts (gluconate, sulfate, acetate, citrate) and the amino-acid chelates behave similarly and the near-insoluble oxide behaves worse. Third, and only for lozenges, whether the compound releases free Zn2+ ions in the mouth as it dissolves — which is the entire basis of the common-cold claim and has nothing to do with absorption. Everything downstream of the ion crossing the mucosa is identical for every form: the zinc-dependent metalloenzymes, the zinc-finger transcription factors, and the metallothionein-mediated copper displacement in the enterocyte are all properties of zinc, not of picolinic acid or gluconic acid. That general physiology lives in [[zinc]] and is deliberately not repeated here.",
+      "targets": {
+        "primary": [
+          "Zinc-dependent metalloenzymes and zinc-finger proteins — identical across every form, see [[zinc]]"
+        ],
+        "secondary": [
+          "Intestinal zinc transport (fractional absorption varies with salt solubility)",
+          "Oropharyngeal mucosa — local contact with free Zn2+ from a slowly dissolving lozenge, which is specific to the dose form rather than to the salt",
+          "Enterocyte metallothionein (induced by total elemental zinc, whatever delivers it)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Intestinal zinc absorption (solubility-dependent)",
+        "Metallothionein induction and enterocyte copper trapping",
+        "Local oropharyngeal antiviral/anti-inflammatory action of free zinc ions (lozenges only)",
+        "Divalent-cation chelation of co-ingested drugs in the gut lumen"
+      ],
+      "neurotransmitters": [],
+      "hormones": [
+        "Free T3 and free T4 — one small RCT using zinc gluconate reported changes, see evidence",
+        "TSH"
+      ],
+      "organs": [
+        "Small intestine (where the forms actually differ)",
+        "Oropharynx (lozenges)",
+        "Olfactory epithelium — the site of the intranasal-zinc hazard",
+        "Spinal cord (copper deficiency myelopathy, driven by total elemental zinc regardless of form)"
+      ],
+      "biomarkers": [
+        "Serum or plasma zinc",
+        "Serum copper and ceruloplasmin — the labs that matter for chronic use of any form",
+        "Erythrocyte and hair zinc — the surrogate endpoints used in the 1987 picolinate trial, which is a reason to discount it rather than a reason to trust it",
+        "TSH and free T4 in anyone on thyroid hormone — the variable is dosing time, not which salt"
+      ],
+      "diseases": [
+        "Zinc deficiency",
+        "Common cold (lozenges only)",
+        "Copper deficiency myelopathy (risk of chronic high intake, all forms)",
+        "Zinc-induced anosmia (intranasal preparations)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of zinc deficiency — achievable with any of these forms provided the elemental dose is computed correctly",
+          "Roughly 60% fractional absorption from citrate and gluconate taken fasted, versus roughly 50% from oxide, in isotopic testing",
+          "Shortening of common-cold duration from high-dose lozenges dissolved slowly in the mouth — a local effect of the dose form, not an effect of swallowed zinc in any salt"
+        ],
+        "sideEffects": [
+          "Nausea and gastric upset, most associated with sulfate and with any form taken fasted at high elemental dose",
+          "Bad taste, mouth dryness and nausea from lozenges at the 80-92 mg/day doses used in the trials",
+          "Copper depletion on chronic intake above roughly 40 mg elemental zinc daily — shared identically by every form",
+          "PERMANENT ANOSMIA from intranasal zinc gluconate gels, which is a hazard of the route and not of the salt"
+        ]
+      },
+      "contraindications": [
+        "Intranasal zinc preparations of any kind — the olfactory injury is not dose-titratable and can be permanent",
+        "Chronic elemental zinc above the 40 mg/day upper limit without copper and ceruloplasmin monitoring, whichever salt supplies it"
+      ],
+      "interactions": [
+        "LEVOTHYROXINE TIMING IS THE FORM QUESTION THAT ACTUALLY MATTERS ON THIS PROFILE, AND LOZENGES ARE THE WORST OFFENDER. Zinc is a divalent cation, and divalent cations bind thyroid hormone in the gut lumen and reduce its absorption — the effect is documented for calcium and iron and is a mechanistic extrapolation for zinc rather than something demonstrated in a dedicated trial, so treat it as a precaution with a good rationale, not as an established number. The counter-ion is irrelevant here because it is the Zn2+ that chelates. What IS form-specific is the schedule: a once-daily capsule is trivially easy to move four hours away from levothyroxine, whereas the cold-lozenge regimens in the trials deliver 80-92 mg/day as a lozenge every two hours or so through the waking day, which leaves no clean absorption window at all. If a cold-lozenge course coincides with thyroid replacement, the practical consequence is a week of unreliable levothyroxine absorption — see [[levo]] and [[liothy]], and note the same logic applies to [[iron]], [[calcium]] and the magnesium salts such as [[mgcit]].",
+        "COPPER DEPLETION IS SHARED BY EVERY FORM AND TRACKS ELEMENTAL ZINC, NOT THE SALT. High luminal zinc induces enterocyte metallothionein, which preferentially binds copper and carries it out in shed cells, so choosing a 'better absorbed' chelate does not reduce the risk and, if anything, delivers more zinc per labelled milligram. See [[copper]] for the countermeasure and [[zinc]] for the myelopathy evidence.",
+        "QUINOLONE AND TETRACYCLINE ANTIBIOTICS are chelated by zinc in the gut and lose bioavailability — again an ion effect common to all forms, and again a spacing problem rather than a form choice. See [[cipro]].",
+        "PHYTATE-RICH FOOD reduces zinc absorption substantially, which is why the isotopic comparison trials dosed fasted. Real-world absorption from any of these salts taken with a wholegrain or legume-heavy meal is lower than the trial figures, and that food effect is probably larger than the difference between the salts.",
+        "ZINC FROM EVERY SOURCE ADDS UP. Zinc L-carnosine ([[zincarn]]) delivers meaningful elemental zinc at its usual dose, and a cold-lozenge course adds 80-92 mg/day on top of whatever else is being taken. The 40 mg/day ceiling applies to the total, not to each bottle separately.",
+        "PENICILLAMINE and bisphosphonates are also chelated by zinc; separate dosing rather than choosing a different salt."
+      ],
+      "evidence": {
+        "human": "ABSORPTION: the head-to-head data are thin and old. The best-designed comparison identified is a randomised double-masked three-way crossover in 15 healthy adults using double-isotope tracers ((67)Zn and (70)Zn), which found median fractional absorption from zinc citrate 61.3% and zinc gluconate 60.9% — statistically indistinguishable — versus 49.9% from zinc oxide, significantly lower, with three participants absorbing little or nothing from oxide (Wegmüller et al., J Nutr 2014). That study contained no picolinate, acetate or bisglycinate arm. The picolinate claim rests almost entirely on a single 1987 double-blind four-period crossover in 15 volunteers giving 50 mg elemental zinc/day for four weeks, in which hair, urine and erythrocyte zinc rose significantly on picolinate and not on citrate, gluconate or placebo (Barrie et al., Agents Actions 1987). That is a real randomised trial, but it is thirty-nine years old, tiny, used tissue-concentration surrogates rather than isotopic absorption, and has not been replicated by any modern study located here — a much weaker foundation than 'picolinate is the best-absorbed form' implies. No head-to-head human absorption data for bisglycinate were identified in this search at all.\n\nCOLD DURATION: this is the one place a form genuinely earns a claim, and the claim is narrower than it is usually stated. An individual-patient-data meta-analysis of three randomised placebo-controlled zinc acetate lozenge trials (199 patients, mean cold duration 7 days) estimated colds 2.73 days shorter (95% CI 1.8-3.3) by one-stage and 2.94 days (95% CI 2.1-3.8) by two-stage analysis, with no modification by allergy status, smoking, baseline severity, age, sex or ethnic group (Hemilä et al., Br J Clin Pharmacol 2016). A larger meta-analysis of seven trials with 575 participants at zinc doses above 75 mg/day found colds 33% shorter overall — but when it compared the salts directly, acetate gave 40% and gluconate 28% and THE DIFFERENCE WAS NOT SIGNIFICANT (12 percentage points, 95% CI -12 to +36); its own conclusion is that 'properly composed zinc gluconate lozenges may be as effective as zinc acetate lozenges', and that doses above 100 mg/day showed no added benefit (Hemilä, JRSM Open 2017). So the discriminating variable is the lozenge and its composition, not the anion. Critically, every one of these trials administered zinc as a lozenge dissolved slowly in the mouth, and the proposed mechanism is local contact of free Zn2+ with oropharyngeal mucosa; no trial identified here tested a swallowed zinc capsule for cold duration at these doses. Transferring this result to a capsule of picolinate, gluconate or anything else is an unsupported extrapolation rather than a form choice.\n\nA READER SHOULD KNOW THE SHAPE OF THIS LITERATURE. The Cochrane review 'Zinc for the common cold' (Singh and Das, 2013) was WITHDRAWN from the Cochrane Library in April 2015. Its withdrawal notice states that the withdrawal followed comments from Harri Hemila identifying multiple errors and alleging plagiarism of text and data from his own 2011 systematic review; that under COPE guidelines the Editor in Chief found the text replication minor but considered the authors' explanation of similarities in the presented data 'not conclusive'; and that the review therefore remains withdrawn. Hemila is also the author of both meta-analyses cited above. That does not make his analyses wrong — they are the most methodologically explicit work in the area — but it does mean the positive lozenge evidence is concentrated in one investigator's output and the largest independent synthesis was withdrawn rather than superseded. Read the effect size as real but fragile.\n\nROUTE HAZARD: a Bradford Hill causality analysis of 25 patients presenting with acute-onset anosmia after intranasal homeopathic zinc gluconate gel concluded that clinical, biological and experimental data satisfy the criteria for intranasal zinc gluconate causing hyposmia and anosmia, and called for greater regulatory oversight (Davidson and Smith, Arch Otolaryngol Head Neck Surg 2010).\n\nTHYROID: one 12-week randomised double-blind trial in 68 overweight or obese hypothyroid women gave 30 mg zinc as ZINC GLUCONATE with or without selenium. Free T3 rose significantly within the zinc groups and the FT3:FT4 ratio rose in the zinc-alone group, but there were no significant between-group treatment effects for TT3, FT4, TT4 or TSH, and serum zinc did not change (Mahmoodianfard et al., J Am Coll Nutr 2015). That is a weak, mixed, single-trial result, it says nothing about one salt versus another, and it should not be read as a reason to expect thyroid benefit from any zinc form.",
+        "animal": "Cell and rodent work on the olfactory neuronal line Odora and on zinc gluconate toxicity in mice supports the biological plausibility limb of the anosmia causality argument. Animal data are not the basis of any comparative-absorption or cold-duration claim here.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Not the right frame for a mineral held in homeostatic equilibrium across compartments; the form changes what gets in, not how it is subsequently handled.",
+        "bioavailability": "THE WATER-SOLUBLE SALTS AND CHELATES ARE ROUGHLY INTERCHANGEABLE AND ZINC OXIDE IS THE ONLY CLEAR LOSER. Isotopic testing puts citrate and gluconate at about 61% fractional absorption taken fasted and oxide at about 50%, with a minority of people absorbing almost nothing from oxide. Picolinate outperformed citrate and gluconate on tissue-zinc surrogates in one small 1987 crossover and has never been retested isotopically; bisglycinate has no head-to-head human data identified here despite being marketed on absorption. Fractional absorption falls as the elemental dose rises and is cut substantially by phytate-rich meals — a food effect large enough that it probably swamps the differences between salts in ordinary use.",
+        "metabolism": "Not applicable in the drug-metabolism sense. The counter-ion is disposed of on its own terms — gluconate and citrate enter intermediary metabolism, picolinate is a tryptophan metabolite, glycine is an amino acid — and none of them has a demonstrated systemic effect at supplement doses.",
+        "elimination": "Predominantly faecal via pancreatic and intestinal secretion and shed enterocytes, identically for all forms."
+      },
+      "dosing": {
+        "rangesFromLiterature": "ELEMENTAL FRACTION IS THE PRACTICAL TRAP AND IT VARIES ALMOST SIXFOLD. Computed stoichiometrically from the PubChem molecular weights confirmed for this record (zinc = 65.38), anhydrous unless stated: zinc oxide about 80%, zinc sulfate about 40% anhydrous / 36% monohydrate / 23% heptahydrate, zinc acetate about 36% anhydrous / 30% dihydrate, zinc citrate about 34%, zinc bisglycinate about 31%, zinc picolinate about 21%, zinc gluconate about 14%. So '50 mg zinc gluconate' is roughly 7 mg of zinc, '50 mg zinc picolinate' is roughly 11 mg, and '50 mg zinc sulfate monohydrate' is roughly 18 mg. Maintenance intake in this library is 8-15 mg ELEMENTAL zinc daily with 40 mg/day as the upper limit from all sources — see [[zinc]]. The cold-lozenge trials used far more: 80-92 mg/day in five of the seven pooled trials, with no added benefit above 100 mg/day.",
+        "notes": "Read the label for the word 'elemental'. A product stating '50 mg zinc (as zinc gluconate)' means 50 mg of zinc; a product stating '50 mg zinc gluconate' means about 7 mg of zinc, and people dose several-fold off in both directions on exactly this ambiguity. For ordinary daily supplementation the form is close to irrelevant — pick any water-soluble salt or chelate, avoid oxide, take it with food if it causes nausea and accept the lower absorption, and separate it from levothyroxine and from quinolone or tetracycline antibiotics by several hours. For a cold, the evidence supports a properly composed LOZENGE dissolved slowly in the mouth at 80-92 mg/day for the duration of the cold, not a capsule; this is a short course at roughly twice the tolerable upper intake, so it counts hard against the copper budget and should not be repeated casually. Never use an intranasal zinc product."
+      },
+      "unknowns": [
+        "Whether picolinate is genuinely better absorbed than gluconate or citrate is effectively unresolved: the supporting trial is from 1987, has 15 participants, and used hair, urine and erythrocyte zinc rather than isotopic absorption. No modern replication was found.",
+        "Zinc bisglycinate is marketed on absorption but no head-to-head human comparison was identified in this search, so its reputation rests on analogy with magnesium bisglycinate ([[mggly]]) rather than on its own data.",
+        "Whether zinc acetate lozenges are truly better than gluconate lozenges is NOT established — the direct meta-analytic comparison found a non-significant 12-percentage-point difference and concluded that properly composed gluconate lozenges may be equivalent.",
+        "What 'properly composed' means chemically — which binders and flavourings prevent a lozenge from releasing free zinc ions — is asserted in that literature but was not verified against a primary source here, so treat it as a mechanistic hypothesis.",
+        "Whether zinc measurably impairs levothyroxine absorption in humans has not been tested in a dedicated trial identified here; the caution is extrapolated from the well-documented calcium and iron interactions and from zinc's shared divalent-cation chemistry.",
+        "The exact regulatory action taken against intranasal zinc gluconate cold remedies could not be retrieved during compilation (fda.gov blocked automated fetch), so no regulator document is cited; the causal evidence for the anosmia itself is cited and stands on its own."
+      ],
+      "safetyNotes": "Three things in this record are worth more than the entire absorption debate. First, ELEMENTAL VERSUS COMPOUND WEIGHT: the same labelled milligram figure means anywhere from 7 to 40 mg of actual zinc depending on the salt, and that is where dosing errors come from, not from choosing the wrong chelate. Second, THE COPPER RISK IS IDENTICAL ACROSS ALL FORMS and tracks total elemental zinc, so a better-absorbed form is a slightly higher-risk form at the same labelled dose — the resulting myelopathy is frequently permanent, which is covered in [[zinc]] and countered per [[copper]]. Third, INTRANASAL ZINC IS A DIFFERENT PROPOSITION ENTIRELY: intranasal zinc gluconate gels sold as homeopathic cold remedies satisfy the Bradford Hill criteria for causing hyposmia and anosmia, the loss can be permanent, and the products were taken off the market after regulatory attention. Nothing about the lozenge evidence transfers to a spray up the nose, and nothing about the lozenge evidence transfers to a swallowed capsule either — the route is the active ingredient in both directions. On this thyroid-centred profile the operative caution is scheduling: a daily capsule is easy to separate from levothyroxine, and a two-hourly cold-lozenge regimen is not.",
+      "references": [
+        {
+          "title": "Zinc acetate lozenges for treating the common cold: an individual patient data meta-analysis (British Journal of Clinical Pharmacology, 2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27378206/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage (JRSM Open, 2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28515951/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "WITHDRAWN: Zinc for the common cold (Cochrane Database of Systematic Reviews, 2015)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25924708/",
+          "type": "research_integrity_notice"
+        },
+        {
+          "title": "Zinc absorption by young adults from supplemental zinc citrate is comparable with that from zinc gluconate and higher than from zinc oxide (Journal of Nutrition, 2014)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24259556/",
+          "type": "rct"
+        },
+        {
+          "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans (Agents and Actions, 1987)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/",
+          "type": "rct"
+        },
+        {
+          "title": "The Bradford Hill criteria and zinc-induced anosmia: a causality analysis (Archives of Otolaryngology - Head and Neck Surgery, 2010)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20644061/",
+          "type": "review"
+        },
+        {
+          "title": "Effects of Zinc and Selenium Supplementation on Thyroid Function in Overweight and Obese Hypothyroid Female Patients: A Randomized Double-Blind Controlled Trial (Journal of the American College of Nutrition, 2015)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25758370/",
+          "type": "rct"
+        },
+        {
+          "title": "Zinc Picolinate — PubChem Compound Summary (CID 9904746)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9904746",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "mineral",
+        "zinc",
+        "form-comparison",
+        "elemental-vs-compound-weight",
+        "lozenge-local-effect",
+        "common-cold",
+        "copper-antagonist",
+        "anosmia-risk",
+        "intranasal-hazard",
+        "levothyroxine-timing",
+        "withdrawn-cochrane-review",
+        "otc"
+      ],
+      "lastVerified": "2026-08-12"
     }
   ],
   "graph": {
@@ -12985,6 +13862,141 @@
         "label": "Type 2 diabetes (glucose control, studied extensively)"
       },
       {
+        "id": "compound_boron",
+        "type": "compound",
+        "label": "Boron"
+      },
+      {
+        "id": "target_n_no_identified_human_boron_dependent_enzyme_or_receptor",
+        "type": "target",
+        "label": "No identified human boron-dependent enzyme or receptor"
+      },
+      {
+        "id": "target_n_sex_hormone_binding_globulin_shbg_concentration_lowered_in_a_small_human_study",
+        "type": "target",
+        "label": "Sex hormone binding globulin (SHBG) — concentration lowered in a small human study"
+      },
+      {
+        "id": "target_n_renal_handling_of_calcium_and_magnesium_urinary_excretion_reduced_in_metabolic_ward_studies",
+        "type": "target",
+        "label": "Renal handling of calcium and magnesium (urinary excretion reduced in metabolic-ward studies)"
+      },
+      {
+        "id": "target_n_diol_containing_biomolecules_nad_sam_via_reversible_borate_ester_formation_chemistry_established_physiological_consequence_not",
+        "type": "target",
+        "label": "Diol-containing biomolecules (NAD+, SAM) via reversible borate ester formation — chemistry established, physiological consequence not"
+      },
+      {
+        "id": "pathway_n_steroid_hormone_binding_and_free_fraction_distribution",
+        "type": "pathway",
+        "label": "Steroid hormone binding and free-fraction distribution"
+      },
+      {
+        "id": "pathway_n_calcium_magnesium_and_phosphorus_balance",
+        "type": "pathway",
+        "label": "Calcium, magnesium and phosphorus balance"
+      },
+      {
+        "id": "pathway_n_vitamin_d_metabolism_interaction_observed_under_deficiency",
+        "type": "pathway",
+        "label": "Vitamin D metabolism (interaction observed under deficiency)"
+      },
+      {
+        "id": "pathway_n_inflammatory_cytokine_signalling_hscrp_tnf_alpha_single_small_study",
+        "type": "pathway",
+        "label": "Inflammatory cytokine signalling (hsCRP, TNF-alpha — single small study)"
+      },
+      {
+        "id": "hormone_n_testosterone_total_and_free",
+        "type": "hormone",
+        "label": "Testosterone (total and free)"
+      },
+      {
+        "id": "hormone_n_estradiol",
+        "type": "hormone",
+        "label": "Estradiol"
+      },
+      {
+        "id": "hormone_n_dihydrotestosterone",
+        "type": "hormone",
+        "label": "Dihydrotestosterone"
+      },
+      {
+        "id": "hormone_n_cortisol",
+        "type": "hormone",
+        "label": "Cortisol"
+      },
+      {
+        "id": "hormone_n_shbg_a_binding_protein_not_a_hormone_but_the_actual_endpoint_that_moved",
+        "type": "hormone",
+        "label": "SHBG (a binding protein, not a hormone, but the actual endpoint that moved)"
+      },
+      {
+        "id": "organ_n_bone",
+        "type": "organ",
+        "label": "Bone"
+      },
+      {
+        "id": "organ_n_kidney_elimination_and_mineral_handling",
+        "type": "organ",
+        "label": "Kidney (elimination and mineral handling)"
+      },
+      {
+        "id": "organ_n_liver_shbg_synthesis",
+        "type": "organ",
+        "label": "Liver (SHBG synthesis)"
+      },
+      {
+        "id": "biomarker_n_shbg_the_endpoint_the_whole_testosterone_claim_rests_on_and_the_one_worth_measuring_before_and_after",
+        "type": "biomarker",
+        "label": "SHBG — the endpoint the whole testosterone claim rests on, and the one worth measuring before and after"
+      },
+      {
+        "id": "biomarker_n_total_and_free_calculated_free_testosterone",
+        "type": "biomarker",
+        "label": "Total and free/calculated free testosterone"
+      },
+      {
+        "id": "biomarker_n_estradiol_direction_of_effect_differed_between_the_two_key_human_studies_see_unknowns",
+        "type": "biomarker",
+        "label": "Estradiol — direction of effect differed between the two key human studies, see unknowns"
+      },
+      {
+        "id": "biomarker_n_25_hydroxyvitamin_d",
+        "type": "biomarker",
+        "label": "25-hydroxyvitamin D"
+      },
+      {
+        "id": "biomarker_n_serum_or_rbc_magnesium",
+        "type": "biomarker",
+        "label": "Serum or RBC magnesium"
+      },
+      {
+        "id": "biomarker_n_urinary_calcium",
+        "type": "biomarker",
+        "label": "Urinary calcium"
+      },
+      {
+        "id": "biomarker_n_tsh_and_free_t4_if_on_thyroid_replacement_not_because_boron_moves_them_but_because_thyroid_status_is_a_far_larger_driver_of_shbg_than_boron_is_and_will_otherwise_confound_the_reading",
+        "type": "biomarker",
+        "label": "TSH and free T4 if on thyroid replacement — not because boron moves them, but because thyroid status is a far larger driver of SHBG than boron is and will otherwise confound the reading"
+      },
+      {
+        "id": "disease_n_osteopenia_and_osteoporosis_proposed_not_demonstrated",
+        "type": "disease",
+        "label": "Osteopenia and osteoporosis (proposed, not demonstrated)"
+      },
+      {
+        "id": "disease_n_osteoarthritis_proposed",
+        "type": "disease",
+        "label": "Osteoarthritis (proposed)"
+      },
+      {
+        "id": "disease_n_no_recognised_boron_deficiency_disease_exists",
+        "type": "disease",
+        "label": "No recognised boron deficiency disease exists"
+      },
+      {
         "id": "compound_boswel",
         "type": "compound",
         "label": "Boswellia serrata"
@@ -13335,11 +14347,6 @@
         "label": "Small intestine"
       },
       {
-        "id": "organ_n_bone",
-        "type": "organ",
-        "label": "Bone"
-      },
-      {
         "id": "organ_n_kidney",
         "type": "organ",
         "label": "Kidney"
@@ -13358,11 +14365,6 @@
         "id": "biomarker_n_serum_calcium_ionised_or_total_corrected_for_albumin",
         "type": "biomarker",
         "label": "Serum calcium — ionised, or total corrected for albumin"
-      },
-      {
-        "id": "biomarker_n_25_hydroxyvitamin_d",
-        "type": "biomarker",
-        "label": "25-hydroxyvitamin D"
       },
       {
         "id": "biomarker_n_pth",
@@ -13483,6 +14485,106 @@
         "id": "disease_n_vascular_dementia",
         "type": "disease",
         "label": "Vascular dementia"
+      },
+      {
+        "id": "compound_chrom",
+        "type": "compound",
+        "label": "Chromium picolinate"
+      },
+      {
+        "id": "target_n_insulin_receptor_tyrosine_kinase_proposed_potentiation_via_chromodulin",
+        "type": "target",
+        "label": "Insulin receptor tyrosine kinase (proposed potentiation via chromodulin)"
+      },
+      {
+        "id": "target_n_chromodulin_low_molecular_weight_chromium_binding_substance",
+        "type": "target",
+        "label": "Chromodulin / low-molecular-weight chromium-binding substance"
+      },
+      {
+        "id": "target_n_transferrin_the_proposed_transport_route_for_absorbed_cr_iii_which_is_also_why_iron_competition_is_raised",
+        "type": "target",
+        "label": "Transferrin (the proposed transport route for absorbed Cr(III), which is also why iron competition is raised)"
+      },
+      {
+        "id": "receptor_n_insulin_receptor_indirect_proposed",
+        "type": "receptor",
+        "label": "Insulin receptor (indirect, proposed)"
+      },
+      {
+        "id": "pathway_n_insulin_receptor_signalling_irs_pi3k_akt_theoretical_amplification",
+        "type": "pathway",
+        "label": "Insulin receptor signalling / IRS-PI3K-Akt (theoretical amplification)"
+      },
+      {
+        "id": "pathway_n_glucose_uptake_and_glut4_trafficking_theoretical",
+        "type": "pathway",
+        "label": "Glucose uptake and GLUT4 trafficking (theoretical)"
+      },
+      {
+        "id": "pathway_n_carbohydrate_and_lipid_metabolism",
+        "type": "pathway",
+        "label": "Carbohydrate and lipid metabolism"
+      },
+      {
+        "id": "hormone_n_insulin",
+        "type": "hormone",
+        "label": "Insulin"
+      },
+      {
+        "id": "hormone_n_thyroxine_t4_via_an_absorption_interaction_not_an_endocrine_one",
+        "type": "hormone",
+        "label": "Thyroxine (T4) — via an absorption interaction, not an endocrine one"
+      },
+      {
+        "id": "organ_n_adipose_tissue",
+        "type": "organ",
+        "label": "Adipose tissue"
+      },
+      {
+        "id": "organ_n_kidney_route_of_elimination",
+        "type": "organ",
+        "label": "Kidney (route of elimination)"
+      },
+      {
+        "id": "organ_n_small_intestine_site_of_the_levothyroxine_interaction",
+        "type": "organ",
+        "label": "Small intestine (site of the levothyroxine interaction)"
+      },
+      {
+        "id": "biomarker_n_fasting_insulin_homa_ir",
+        "type": "biomarker",
+        "label": "Fasting insulin / HOMA-IR"
+      },
+      {
+        "id": "biomarker_n_tsh_and_free_t4_worth_rechecking_if_chromium_is_started_stopped_or_re_timed_while_on_thyroid_hormone_replacement",
+        "type": "biomarker",
+        "label": "TSH and free T4 — worth rechecking if chromium is started, stopped or re-timed while on thyroid hormone replacement"
+      },
+      {
+        "id": "biomarker_n_serum_or_urinary_chromium_is_not_a_usable_status_marker_the_2023_nordic_review_states_plainly_that_methods_for_evaluating_chromium_status_are_lacking",
+        "type": "biomarker",
+        "label": "Serum or urinary chromium is NOT a usable status marker: the 2023 Nordic review states plainly that methods for evaluating chromium status are lacking"
+      },
+      {
+        "id": "disease_n_type_2_diabetes_and_impaired_glucose_tolerance_studied_results_inconsistent",
+        "type": "disease",
+        "label": "Type 2 diabetes and impaired glucose tolerance (studied, results inconsistent)"
+      },
+      {
+        "id": "disease_n_overweight_and_obesity_studied_no_reliable_evidence",
+        "type": "disease",
+        "label": "Overweight and obesity (studied, no reliable evidence)"
+      },
+      {
+        "id": "disease_n_atypical_depression_with_carbohydrate_craving_studied_primary_endpoints_negative",
+        "type": "disease",
+        "label": "Atypical depression with carbohydrate craving (studied, primary endpoints negative)"
+      },
+      {
+        "id": "disease_n_chromium_deficiency_in_long_term_parenteral_nutrition_the_only_setting_where_human_deficiency_is_well_described",
+        "type": "disease",
+        "label": "Chromium deficiency in long-term parenteral nutrition (the only setting where human deficiency is well described)"
       },
       {
         "id": "compound_cipro",
@@ -14648,11 +15750,6 @@
         "id": "hormone_n_testosterone_raised_endogenous",
         "type": "hormone",
         "label": "Testosterone (raised, endogenous)"
-      },
-      {
-        "id": "hormone_n_estradiol",
-        "type": "hormone",
-        "label": "Estradiol"
       },
       {
         "id": "organ_n_hypothalamus",
@@ -16630,6 +17727,111 @@
         "label": "Obstructive sleep apnoea (residual sleepiness)"
       },
       {
+        "id": "compound_molyb",
+        "type": "compound",
+        "label": "Molybdenum"
+      },
+      {
+        "id": "target_n_sulfite_oxidase_sulfite_to_sulfate",
+        "type": "target",
+        "label": "Sulfite oxidase (sulfite to sulfate)"
+      },
+      {
+        "id": "target_n_xanthine_oxidoreductase_hypoxanthine_to_xanthine_to_urate",
+        "type": "target",
+        "label": "Xanthine oxidoreductase (hypoxanthine to xanthine to urate)"
+      },
+      {
+        "id": "target_n_aldehyde_oxidase",
+        "type": "target",
+        "label": "Aldehyde oxidase"
+      },
+      {
+        "id": "target_n_mitochondrial_amidoxime_reducing_component_marc",
+        "type": "target",
+        "label": "Mitochondrial amidoxime-reducing component (mARC)"
+      },
+      {
+        "id": "target_n_copper_as_tetrathiomolybdate_a_binding_partner_not_an_enzyme",
+        "type": "target",
+        "label": "Copper (as tetrathiomolybdate — a binding partner, not an enzyme)"
+      },
+      {
+        "id": "pathway_n_molybdenum_cofactor_molybdopterin_biosynthesis",
+        "type": "pathway",
+        "label": "Molybdenum cofactor (molybdopterin) biosynthesis"
+      },
+      {
+        "id": "pathway_n_sulfur_amino_acid_catabolism_and_sulfite_detoxification",
+        "type": "pathway",
+        "label": "Sulfur amino acid catabolism and sulfite detoxification"
+      },
+      {
+        "id": "pathway_n_purine_degradation_to_uric_acid",
+        "type": "pathway",
+        "label": "Purine degradation to uric acid"
+      },
+      {
+        "id": "pathway_n_non_cyp_xenobiotic_oxidation_via_aldehyde_oxidase",
+        "type": "pathway",
+        "label": "Non-CYP xenobiotic oxidation via aldehyde oxidase"
+      },
+      {
+        "id": "pathway_n_copper_homeostasis_antagonised",
+        "type": "pathway",
+        "label": "Copper homeostasis (antagonised)"
+      },
+      {
+        "id": "organ_n_brain_site_of_injury_in_cofactor_deficiency",
+        "type": "organ",
+        "label": "Brain (site of injury in cofactor deficiency)"
+      },
+      {
+        "id": "biomarker_n_plasma_molybdenum_unusually_informative_for_a_trace_mineral_it_tracks_both_low_and_high_dietary_intake_within_about_two_weeks_which_is_not_true_of_most_minerals",
+        "type": "biomarker",
+        "label": "Plasma molybdenum — unusually informative for a trace mineral: it tracks both low and high dietary intake within about two weeks, which is not true of most minerals"
+      },
+      {
+        "id": "biomarker_n_serum_urate_low_in_genetic_cofactor_or_xanthine_oxidase_deficiency_because_urate_cannot_be_made_the_theoretical_concern_with_high_supplemental_intake_runs_the_other_way",
+        "type": "biomarker",
+        "label": "Serum urate — low in genetic cofactor or xanthine oxidase deficiency because urate cannot be made; the theoretical concern with high supplemental intake runs the other way"
+      },
+      {
+        "id": "biomarker_n_serum_copper_and_ceruloplasmin_the_labs_that_matter_if_molybdenum_is_taken_at_high_dose_for_any_length_of_time",
+        "type": "biomarker",
+        "label": "Serum copper and ceruloplasmin — the labs that matter if molybdenum is taken at high dose for any length of time"
+      },
+      {
+        "id": "biomarker_n_urinary_sulfite_and_s_sulfocysteine_diagnostic_in_sulfite_oxidase_cofactor_deficiency_not_in_ordinary_nutrition",
+        "type": "biomarker",
+        "label": "Urinary sulfite and S-sulfocysteine (diagnostic in sulfite oxidase / cofactor deficiency, not in ordinary nutrition)"
+      },
+      {
+        "id": "disease_n_molybdenum_cofactor_deficiency_inborn_error",
+        "type": "disease",
+        "label": "Molybdenum cofactor deficiency (inborn error)"
+      },
+      {
+        "id": "disease_n_isolated_sulfite_oxidase_deficiency_inborn_error",
+        "type": "disease",
+        "label": "Isolated sulfite oxidase deficiency (inborn error)"
+      },
+      {
+        "id": "disease_n_hereditary_xanthinuria",
+        "type": "disease",
+        "label": "Hereditary xanthinuria"
+      },
+      {
+        "id": "disease_n_acquired_molybdenum_deficiency_during_long_term_parenteral_nutrition",
+        "type": "disease",
+        "label": "Acquired molybdenum deficiency during long-term parenteral nutrition"
+      },
+      {
+        "id": "disease_n_wilson_disease_as_the_target_of_tetrathiomolybdate_not_of_nutritional_molybdenum",
+        "type": "disease",
+        "label": "Wilson disease (as the target of tetrathiomolybdate, not of nutritional molybdenum)"
+      },
+      {
         "id": "compound_nineme",
         "type": "compound",
         "label": "9-Me-BC"
@@ -16998,11 +18200,6 @@
         "id": "hormone_n_aldosterone",
         "type": "hormone",
         "label": "Aldosterone"
-      },
-      {
-        "id": "hormone_n_insulin",
-        "type": "hormone",
-        "label": "Insulin"
       },
       {
         "id": "hormone_n_renin",
@@ -17493,6 +18690,96 @@
         "id": "disease_n_cognitive_impairment_russian_approved_indication",
         "type": "disease",
         "label": "Cognitive impairment (Russian-approved indication)"
+      },
+      {
+        "id": "compound_silica",
+        "type": "compound",
+        "label": "Silicon"
+      },
+      {
+        "id": "target_n_bone_matrix_formation_proposed",
+        "type": "target",
+        "label": "Bone matrix formation (proposed)"
+      },
+      {
+        "id": "target_n_collagen_synthesis_and_crosslinking_proposed",
+        "type": "target",
+        "label": "Collagen synthesis and crosslinking (proposed)"
+      },
+      {
+        "id": "target_n_glycosaminoglycan_synthesis_in_connective_tissue",
+        "type": "target",
+        "label": "Glycosaminoglycan synthesis in connective tissue"
+      },
+      {
+        "id": "target_n_hydroxyproline_content_of_dermal_connective_tissue_animal_observation",
+        "type": "target",
+        "label": "Hydroxyproline content of dermal connective tissue (animal observation)"
+      },
+      {
+        "id": "pathway_n_collagen_type_i_formation",
+        "type": "pathway",
+        "label": "Collagen type I formation"
+      },
+      {
+        "id": "pathway_n_bone_mineralisation_and_matrix_deposition",
+        "type": "pathway",
+        "label": "Bone mineralisation and matrix deposition"
+      },
+      {
+        "id": "pathway_n_connective_tissue_turnover",
+        "type": "pathway",
+        "label": "Connective tissue turnover"
+      },
+      {
+        "id": "organ_n_hair_and_nails",
+        "type": "organ",
+        "label": "Hair and nails"
+      },
+      {
+        "id": "organ_n_kidney_the_route_of_elimination",
+        "type": "organ",
+        "label": "Kidney (the route of elimination)"
+      },
+      {
+        "id": "biomarker_n_serum_silicon_rises_measurably_with_supplementation_but_has_no_established_reference_range_for_adequacy",
+        "type": "biomarker",
+        "label": "Serum silicon — rises measurably with supplementation but has no established reference range for adequacy"
+      },
+      {
+        "id": "biomarker_n_urinary_silicon_excretion_the_standard_measure_of_absorption_in_the_kinetic_studies",
+        "type": "biomarker",
+        "label": "Urinary silicon excretion — the standard measure of absorption in the kinetic studies"
+      },
+      {
+        "id": "biomarker_n_pinp_type_i_collagen_formation_marker_the_only_marker_that_reached_significance_in_the_osteopenia_trial",
+        "type": "biomarker",
+        "label": "PINP (type I collagen formation marker) — the only marker that reached significance in the osteopenia trial"
+      },
+      {
+        "id": "biomarker_n_ctx_i_bone_resorption_marker",
+        "type": "biomarker",
+        "label": "CTX-I (bone resorption marker)"
+      },
+      {
+        "id": "biomarker_n_bone_mineral_density_by_dexa",
+        "type": "biomarker",
+        "label": "Bone mineral density by DEXA"
+      },
+      {
+        "id": "disease_n_osteopenia_and_osteoporosis_studied_only_as_an_add_on_never_alone",
+        "type": "disease",
+        "label": "Osteopenia and osteoporosis (studied only as an add-on, never alone)"
+      },
+      {
+        "id": "disease_n_photodamaged_skin",
+        "type": "disease",
+        "label": "Photodamaged skin"
+      },
+      {
+        "id": "disease_n_brittle_hair_and_nails",
+        "type": "disease",
+        "label": "Brittle hair and nails"
       },
       {
         "id": "compound_snri",
@@ -18888,6 +20175,111 @@
         "id": "disease_n_pressure_ulcers_studied",
         "type": "disease",
         "label": "Pressure ulcers (studied)"
+      },
+      {
+        "id": "compound_zincpic",
+        "type": "compound",
+        "label": "Zinc picolinate vs gluconate vs acetate"
+      },
+      {
+        "id": "target_n_zinc_dependent_metalloenzymes_and_zinc_finger_proteins_identical_across_every_form_see_zinc",
+        "type": "target",
+        "label": "Zinc-dependent metalloenzymes and zinc-finger proteins — identical across every form, see [[zinc]]"
+      },
+      {
+        "id": "target_n_intestinal_zinc_transport_fractional_absorption_varies_with_salt_solubility",
+        "type": "target",
+        "label": "Intestinal zinc transport (fractional absorption varies with salt solubility)"
+      },
+      {
+        "id": "target_n_oropharyngeal_mucosa_local_contact_with_free_zn2_from_a_slowly_dissolving_lozenge_which_is_specific_to_the_dose_form_rather_than_to_the_salt",
+        "type": "target",
+        "label": "Oropharyngeal mucosa — local contact with free Zn2+ from a slowly dissolving lozenge, which is specific to the dose form rather than to the salt"
+      },
+      {
+        "id": "target_n_enterocyte_metallothionein_induced_by_total_elemental_zinc_whatever_delivers_it",
+        "type": "target",
+        "label": "Enterocyte metallothionein (induced by total elemental zinc, whatever delivers it)"
+      },
+      {
+        "id": "pathway_n_intestinal_zinc_absorption_solubility_dependent",
+        "type": "pathway",
+        "label": "Intestinal zinc absorption (solubility-dependent)"
+      },
+      {
+        "id": "pathway_n_metallothionein_induction_and_enterocyte_copper_trapping",
+        "type": "pathway",
+        "label": "Metallothionein induction and enterocyte copper trapping"
+      },
+      {
+        "id": "pathway_n_local_oropharyngeal_antiviral_anti_inflammatory_action_of_free_zinc_ions_lozenges_only",
+        "type": "pathway",
+        "label": "Local oropharyngeal antiviral/anti-inflammatory action of free zinc ions (lozenges only)"
+      },
+      {
+        "id": "pathway_n_divalent_cation_chelation_of_co_ingested_drugs_in_the_gut_lumen",
+        "type": "pathway",
+        "label": "Divalent-cation chelation of co-ingested drugs in the gut lumen"
+      },
+      {
+        "id": "hormone_n_free_t3_and_free_t4_one_small_rct_using_zinc_gluconate_reported_changes_see_evidence",
+        "type": "hormone",
+        "label": "Free T3 and free T4 — one small RCT using zinc gluconate reported changes, see evidence"
+      },
+      {
+        "id": "organ_n_small_intestine_where_the_forms_actually_differ",
+        "type": "organ",
+        "label": "Small intestine (where the forms actually differ)"
+      },
+      {
+        "id": "organ_n_oropharynx_lozenges",
+        "type": "organ",
+        "label": "Oropharynx (lozenges)"
+      },
+      {
+        "id": "organ_n_olfactory_epithelium_the_site_of_the_intranasal_zinc_hazard",
+        "type": "organ",
+        "label": "Olfactory epithelium — the site of the intranasal-zinc hazard"
+      },
+      {
+        "id": "organ_n_spinal_cord_copper_deficiency_myelopathy_driven_by_total_elemental_zinc_regardless_of_form",
+        "type": "organ",
+        "label": "Spinal cord (copper deficiency myelopathy, driven by total elemental zinc regardless of form)"
+      },
+      {
+        "id": "biomarker_n_serum_or_plasma_zinc",
+        "type": "biomarker",
+        "label": "Serum or plasma zinc"
+      },
+      {
+        "id": "biomarker_n_serum_copper_and_ceruloplasmin_the_labs_that_matter_for_chronic_use_of_any_form",
+        "type": "biomarker",
+        "label": "Serum copper and ceruloplasmin — the labs that matter for chronic use of any form"
+      },
+      {
+        "id": "biomarker_n_erythrocyte_and_hair_zinc_the_surrogate_endpoints_used_in_the_1987_picolinate_trial_which_is_a_reason_to_discount_it_rather_than_a_reason_to_trust_it",
+        "type": "biomarker",
+        "label": "Erythrocyte and hair zinc — the surrogate endpoints used in the 1987 picolinate trial, which is a reason to discount it rather than a reason to trust it"
+      },
+      {
+        "id": "biomarker_n_tsh_and_free_t4_in_anyone_on_thyroid_hormone_the_variable_is_dosing_time_not_which_salt",
+        "type": "biomarker",
+        "label": "TSH and free T4 in anyone on thyroid hormone — the variable is dosing time, not which salt"
+      },
+      {
+        "id": "disease_n_common_cold_lozenges_only",
+        "type": "disease",
+        "label": "Common cold (lozenges only)"
+      },
+      {
+        "id": "disease_n_copper_deficiency_myelopathy_risk_of_chronic_high_intake_all_forms",
+        "type": "disease",
+        "label": "Copper deficiency myelopathy (risk of chronic high intake, all forms)"
+      },
+      {
+        "id": "disease_n_zinc_induced_anosmia_intranasal_preparations",
+        "type": "disease",
+        "label": "Zinc-induced anosmia (intranasal preparations)"
       }
     ],
     "edges": [
@@ -19897,6 +21289,141 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_boron",
+        "to": "target_n_no_identified_human_boron_dependent_enzyme_or_receptor",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boron",
+        "to": "target_n_sex_hormone_binding_globulin_shbg_concentration_lowered_in_a_small_human_study",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boron",
+        "to": "target_n_renal_handling_of_calcium_and_magnesium_urinary_excretion_reduced_in_metabolic_ward_studies",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boron",
+        "to": "target_n_diol_containing_biomolecules_nad_sam_via_reversible_borate_ester_formation_chemistry_established_physiological_consequence_not",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_boron",
+        "to": "pathway_n_steroid_hormone_binding_and_free_fraction_distribution",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_boron",
+        "to": "pathway_n_calcium_magnesium_and_phosphorus_balance",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_boron",
+        "to": "pathway_n_vitamin_d_metabolism_interaction_observed_under_deficiency",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_boron",
+        "to": "pathway_n_inflammatory_cytokine_signalling_hscrp_tnf_alpha_single_small_study",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_boron",
+        "to": "hormone_n_testosterone_total_and_free",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_boron",
+        "to": "hormone_n_estradiol",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_boron",
+        "to": "hormone_n_dihydrotestosterone",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_boron",
+        "to": "hormone_n_cortisol",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_boron",
+        "to": "hormone_n_shbg_a_binding_protein_not_a_hormone_but_the_actual_endpoint_that_moved",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_boron",
+        "to": "organ_n_bone",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boron",
+        "to": "organ_n_kidney_elimination_and_mineral_handling",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boron",
+        "to": "organ_n_liver_shbg_synthesis",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boron",
+        "to": "organ_n_testes",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_shbg_the_endpoint_the_whole_testosterone_claim_rests_on_and_the_one_worth_measuring_before_and_after",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_total_and_free_calculated_free_testosterone",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_estradiol_direction_of_effect_differed_between_the_two_key_human_studies_see_unknowns",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_25_hydroxyvitamin_d",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_serum_or_rbc_magnesium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_urinary_calcium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "biomarker_n_tsh_and_free_t4_if_on_thyroid_replacement_not_because_boron_moves_them_but_because_thyroid_status_is_a_far_larger_driver_of_shbg_than_boron_is_and_will_otherwise_confound_the_reading",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_boron",
+        "to": "disease_n_osteopenia_and_osteoporosis_proposed_not_demonstrated",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_boron",
+        "to": "disease_n_osteoarthritis_proposed",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_boron",
+        "to": "disease_n_no_recognised_boron_deficiency_disease_exists",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_boswel",
         "to": "target_n_5_lipoxygenase_5_lox",
         "type": "affects_target"
@@ -20399,6 +21926,121 @@
       {
         "from": "compound_cerebro",
         "to": "disease_n_vascular_dementia",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "target_n_insulin_receptor_tyrosine_kinase_proposed_potentiation_via_chromodulin",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "target_n_chromodulin_low_molecular_weight_chromium_binding_substance",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "target_n_transferrin_the_proposed_transport_route_for_absorbed_cr_iii_which_is_also_why_iron_competition_is_raised",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "receptor_n_insulin_receptor_indirect_proposed",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "pathway_n_insulin_receptor_signalling_irs_pi3k_akt_theoretical_amplification",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "pathway_n_glucose_uptake_and_glut4_trafficking_theoretical",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "pathway_n_carbohydrate_and_lipid_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "hormone_n_insulin",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "hormone_n_thyroxine_t4_via_an_absorption_interaction_not_an_endocrine_one",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "organ_n_skeletal_muscle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "organ_n_adipose_tissue",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "organ_n_kidney_route_of_elimination",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "organ_n_small_intestine_site_of_the_levothyroxine_interaction",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "biomarker_n_fasting_glucose",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "biomarker_n_hba1c",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "biomarker_n_fasting_insulin_homa_ir",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "biomarker_n_tsh_and_free_t4_worth_rechecking_if_chromium_is_started_stopped_or_re_timed_while_on_thyroid_hormone_replacement",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "biomarker_n_serum_or_urinary_chromium_is_not_a_usable_status_marker_the_2023_nordic_review_states_plainly_that_methods_for_evaluating_chromium_status_are_lacking",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "disease_n_type_2_diabetes_and_impaired_glucose_tolerance_studied_results_inconsistent",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "disease_n_overweight_and_obesity_studied_no_reliable_evidence",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "disease_n_atypical_depression_with_carbohydrate_craving_studied_primary_endpoints_negative",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_chrom",
+        "to": "disease_n_chromium_deficiency_in_long_term_parenteral_nutrition_the_only_setting_where_human_deficiency_is_well_described",
         "type": "affects_disease"
       },
       {
@@ -24222,6 +25864,121 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_molyb",
+        "to": "target_n_sulfite_oxidase_sulfite_to_sulfate",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "target_n_xanthine_oxidoreductase_hypoxanthine_to_xanthine_to_urate",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "target_n_aldehyde_oxidase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "target_n_mitochondrial_amidoxime_reducing_component_marc",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "target_n_copper_as_tetrathiomolybdate_a_binding_partner_not_an_enzyme",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "pathway_n_molybdenum_cofactor_molybdopterin_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "pathway_n_sulfur_amino_acid_catabolism_and_sulfite_detoxification",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "pathway_n_purine_degradation_to_uric_acid",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "pathway_n_non_cyp_xenobiotic_oxidation_via_aldehyde_oxidase",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "pathway_n_copper_homeostasis_antagonised",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "organ_n_kidney",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "organ_n_small_intestine",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "organ_n_brain_site_of_injury_in_cofactor_deficiency",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "biomarker_n_plasma_molybdenum_unusually_informative_for_a_trace_mineral_it_tracks_both_low_and_high_dietary_intake_within_about_two_weeks_which_is_not_true_of_most_minerals",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "biomarker_n_serum_urate_low_in_genetic_cofactor_or_xanthine_oxidase_deficiency_because_urate_cannot_be_made_the_theoretical_concern_with_high_supplemental_intake_runs_the_other_way",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "biomarker_n_serum_copper_and_ceruloplasmin_the_labs_that_matter_if_molybdenum_is_taken_at_high_dose_for_any_length_of_time",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "biomarker_n_urinary_sulfite_and_s_sulfocysteine_diagnostic_in_sulfite_oxidase_cofactor_deficiency_not_in_ordinary_nutrition",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "disease_n_molybdenum_cofactor_deficiency_inborn_error",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "disease_n_isolated_sulfite_oxidase_deficiency_inborn_error",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "disease_n_hereditary_xanthinuria",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "disease_n_acquired_molybdenum_deficiency_during_long_term_parenteral_nutrition",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_molyb",
+        "to": "disease_n_wilson_disease_as_the_target_of_tetrathiomolybdate_not_of_nutritional_molybdenum",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_nineme",
         "to": "target_n_tyrosine_hydroxylase_upregulation",
         "type": "affects_target"
@@ -25304,6 +27061,106 @@
       {
         "from": "compound_semax",
         "to": "disease_n_cognitive_impairment_russian_approved_indication",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_silica",
+        "to": "target_n_bone_matrix_formation_proposed",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_silica",
+        "to": "target_n_collagen_synthesis_and_crosslinking_proposed",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_silica",
+        "to": "target_n_glycosaminoglycan_synthesis_in_connective_tissue",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_silica",
+        "to": "target_n_hydroxyproline_content_of_dermal_connective_tissue_animal_observation",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_silica",
+        "to": "pathway_n_collagen_type_i_formation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_silica",
+        "to": "pathway_n_bone_mineralisation_and_matrix_deposition",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_silica",
+        "to": "pathway_n_connective_tissue_turnover",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_silica",
+        "to": "organ_n_bone",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_silica",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_silica",
+        "to": "organ_n_hair_and_nails",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_silica",
+        "to": "organ_n_connective_tissue",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_silica",
+        "to": "organ_n_kidney_the_route_of_elimination",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_silica",
+        "to": "biomarker_n_serum_silicon_rises_measurably_with_supplementation_but_has_no_established_reference_range_for_adequacy",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_silica",
+        "to": "biomarker_n_urinary_silicon_excretion_the_standard_measure_of_absorption_in_the_kinetic_studies",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_silica",
+        "to": "biomarker_n_pinp_type_i_collagen_formation_marker_the_only_marker_that_reached_significance_in_the_osteopenia_trial",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_silica",
+        "to": "biomarker_n_ctx_i_bone_resorption_marker",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_silica",
+        "to": "biomarker_n_bone_mineral_density_by_dexa",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_silica",
+        "to": "disease_n_osteopenia_and_osteoporosis_studied_only_as_an_add_on_never_alone",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_silica",
+        "to": "disease_n_photodamaged_skin",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_silica",
+        "to": "disease_n_brittle_hair_and_nails",
         "type": "affects_disease"
       },
       {
@@ -27007,6 +28864,116 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_zincpic",
+        "to": "target_n_zinc_dependent_metalloenzymes_and_zinc_finger_proteins_identical_across_every_form_see_zinc",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "target_n_intestinal_zinc_transport_fractional_absorption_varies_with_salt_solubility",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "target_n_oropharyngeal_mucosa_local_contact_with_free_zn2_from_a_slowly_dissolving_lozenge_which_is_specific_to_the_dose_form_rather_than_to_the_salt",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "target_n_enterocyte_metallothionein_induced_by_total_elemental_zinc_whatever_delivers_it",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "pathway_n_intestinal_zinc_absorption_solubility_dependent",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "pathway_n_metallothionein_induction_and_enterocyte_copper_trapping",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "pathway_n_local_oropharyngeal_antiviral_anti_inflammatory_action_of_free_zinc_ions_lozenges_only",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "pathway_n_divalent_cation_chelation_of_co_ingested_drugs_in_the_gut_lumen",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "hormone_n_free_t3_and_free_t4_one_small_rct_using_zinc_gluconate_reported_changes_see_evidence",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "hormone_n_tsh",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "organ_n_small_intestine_where_the_forms_actually_differ",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "organ_n_oropharynx_lozenges",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "organ_n_olfactory_epithelium_the_site_of_the_intranasal_zinc_hazard",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "organ_n_spinal_cord_copper_deficiency_myelopathy_driven_by_total_elemental_zinc_regardless_of_form",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "biomarker_n_serum_or_plasma_zinc",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "biomarker_n_serum_copper_and_ceruloplasmin_the_labs_that_matter_for_chronic_use_of_any_form",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "biomarker_n_erythrocyte_and_hair_zinc_the_surrogate_endpoints_used_in_the_1987_picolinate_trial_which_is_a_reason_to_discount_it_rather_than_a_reason_to_trust_it",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "biomarker_n_tsh_and_free_t4_in_anyone_on_thyroid_hormone_the_variable_is_dosing_time_not_which_salt",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "disease_n_zinc_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "disease_n_common_cold_lozenges_only",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "disease_n_copper_deficiency_myelopathy_risk_of_chronic_high_intake_all_forms",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_zincpic",
+        "to": "disease_n_zinc_induced_anosmia_intranasal_preparations",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_apige",
         "to": "compound_ashwa",
         "type": "related_compound"
@@ -27185,6 +29152,11 @@
       "haystack": "berberine | isoquinoline alkaloid | ampk | glucose-lowering | cyp3a4-inhibitor | drug-level-effect | otc | ampk (activation) | ldl receptor (upregulation) | cyp3a4 (inhibition) | p-glycoprotein (inhibition) | ampk signalling | hepatic gluconeogenesis (reduced) | gut microbiota modulation | insulin (sensitivity improved) | type 2 diabetes (glucose control, studied extensively)"
     },
     {
+      "id": "boron",
+      "name": "Boron",
+      "haystack": "boron | boric acid | sodium borate | borax | boron citrate | boron glycinate | calcium fructoborate | trace element (metalloid); supplemented as an inorganic borate or an organic boron complex | mineral | trace-element | boric-acid | not-established-as-essential | no-deficiency-syndrome | shbg | free-testosterone | small-trials | upper-intake-limit-20mg | animal-reproductive-toxicity | vitamin-d-interaction | magnesium-interaction | bone | no identified human boron-dependent enzyme or receptor | sex hormone binding globulin (shbg) — concentration lowered in a small human study | renal handling of calcium and magnesium (urinary excretion reduced in metabolic-ward studies) | diol-containing biomolecules (nad+, sam) via reversible borate ester formation — chemistry established, physiological consequence not | steroid hormone binding and free-fraction distribution | calcium, magnesium and phosphorus balance | vitamin d metabolism (interaction observed under deficiency) | inflammatory cytokine signalling (hscrp, tnf-alpha — single small study) | testosterone (total and free) | estradiol | dihydrotestosterone | cortisol | shbg (a binding protein, not a hormone, but the actual endpoint that moved) | osteopenia and osteoporosis (proposed, not demonstrated) | osteoarthritis (proposed) | no recognised boron deficiency disease exists"
+    },
+    {
       "id": "boswel",
       "name": "Boswellia serrata",
       "haystack": "boswellia serrata | indian frankincense | salai guggul | boswellic acids | 5-loxin | akba | oleogum resin extract (burseraceae); 5-lipoxygenase inhibitor | botanical | anti-inflammatory | 5-lox | leukotriene | osteoarthritis | akba | nsaid-complementary | poor-bioavailability | 5-lipoxygenase (5-lox) | cathepsin g | nf-kb signalling | microsomal prostaglandin e synthase-1 (reported) | leukotriene synthesis (arachidonic acid, 5-lox arm) | nf-kb inflammatory signalling | knee osteoarthritis | inflammatory bowel disease (investigational) | asthma (investigational)"
@@ -27213,6 +29185,11 @@
       "id": "cerebro",
       "name": "Cerebrolysin",
       "haystack": "cerebrolysin | peptide mixture / neurotrophic-factor-mimetic biologic | peptide-mixture | biologic | stroke | not-us-eu-approved | contested-evidence | proposed neurotrophic signalling (mechanism not resolved to a single target given the mixture composition) | acute ischaemic stroke | traumatic brain injury | vascular dementia"
+    },
+    {
+      "id": "chrom",
+      "name": "Chromium picolinate",
+      "haystack": "chromium picolinate | chromium(iii) picolinate | chromium(iii) tris(picolinate) | crpic | chromax | cas 14639-25-9 | trivalent chromium chelate; nutritional supplement marketed for glucose handling and body composition | mineral | chromium | trivalent-chromium | insulin-signalling | glycaemic-control | weak-inconsistent-evidence | levothyroxine-absorption | thyroid-dose-timing | stacked-hypoglycaemia | picolinate-ligand | cell-level-genotoxicity | essentiality-disputed | no-validated-status-marker | insulin receptor tyrosine kinase (proposed potentiation via chromodulin) | chromodulin / low-molecular-weight chromium-binding substance | transferrin (the proposed transport route for absorbed cr(iii), which is also why iron competition is raised) | insulin receptor (indirect, proposed) | insulin receptor signalling / irs-pi3k-akt (theoretical amplification) | glucose uptake and glut4 trafficking (theoretical) | carbohydrate and lipid metabolism | insulin | thyroxine (t4) — via an absorption interaction, not an endocrine one | type 2 diabetes and impaired glucose tolerance (studied, results inconsistent) | overweight and obesity (studied, no reliable evidence) | atypical depression with carbohydrate craving (studied, primary endpoints negative) | chromium deficiency in long-term parenteral nutrition (the only setting where human deficiency is well described)"
     },
     {
       "id": "cipro",
@@ -27420,6 +29397,11 @@
       "haystack": "modafinil | provigil | armodafinil | wakefulness-promoting agent | stimulant | wakefulness | narcolepsy | cyp3a4 | dopamine | dopamine transporter (dat) | orexin/hypocretin system | histamine h1 pathway | norepinephrine transporter (weak) | dopaminergic reuptake inhibition | orexinergic wake-promotion | histaminergic wake-promotion | dopamine | histamine | orexin | norepinephrine | narcolepsy | shift-work sleep disorder | obstructive sleep apnoea (residual sleepiness)"
     },
     {
+      "id": "molyb",
+      "name": "Molybdenum",
+      "haystack": "molybdenum | molybdate | sodium molybdate | ammonium molybdate | mo | essential trace element; metal component of the molybdopterin (molybdenum) cofactor | mineral | trace-element | essential-cofactor | molybdopterin | sulfite-oxidase | xanthine-oxidase | aldehyde-oxidase | copper-antagonist | tetrathiomolybdate | rarely-deficient | inborn-error | supplementation-usually-unnecessary | sulfite oxidase (sulfite to sulfate) | xanthine oxidoreductase (hypoxanthine to xanthine to urate) | aldehyde oxidase | mitochondrial amidoxime-reducing component (marc) | copper (as tetrathiomolybdate — a binding partner, not an enzyme) | molybdenum cofactor (molybdopterin) biosynthesis | sulfur amino acid catabolism and sulfite detoxification | purine degradation to uric acid | non-cyp xenobiotic oxidation via aldehyde oxidase | copper homeostasis (antagonised) | molybdenum cofactor deficiency (inborn error) | isolated sulfite oxidase deficiency (inborn error) | hereditary xanthinuria | acquired molybdenum deficiency during long-term parenteral nutrition | wilson disease (as the target of tetrathiomolybdate, not of nutritional molybdenum)"
+    },
+    {
       "id": "nineme",
       "name": "9-Me-BC",
       "haystack": "9-me-bc | 9-methyl-β-carboline | beta-carboline alkaloid | beta-carboline | research-chemical | dopamine | no-human-data | maoi-theoretical | tyrosine hydroxylase (upregulation) | bdnf/gdnf expression | protein kinase a/c | egf receptor | fgf receptor | dopaminergic neurogenesis | neurotrophic factor signalling | dopamine"
@@ -27503,6 +29485,11 @@
       "id": "semax",
       "name": "Semax",
       "haystack": "semax | synthetic acth(4-10) analogue heptapeptide | peptide | bdnf | russian-approved | stroke-recovery | not-fda-approved | bdnf/trkb signalling axis | mapk/erk pathway | pi3k/akt pathway | trkb | bdnf signalling | mapk/erk | pi3k/akt | dopamine | serotonin | ischaemic stroke (russian-approved indication) | cognitive impairment (russian-approved indication)"
+    },
+    {
+      "id": "silica",
+      "name": "Silicon",
+      "haystack": "silicon | orthosilicic acid | silicic acid | choline-stabilised orthosilicic acid (ch-osa) | monomethylsilanetriol (mmst) | colloidal silica | silicon dioxide | bamboo extract | horsetail extract | ultratrace element; supplemented either as monomeric orthosilicic acid or as polymerised/particulate silica | mineral | ultratrace-element | bone | collagen | connective-tissue | form-comparison | bioavailability | ch-osa | orthosilicic-acid | no-deficiency-syndrome | low-stakes | silicosis-is-inhaled-not-oral | bone matrix formation (proposed) | collagen synthesis and crosslinking (proposed) | glycosaminoglycan synthesis in connective tissue | hydroxyproline content of dermal connective tissue (animal observation) | collagen type i formation | bone mineralisation and matrix deposition | connective tissue turnover | osteopenia and osteoporosis (studied only as an add-on, never alone) | photodamaged skin | brittle hair and nails"
     },
     {
       "id": "snri",
@@ -27613,6 +29600,11 @@
       "id": "zincarn",
       "name": "Zinc L-carnosine",
       "haystack": "zinc l-carnosine | polaprezinc | zinc-carnosine chelate complex | zinc | gastric-protection | japan-approved | mucosal-repair | otc | heme oxygenase-1 (ho-1, induction) | heat-shock proteins (induction) | antioxidant/anti-inflammatory mucosal defence | tissue repair/granulation | gastric ulcer (japanese-approved indication) | h. pylori (adjunct to eradication therapy) | oral mucositis | pressure ulcers (studied)"
+    },
+    {
+      "id": "zincpic",
+      "name": "Zinc picolinate vs gluconate vs acetate",
+      "haystack": "zinc picolinate vs gluconate vs acetate | zinc picolinate | zinc gluconate | zinc acetate | zinc sulfate | zinc citrate | zinc bisglycinate | zinc oxide | zinc salt form comparison | mineral form comparison — inorganic salts, organic acid salts and amino-acid chelates of zinc | mineral | zinc | form-comparison | elemental-vs-compound-weight | lozenge-local-effect | common-cold | copper-antagonist | anosmia-risk | intranasal-hazard | levothyroxine-timing | withdrawn-cochrane-review | otc | zinc-dependent metalloenzymes and zinc-finger proteins — identical across every form, see [[zinc]] | intestinal zinc transport (fractional absorption varies with salt solubility) | oropharyngeal mucosa — local contact with free zn2+ from a slowly dissolving lozenge, which is specific to the dose form rather than to the salt | enterocyte metallothionein (induced by total elemental zinc, whatever delivers it) | intestinal zinc absorption (solubility-dependent) | metallothionein induction and enterocyte copper trapping | local oropharyngeal antiviral/anti-inflammatory action of free zinc ions (lozenges only) | divalent-cation chelation of co-ingested drugs in the gut lumen | free t3 and free t4 — one small rct using zinc gluconate reported changes, see evidence | tsh | zinc deficiency | common cold (lozenges only) | copper deficiency myelopathy (risk of chronic high intake, all forms) | zinc-induced anosmia (intranasal preparations)"
     }
   ]
 }

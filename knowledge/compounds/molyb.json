@@ -1,0 +1,165 @@
+{
+  "id": "molyb",
+  "name": "Molybdenum",
+  "aliases": ["molybdate", "sodium molybdate", "ammonium molybdate", "Mo"],
+  "libraryRef": "molyb",
+  "identifiers": {
+    "pubchemCID": 61424,
+    "molecularFormula": "MoNa2O4",
+    "molecularWeight": "205.93",
+    "smiles": "[O-][Mo](=O)(=O)[O-].[Na+].[Na+]",
+    "inchiKey": "TVXXNOYZHKPKGW-UHFFFAOYSA-N",
+    "iupacName": "disodium;dioxido(dioxo)molybdenum",
+    "source": "PubChem PUG REST (sodium molybdate — the species actually used in supplements and in parenteral nutrition additives; the absorbed and biologically relevant form is the molybdate anion MoO4(2-), not the metal. Elemental molybdenum is CID 23932, formula Mo, MW 95.95, and is NOT what is swallowed)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Essential trace element; metal component of the molybdopterin (molybdenum) cofactor",
+  "status": "otc",
+  "researchStatus": "Genuinely essential and almost never worth supplementing. Molybdenum is required for four human enzymes, yet ordinary diets — legumes, grains, nuts, organ meat, and drinking water in most regions — supply well above requirement, and acquired deficiency in a person eating food has essentially never been documented. The one convincing human case of acquired deficiency arose during prolonged total parenteral nutrition. The devastating molybdenum-related diseases are INBORN ERRORS of cofactor synthesis, not deficiency states, and cannot be treated with dietary molybdenum. Meanwhile the most clinically consequential thing molybdenum does in medicine is act as a copper-stripping drug in the form of tetrathiomolybdate.",
+  "mechanism": "MOLYBDENUM DOES NOTHING AS A FREE ION — it is only active once inserted into a pyranopterin scaffold to form the molybdenum cofactor (Moco), and it is the cofactor, not the metal, that enzymes use. Moco enables four human molybdoenzymes: sulfite oxidase, which oxidises sulfite to sulfate and is the one whose loss is lethal; xanthine oxidoreductase, which converts hypoxanthine to xanthine to urate and is therefore the final step of purine breakdown; aldehyde oxidase, which oxidises aldehydes and a range of nitrogen heterocycles; and the mitochondrial amidoxime-reducing component. Two consequences follow directly from that list. Because xanthine oxidase is a molybdoenzyme, molybdenum sits at the same node that allopurinol inhibits — see [[allopu]] — which is the mechanism behind the uric-acid caution rather than a vague warning. Because aldehyde oxidase clears drug molecules, molybdenum status is upstream of one of the non-CYP drug-metabolising routes; that link is mechanistic and has not been shown to matter at the level of supplement dosing. Separately, molybdenum in its tetrathiomolybdate form binds copper avidly, which is the basis of both its therapeutic use as a chelator and its risk as a copper antagonist.",
+  "targets": {
+    "primary": [
+      "Sulfite oxidase (sulfite to sulfate)",
+      "Xanthine oxidoreductase (hypoxanthine to xanthine to urate)",
+      "Aldehyde oxidase"
+    ],
+    "secondary": [
+      "Mitochondrial amidoxime-reducing component (mARC)",
+      "Copper (as tetrathiomolybdate — a binding partner, not an enzyme)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Molybdenum cofactor (molybdopterin) biosynthesis",
+    "Sulfur amino acid catabolism and sulfite detoxification",
+    "Purine degradation to uric acid",
+    "Non-CYP xenobiotic oxidation via aldehyde oxidase",
+    "Copper homeostasis (antagonised)"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver", "Kidney", "Small intestine", "Brain (site of injury in cofactor deficiency)"],
+  "biomarkers": [
+    "Plasma molybdenum — unusually informative for a trace mineral: it tracks both low and high dietary intake within about two weeks, which is not true of most minerals",
+    "Serum urate — low in genetic cofactor or xanthine oxidase deficiency because urate cannot be made; the theoretical concern with high supplemental intake runs the other way",
+    "Serum copper and ceruloplasmin — the labs that matter if molybdenum is taken at high dose for any length of time",
+    "Urinary sulfite and S-sulfocysteine (diagnostic in sulfite oxidase / cofactor deficiency, not in ordinary nutrition)"
+  ],
+  "diseases": [
+    "Molybdenum cofactor deficiency (inborn error)",
+    "Isolated sulfite oxidase deficiency (inborn error)",
+    "Hereditary xanthinuria",
+    "Acquired molybdenum deficiency during long-term parenteral nutrition",
+    "Wilson disease (as the target of tetrathiomolybdate, not of nutritional molybdenum)"
+  ],
+  "effects": {
+    "expected": [
+      "In a person eating ordinary food: no detectable effect, because requirement is already met. A controlled feeding study kept young men on 22 mcg/day for 102 days and produced no signs of deficiency at all, with the minimum requirement estimated at roughly 25 mcg/day or less",
+      "In genuine deficiency — a state confined in practice to prolonged parenteral nutrition without trace-element provision — molybdate replacement reverses the syndrome",
+      "No effect whatsoever on the inborn cofactor-synthesis disorders, since those patients cannot build the cofactor no matter how much metal is supplied"
+    ],
+    "sideEffects": [
+      "Nothing consistently reported at nutritional doses of tens to low hundreds of micrograms",
+      "COPPER DEPLETION at sustained high intake — the same antagonism exploited therapeutically by tetrathiomolybdate",
+      "Theoretically, increased urate production via xanthine oxidase; a gout-like syndrome has been described in a high-molybdenum region but the evidence is old and observational"
+    ]
+  },
+  "contraindications": [
+    "Existing copper deficiency, or any condition being managed by copper repletion — high-dose molybdenum works directly against it",
+    "There is no established contraindication at nutritional doses; the meaningful cautions are all dose-dependent rather than categorical"
+  ],
+  "interactions": [
+    "THE COPPER ANTAGONISM IS THE ONE FACT WORTH KNOWING, AND IT IS NOT A THEORY — it is a licensed drug mechanism. Tetrathiomolybdate binds copper and blocks its absorption and its availability to proteins, and it has been tested head-to-head against trientine in a double-blind trial in the neurologic presentation of Wilson disease specifically as a copper-lowering agent. That is the same chemistry that makes chronic high-dose molybdenum a copper-depletion risk; the difference between the medicine and the hazard is the dose and the intent. Anyone taking both should treat them as opposing, not complementary — see [[copper]]. The strong evidence sits at pharmacological doses and in ruminants, where thiomolybdates form readily in the gut; whether ordinary supplement doses meaningfully move human copper status is much less clear.",
+    "ALLOPURINOL AND MOLYBDENUM ACT ON THE SAME ENZYME FROM OPPOSITE SIDES. Allopurinol inhibits xanthine oxidase to lower urate; molybdenum is the metal that xanthine oxidase requires to work. This does not make molybdenum a reason to change urate-lowering therapy, but it is why anyone managing gout should not be taking multi-milligram molybdenum, and it is the mechanism the usual warning leaves out. See [[allopu]].",
+    "ALDEHYDE OXIDASE SUBSTRATES: aldehyde oxidase is a molybdoenzyme and clears a number of drug molecules outside the cytochrome P450 system. The inference that molybdenum status could therefore influence their clearance is mechanistic only — no human study identified shows supplemental molybdenum changing the pharmacokinetics of any drug, and this should be read as a reason to understand the pathway rather than to act on it.",
+    "THYROID — WHAT ACTUALLY MATTERS HERE IS THE VEHICLE, NOT THE MINERAL. No established interaction between molybdenum and thyroid function, thyroid hormone synthesis or TSH was identified, and molybdenum is not one of the minerals known to bind levothyroxine in the gut. The practical risk is that molybdenum is almost never sold on its own: it arrives inside a multimineral that also contains calcium, iron and magnesium, and those DO impair levothyroxine absorption. Keep any such product several hours away from the dose and judge the result by TSH and free T4 rather than by assumption. See [[levo]], [[calcium]], [[iron]] and [[mgcit]].",
+    "HIGH DIETARY SULFATE AND SULFUR COMPOUNDS compete with molybdate for the same transport, which is part of why molybdenum status is difficult to move by diet alone in either direction.",
+    "TUNGSTEN is the classic experimental molybdenum antagonist, displacing it from the cofactor; this is a laboratory tool rather than a nutritional concern."
+  ],
+  "evidence": {
+    "human": "The essentiality of molybdenum is beyond dispute — the enzymology is established and the inborn cofactor deficiencies are fatal or severely disabling. The case for SUPPLEMENTING it is close to empty. A stable-isotope depletion-repletion study in young men found molybdenum efficiently absorbed at both low and high intakes, urinary excretion rising with intake, turnover slowing when intake was low, and no signs of deficiency after 102 days on 22 mcg/day, leading the authors to estimate the minimum requirement at around 25 mcg/day or possibly less. A companion study showed plasma molybdenum tracks intake across a wide range within about two weeks. The only convincing human case of acquired deficiency is a single 1981 report of amino acid intolerance during prolonged total parenteral nutrition that reversed with molybdate. No controlled human trial identified shows any benefit from molybdenum supplementation in a person with adequate dietary intake — the absence is the finding. The strongest human trial evidence involving molybdenum is not nutritional at all: it is the randomised comparison of ammonium tetrathiomolybdate against trientine as a copper-lowering treatment in Wilson disease.",
+    "animal": "Ruminant work is where the molybdenum-copper antagonism was first characterised and remains most convincing: thiomolybdates formed in the rumen precipitate copper and produce frank copper deficiency in grazing animals. Animal data also underpin the commonly cited upper intake level, since no human toxicity threshold has been established from trials.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "No single clean figure. Isotope work shows turnover slows markedly when dietary intake is low and accelerates when it is high, so the body regulates molybdenum mainly by adjusting excretion rather than absorption. Plasma concentration responds to a change in intake within roughly two weeks.",
+    "bioavailability": "High. Molybdate is efficiently absorbed from the gut at both low and high intakes, which is unusual among trace minerals and is precisely why absorption is not the regulated step.",
+    "metabolism": "Not metabolised as such — the absorbed molybdate is inserted into the pyranopterin scaffold to form the molybdenum cofactor, which is then delivered to the apoenzymes. That insertion step is where the inborn errors break.",
+    "elimination": "Predominantly urinary, and urinary output rises as intake rises; some biliary loss."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult reference intakes are commonly cited at 45 mcg/day, with a tolerable upper intake commonly cited around 2000 mcg (2 mg)/day. Controlled feeding work puts the minimum requirement lower still, at approximately 25 mcg/day or possibly less. Typical supplement products supply 45-150 mcg. For scale, a metabolic study fed intakes from 22 up to 1490 mcg/day and used plasma molybdenum to track the difference.",
+    "notes": "THE HONEST RECOMMENDATION IS USUALLY 'DON'T'. Ordinary diets exceed the requirement comfortably, no deficiency has been convincingly shown in people eating food, and there is no trial showing benefit from adding more. If it is taken anyway — most often because it is a component of a multimineral rather than a deliberate choice — a nutritional dose in the 45-150 mcg range is unremarkable and there is no reason to exceed it. Multi-milligram intakes are where the copper antagonism and the urate concern become real, and they buy nothing. The legitimate exception is long-term parenteral nutrition, where trace-element provision including molybdenum is a clinical decision made by the team managing it, not a self-care one."
+  },
+  "unknowns": [
+    "Whether supplemental molybdenum measurably raises serum urate in humans is not established by any trial identified. The mechanism is sound — xanthine oxidase is the molybdoenzyme that makes urate — but the frequently repeated report of a gout-like illness at multi-milligram intakes rests on old observational data from a high-molybdenum region and was not confirmed during the sourcing of this record.",
+    "The dose at which molybdenum begins to compromise human copper status is unknown. The antagonism is certain at pharmacological tetrathiomolybdate doses and in ruminants; the extrapolation down to supplement doses in humans is an inference, not a measurement.",
+    "The basis and adequacy of the commonly cited 2 mg/day upper intake was not independently verified here; no human toxicity threshold appears to have been established by trial.",
+    "Whether marginal molybdenum status has any subclinical consequence — on sulfite handling, on drug clearance via aldehyde oxidase, on anything — is untested, largely because a marginal state has proven so hard to produce.",
+    "No molybdenum-thyroid relationship was identified in either direction; the handful of studies pairing the two are environmental multi-metal exposure analyses rather than anything that would support or refute an effect."
+  ],
+  "safetyNotes": "Molybdenum is a real cofactor that almost nobody needs to buy. Requirement is around 25-45 mcg/day, ordinary food supplies more than that, and 102 days on a deliberately depleted 22 mcg/day diet failed to produce a single sign of deficiency in healthy men — which is the clearest statement available that this is not a gap needing filling. Keep two distinctions straight. First, the catastrophic molybdenum diseases are inborn errors of COFACTOR SYNTHESIS: those patients cannot assemble the molybdopterin scaffold, so supplying more metal does nothing, and their existence is not an argument for supplementation by anyone. Second, high-dose molybdenum is not a stronger version of a nutrient, it is a copper-stripping agent — tetrathiomolybdate is used clinically for exactly that purpose in Wilson disease, and the same chemistry is what makes sustained multi-milligram intake a copper-depletion risk rather than a theoretical one. Stay at nutritional doses or skip it, and if a multimineral is the actual source, remember it brings calcium, iron and magnesium with it, which is the part that matters for levothyroxine timing.",
+  "references": [
+    {
+      "title": "Treatment of Wilson disease with ammonium tetrathiomolybdate: IV. Comparison of tetrathiomolybdate and trientine in a double-blind study of treatment of the neurologic presentation of Wilson disease (Arch Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16606763/",
+      "type": "rct"
+    },
+    {
+      "title": "ESPEN micronutrient guideline (Clinical Nutrition)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35365361/",
+      "type": "clinical_guideline"
+    },
+    {
+      "title": "Parenteral trace element provision: recent clinical research and practical conclusions (European Journal of Clinical Nutrition)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27049031/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Molybdenum absorption, excretion, and retention studied with stable isotopes in young men during depletion and repletion (American Journal of Clinical Nutrition)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7733035/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Plasma molybdenum reflects dietary molybdenum intake (Journal of Nutritional Biochemistry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14972348/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Amino acid intolerance during prolonged total parenteral nutrition reversed by molybdate therapy (American Journal of Clinical Nutrition)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6795919/",
+      "type": "case_report"
+    },
+    {
+      "title": "Molybdenum Cofactor Deficiency in Humans (Molecules)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36296488/",
+      "type": "review"
+    },
+    {
+      "title": "Molybdenum's Role as an Essential Element in Enzymes Catabolizing Redox Reactions: A Review (Biomolecules)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39062583/",
+      "type": "review"
+    },
+    {
+      "title": "Sodium molybdate — PubChem Compound Summary (CID 61424)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/61424",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "trace-element",
+    "essential-cofactor",
+    "molybdopterin",
+    "sulfite-oxidase",
+    "xanthine-oxidase",
+    "aldehyde-oxidase",
+    "copper-antagonist",
+    "tetrathiomolybdate",
+    "rarely-deficient",
+    "inborn-error",
+    "supplementation-usually-unnecessary"
+  ],
+  "lastVerified": "2026-08-12"
+}

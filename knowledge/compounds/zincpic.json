@@ -1,0 +1,176 @@
+{
+  "id": "zincpic",
+  "name": "Zinc picolinate vs gluconate vs acetate",
+  "aliases": [
+    "zinc picolinate",
+    "zinc gluconate",
+    "zinc acetate",
+    "zinc sulfate",
+    "zinc citrate",
+    "zinc bisglycinate",
+    "zinc oxide",
+    "zinc salt form comparison"
+  ],
+  "libraryRef": "zincpic",
+  "identifiers": {
+    "pubchemCID": 9904746,
+    "molecularFormula": "C12H8N2O4Zn",
+    "molecularWeight": "309.6",
+    "smiles": "C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].[Zn+2]",
+    "inchiKey": "NHVUUBRKFZWXRN-UHFFFAOYSA-L",
+    "iupacName": "zinc bis(pyridine-2-carboxylate)",
+    "source": "PubChem PUG REST (the CID is ZINC PICOLINATE specifically, the first form named in this record's title; this record covers seven species and each was resolved separately in the same session — gluconate CID 443445 / 455.7, acetate CID 11192 / 183.5, sulfate CID 24424 / 161.4, citrate CID 11023 / 574.3, bisglycinate CID 151910 / 213.5, oxide CID 3007857 / 81.4. Elemental zinc itself is CID 23994 and lives in [[zinc]].)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Mineral form comparison — inorganic salts, organic acid salts and amino-acid chelates of zinc",
+  "status": "otc",
+  "researchStatus": "All of these forms are freely sold OTC and none is a distinct drug; the zinc ion they deliver is identical. What differs between them is settled chemistry (how much elemental zinc a milligram of the compound contains), thin and old clinical pharmacology (how well each is absorbed), and one genuinely form-specific clinical claim (zinc acetate lozenges for common-cold duration) whose evidence is real, small, contested, and attached to a route of administration rather than to a salt. The comparative absorption literature is far thinner than the marketing implies: no modern isotopic study identified here compares picolinate or bisglycinate head-to-head against anything.",
+  "mechanism": "THE COUNTER-ION CHANGES THREE THINGS AND NOTHING ELSE. First, the elemental fraction — how many milligrams of actual zinc sit inside a milligram of the compound, which is pure stoichiometry and varies almost sixfold across these forms. Second, aqueous solubility and therefore fractional absorption in the small intestine, where the water-soluble salts (gluconate, sulfate, acetate, citrate) and the amino-acid chelates behave similarly and the near-insoluble oxide behaves worse. Third, and only for lozenges, whether the compound releases free Zn2+ ions in the mouth as it dissolves — which is the entire basis of the common-cold claim and has nothing to do with absorption. Everything downstream of the ion crossing the mucosa is identical for every form: the zinc-dependent metalloenzymes, the zinc-finger transcription factors, and the metallothionein-mediated copper displacement in the enterocyte are all properties of zinc, not of picolinic acid or gluconic acid. That general physiology lives in [[zinc]] and is deliberately not repeated here.",
+  "targets": {
+    "primary": [
+      "Zinc-dependent metalloenzymes and zinc-finger proteins — identical across every form, see [[zinc]]"
+    ],
+    "secondary": [
+      "Intestinal zinc transport (fractional absorption varies with salt solubility)",
+      "Oropharyngeal mucosa — local contact with free Zn2+ from a slowly dissolving lozenge, which is specific to the dose form rather than to the salt",
+      "Enterocyte metallothionein (induced by total elemental zinc, whatever delivers it)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Intestinal zinc absorption (solubility-dependent)",
+    "Metallothionein induction and enterocyte copper trapping",
+    "Local oropharyngeal antiviral/anti-inflammatory action of free zinc ions (lozenges only)",
+    "Divalent-cation chelation of co-ingested drugs in the gut lumen"
+  ],
+  "neurotransmitters": [],
+  "hormones": [
+    "Free T3 and free T4 — one small RCT using zinc gluconate reported changes, see evidence",
+    "TSH"
+  ],
+  "organs": [
+    "Small intestine (where the forms actually differ)",
+    "Oropharynx (lozenges)",
+    "Olfactory epithelium — the site of the intranasal-zinc hazard",
+    "Spinal cord (copper deficiency myelopathy, driven by total elemental zinc regardless of form)"
+  ],
+  "biomarkers": [
+    "Serum or plasma zinc",
+    "Serum copper and ceruloplasmin — the labs that matter for chronic use of any form",
+    "Erythrocyte and hair zinc — the surrogate endpoints used in the 1987 picolinate trial, which is a reason to discount it rather than a reason to trust it",
+    "TSH and free T4 in anyone on thyroid hormone — the variable is dosing time, not which salt"
+  ],
+  "diseases": [
+    "Zinc deficiency",
+    "Common cold (lozenges only)",
+    "Copper deficiency myelopathy (risk of chronic high intake, all forms)",
+    "Zinc-induced anosmia (intranasal preparations)"
+  ],
+  "effects": {
+    "expected": [
+      "Correction of zinc deficiency — achievable with any of these forms provided the elemental dose is computed correctly",
+      "Roughly 60% fractional absorption from citrate and gluconate taken fasted, versus roughly 50% from oxide, in isotopic testing",
+      "Shortening of common-cold duration from high-dose lozenges dissolved slowly in the mouth — a local effect of the dose form, not an effect of swallowed zinc in any salt"
+    ],
+    "sideEffects": [
+      "Nausea and gastric upset, most associated with sulfate and with any form taken fasted at high elemental dose",
+      "Bad taste, mouth dryness and nausea from lozenges at the 80-92 mg/day doses used in the trials",
+      "Copper depletion on chronic intake above roughly 40 mg elemental zinc daily — shared identically by every form",
+      "PERMANENT ANOSMIA from intranasal zinc gluconate gels, which is a hazard of the route and not of the salt"
+    ]
+  },
+  "contraindications": [
+    "Intranasal zinc preparations of any kind — the olfactory injury is not dose-titratable and can be permanent",
+    "Chronic elemental zinc above the 40 mg/day upper limit without copper and ceruloplasmin monitoring, whichever salt supplies it"
+  ],
+  "interactions": [
+    "LEVOTHYROXINE TIMING IS THE FORM QUESTION THAT ACTUALLY MATTERS ON THIS PROFILE, AND LOZENGES ARE THE WORST OFFENDER. Zinc is a divalent cation, and divalent cations bind thyroid hormone in the gut lumen and reduce its absorption — the effect is documented for calcium and iron and is a mechanistic extrapolation for zinc rather than something demonstrated in a dedicated trial, so treat it as a precaution with a good rationale, not as an established number. The counter-ion is irrelevant here because it is the Zn2+ that chelates. What IS form-specific is the schedule: a once-daily capsule is trivially easy to move four hours away from levothyroxine, whereas the cold-lozenge regimens in the trials deliver 80-92 mg/day as a lozenge every two hours or so through the waking day, which leaves no clean absorption window at all. If a cold-lozenge course coincides with thyroid replacement, the practical consequence is a week of unreliable levothyroxine absorption — see [[levo]] and [[liothy]], and note the same logic applies to [[iron]], [[calcium]] and the magnesium salts such as [[mgcit]].",
+    "COPPER DEPLETION IS SHARED BY EVERY FORM AND TRACKS ELEMENTAL ZINC, NOT THE SALT. High luminal zinc induces enterocyte metallothionein, which preferentially binds copper and carries it out in shed cells, so choosing a 'better absorbed' chelate does not reduce the risk and, if anything, delivers more zinc per labelled milligram. See [[copper]] for the countermeasure and [[zinc]] for the myelopathy evidence.",
+    "QUINOLONE AND TETRACYCLINE ANTIBIOTICS are chelated by zinc in the gut and lose bioavailability — again an ion effect common to all forms, and again a spacing problem rather than a form choice. See [[cipro]].",
+    "PHYTATE-RICH FOOD reduces zinc absorption substantially, which is why the isotopic comparison trials dosed fasted. Real-world absorption from any of these salts taken with a wholegrain or legume-heavy meal is lower than the trial figures, and that food effect is probably larger than the difference between the salts.",
+    "ZINC FROM EVERY SOURCE ADDS UP. Zinc L-carnosine ([[zincarn]]) delivers meaningful elemental zinc at its usual dose, and a cold-lozenge course adds 80-92 mg/day on top of whatever else is being taken. The 40 mg/day ceiling applies to the total, not to each bottle separately.",
+    "PENICILLAMINE and bisphosphonates are also chelated by zinc; separate dosing rather than choosing a different salt."
+  ],
+  "evidence": {
+    "human": "ABSORPTION: the head-to-head data are thin and old. The best-designed comparison identified is a randomised double-masked three-way crossover in 15 healthy adults using double-isotope tracers ((67)Zn and (70)Zn), which found median fractional absorption from zinc citrate 61.3% and zinc gluconate 60.9% — statistically indistinguishable — versus 49.9% from zinc oxide, significantly lower, with three participants absorbing little or nothing from oxide (Wegmüller et al., J Nutr 2014). That study contained no picolinate, acetate or bisglycinate arm. The picolinate claim rests almost entirely on a single 1987 double-blind four-period crossover in 15 volunteers giving 50 mg elemental zinc/day for four weeks, in which hair, urine and erythrocyte zinc rose significantly on picolinate and not on citrate, gluconate or placebo (Barrie et al., Agents Actions 1987). That is a real randomised trial, but it is thirty-nine years old, tiny, used tissue-concentration surrogates rather than isotopic absorption, and has not been replicated by any modern study located here — a much weaker foundation than 'picolinate is the best-absorbed form' implies. No head-to-head human absorption data for bisglycinate were identified in this search at all.\n\nCOLD DURATION: this is the one place a form genuinely earns a claim, and the claim is narrower than it is usually stated. An individual-patient-data meta-analysis of three randomised placebo-controlled zinc acetate lozenge trials (199 patients, mean cold duration 7 days) estimated colds 2.73 days shorter (95% CI 1.8-3.3) by one-stage and 2.94 days (95% CI 2.1-3.8) by two-stage analysis, with no modification by allergy status, smoking, baseline severity, age, sex or ethnic group (Hemilä et al., Br J Clin Pharmacol 2016). A larger meta-analysis of seven trials with 575 participants at zinc doses above 75 mg/day found colds 33% shorter overall — but when it compared the salts directly, acetate gave 40% and gluconate 28% and THE DIFFERENCE WAS NOT SIGNIFICANT (12 percentage points, 95% CI -12 to +36); its own conclusion is that 'properly composed zinc gluconate lozenges may be as effective as zinc acetate lozenges', and that doses above 100 mg/day showed no added benefit (Hemilä, JRSM Open 2017). So the discriminating variable is the lozenge and its composition, not the anion. Critically, every one of these trials administered zinc as a lozenge dissolved slowly in the mouth, and the proposed mechanism is local contact of free Zn2+ with oropharyngeal mucosa; no trial identified here tested a swallowed zinc capsule for cold duration at these doses. Transferring this result to a capsule of picolinate, gluconate or anything else is an unsupported extrapolation rather than a form choice.\n\nA READER SHOULD KNOW THE SHAPE OF THIS LITERATURE. The Cochrane review 'Zinc for the common cold' (Singh and Das, 2013) was WITHDRAWN from the Cochrane Library in April 2015. Its withdrawal notice states that the withdrawal followed comments from Harri Hemila identifying multiple errors and alleging plagiarism of text and data from his own 2011 systematic review; that under COPE guidelines the Editor in Chief found the text replication minor but considered the authors' explanation of similarities in the presented data 'not conclusive'; and that the review therefore remains withdrawn. Hemila is also the author of both meta-analyses cited above. That does not make his analyses wrong — they are the most methodologically explicit work in the area — but it does mean the positive lozenge evidence is concentrated in one investigator's output and the largest independent synthesis was withdrawn rather than superseded. Read the effect size as real but fragile.\n\nROUTE HAZARD: a Bradford Hill causality analysis of 25 patients presenting with acute-onset anosmia after intranasal homeopathic zinc gluconate gel concluded that clinical, biological and experimental data satisfy the criteria for intranasal zinc gluconate causing hyposmia and anosmia, and called for greater regulatory oversight (Davidson and Smith, Arch Otolaryngol Head Neck Surg 2010).\n\nTHYROID: one 12-week randomised double-blind trial in 68 overweight or obese hypothyroid women gave 30 mg zinc as ZINC GLUCONATE with or without selenium. Free T3 rose significantly within the zinc groups and the FT3:FT4 ratio rose in the zinc-alone group, but there were no significant between-group treatment effects for TT3, FT4, TT4 or TSH, and serum zinc did not change (Mahmoodianfard et al., J Am Coll Nutr 2015). That is a weak, mixed, single-trial result, it says nothing about one salt versus another, and it should not be read as a reason to expect thyroid benefit from any zinc form.",
+    "animal": "Cell and rodent work on the olfactory neuronal line Odora and on zinc gluconate toxicity in mice supports the biological plausibility limb of the anosmia causality argument. Animal data are not the basis of any comparative-absorption or cold-duration claim here.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not the right frame for a mineral held in homeostatic equilibrium across compartments; the form changes what gets in, not how it is subsequently handled.",
+    "bioavailability": "THE WATER-SOLUBLE SALTS AND CHELATES ARE ROUGHLY INTERCHANGEABLE AND ZINC OXIDE IS THE ONLY CLEAR LOSER. Isotopic testing puts citrate and gluconate at about 61% fractional absorption taken fasted and oxide at about 50%, with a minority of people absorbing almost nothing from oxide. Picolinate outperformed citrate and gluconate on tissue-zinc surrogates in one small 1987 crossover and has never been retested isotopically; bisglycinate has no head-to-head human data identified here despite being marketed on absorption. Fractional absorption falls as the elemental dose rises and is cut substantially by phytate-rich meals — a food effect large enough that it probably swamps the differences between salts in ordinary use.",
+    "metabolism": "Not applicable in the drug-metabolism sense. The counter-ion is disposed of on its own terms — gluconate and citrate enter intermediary metabolism, picolinate is a tryptophan metabolite, glycine is an amino acid — and none of them has a demonstrated systemic effect at supplement doses.",
+    "elimination": "Predominantly faecal via pancreatic and intestinal secretion and shed enterocytes, identically for all forms."
+  },
+  "dosing": {
+    "rangesFromLiterature": "ELEMENTAL FRACTION IS THE PRACTICAL TRAP AND IT VARIES ALMOST SIXFOLD. Computed stoichiometrically from the PubChem molecular weights confirmed for this record (zinc = 65.38), anhydrous unless stated: zinc oxide about 80%, zinc sulfate about 40% anhydrous / 36% monohydrate / 23% heptahydrate, zinc acetate about 36% anhydrous / 30% dihydrate, zinc citrate about 34%, zinc bisglycinate about 31%, zinc picolinate about 21%, zinc gluconate about 14%. So '50 mg zinc gluconate' is roughly 7 mg of zinc, '50 mg zinc picolinate' is roughly 11 mg, and '50 mg zinc sulfate monohydrate' is roughly 18 mg. Maintenance intake in this library is 8-15 mg ELEMENTAL zinc daily with 40 mg/day as the upper limit from all sources — see [[zinc]]. The cold-lozenge trials used far more: 80-92 mg/day in five of the seven pooled trials, with no added benefit above 100 mg/day.",
+    "notes": "Read the label for the word 'elemental'. A product stating '50 mg zinc (as zinc gluconate)' means 50 mg of zinc; a product stating '50 mg zinc gluconate' means about 7 mg of zinc, and people dose several-fold off in both directions on exactly this ambiguity. For ordinary daily supplementation the form is close to irrelevant — pick any water-soluble salt or chelate, avoid oxide, take it with food if it causes nausea and accept the lower absorption, and separate it from levothyroxine and from quinolone or tetracycline antibiotics by several hours. For a cold, the evidence supports a properly composed LOZENGE dissolved slowly in the mouth at 80-92 mg/day for the duration of the cold, not a capsule; this is a short course at roughly twice the tolerable upper intake, so it counts hard against the copper budget and should not be repeated casually. Never use an intranasal zinc product."
+  },
+  "unknowns": [
+    "Whether picolinate is genuinely better absorbed than gluconate or citrate is effectively unresolved: the supporting trial is from 1987, has 15 participants, and used hair, urine and erythrocyte zinc rather than isotopic absorption. No modern replication was found.",
+    "Zinc bisglycinate is marketed on absorption but no head-to-head human comparison was identified in this search, so its reputation rests on analogy with magnesium bisglycinate ([[mggly]]) rather than on its own data.",
+    "Whether zinc acetate lozenges are truly better than gluconate lozenges is NOT established — the direct meta-analytic comparison found a non-significant 12-percentage-point difference and concluded that properly composed gluconate lozenges may be equivalent.",
+    "What 'properly composed' means chemically — which binders and flavourings prevent a lozenge from releasing free zinc ions — is asserted in that literature but was not verified against a primary source here, so treat it as a mechanistic hypothesis.",
+    "Whether zinc measurably impairs levothyroxine absorption in humans has not been tested in a dedicated trial identified here; the caution is extrapolated from the well-documented calcium and iron interactions and from zinc's shared divalent-cation chemistry.",
+    "The exact regulatory action taken against intranasal zinc gluconate cold remedies could not be retrieved during compilation (fda.gov blocked automated fetch), so no regulator document is cited; the causal evidence for the anosmia itself is cited and stands on its own."
+  ],
+  "safetyNotes": "Three things in this record are worth more than the entire absorption debate. First, ELEMENTAL VERSUS COMPOUND WEIGHT: the same labelled milligram figure means anywhere from 7 to 40 mg of actual zinc depending on the salt, and that is where dosing errors come from, not from choosing the wrong chelate. Second, THE COPPER RISK IS IDENTICAL ACROSS ALL FORMS and tracks total elemental zinc, so a better-absorbed form is a slightly higher-risk form at the same labelled dose — the resulting myelopathy is frequently permanent, which is covered in [[zinc]] and countered per [[copper]]. Third, INTRANASAL ZINC IS A DIFFERENT PROPOSITION ENTIRELY: intranasal zinc gluconate gels sold as homeopathic cold remedies satisfy the Bradford Hill criteria for causing hyposmia and anosmia, the loss can be permanent, and the products were taken off the market after regulatory attention. Nothing about the lozenge evidence transfers to a spray up the nose, and nothing about the lozenge evidence transfers to a swallowed capsule either — the route is the active ingredient in both directions. On this thyroid-centred profile the operative caution is scheduling: a daily capsule is easy to separate from levothyroxine, and a two-hourly cold-lozenge regimen is not.",
+  "references": [
+    {
+      "title": "Zinc acetate lozenges for treating the common cold: an individual patient data meta-analysis (British Journal of Clinical Pharmacology, 2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27378206/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage (JRSM Open, 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28515951/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "WITHDRAWN: Zinc for the common cold (Cochrane Database of Systematic Reviews, 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25924708/",
+      "type": "research_integrity_notice"
+    },
+    {
+      "title": "Zinc absorption by young adults from supplemental zinc citrate is comparable with that from zinc gluconate and higher than from zinc oxide (Journal of Nutrition, 2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24259556/",
+      "type": "rct"
+    },
+    {
+      "title": "Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans (Agents and Actions, 1987)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/",
+      "type": "rct"
+    },
+    {
+      "title": "The Bradford Hill criteria and zinc-induced anosmia: a causality analysis (Archives of Otolaryngology - Head and Neck Surgery, 2010)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20644061/",
+      "type": "review"
+    },
+    {
+      "title": "Effects of Zinc and Selenium Supplementation on Thyroid Function in Overweight and Obese Hypothyroid Female Patients: A Randomized Double-Blind Controlled Trial (Journal of the American College of Nutrition, 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25758370/",
+      "type": "rct"
+    },
+    {
+      "title": "Zinc Picolinate — PubChem Compound Summary (CID 9904746)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9904746",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "mineral",
+    "zinc",
+    "form-comparison",
+    "elemental-vs-compound-weight",
+    "lozenge-local-effect",
+    "common-cold",
+    "copper-antagonist",
+    "anosmia-risk",
+    "intranasal-hazard",
+    "levothyroxine-timing",
+    "withdrawn-cochrane-review",
+    "otc"
+  ],
+  "lastVerified": "2026-08-12"
+}

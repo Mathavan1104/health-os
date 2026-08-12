@@ -1,0 +1,153 @@
+{
+  "id": "boron",
+  "name": "Boron",
+  "aliases": ["boric acid", "sodium borate", "borax", "boron citrate", "boron glycinate", "calcium fructoborate"],
+  "libraryRef": "boron",
+  "identifiers": {
+    "pubchemCID": 7628,
+    "molecularFormula": "BH3O3",
+    "molecularWeight": "61.84",
+    "smiles": "B(O)(O)O",
+    "inchiKey": "KGBXLFKZBHKPEV-UHFFFAOYSA-N",
+    "iupacName": "boric acid",
+    "source": "PubChem PUG REST (boric acid — supplements are sold as sodium borate, boron citrate, boron glycinate or calcium fructoborate, but because of the high pKa of boric acid the toxicological literature reports that ingested inorganic borates exist in the body almost exclusively as non-dissociated boric acid, so this is the species that actually circulates regardless of which salt was swallowed)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Trace element (metalloid); supplemented as an inorganic borate or an organic boron complex",
+  "status": "otc",
+  "researchStatus": "BORON IS NOT ESTABLISHED AS AN ESSENTIAL NUTRIENT FOR HUMANS, AND THAT REFRAMES EVERYTHING BELOW. No estimated average requirement and no dietary reference intake have been set for it; the only number authorities have set is an upper limit — a tolerable upper intake level of 20 mg/day for adults aged 18 and over. There is no defined human boron deficiency syndrome, no accepted status marker for clinical use, and no population that is routinely diagnosed as boron-deficient. Everything sold on the testosterone claim therefore rests not on correcting a deficit but on a small number of short human studies in small numbers of people, described honestly below.",
+  "mechanism": "No single human boron-dependent enzyme or receptor has been identified — this is the central gap, and it is why the mechanism section is shorter than the marketing. Boron forms reversible ester bonds with cis-hydroxyl groups on sugars, NAD+, S-adenosylmethionine and similar diol-containing molecules, which is the chemical basis for every proposed biological role, but the step from that chemistry to a demonstrated human function has not been made. The hormonal claim rests on an observed fall in sex hormone binding globulin with a corresponding rise in the free fraction of testosterone, i.e. a redistribution between bound and free hormone rather than any evidence of increased gonadal production. The mineral claims come from balance studies where boron reduced urinary calcium and magnesium excretion, and from animal work showing boron's effects are largest when the diet is already deficient in vitamin D or magnesium — pointing to a modulatory or rescue role rather than an independent one.",
+  "targets": {
+    "primary": ["No identified human boron-dependent enzyme or receptor"],
+    "secondary": [
+      "Sex hormone binding globulin (SHBG) — concentration lowered in a small human study",
+      "Renal handling of calcium and magnesium (urinary excretion reduced in metabolic-ward studies)",
+      "Diol-containing biomolecules (NAD+, SAM) via reversible borate ester formation — chemistry established, physiological consequence not"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Steroid hormone binding and free-fraction distribution",
+    "Calcium, magnesium and phosphorus balance",
+    "Vitamin D metabolism (interaction observed under deficiency)",
+    "Inflammatory cytokine signalling (hsCRP, TNF-alpha — single small study)"
+  ],
+  "neurotransmitters": [],
+  "hormones": ["Testosterone (total and free)", "Estradiol", "Dihydrotestosterone", "Cortisol", "SHBG (a binding protein, not a hormone, but the actual endpoint that moved)"],
+  "organs": ["Bone", "Kidney (elimination and mineral handling)", "Liver (SHBG synthesis)", "Testes"],
+  "biomarkers": [
+    "SHBG — the endpoint the whole testosterone claim rests on, and the one worth measuring before and after",
+    "Total and free/calculated free testosterone",
+    "Estradiol — direction of effect differed between the two key human studies, see unknowns",
+    "25-hydroxyvitamin D",
+    "Serum or RBC magnesium",
+    "Urinary calcium",
+    "TSH and free T4 if on thyroid replacement — not because boron moves them, but because thyroid status is a far larger driver of SHBG than boron is and will otherwise confound the reading"
+  ],
+  "diseases": ["Osteopenia and osteoporosis (proposed, not demonstrated)", "Osteoarthritis (proposed)", "No recognised boron deficiency disease exists"],
+  "effects": {
+    "expected": [
+      "A fall in SHBG and a corresponding rise in free testosterone — reported in eight healthy men after one week at 10 mg/day, uncontrolled",
+      "Reduced urinary calcium and magnesium excretion — reported in twelve postmenopausal women in a metabolic ward at 3 mg/day after prolonged low-boron intake",
+      "Reduced hsCRP and TNF-alpha in that same eight-man study",
+      "No demonstrated effect on any clinical outcome — bone density, fracture, strength, body composition and libido have not been shown to change in controlled trials"
+    ],
+    "sideEffects": [
+      "Generally well tolerated at 3-10 mg/day; no consistent adverse effect pattern reported at supplement doses",
+      "Gastrointestinal upset at higher intakes",
+      "Effects at genuinely toxic exposures belong to gram-scale boric acid ingestion, a poisoning scenario several orders of magnitude away from a milligram supplement — see safetyNotes"
+    ]
+  },
+  "contraindications": [
+    "Pregnancy and attempted conception — precautionary. Human occupational data are reassuring, but developmental toxicity is documented in animals at high dose and there is no reason to take a non-essential nutrient with no demonstrated benefit during pregnancy.",
+    "Significant renal impairment — mechanistic caution, since elimination is renal and there is no established safe accumulation threshold.",
+    "Hormone-sensitive cancer — theoretical, on the basis that serum estradiol rose in the postmenopausal metabolic-ward study; no clinical data address this either way."
+  ],
+  "interactions": [
+    "THYROID FIRST, BECAUSE OF WHAT BORON IS SOLD FOR. No human trial of boron on thyroid function or on thyroid hormone absorption was identified — searches for boron and TSH return nothing relevant, and that absence is the honest finding. But the SHBG endpoint that boron is marketed on is powerfully thyroid-dependent, which matters enormously here. In seven healthy men given low-dose T3 for 63 days on a metabolic ward, SHBG rose about 150% (18.0 to 44.9 nmol/L) and total testosterone rose 42%, while FREE testosterone did not change. So anyone whose [[levo]] or [[liothy]] dose is being titrated — or who is deliberately TSH-suppressed after thyroidectomy or radioactive iodine — is already moving SHBG and total testosterone by an amount that dwarfs anything a 3-10 mg boron dose has been shown to do. If you add boron during a thyroid dose change and your numbers move, thyroid is by far the more likely cause. Establish a stable thyroid dose first, then test boron against that baseline, or the experiment is uninterpretable.",
+    "LEVOTHYROXINE ABSORPTION: THE RISK IS THE VEHICLE, NOT THE BORON. Boron itself has no documented interaction with levothyroxine absorption, and 3 mg of anything is too small a mass to chelate meaningfully. The practical hazard is that boron is very often sold inside a bone or multimineral formula containing calcium, iron, magnesium or zinc, all of which do impair levothyroxine uptake. Check what else is in the capsule and keep the whole product away from the levothyroxine dose. See [[calcium]], [[iron]] and [[levo]].",
+    "VITAMIN D: THE EFFECT LOOKS LIKE RESCUE UNDER DEFICIENCY, NOT ENHANCEMENT WHEN REPLETE. In rats fed a vitamin D-deprived diet, added dietary boron improved apparent balance of calcium, magnesium and phosphorus — animal work, and with high variability the authors attributed to residual vitamin D stores. The one human report of vitamin D rising after boron was a secondary observation in an eight-man uncontrolled study. Nothing shows boron adds anything in a vitamin D-replete person. See [[vitd]] and [[vitd2]].",
+    "MAGNESIUM: THE INTERACTION IS REAL BUT RUNS THE OTHER WAY FROM THE MARKETING. In the postmenopausal metabolic-ward study, boron reduced urinary magnesium excretion and its effects were more marked in the women eating a LOW-magnesium diet. That is retention under depletion, not the 'boosts magnesium absorption' claim commonly repeated. If magnesium is the actual goal, supplement magnesium — see [[mgcit]] and [[mggly]].",
+    "TESTOSTERONE THERAPY AND ENCLOMIPHENE: BORON IS NOT A WEAKER VERSION OF EITHER. [[trt]] supplies exogenous androgen and suppresses LH and FSH; [[enclo]] raises LH and FSH to drive endogenous production. Boron does neither — the only human hormonal finding is a shift in binding protein. Worse, that shift is an interpretive trap: lowering SHBG raises calculated free testosterone and can raise measured free testosterone without production changing at all, so a boron 'response' on a free-T calculation is exactly what you would see from a binding-protein change with no gonadal effect. Measure SHBG alongside, or the number means nothing.",
+    "CALCIUM AND BONE: reduced urinary calcium excretion is the most reproducible human finding, and it is a balance-study endpoint, not a bone-density or fracture endpoint. See [[calcium]].",
+    "ALCOHOL AND OTHER RENALLY CLEARED LOADS: no specific interaction is documented; the general point is that boron is cleared renally and nothing about that clearance has been characterised well enough to predict interactions."
+  ],
+  "evidence": {
+    "human": "SMALL, SHORT, AND MOSTLY IN VERY SMALL NUMBERS OF PEOPLE — the SHBG and testosterone story rests on a handful of small trials, and saying so plainly is the most useful thing this record does. The two load-bearing studies: (1) Nielsen 1987, twelve postmenopausal women aged 48-82 housed in a metabolic unit, given 3 mg/day boron after 119 days on a conventional diet supplying about 0.25 mg/day — boron markedly reduced urinary calcium and magnesium excretion and markedly elevated serum 17-beta-estradiol and testosterone, with effects more marked when dietary magnesium was low. (2) Naghii 2011, eight healthy male volunteers given 10 mg/day for one week — SHBG, hsCRP and TNF-alpha fell within six hours, and at day 7 mean plasma free testosterone had increased while estradiol DECREASED. Neither is a randomised placebo-controlled trial: the first is a depletion-repletion balance study in a deliberately boron-depleted group, the second is an uncontrolled before-and-after series in eight men whose own authors describe it as the first human report of a free testosterone increase. No controlled trial demonstrating a clinical outcome — bone density, fracture, strength, body composition, sexual function — was identified. On reproductive safety, occupational cohorts in boron-rich regions of China, Turkey and Argentina are essentially negative for reproductive toxicity, with blood boron in the most heavily exposed workers still well below the levels equivalent to animal no-effect doses.",
+    "animal": "Rat, mouse and dog studies show dose-dependent testicular toxicity — inhibited spermiation at lower doses and reduced epididymal sperm counts at higher doses. LABEL THIS AS ANIMAL WORK: the no-observed-adverse-effect level for male fertility in orally fed Sprague Dawley rats was evaluated at 17.5 mg boron/kg bodyweight/day, and for developmental effects in pregnant rats at 9.6 mg/kg/day, with fetal skeletal effects above that. Those are roughly 400-fold and 200-fold above a 3 mg/day human supplement on a crude per-kilogram basis, a comparison that ignores the non-linearity of interspecies scaling but conveys the size of the gap. Separately, rats on a vitamin D-deprived diet showed better calcium, magnesium and phosphorus balance with supplemental boron, which is the origin of the boron-vitamin D story.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established from the sources verified here. Plasma boron rises measurably within hours of a 10-11.6 mg oral dose, so absorption is fast; the toxicology literature works from blood boron biomonitoring rather than from a stated half-life.",
+    "bioavailability": "Rapid and apparently near-complete from the gut for soluble borates; the choice of salt determines little, since what circulates is undissociated boric acid either way.",
+    "metabolism": "Not metabolised in the conventional sense — boron is not transformed to another element, and inorganic borates exist in the body almost exclusively as non-dissociated boric acid because of its high pKa.",
+    "elimination": "Predominantly renal. Blood boron is the preferred exposure metric in occupational and environmental studies, which is the basis of the human safety comparisons above."
+  },
+  "dosing": {
+    "rangesFromLiterature": "3 mg/day is the dose used in the postmenopausal metabolic-ward study and the dose above which one widely cited review states boron's benefits do not appear in any study conducted to date. 10 mg/day for one week is the dose in the eight-man hormone study. The tolerable upper intake level for adults aged 18 and over is 20 mg/day. No EAR or DRI exists, because boron is not classified as essential.",
+    "notes": "Short courses at 3 mg/day sit comfortably inside the upper limit with a wide margin, which is why this is a low-risk thing to try — but low risk is not the same as likely to work, and no controlled trial has shown a clinical outcome change. If you are testing it, test it properly: hold thyroid dose stable, measure SHBG together with total and free testosterone before and after, and treat a free-testosterone move with no SHBG move as suspect. The dietary route reaches similar intakes — boron is concentrated in fruit, nuts, legumes and wine — so a diet already rich in those makes supplementation less interesting. Do not exceed the 20 mg/day upper limit, and there is no rationale for chasing higher doses, since nothing in the literature shows the effects scaling with dose."
+  },
+  "unknowns": [
+    "No human boron-dependent enzyme, transporter or receptor has been identified, so there is no mechanism to build a dose-response on.",
+    "The direction of the estradiol effect differs between the two key human studies — it rose in boron-depleted postmenopausal women and fell in supplemented young men. The personal-stack summary describes boron as raising estradiol, which matches the first study and not the second; which result generalises to a supplemented, non-depleted adult is unresolved.",
+    "Whether the SHBG fall persists beyond one week, or adapts away, has not been tested — every hormonal observation comes from studies of a week or less.",
+    "Whether any of the hormonal or mineral-balance changes translate into a clinical outcome is entirely untested.",
+    "Whether the observed effects depend on prior boron depletion. Both key studies were done in populations plausibly low in boron or magnesium, which is exactly the setting where a null result in a replete person would be expected.",
+    "Human elimination half-life and any accumulation behaviour on chronic daily dosing are not characterised in the sources verified here."
+  ],
+  "safetyNotes": "THE SAFETY FRAMING THAT MATTERS: boron is unusually safe at supplement doses and the alarming toxicology belongs to a different scale of exposure entirely. Ingested borates circulate as boric acid — the same chemical species used industrially and as an insecticide — and gram-quantity ingestion of boric acid products is a genuine poisoning, but a 3 mg supplement is three orders of magnitude away from that and the two should not be conflated in either direction. The reproductive-toxicity signal that gets quoted is animal work: dose-dependent testicular toxicity in rats, mice and dogs, with the male-fertility no-effect level in rats at 17.5 mg/kg/day and the developmental no-effect level in pregnant rats at 9.6 mg/kg/day. In humans, the only meaningful exposure data come from people living or working in boron-rich areas of China, Turkey and Argentina, and those studies are essentially negative — blood boron even in the most heavily exposed workers stays below the levels corresponding to the animal no-effect doses. The practical limits are therefore simple: stay at or below 20 mg/day, treat 3 mg/day as the dose with the most support, skip it in pregnancy on precautionary grounds, and be careful in renal impairment since clearance is renal. The bigger caution is not toxicological but interpretive — the benefit is far less established than the safety, and a compound that is safe and does nothing is still a compound that does nothing.",
+  "references": [
+    {
+      "title": "Effect of dietary boron on mineral, estrogen, and testosterone metabolism in postmenopausal women. (FASEB J, 1987)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3678698/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Comparative effects of daily and weekly boron supplementation on plasma steroid hormones and proinflammatory cytokines. (J Trace Elem Med Biol, 2011)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21129941/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Effects of boron compounds on human reproduction. (Arch Toxicol, 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32170343/",
+      "type": "review"
+    },
+    {
+      "title": "Effects of experimentally induced mild hyperthyroidism on growth hormone and insulin secretion and sex steroid levels in healthy young men. (Metabolism, 1997)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9439537/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Effects of dietary boron in rats fed a vitamin D-deficient diet. (Environ Health Perspect, 1994)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7889882/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Nothing Boring About Boron. (Integr Med (Encinitas), 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26770156/",
+      "type": "review"
+    },
+    {
+      "title": "Boric Acid — PubChem Compound Summary (CID 7628)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/7628",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "mineral",
+    "trace-element",
+    "boric-acid",
+    "not-established-as-essential",
+    "no-deficiency-syndrome",
+    "shbg",
+    "free-testosterone",
+    "small-trials",
+    "upper-intake-limit-20mg",
+    "animal-reproductive-toxicity",
+    "vitamin-d-interaction",
+    "magnesium-interaction",
+    "bone"
+  ],
+  "lastVerified": "2026-08-12"
+}
