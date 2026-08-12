@@ -273,7 +273,9 @@ html[data-theme=clash] .track > i{
 }
 
 /* ── header bar ───────────────────────────────────────────────────────── */
-html[data-theme=clash] .top,
+/* NOT .top — that class is also the header ROW inside every interaction
+   card (today.js:180,231), so including it painted a wood bar across every
+   drug-interaction card with cream-on-wood text. The app header is .topbar. */
 html[data-theme=clash] .topbar,
 html[data-theme=clash] header{
   background:linear-gradient(180deg,#8f5f33 0%,#6b4423 100%);
@@ -281,8 +283,8 @@ html[data-theme=clash] header{
   color:#ffe9bd;
   box-shadow:0 4px 14px -6px rgba(0,0,0,.6);
 }
-html[data-theme=clash] .top a,
-html[data-theme=clash] .top .crumb,
+html[data-theme=clash] .topbar a,
+html[data-theme=clash] .topbar .crumb,
 html[data-theme=clash] header .crumb{color:#ffe9bd}
 
 /* Reduced motion: the press-travel is motion, so drop it. */

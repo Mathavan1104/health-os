@@ -131,3 +131,31 @@ html[data-theme=clash]{
   --shadow:0 6px 0 0 var(--wood-dark),0 12px 22px -8px rgba(20,10,0,.55);
   --glow:.22; --grain:.06;
 }
+
+/* ── clash: tokens the cinematic layer expects ────────────────────────────
+   cinematic-engine.css declares --void/--deep/--raise/--inner/--blur/
+   --shadow-lift/--emerald/--electric ONLY inside its [data-theme=dark] and
+   [data-theme=light] blocks. Under any third theme every var() reference to
+   them is invalid at computed-value time, and CSS then drops the ENTIRE
+   declaration — not just the bad value.
+
+   That single omission was silently breaking a lot: #boot rendered fully
+   transparent (the first thing a user sees), .panel.hoverable:hover lost
+   its box-shadow so panels lifted off nothing, .ccCore and .rail lost their
+   surfaces, and .fdot state dots painted transparent.
+
+   It also reaches the canvas: fx.js reads --emerald/--electric/--violet off
+   <html> via getComputedStyle and falls back to hardcoded neon when they
+   are missing, so the energy core was painting #00E5A0 on parchment.
+   Declaring them here re-hues the canvas without touching any JS. */
+html[data-theme=clash]{
+  --void:#2e7fb8; --deep:#f3e3bd; --raise:#f7ecd0;
+  --inner:inset 0 2px 0 rgba(255,255,255,.65), inset 0 -3px 0 rgba(107,68,35,.22);
+  --shadow-lift:0 8px 0 0 #4a2d14, 0 18px 28px -10px rgba(20,10,0,.55);
+  --blur:10px;
+  /* canvas ramp, low -> high: violet -> blue -> gold */
+  --emerald:#ffd76e; --electric:#2e86c1;
+  /* gold pushed dark enough to clear 4.5:1 on parchment — plain --brand
+     gold measures ~1.4:1 there and is unreadable as text or a stroke */
+  --gold-ink:#8a5606;
+}

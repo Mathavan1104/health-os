@@ -1,0 +1,540 @@
+/* ==========================================================================
+   CLASH THEME — pass 2
+   Pass 1 themed the obvious furniture. This file closes the gaps a
+   systematic audit of every other stylesheet turned up. Kept separate from
+   clash.css so the two passes stay independently reviewable and revertible.
+
+   The single highest-leverage fix is NOT here — it is in tokens-base.css.
+   cinematic-engine.css declared --void/--inner/--shadow-lift/--emerald/
+   --electric and friends only inside its dark and light blocks, so under a
+   third theme every var() reference to them was invalid and CSS dropped the
+   WHOLE declaration. That one omission was silently breaking #boot, panel
+   hover shadows, .rail, .fdot, and the energy core's canvas hue. Declaring
+   those tokens under clash fixed all of it at once.
+
+   Ordering principle for everything below: readability of anything that
+   carries clinical meaning outranks the aesthetic. Where the two conflict,
+   the aesthetic loses.
+   ========================================================================== */
+
+/* ══ SAFETY-CRITICAL LEGIBILITY ══════════════════════════════════════════
+   Clash redefines --brand to gold #ffb327. Against parchment #f3e3bd that
+   measures roughly 1.4-1.8:1 — below even the 3:1 non-text floor. Every
+   element below inherited that gold and became unreadable, and each one
+   carries information a user acts on. --gold-ink (#8a5606) is the same hue
+   pushed dark enough to clear 4.5:1. */
+
+/* The "What to do" remediation text on a drug-interaction card. */
+html[data-theme=clash] .ix .act{
+  background:linear-gradient(180deg,#e2cb9c 0%,#f0e0ba 100%);
+  border:2px solid var(--wood);
+  border-left:8px solid var(--wood-dark);
+  border-radius:var(--r-sm);
+  color:var(--ink);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5);
+}
+html[data-theme=clash] .ix .act b{
+  color:var(--wood-dark);
+  letter-spacing:.11em;
+  text-shadow:0 1px 0 rgba(255,255,255,.5);
+}
+html[data-theme=clash] .ix .pair{color:var(--ink);font-weight:800}
+
+/* The dose amount — the mg number in the daily list. Was gold text on a
+   gold wash over parchment. */
+html[data-theme=clash] .dd{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-full);
+  color:#4a2d14;
+  font-weight:800;
+  text-shadow:0 1px 0 rgba(255,255,255,.4);
+  box-shadow:inset 0 1px 0 0 rgba(255,255,255,.6), 0 2px 0 0 var(--wood-dark);
+}
+
+/* Destructive actions. .btn.dgr (0,2,0) lost every property to the clash
+   .btn rule (0,2,1), so "Delete" and "Erase everything" rendered as an
+   ordinary gold plaque — visually identical to a primary action. */
+html[data-theme=clash] .btn.dgr{
+  background:linear-gradient(180deg,#ff6b7d 0%, var(--crit) 55%, #8f1c2a 100%);
+  color:#fff;
+  border-color:var(--wood-dark);
+  text-shadow:0 1px 0 rgba(0,0,0,.45);
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.4),
+    inset 0 -3px 0 0 rgba(90,0,10,.35),
+    0 4px 0 0 #6d1520,
+    0 8px 14px -6px rgba(60,0,8,.55);
+}
+html[data-theme=clash] .btn.dgr svg{stroke:#fff}
+html[data-theme=clash] .btn.dgr:active{
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.3), 0 0 0 0 #6d1520, 0 2px 6px -3px rgba(60,0,8,.5);
+}
+/* .btn.pri:hover (0,3,0) OUT-specifies the clash .btn rule, so hovering the
+   always-visible "Add compound" swapped the wood shadow for a teal neon
+   glow from the dark theme — the one colour absent from this palette. */
+html[data-theme=clash] .btn.pri:hover{
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.7),
+    inset 0 -3px 0 0 rgba(120,72,4,.4),
+    0 4px 0 0 var(--wood-dark),
+    0 8px 14px -6px rgba(20,10,0,.5);
+}
+html[data-theme=clash] .btn.pri:active{
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5), 0 0 0 0 var(--wood-dark), 0 2px 6px -3px rgba(20,10,0,.5);
+}
+
+/* Evidence tier — five pips whose whole function is filled-vs-empty. Both
+   states were approaching the panel colour. */
+html[data-theme=clash] .ev i{
+  width:7px;height:7px;
+  background:#c2a370;
+  box-shadow:inset 0 0 0 1px rgba(74,45,20,.55);
+}
+html[data-theme=clash] .ev i.on{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  box-shadow:inset 0 0 0 1px var(--wood-dark), 0 1px 0 0 rgba(74,45,20,.45);
+}
+
+/* ══ ACCESSIBILITY ═══════════════════════════════════════════════════════ */
+
+/* Keyboard focus. The global ring is --brand gold at ~1.8:1 on parchment,
+   i.e. no visible focus at all. The outer band carries the contrast
+   (--wood-dark ~9.8:1); the gold band is decorative. */
+html[data-theme=clash] :focus-visible{
+  outline:3px solid var(--wood-dark);
+  outline-offset:2px;
+}
+html[data-theme=clash] input:focus,
+html[data-theme=clash] select:focus,
+html[data-theme=clash] textarea:focus{
+  outline:none;
+  border-color:var(--wood-dark);
+  box-shadow:
+    inset 0 3px 5px -2px rgba(74,45,20,.45),
+    0 0 0 3px var(--gold-2),
+    0 0 0 6px var(--wood-dark);
+}
+
+/* Small explanatory copy sits on --ink-3, which under clash is #96794d on
+   parchment ≈3.2:1 — below AA, at 10-13px, across most of the app's prose.
+   Moved to --ink-2 (≈5.9:1) by role rather than by changing the token, so
+   nothing outside these selectors shifts. */
+html[data-theme=clash] .hint,
+html[data-theme=clash] .empty,
+html[data-theme=clash] .dmeta,
+html[data-theme=clash] .kv dt,
+html[data-theme=clash] .stat .k,
+html[data-theme=clash] .stat .d,
+html[data-theme=clash] .libitem .aka,
+html[data-theme=clash] .libitem .f{color:var(--ink-2)}
+html[data-theme=clash] .empty b{color:var(--ink)}
+
+/* Stage HUD text is positioned over the WebGL/graph canvases, which stay
+   dark by design. Clash flipped --ink to dark brown, so these overlays
+   became dark-on-black. Outlined light text works over either. */
+html[data-theme=clash] .bxHudRow,
+html[data-theme=clash] .bsTitle{
+  color:#fff8e6;
+  font-weight:800;
+  text-shadow:
+    -2px -2px 0 var(--wood-dark), 2px -2px 0 var(--wood-dark),
+    -2px  2px 0 var(--wood-dark), 2px  2px 0 var(--wood-dark),
+     0 3px 0 rgba(0,0,0,.45);
+}
+html[data-theme=clash] .bxSub,
+html[data-theme=clash] .bxHint{
+  color:#f0dcb4;
+  opacity:1;
+  text-shadow:0 1px 0 rgba(0,0,0,.8), 0 0 6px rgba(0,0,0,.65);
+}
+html[data-theme=clash] .gxLg{
+  background:rgba(30,18,6,.85);
+  border:2px solid var(--wood-dark);
+  color:#f0dcb4;
+  font-weight:700;
+}
+html[data-theme=clash] .bsDot{background:#c9a76c;box-shadow:0 0 0 2px rgba(30,18,6,.8)}
+html[data-theme=clash] .bsDot.on{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  box-shadow:0 0 0 2px var(--wood-dark);
+}
+
+/* Layer toggles: the .on state was dark-brown ink on a dark-glass pill, so
+   the ACTIVE toggle was the least readable — state indication inverted.
+   The clash `input` rule also captured the 11px checkbox inside and gave it
+   a 3px border, collapsing it to a solid square with no checked state. */
+html[data-theme=clash] .bxLayer{
+  background:linear-gradient(180deg,#f3e3bd 0%,#d9c294 100%);
+  border:2px solid var(--wood-dark);
+  border-radius:var(--r-full);
+  color:var(--ink-2);
+  font-weight:700;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+  text-shadow:0 1px 0 rgba(255,255,255,.55);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 3px 0 0 rgba(0,0,0,.45);
+}
+html[data-theme=clash] .bxLayer.on{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  color:#4a2d14;
+  border-color:var(--wood-dark);
+}
+html[data-theme=clash] .bxLayer input{
+  background:none;border:0;box-shadow:none;
+  accent-color:var(--wood-dark);
+  width:13px;height:13px;
+}
+
+/* ══ CORE INTERACTIONS ═══════════════════════════════════════════════════ */
+
+/* The dose checkbox is the app's primary daily action. Its .on state fired
+   a hardcoded teal glow and dropped its border entirely. */
+html[data-theme=clash] .chk{
+  background:linear-gradient(180deg,#c9ad78 0%,#e0c894 100%);
+  border:3px solid var(--wood);
+  border-radius:var(--r-xs);
+  box-shadow:inset 0 3px 5px -2px rgba(74,45,20,.5);
+}
+html[data-theme=clash] .chk:hover{border-color:var(--wood-dark);transform:scale(1.06)}
+html[data-theme=clash] .chk.on{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 55%, var(--gold-3) 100%);
+  border-color:var(--wood);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 3px 0 0 var(--wood-dark);
+}
+html[data-theme=clash] .chk.on svg{stroke:var(--wood-dark)}
+
+/* Dose rows and library rows were --s1 (a 5% wash) with transparent
+   borders: no row objects at all, just floating text. */
+html[data-theme=clash] .dose{
+  background:linear-gradient(180deg,#eddcb2 0%,#e0caa0 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-sm);
+  margin-bottom:9px;
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5), 0 3px 0 0 rgba(107,68,35,.35);
+}
+html[data-theme=clash] .dose:hover{background:linear-gradient(180deg,#f6e8c4 0%,#e8d3a4 100%);border-color:var(--wood-dark)}
+/* .done was opacity .42 — fine as light ink on black, ~2.3:1 as dark ink on
+   parchment, so "already taken" became unreadable rather than de-emphasised. */
+html[data-theme=clash] .dose.done{
+  opacity:.72;
+  background:linear-gradient(180deg,#d5be8f 0%,#cbb282 100%);
+  box-shadow:inset 0 3px 5px -2px rgba(74,45,20,.4);
+}
+html[data-theme=clash] .slothead .tm{
+  background:linear-gradient(180deg,#fff6dd 0%,#e8d3a4 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-full);
+  color:var(--wood-dark);
+  font-weight:700;
+}
+html[data-theme=clash] .slothead .ln{height:3px;border-radius:2px;background:linear-gradient(90deg, var(--wood) 0%, rgba(107,68,35,.15) 100%)}
+html[data-theme=clash] .libitem{
+  background:linear-gradient(180deg,#fbf0d4 0%,#efdfb6 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-md);
+  margin-bottom:10px;
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 3px 0 0 rgba(107,68,35,.45);
+}
+html[data-theme=clash] .libitem:hover{
+  background:linear-gradient(180deg,#fff8e2 0%,#f3e3bd 100%);
+  border-color:var(--wood-dark);
+  transform:translateX(3px);
+}
+
+/* Header controls sat on the wood plank using --s1 fills and --line borders
+   the same colour as the plank — no visible edge, unreadable labels. */
+html[data-theme=clash] .kbtn,
+html[data-theme=clash] .iconbtn{
+  background:linear-gradient(180deg,#efe0bb 0%,#d9c294 100%);
+  border:2px solid var(--wood-dark);
+  border-radius:var(--r-sm);
+  color:var(--ink-2);
+  font-weight:700;
+  text-shadow:0 1px 0 rgba(255,255,255,.6);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 3px 0 0 rgba(0,0,0,.35);
+}
+html[data-theme=clash] .kbtn:hover,
+html[data-theme=clash] .iconbtn:hover{background:linear-gradient(180deg,#f7ecd0 0%,#e3cfa5 100%);color:var(--ink)}
+html[data-theme=clash] .kbtn svg,
+html[data-theme=clash] .iconbtn svg{stroke:var(--wood)}
+html[data-theme=clash] .kbd{
+  background:linear-gradient(180deg,#fff6dd 0%,#e8d3a4 100%);
+  border:2px solid var(--wood);
+  border-radius:8px;
+  color:var(--wood-dark);
+  font-weight:700;
+  box-shadow:inset 0 1px 0 0 rgba(255,255,255,.7), 0 2px 0 0 var(--wood-dark);
+}
+html[data-theme=clash] .sidefoot{
+  background:linear-gradient(180deg, rgba(0,0,0,.26) 0%, rgba(0,0,0,.34) 100%);
+  border:2px solid var(--wood-dark);
+  border-radius:var(--r-md);
+  color:#e3c795;
+}
+html[data-theme=clash] .sidefoot b{color:var(--gold-1);text-shadow:0 1px 0 rgba(0,0,0,.5)}
+
+/* Command palette. The keyboard cursor highlighted with a 9% wash — nearly
+   invisible in a keyboard-driven surface. The clash `input` rule also put
+   an unintended wood box around the borderless search field. */
+html[data-theme=clash] .cmdbox{
+  background:linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+  border:4px solid var(--wood);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 8px 0 0 var(--wood-dark), 0 24px 40px -14px rgba(20,10,0,.6);
+}
+html[data-theme=clash] .cmdin input{background:none;border:0;box-shadow:none;color:var(--ink);font-weight:700}
+html[data-theme=clash] .cmdin{border-bottom:3px solid var(--wood)}
+html[data-theme=clash] .cmdin svg{stroke:var(--wood)}
+html[data-theme=clash] .cmdgrp{color:var(--wood)}
+html[data-theme=clash] .cmdfoot{border-top:3px solid var(--wood);color:var(--ink-2)}
+html[data-theme=clash] .cmditem .ic{background:var(--sunk);border:2px solid var(--wood)}
+html[data-theme=clash] .cmditem .ic svg{stroke:var(--wood)}
+html[data-theme=clash] .cmditem.sel{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), inset 0 0 0 2px var(--wood-dark);
+}
+html[data-theme=clash] .cmditem.sel,
+html[data-theme=clash] .cmditem.sel .nm,
+html[data-theme=clash] .cmditem.sel .ds{color:var(--wood-dark)}
+html[data-theme=clash] .cmditem.sel .ic svg{stroke:var(--wood-dark)}
+
+html[data-theme=clash] .toast{
+  background:linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+  border:3px solid var(--wood);
+  color:var(--ink);
+  font-weight:800;
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.65), 0 5px 0 0 var(--wood-dark), 0 14px 24px -10px rgba(20,10,0,.5);
+}
+html[data-theme=clash] .toast::before{
+  width:10px;height:10px;
+  background:linear-gradient(180deg,var(--gold-1),var(--gold-2));
+  box-shadow:inset 0 0 0 2px var(--wood-dark);
+}
+
+/* ══ CHARTS ══════════════════════════════════════════════════════════════
+   Series colours are left alone deliberately — they encode categories, and
+   warming them would cost distinguishability. What changes is everything
+   that was tuned to glow on black. */
+
+/* The neon gradient + Gaussian glow read as a smear on parchment. */
+html[data-theme=clash] .viz .line-anim{stroke:var(--wood-dark);stroke-width:3;filter:none}
+html[data-theme=clash] .viz path[stroke="var(--brand)"]{stroke:var(--wood-dark)}
+html[data-theme=clash] .viz path[fill^="url("]{fill:var(--gold-2);opacity:.26}
+html[data-theme=clash] .viz circle[fill="var(--brand)"]{fill:var(--gold-1);stroke:var(--wood-dark);stroke-width:2;filter:none}
+html[data-theme=clash] .viz circle[fill="var(--panel)"]{stroke:var(--wood-dark);stroke-width:2}
+/* Only the progress-ring arc carries a filter attribute; donut segments
+   share .arc-anim but are data-coloured and must keep their stroke. */
+html[data-theme=clash] .viz circle.arc-anim[filter]{
+  stroke:var(--gold-2);
+  opacity:1;
+  filter:drop-shadow(0 0 1.4px var(--wood-dark)) drop-shadow(0 2px 0 var(--wood-dark));
+}
+/* --line/--line-2 are alpha hairlines in dark/light but OPAQUE wood under
+   clash, so gridlines rendered heavier than the data they sit behind. */
+html[data-theme=clash] .viz .gridline{stroke:rgba(107,68,35,.20);stroke-width:1.5}
+html[data-theme=clash] .viz .axis{stroke:var(--wood);stroke-width:2.5;stroke-linecap:round}
+/* Gauge tracks were 5-9% washes — the scale a value is measured against
+   disappeared, so a 30% ring read as a floating arc with no hoop. */
+html[data-theme=clash] .viz circle[stroke="var(--s2)"]{stroke:#c2a370}
+html[data-theme=clash] .viz rect[fill="var(--s1)"]{fill:#c2a370;stroke:rgba(74,45,20,.35);stroke-width:1}
+html[data-theme=clash] .viz text{fill:var(--ink-2)}
+html[data-theme=clash] .viz .lbl{fill:var(--ink-2);font-weight:800;letter-spacing:.05em}
+html[data-theme=clash] .viz .val{fill:var(--ink);font-weight:700}
+html[data-theme=clash] .legend i{border:2px solid var(--wood-dark);border-radius:4px;width:11px;height:11px}
+
+/* Mechanism network: nodes were stroked var(--bg) to punch a hole in the
+   page, which under clash is sky blue — every node ringed in bright blue. */
+html[data-theme=clash] .net-node circle{stroke:var(--wood-dark);stroke-width:2}
+html[data-theme=clash] .net-node:hover circle{filter:none;stroke:var(--gold-2);stroke-width:4}
+html[data-theme=clash] .net-node text{fill:var(--ink);font-weight:700}
+html[data-theme=clash] .net-link.dim{opacity:.14}
+
+/* Body figure was fill:url(#holoFill) + a blue hologram stroke lit for black. */
+html[data-theme=clash] .body-fig{filter:drop-shadow(0 6px 0 rgba(74,45,20,.3))}
+html[data-theme=clash] .body-fig .silh{fill:var(--sunk);stroke:var(--wood);stroke-width:2.5}
+html[data-theme=clash] .sys.on .organ{filter:brightness(1.1) drop-shadow(0 2px 0 var(--wood-dark))}
+html[data-theme=clash] .sys .badge{fill:var(--wood-dark);font-weight:800}
+
+/* ══ REMAINING SURFACES ══════════════════════════════════════════════════ */
+
+/* Inner rows across the goal/mission layer were --s1 inside 1px hairlines:
+   flat webapp rows dropped into a carved UI. Sunken slot is the inner
+   counterpart to the raised panel recipe. */
+html[data-theme=clash] .pillar,
+html[data-theme=clash] .ms,
+html[data-theme=clash] .rec,
+html[data-theme=clash] .snode,
+html[data-theme=clash] .ntrow,
+html[data-theme=clash] .kgedge,
+html[data-theme=clash] .kmap,
+html[data-theme=clash] .sysrow,
+html[data-theme=clash] .mk{
+  background:linear-gradient(180deg,#e5cd9c 0%,#f0dfb6 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-sm);
+  box-shadow:inset 0 2px 4px -2px rgba(74,45,20,.45), 0 2px 0 0 rgba(107,68,35,.28);
+  color:var(--ink);
+}
+html[data-theme=clash] .snode:hover,
+html[data-theme=clash] .ntrow:hover,
+html[data-theme=clash] .sysrow:hover{background:linear-gradient(180deg,#f6ead0 0%,#e9d7ac 100%);border-color:var(--wood-dark)}
+/* Selected was color-mix(--brand 26%) — no visible border on parchment. */
+html[data-theme=clash] .snode.on,
+html[data-theme=clash] .ntrow.on,
+html[data-theme=clash] .sysrow.on{
+  background:linear-gradient(180deg,var(--gold-1) 0%,var(--gold-2) 100%);
+  border-color:var(--wood-dark);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 3px 0 0 var(--wood-dark);
+}
+html[data-theme=clash] .ms svg{stroke:var(--wood)}
+html[data-theme=clash] .ms.done{background:linear-gradient(180deg,#dcefc4 0%,#c6e0a3 100%);border-color:var(--ok)}
+
+/* Hero stat numbers clipped their fill to a gradient fading to 62% alpha —
+   the bottom half of every 34px number washed into the panel. State
+   variants were 1.8-2.8:1 as flat colours. */
+html[data-theme=clash] .stat .v,
+html[data-theme=clash] .stat.good .v,
+html[data-theme=clash] .stat.warn .v,
+html[data-theme=clash] .stat.crit .v{
+  background:none;
+  -webkit-background-clip:border-box;
+  background-clip:border-box;
+  -webkit-text-fill-color:currentColor;
+}
+html[data-theme=clash] .stat .v{color:var(--ink);text-shadow:0 2px 0 rgba(255,255,255,.5)}
+html[data-theme=clash] .stat.good .v{color:#2f6a1c}
+html[data-theme=clash] .stat.warn .v{color:#8a5e0a}
+html[data-theme=clash] .stat.crit .v{color:#a81326}
+html[data-theme=clash] .stat.crit::after{background:none}
+
+/* A second progress-bar class the pass-1 .track rule missed. Height goes to
+   10px because box-sizing is border-box globally — a 2px border on a 6px
+   bar leaves 2px of fill. */
+html[data-theme=clash] .bar{height:10px}
+html[data-theme=clash] .pbar{height:11px}
+html[data-theme=clash] .simbar{height:14px}
+html[data-theme=clash] .bar,
+html[data-theme=clash] .pbar,
+html[data-theme=clash] .simbar{
+  background:linear-gradient(180deg,#c2a370 0%,#d9c096 100%);
+  border:2px solid var(--wood);
+  border-radius:var(--r-full);
+  box-shadow:inset 0 2px 4px -1px rgba(74,45,20,.5);
+  overflow:hidden;
+}
+html[data-theme=clash] .bar > i,
+html[data-theme=clash] .pbar > i{box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5)}
+html[data-theme=clash] .pbar > i{background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 60%, var(--gold-3) 100%)}
+/* Direction stays semantic — a projected decline is not decoration. */
+html[data-theme=clash] .simbar i.up{background:linear-gradient(180deg,#8fd35c 0%, var(--ok) 100%)}
+html[data-theme=clash] .simbar i.down{background:linear-gradient(180deg,#ff8a3d 0%, var(--high) 100%)}
+
+/* Achievements: locked sat at opacity .5 (washes out on parchment) while
+   unlocked was marked only by a 26%-alpha border (invisible), so the two
+   states became indistinguishable. Outline STYLE now carries the
+   distinction as well as colour. */
+html[data-theme=clash] .badge,
+html[data-theme=clash] .ach.on .ai{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 55%, var(--gold-3) 100%);
+  border:2px solid var(--wood-dark);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 3px 0 0 var(--wood-dark);
+}
+html[data-theme=clash] .badge svg,
+html[data-theme=clash] .ach.on .ai svg{stroke:var(--wood-dark)}
+html[data-theme=clash] .rank{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  border:2px solid var(--wood-dark);
+  color:var(--wood-dark);
+}
+html[data-theme=clash] .ach{
+  background:linear-gradient(180deg,#e5cd9c 0%,#f0dfb6 100%);
+  border:2px dashed var(--ink-3);
+  border-radius:var(--r-sm);
+  opacity:.72;
+}
+html[data-theme=clash] .ach .ai{background:var(--sunk);border:2px solid var(--wood)}
+html[data-theme=clash] .ach .ai svg{stroke:var(--ink-2)}
+html[data-theme=clash] .ach.on{opacity:1;border:2px solid var(--gold-3);box-shadow:inset 0 2px 0 0 rgba(255,255,255,.55), 0 3px 0 0 var(--wood-dark)}
+
+/* Calendar cells were --s1 with transparent borders — the month grid
+   vanished, leaving loose floating numerals. */
+html[data-theme=clash] .day{
+  background:linear-gradient(180deg,#e5cd9c 0%,#f0dfb6 100%);
+  border:2px solid var(--wood);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5);
+}
+html[data-theme=clash] .day:hover{background:linear-gradient(180deg,#f6ead0 0%,#e9d7ac 100%);border-color:var(--wood-dark)}
+html[data-theme=clash] .day.sel{background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);border-color:var(--wood-dark)}
+html[data-theme=clash] .day.out{opacity:.42}
+
+/* Icons and accents that resolved through --brand gold on parchment. */
+html[data-theme=clash] .ph svg,
+html[data-theme=clash] .strk .ic svg,
+html[data-theme=clash] .ctest .ci svg,
+html[data-theme=clash] .how svg{stroke:var(--wood)}
+html[data-theme=clash] .strk .ic,
+html[data-theme=clash] .ctest .ci{
+  background:linear-gradient(180deg,#f0dfb6 0%,#dcc593 100%);
+  border:2px solid var(--wood);
+}
+html[data-theme=clash] .mk .h .last,
+html[data-theme=clash] .crule b,
+html[data-theme=clash] .cbig.ok{color:var(--gold-ink)}
+html[data-theme=clash] .how{
+  background:linear-gradient(180deg,#f7ecd2 0%,#ecdcb4 100%);
+  border:2px solid var(--wood);
+  border-left:6px solid var(--gold-2);
+  border-radius:var(--r-xs);
+  color:var(--ink);
+}
+html[data-theme=clash] .dots i{background:var(--sunk);box-shadow:inset 0 0 0 1.5px rgba(74,45,20,.5)}
+html[data-theme=clash] .dots i.on{background:linear-gradient(180deg,var(--gold-1),var(--gold-2));box-shadow:inset 0 0 0 1.5px var(--wood-dark)}
+
+/* Canvas stage frames — chrome, not scene. The dark interior is left alone
+   because the canvas paints over it. */
+html[data-theme=clash] .bxStage,
+html[data-theme=clash] .gxStage,
+html[data-theme=clash] .bsStage{
+  border:3px solid var(--wood);
+  box-shadow:inset 0 0 0 2px rgba(74,45,20,.6), 0 5px 0 0 var(--wood-dark), 0 14px 24px -10px rgba(20,10,0,.5);
+}
+
+/* select's chevron is a background-image; the pass-1 `background` SHORTHAND
+   erased it, leaving 32px of unexplained right padding. Redrawn as two
+   gradient triangles so no url() is introduced. */
+html[data-theme=clash] select:not([multiple]){
+  background-image:
+    linear-gradient(45deg,  transparent 50%, var(--wood) 50%),
+    linear-gradient(-45deg, transparent 50%, var(--wood) 50%),
+    linear-gradient(180deg,#e2cb9c 0%,#f0e0ba 100%);
+  background-size:7px 7px, 7px 7px, 100% 100%;
+  background-position:right 19px center, right 12px center, 0 0;
+  background-repeat:no-repeat;
+  padding-right:36px;
+}
+
+/* Range sliders: the pass-1 input rule wrapped the control itself in a wood
+   box. Take it off the control, put the carved slot on the track. */
+html[data-theme=clash] input[type=range]{background:none;border:0;box-shadow:none;height:26px}
+html[data-theme=clash] input[type=range]::-webkit-slider-runnable-track{
+  height:11px;
+  background:linear-gradient(180deg,#c2a370 0%,#d9c096 100%);
+  border:2px solid var(--wood);
+  box-shadow:inset 0 2px 3px -1px rgba(74,45,20,.5);
+}
+html[data-theme=clash] input[type=range]::-moz-range-track{
+  height:11px;
+  background:linear-gradient(180deg,#c2a370 0%,#d9c096 100%);
+  border:2px solid var(--wood);
+}
+html[data-theme=clash] input[type=range]::-webkit-slider-thumb{
+  width:22px;height:22px;margin-top:-8px;
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  border:3px solid var(--wood-dark);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 2px 0 0 var(--wood-dark);
+}
+html[data-theme=clash] input[type=range]::-moz-range-thumb{
+  width:20px;height:20px;
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+  border:3px solid var(--wood-dark);
+}
