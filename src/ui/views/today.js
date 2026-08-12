@@ -163,7 +163,7 @@ export function renderToday(flags){
   const cy=active().map(x=>({x,c:cycleInfo(x,d)})).filter(o=>o.c);
   $('#cycles').innerHTML=cy.length?cy.map(o=>
     '<div class="row" style="margin-bottom:9px"><div style="flex:1"><div style="font-size:13px;font-weight:560">'+esc(o.x.name)+'</div>'+
-    '<div class="bar" style="margin-top:5px"><i style="width:'+Math.round(o.c.day/o.c.of*100)+'%;background:'+(o.c.on?'var(--acc)':'#475569')+'"></i></div></div>'+
+    '<div class="bar" style="margin-top:5px"><i style="width:'+Math.round(o.c.day/o.c.of*100)+'%;background:'+(o.c.on?'var(--acc)':'var(--ink-3)')+'"></i></div></div>'+
     '<div style="text-align:right;font-size:11px;color:var(--ink3);min-width:96px">'+(o.c.on?'ON day '+o.c.day+'/'+o.c.of:'OFF day '+o.c.day+'/'+o.c.of)+
     '<br>'+(o.c.on?'break in '+o.c.next+'d':'resume in '+o.c.next+'d')+'</div></div>').join('')
     :'<div class="empty" style="padding:16px">No cycled compounds. Set a cycle when editing any item — useful for ashwagandha, stimulants, zinc and anything with tolerance or accumulation.</div>';

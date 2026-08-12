@@ -156,7 +156,7 @@ function syncSelection(){
       '<h3 style="margin-top:14px">' + esc(sel.name) + '</h3>' +
       '<div class="row" style="gap:6px;flex-wrap:wrap;margin-bottom:12px">' +
         '<span class="tag' + (sel.count ? ' acc' : '') + '">' + sel.count + ' compound' + (sel.count === 1 ? '' : 's') + '</span>' +
-        (sel.flagCount ? '<span class="tag" style="color:#fdba74;border-color:#4c3a24">' + sel.flagCount + ' flag' + (sel.flagCount === 1 ? '' : 's') + '</span>' : '') +
+        (sel.flagCount ? '<span class="tag sevtag high">' + sel.flagCount + ' flag' + (sel.flagCount === 1 ? '' : 's') + '</span>' : '') +
       '</div>' +
       (sel.items.length
         ? sel.items.map(it => '<div class="drv"><span><b style="color:var(--ink)">' + esc(it.name) + '</b>' +
@@ -168,9 +168,8 @@ function syncSelection(){
       (sel.flags.length
         ? '<div class="lbl2" style="margin-top:16px">Interaction flags here</div>' +
           sel.flags.slice(0, 6).map(f => '<div class="drv"><span>' + esc(f.t) + '</span><span class="sp"></span>' +
-            '<span class="tag' + (f.s === 'crit' || f.s === 'high' ? '' : ' acc') + '" style="' +
-            (f.s === 'crit' ? 'color:#fca5a5;border-color:#5b2b2b' : f.s === 'high' ? 'color:#fdba74;border-color:#4c3a24' : '') +
-            '">' + esc(f.s) + '</span></div>').join('') +
+            '<span class="tag' + (f.s === 'crit' ? ' sevtag crit' : f.s === 'high' ? ' sevtag high' : ' acc') + '">' +
+            esc(f.s) + '</span></div>').join('') +
           '<div class="row" style="margin-top:10px"><button class="btn sm" onclick="go(\'ix\')">' + ico('alert') + 'Full interaction detail</button></div>'
         : '') +
       '<div class="hint" style="margin-top:12px">' + esc(SYSTEMS.find(x => x.k === sel.key).d) + '</div>' +
@@ -222,8 +221,8 @@ function bxSystemRow(s){
       ';box-shadow:0 0 8px ' + esc(s.color) + ';opacity:' + (s.count ? 1 : 0.25) + ';flex:none"></span>' +
     '<span style="margin-left:9px;flex:1">' + esc(s.name) + '</span>' +
     '<span class="sp"></span>' +
-    (s.severity ? '<span class="tag" style="' +
-      (s.severity === 'crit' ? 'color:#fca5a5;border-color:#5b2b2b' : 'color:#fdba74;border-color:#4c3a24') +
+    (s.severity ? '<span class="tag ' +
+      (s.severity === 'crit' ? 'sevtag crit' : 'sevtag high') +
       '">' + esc(s.severity) + '</span>' : '') +
     '<span class="tag' + (s.count ? ' acc' : '') + '">' + s.count + '</span>' +
     '<span style="width:52px;height:4px;border-radius:2px;background:var(--sunk);margin-left:8px;overflow:hidden;flex:none">' +

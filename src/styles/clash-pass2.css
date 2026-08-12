@@ -538,3 +538,18 @@ html[data-theme=clash] input[type=range]::-moz-range-thumb{
   background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
   border:3px solid var(--wood-dark);
 }
+
+/* Severity tags, now that they are classes rather than unreachable inline
+   literals. Loud and saturated, consistent with .sev elsewhere. */
+html[data-theme=clash] .tag.sevtag.crit{
+  background:linear-gradient(180deg,#ff6b7d 0%, var(--crit) 100%);
+  border-color:var(--wood-dark);
+  color:#fff;
+  text-shadow:0 1px 0 rgba(0,0,0,.45);
+}
+html[data-theme=clash] .tag.sevtag.high{
+  background:linear-gradient(180deg,#ffa04d 0%, var(--high) 100%);
+  border-color:var(--wood-dark);
+  color:#fff;
+  text-shadow:0 1px 0 rgba(0,0,0,.45);
+}

@@ -89,7 +89,7 @@ export function renderSys(){
   $('#sysList').innerHTML=SYSTEMS.map(s=>{const n=sysItems(s.k).length,f=sysFlags(s.k).length;
     return '<div class="sysrow'+(UI.sysSel===s.k?' on':'')+'" onclick="UI.sysSel=(UI.sysSel===\''+s.k+'\'?null:\''+s.k+'\');renderSys()">'+
       '<span class="dot" style="background:'+s.c+';opacity:'+(n?1:.25)+'"></span><span class="n">'+esc(s.n)+'</span>'+
-      (f?'<span class="tag" style="color:#fda4af;border-color:#4c2430">'+f+' flag'+(f===1?'':'s')+'</span>':'')+
+      (f?'<span class="tag sevtag crit">'+f+' flag'+(f===1?'':'s')+'</span>':'')+
       '<span class="c">'+n+'</span></div>'}).join('');
   const el=$('#sysDetail');
   if(!UI.sysSel){el.innerHTML='<div class="empty" style="padding:22px">Select a system to see which compounds act on it.<div style="font-size:11px;margin-top:6px">A number badge on the figure means at least one compound in your stack touches that system. A red dot means there is a high or critical flag there.</div></div>';return}
