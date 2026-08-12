@@ -1,0 +1,70 @@
+{
+  "id": "b6",
+  "name": "Vitamin B6 (P5P)",
+  "aliases": ["pyridoxal 5'-phosphate", "P5P", "pyridoxine", "pyridoxamine"],
+  "libraryRef": "b6",
+  "identifiers": {
+    "pubchemCID": 1051,
+    "molecularFormula": "C8H10NO6P",
+    "molecularWeight": "247.14",
+    "inchiKey": "NGVDGCNFYWLIFO-UHFFFAOYSA-N",
+    "iupacName": "(4-formyl-5-hydroxy-6-methylpyridin-3-yl)methyl dihydrogen phosphate",
+    "source": "PubChem PUG REST (pyridoxal 5'-phosphate, the active coenzyme form; the pyridoxine form sold in most supplements is CID 1054)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Water-soluble B vitamin; transaminase and decarboxylase coenzyme",
+  "status": "otc",
+  "researchStatus": "An essential nutrient whose coenzyme role is settled biochemistry. It is also the water-soluble vitamin with the best-documented toxicity: high-dose pyridoxine causes a sensory peripheral neuropathy, which is unusual enough to be worth stating plainly, since 'water-soluble, you just excrete the excess' is the standard and in this case wrong assumption.",
+  "mechanism": "Pyridoxal 5'-phosphate (P5P) is the active coenzyme for well over a hundred enzymes, concentrated in amino acid metabolism — transaminases, decarboxylases and the enzymes making neurotransmitters. It is required for the decarboxylation of 5-HTP to serotonin and L-DOPA to dopamine, for GABA synthesis via glutamate decarboxylase, for haem synthesis via ALA synthase, and for the transsulfuration arm of homocysteine disposal. THE FORM QUESTION: supplements sell either pyridoxine (cheap, requires hepatic conversion by pyridoxal kinase and pyridoxine 5'-phosphate oxidase) or P5P directly. P5P is often marketed as bypassing a conversion step, which is true, but circulating P5P is dephosphorylated before cellular uptake and rephosphorylated inside, so the bypass is smaller than claimed. The genuine case for P5P is in the rare inherited PNPO deficiency, not in ordinary supplementation.",
+  "targets": { "primary": ["Transaminases (ALT, AST)", "Aromatic L-amino acid decarboxylase", "Glutamate decarboxylase"], "secondary": ["ALA synthase (haem synthesis)", "Cystathionine beta-synthase (transsulfuration)", "Glycogen phosphorylase"] },
+  "receptors": [],
+  "pathways": ["Amino acid transamination and decarboxylation", "Serotonin and dopamine synthesis", "GABA synthesis", "Haem biosynthesis", "Homocysteine transsulfuration", "One-carbon metabolism"],
+  "neurotransmitters": ["Serotonin", "Dopamine", "GABA", "Norepinephrine"],
+  "hormones": [],
+  "organs": ["Peripheral sensory nerves (the toxicity site)", "Liver", "Brain", "Bone marrow"],
+  "biomarkers": ["Plasma pyridoxal 5'-phosphate", "Homocysteine", "ALT and AST (B6-dependent enzymes)", "Nerve conduction studies if neuropathy is suspected"],
+  "diseases": ["B6 deficiency", "Isoniazid-induced neuropathy (prophylaxis)", "Pyridoxine-dependent epilepsy", "Hyperemesis gravidarum (as an antiemetic adjunct)"],
+  "effects": {
+    "expected": ["Correction of deficiency", "Support for neurotransmitter and haem synthesis", "Reduced homocysteine via transsulfuration when B6 is limiting"],
+    "sideEffects": ["SENSORY PERIPHERAL NEUROPATHY at high or prolonged intake — numbness, tingling, gait unsteadiness, and in severe cases loss of proprioception. Usually but not always reversible on stopping.", "Photosensitivity", "Nausea", "Paradoxical worsening of neuropathy, which is the trap: it is easily misread as a reason to take MORE"]
+  },
+  "contraindications": ["Existing peripheral neuropathy of unknown cause, until B6 status has been checked — supplementing blindly can be the cause rather than the treatment"],
+  "interactions": [
+    "THE NEUROPATHY IS THE HEADLINE AND IT INVERTS THE USUAL INTUITION. B6 is used to TREAT some neuropathies (notably isoniazid-induced), and B6 EXCESS also CAUSES a neuropathy. Someone with tingling who reaches for a B-complex may be treating the cause with the cause. Anyone with unexplained sensory symptoms who is taking B6 should have the level measured before increasing the dose.",
+    "LEVODOPA without a decarboxylase inhibitor is the classic pharmacological interaction: B6 accelerates peripheral decarboxylation of levodopa to dopamine, which cannot cross the blood-brain barrier, so the drug is degraded before it reaches the brain. Modern combination products (carbidopa/levodopa) largely neutralise this, but the mechanism is worth knowing.",
+    "ISONIAZID, hydralazine, penicillamine and cycloserine all antagonise B6 and can induce deficiency — which is why isoniazid is routinely co-prescribed with pyridoxine.",
+    "5-HTP and L-tryptophan depend on B6 for decarboxylation to serotonin, so the pairing is mechanistically coherent — and by the same route B6 is additive to serotonergic load, which matters if [[ssri]] or another serotonergic agent is in the stack.",
+    "Phenytoin and phenobarbital levels can fall with high-dose B6.",
+    "Oral contraceptives and some diuretics may lower B6 status.",
+    "B-complex products are the common route to accidental excess: several supplements each containing B6 stack silently, and the total is what causes neuropathy."
+  ],
+  "evidence": {
+    "human": "The coenzyme role and the deficiency syndrome are established. Pyridoxine-induced sensory neuropathy is documented in case series and reviewed systematically, historically at gram-level doses but with reports at considerably lower chronic intakes, which is why regulators have set upper limits well below the doses commonly sold. Evidence that supplementation benefits anyone who is not deficient — or has one of the specific indications above — is weak.",
+    "animal": "Supports the neuropathy mechanism and the coenzyme biochemistry.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Long for a water-soluble vitamin — B6 is stored bound to enzymes, principally in muscle, so it accumulates with chronic intake rather than being freely excreted. This is precisely why 'water-soluble means you cannot overdo it' fails here.",
+    "bioavailability": "Well absorbed in all forms. Pyridoxine is converted hepatically to P5P; circulating P5P is dephosphorylated at the cell membrane and rephosphorylated intracellularly.",
+    "metabolism": "Interconversion between pyridoxine, pyridoxal, pyridoxamine and their phosphates; catabolised to 4-pyridoxic acid.",
+    "elimination": "Renal as 4-pyridoxic acid."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult dietary reference intakes are on the order of 1.3-1.7 mg/day. Tolerable upper intake levels set by different authorities range widely — commonly cited figures span roughly 10 to 100 mg/day — and that spread itself reflects genuine uncertainty about where neuropathy risk begins. Supplement products frequently supply 50-100 mg, i.e. at or above the upper limit, and often many multiples of the requirement.",
+    "notes": "COUNT EVERY SOURCE. B6 appears in B-complexes, multivitamins, energy drinks, and 'nerve support' formulas, and the totals add. If tingling or numbness develops, the correct response is to stop and get the level measured, not to increase the dose. Deficiency is uncommon in people eating adequate protein, so supplementation should follow a measured low level or a specific indication rather than being routine."
+  },
+  "unknowns": [
+    "The dose and duration at which neuropathy risk begins are not precisely defined, which is why upper limits differ severalfold between authorities.",
+    "Whether P5P is genuinely safer than pyridoxine at equivalent doses is often asserted and poorly evidenced — some case reports of neuropathy involve P5P too.",
+    "Why some people develop neuropathy at modest intakes while others tolerate much more is unexplained.",
+    "How completely the neuropathy reverses after prolonged exposure is variable and not well predicted."
+  ],
+  "safetyNotes": "The one water-soluble vitamin where the 'you just excrete the excess' assumption is wrong — B6 is stored bound to muscle enzymes and accumulates. Its toxicity is a sensory neuropathy, and the trap is that B6 also treats some neuropathies, so the symptom can be misread as a reason to take more. Count intake across every product, prefer a measured deficiency or a specific indication over routine use, and treat new numbness or tingling as a reason to stop and test.",
+  "references": [
+    { "title": "The Role of Vitamin B6 in Peripheral Neuropathy: A Systematic Review (Nutrients)", "url": "https://pubmed.ncbi.nlm.nih.gov/37447150/", "type": "systematic_review" },
+    { "title": "Pyridoxal 5'-phosphate — PubChem Compound Summary (CID 1051)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1051", "type": "database" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "b-vitamin", "coenzyme", "neuropathy-risk", "accumulates", "p5p", "levodopa-interaction", "upper-limit-uncertainty"],
+  "lastVerified": "2026-08-12"
+}

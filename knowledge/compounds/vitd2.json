@@ -1,0 +1,70 @@
+{
+  "id": "vitd2",
+  "name": "Vitamin D2",
+  "aliases": ["ergocalciferol", "calciferol"],
+  "libraryRef": "vitd2",
+  "identifiers": {
+    "pubchemCID": 5280793,
+    "molecularFormula": "C28H44O",
+    "molecularWeight": "396.6",
+    "inchiKey": "MECHNRXZTMCUDQ-RKHKHRCZSA-N",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Secosteroid prohormone; plant/fungal-derived vitamin D",
+  "status": "otc",
+  "researchStatus": "The plant- and fungus-derived form of vitamin D, produced by UV irradiation of ergosterol in yeast. Randomised comparisons consistently find it LESS effective than D3 (cholecalciferol) at raising and sustaining serum 25-hydroxyvitamin D. It remains clinically relevant as the vegan-compatible option and, in some countries, as the high-dose prescription form.",
+  "mechanism": "Identical to D3 downstream: hydroxylated in the liver to 25-hydroxyvitamin D and then in the kidney to the active hormone calcitriol, which acts on the nuclear vitamin D receptor to regulate calcium and phosphate handling and a wide range of gene expression. THE DIFFERENCE IS UPSTREAM AND PHARMACOKINETIC, NOT FUNCTIONAL. D2 differs from D3 only in its side chain (a double bond and an extra methyl group), and that difference reduces its affinity for vitamin D binding protein, giving it a shorter circulating half-life and faster clearance. It also appears to accelerate the catabolism of existing 25(OH)D3. Both effects push the same direction: a given dose of D2 produces a lower and less durable rise in total 25(OH)D than the same dose of D3.",
+  "targets": { "primary": ["Vitamin D receptor (VDR), via calcitriol"], "secondary": ["Vitamin D binding protein (lower affinity than D3)", "25-hydroxylase and 1-alpha-hydroxylase pathways"] },
+  "receptors": ["Vitamin D receptor (nuclear)"],
+  "pathways": ["Vitamin D activation cascade", "Calcium and phosphate homeostasis", "Parathyroid hormone regulation", "Bone mineralisation"],
+  "neurotransmitters": [],
+  "hormones": ["Calcitriol (1,25-dihydroxyvitamin D)", "Parathyroid hormone (suppressed as vitamin D status rises)"],
+  "organs": ["Liver (25-hydroxylation)", "Kidney (1-alpha-hydroxylation)", "Bone", "Gut (calcium absorption)", "Parathyroid glands"],
+  "biomarkers": ["Serum 25-hydroxyvitamin D — note that some older assays measure 25(OH)D3 and 25(OH)D2 unequally, which matters when supplementing D2", "Serum calcium", "PTH", "Phosphate"],
+  "diseases": ["Vitamin D deficiency", "Rickets and osteomalacia", "Hypoparathyroidism (high-dose prescription use)"],
+  "effects": {
+    "expected": ["Correction of vitamin D deficiency, less efficiently per unit than D3", "Suppression of secondary hyperparathyroidism as status is restored", "Shorter-lived rise in 25(OH)D, so intermittent high-dose regimens hold up less well than with D3"],
+    "sideEffects": ["Hypercalcaemia and hypercalciuria at excessive doses", "Nausea, constipation, kidney stones with prolonged over-supplementation", "Generally well tolerated at replacement doses"]
+  },
+  "contraindications": ["Hypercalcaemia", "Granulomatous disease (sarcoidosis, tuberculosis) where extrarenal 1-alpha-hydroxylation is unregulated", "Some lymphomas, for the same reason"],
+  "interactions": [
+    "MAGNESIUM IS REQUIRED FOR ACTIVATION AND IS ROUTINELY OVERLOOKED. The hydroxylases that convert vitamin D to its active form are magnesium-dependent, so correcting vitamin D in a magnesium-deficient person works poorly. This library carries six magnesium forms — see [[mgcit]].",
+    "VITAMIN K DIRECTS WHERE THE CALCIUM GOES. Vitamin D increases calcium absorption; vitamin K carboxylates osteocalcin and matrix Gla protein, which determine whether that calcium is deposited in bone or in arterial wall. The concern about high-dose D without adequate K is mechanistically coherent though not firmly demonstrated in humans. See [[vitk2]] and [[mk4]].",
+    "THIAZIDE DIURETICS reduce urinary calcium excretion and combine with vitamin D to raise hypercalcaemia risk.",
+    "CYP3A4 INDUCERS — carbamazepine, phenytoin, rifampicin, St John's Wort — accelerate vitamin D catabolism and can drive deficiency.",
+    "Corticosteroids impair vitamin D metabolism and calcium absorption.",
+    "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake.",
+    "Digoxin: hypercalcaemia from over-supplementation increases digoxin toxicity risk.",
+    "D2 AND D3 ARE NOT INTERCHANGEABLE UNIT FOR UNIT — see [[vitd]]. Taking both is not additive in a simple way, since D2 appears to accelerate clearance of existing 25(OH)D3."
+  ],
+  "evidence": {
+    "human": "Randomised comparisons consistently show cholecalciferol (D3) raises and maintains serum 25(OH)D more effectively than equivalent doses of ergocalciferol. The downstream physiology, deficiency syndromes and toxicity are established for both forms.",
+    "animal": "Not the primary evidence base; the human comparative pharmacokinetics are decisive.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Shorter than D3, driven by lower affinity for vitamin D binding protein — which is the whole practical difference between the two forms.",
+    "bioavailability": "Absorbed with dietary fat, like all fat-soluble vitamins.",
+    "metabolism": "Hepatic 25-hydroxylation then renal 1-alpha-hydroxylation, identical in route to D3. Catabolised by CYP24A1.",
+    "elimination": "Biliary."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Dietary reference intakes for vitamin D are commonly cited around 600-800 IU/day for adults, with tolerable upper intakes around 4000 IU/day. High-dose prescription ergocalciferol (50,000 IU weekly) is a standard repletion regimen in some countries.",
+    "notes": "If a vegan source is not required, D3 is the better-evidenced choice for raising and holding 25(OH)D — vegan D3 from lichen exists and removes the main reason to choose D2. Take with a fat-containing meal, ensure magnesium status is adequate since the activating enzymes depend on it, and confirm repletion by measuring 25(OH)D rather than assuming. Because D2's effect is shorter-lived, intermittent high-dose regimens suit it less well than daily dosing."
+  },
+  "unknowns": [
+    "Whether the D2/D3 difference in raising 25(OH)D translates into any difference in clinical outcomes, as opposed to the biomarker, is not established.",
+    "The mechanism by which D2 appears to accelerate 25(OH)D3 catabolism is not fully explained.",
+    "Optimal target 25(OH)D concentration remains contested across guidelines for both forms.",
+    "Assay behaviour toward 25(OH)D2 varies between platforms, which complicates monitoring in people supplementing D2."
+  ],
+  "safetyNotes": "Safe at replacement doses, with hypercalcaemia the meaningful risk only at sustained excessive intake. The practical point is efficiency rather than safety: D2 does the same job as D3 less well per unit and for less time, so unless a plant or fungal source is specifically required, D3 is the better choice — and lichen-derived D3 covers the vegan case. Monitor 25(OH)D rather than assuming a dose worked, and note that granulomatous disease is a genuine contraindication because 1-alpha-hydroxylation there is unregulated.",
+  "references": [
+    { "title": "Efficacy of plain cholecalciferol versus ergocalciferol in raising serum vitamin D levels (Osteoporosis and Sarcopenia)", "url": "https://pubmed.ncbi.nlm.nih.gov/36605166/", "type": "meta_analysis" },
+    { "title": "Ergocalciferol — PubChem Compound Summary (CID 5280793)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280793", "type": "database" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "fat-soluble", "secosteroid", "vegan-source", "less-effective-than-d3", "magnesium-dependent", "hypercalcaemia-risk", "form-comparison"],
+  "lastVerified": "2026-08-12"
+}

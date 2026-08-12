@@ -71,12 +71,22 @@ function classify(status, finalUrl){
    a legitimate source can carry a title that never names the compound
    (a class review, a guideline). It flags for human judgement instead of
    deleting, which matters because --fix removes what it condemns. */
+/* Stopwords that would match almost any page and so carry no signal. */
+const TERM_NOISE = new Set(['acid', 'solution', 'high', 'dose', 'strong', 'extract',
+  'aqueous', 'oral', 'vitamin', 'complex', 'form', 'salt', 'plus', 'with']);
+
 function topicTerms(rec){
   const terms = [rec.name, ...(rec.aliases || [])]
     .filter(Boolean)
-    .flatMap(t => [t, t.split(/[\s(,-]/)[0]])       // "Bacopa monnieri" -> also "Bacopa"
+    /* Every word, not just the first. Taking only the leading token missed
+       the distinctive word whenever it was not in front: "Lugol's iodine
+       (high-dose)" yielded "lugol" but never "iodine", so two perfectly
+       on-topic papers titled "Iodine-induced thyroid dysfunction" were
+       flagged suspect. Splitting on all separators fixes that class of
+       false positive. */
+    .flatMap(t => [t, ...t.split(/[\s(),/+'-]+/)])
     .map(t => t.toLowerCase().trim())
-    .filter(t => t.length >= 4);                     // drop noise like "Gly", "Mg"
+    .filter(t => t.length >= 4 && !TERM_NOISE.has(t));   // drop "Gly", "Mg", and generic words
   return [...new Set(terms)];
 }
 

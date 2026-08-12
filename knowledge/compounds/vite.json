@@ -1,0 +1,71 @@
+{
+  "id": "vite",
+  "name": "Vitamin E",
+  "aliases": ["alpha-tocopherol", "tocopherol", "tocotrienol", "d-alpha-tocopherol", "dl-alpha-tocopherol"],
+  "libraryRef": "vite",
+  "identifiers": {
+    "pubchemCID": 14985,
+    "molecularFormula": "C29H50O2",
+    "molecularWeight": "430.7",
+    "inchiKey": "GVJHHUAWPYXKBD-IEOSBIPESA-N",
+    "iupacName": "(2R)-2,5,7,8-tetramethyl-2-[(4R,8R)-4,8,12-trimethyltridecyl]chroman-6-ol",
+    "source": "PubChem PUG REST (alpha-tocopherol, the form measured and supplemented; 'vitamin E' is a family of eight related compounds)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Fat-soluble vitamin (tocopherol/tocotrienol family); lipid-phase antioxidant",
+  "status": "otc",
+  "researchStatus": "An essential nutrient whose supplemental trial record is one of the clearest cautionary tales in nutrition. Deficiency is real but rare. Large randomised trials of supplementation have repeatedly failed to show benefit and in several cases showed HARM — the SELECT trial found a statistically significant increase in prostate cancer, and meta-analysis has associated high-dose supplementation with increased all-cause mortality. Supplementing is not a neutral bet.",
+  "mechanism": "The principal lipid-phase antioxidant: it sits in cell membranes and lipoproteins and terminates lipid peroxidation chain reactions by donating a hydrogen atom to a peroxyl radical, becoming a relatively stable tocopheryl radical that vitamin C then regenerates. That is the whole established function — it is a chain-breaking antioxidant, not a signalling molecule with broad effects. 'Vitamin E' is EIGHT compounds (four tocopherols, four tocotrienols); the liver's alpha-tocopherol transfer protein preferentially retains alpha-tocopherol and discards the rest, which is why supplements standardised on alpha-tocopherol actively LOWER circulating gamma-tocopherol — a form with its own distinct chemistry that mixed dietary intake supplies and isolated supplementation displaces.",
+  "targets": { "primary": ["Lipid peroxyl radicals (chain-breaking antioxidant)"], "secondary": ["Alpha-tocopherol transfer protein", "Platelet aggregation (inhibited at high dose)", "Vitamin K-dependent clotting (antagonised at high dose)"] },
+  "receptors": [],
+  "pathways": ["Lipid peroxidation chain termination", "Antioxidant recycling with vitamin C", "Platelet aggregation", "Vitamin K cycle (antagonism at high dose)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Cell membranes throughout", "Liver (alpha-tocopherol transfer protein)", "Adipose tissue (storage)", "Platelets", "Peripheral nerves (deficiency site)"],
+  "biomarkers": ["Serum alpha-tocopherol (interpreted relative to lipids)", "Serum gamma-tocopherol — falls with alpha supplementation", "INR if anticoagulated"],
+  "diseases": ["Vitamin E deficiency (fat malabsorption, abetalipoproteinaemia, cystic fibrosis)", "Ataxia with vitamin E deficiency"],
+  "effects": {
+    "expected": ["Correction of genuine deficiency, which is rare outside fat-malabsorption states", "No demonstrated benefit from supplementation in replete people, across large randomised trials"],
+    "sideEffects": ["Increased bleeding tendency — it antagonises vitamin K-dependent clotting and inhibits platelet aggregation", "Haemorrhagic stroke signal in some trials", "Increased prostate cancer incidence in the SELECT trial", "Suppression of circulating gamma-tocopherol", "Nausea and gastrointestinal upset at high dose"]
+  },
+  "contraindications": ["Anticoagulant or antiplatelet therapy without supervision", "Vitamin K deficiency", "Planned surgery — discontinue in advance given the bleeding effect"],
+  "interactions": [
+    "BLEEDING IS THE INTERACTION THAT MATTERS AND IT COMPOUNDS QUIETLY. High-dose vitamin E antagonises vitamin K-dependent clotting factors and inhibits platelet aggregation, so it adds to warfarin, clopidogrel, aspirin and NSAIDs. It also stacks with the supplement-side antiplatelets already in this library — fish oil, curcumin, ginkgo, garlic — and this is an additive-risk situation where no single item looks alarming and the sum does. See [[clopid]], [[omega3]] and [[curcu]].",
+    "VITAMIN K: direct antagonism, which is the mechanism behind the bleeding effect rather than a separate concern. See [[vitk1]].",
+    "VITAMIN C regenerates the tocopheryl radical back to active tocopherol, so the two are genuinely complementary — this is one of the few antioxidant pairings with real mechanistic grounding rather than marketing. See [[vitc]].",
+    "STATINS and niacin: some trials report antioxidant combinations blunting the HDL response to niacin-statin therapy.",
+    "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake of all fat-soluble vitamins.",
+    "Chemotherapy and radiotherapy: as with other high-dose antioxidants, theoretical interference with treatments that rely on oxidative mechanisms. Unresolved and supervised-only.",
+    "Take with dietary fat — absorption is poor without it."
+  ],
+  "evidence": {
+    "human": "Deficiency and its neurological consequences are established. The supplementation record is where the weight sits: the SELECT randomised trial reported a significant increase in prostate cancer with alpha-tocopherol, meta-analysis has associated high-dose supplementation with increased all-cause mortality, and trials across cardiovascular and cancer endpoints have broadly failed to show benefit. The bleeding and vitamin K antagonism are well characterised.",
+    "animal": "Establishes the chain-breaking antioxidant mechanism and the role of the alpha-tocopherol transfer protein.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Long — stored in adipose tissue, so status changes slowly in either direction.",
+    "bioavailability": "Requires dietary fat and bile for absorption. Natural d-alpha-tocopherol is retained roughly twice as efficiently as synthetic dl-alpha-tocopherol, which is why the two are not interchangeable at equal milligrams.",
+    "metabolism": "Hepatic; the alpha-tocopherol transfer protein preferentially loads alpha-tocopherol into VLDL and the other seven forms are largely metabolised and excreted.",
+    "elimination": "Biliary, as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult dietary reference intakes are around 15 mg/day of alpha-tocopherol, readily met from nuts, seeds and vegetable oils. Trials showing harm used substantially higher doses — SELECT used 400 IU/day. Note the unit trap: IU-to-milligram conversion differs between the natural and synthetic forms.",
+    "notes": "The honest default for someone eating normally is not to supplement this at all. If there is a specific reason to — fat malabsorption, a measured deficiency — a mixed-tocopherol product avoids suppressing gamma-tocopherol the way isolated alpha does. Stop well before planned surgery, and treat it as part of the bleeding-risk total if any antiplatelet, anticoagulant or antiplatelet supplement is in the stack."
+  },
+  "unknowns": [
+    "Whether the harm signals reflect alpha-tocopherol specifically, the displacement of gamma-tocopherol, or supraphysiological antioxidant load in general is unresolved.",
+    "Whether mixed tocopherols or tocotrienols behave differently from isolated alpha-tocopherol in outcome trials is largely untested.",
+    "Whether high-dose antioxidants blunt exercise training adaptation remains open, as it does for vitamin C.",
+    "Why observational associations between dietary vitamin E and better outcomes fail to replicate in supplementation trials is the central unexplained gap."
+  ],
+  "safetyNotes": "The most important entry in this record is the absence of a benefit. Large randomised trials of supplementation have not shown one, and several showed harm — increased prostate cancer in SELECT, and an all-cause mortality association in meta-analysis. Against that, the bleeding effect is real and additive with a long list of things people already take. For most people eating a normal diet, the evidence-aligned decision is simply not to take it.",
+  "references": [
+    { "title": "Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT) — JAMA", "url": "https://pubmed.ncbi.nlm.nih.gov/21990298/", "type": "rct" },
+    { "title": "Vitamin E and all-cause mortality: a meta-analysis (Current Aging Science)", "url": "https://pubmed.ncbi.nlm.nih.gov/21235492/", "type": "meta_analysis" },
+    { "title": "Alpha-tocopherol — PubChem Compound Summary (CID 14985)", "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14985", "type": "database" }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "fat-soluble", "antioxidant", "bleeding-risk", "vitamin-k-antagonist", "harm-signal", "gamma-tocopherol-suppression", "no-benefit-in-replete"],
+  "lastVerified": "2026-08-12"
+}

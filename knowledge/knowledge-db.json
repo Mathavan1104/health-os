@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-12",
-  "compoundCount": 88,
+  "compoundCount": 92,
   "compounds": [
     {
       "id": "agpc",
@@ -737,6 +737,147 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "b6",
+      "name": "Vitamin B6 (P5P)",
+      "aliases": [
+        "pyridoxal 5'-phosphate",
+        "P5P",
+        "pyridoxine",
+        "pyridoxamine"
+      ],
+      "libraryRef": "b6",
+      "identifiers": {
+        "pubchemCID": 1051,
+        "molecularFormula": "C8H10NO6P",
+        "molecularWeight": "247.14",
+        "inchiKey": "NGVDGCNFYWLIFO-UHFFFAOYSA-N",
+        "iupacName": "(4-formyl-5-hydroxy-6-methylpyridin-3-yl)methyl dihydrogen phosphate",
+        "source": "PubChem PUG REST (pyridoxal 5'-phosphate, the active coenzyme form; the pyridoxine form sold in most supplements is CID 1054)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Water-soluble B vitamin; transaminase and decarboxylase coenzyme",
+      "status": "otc",
+      "researchStatus": "An essential nutrient whose coenzyme role is settled biochemistry. It is also the water-soluble vitamin with the best-documented toxicity: high-dose pyridoxine causes a sensory peripheral neuropathy, which is unusual enough to be worth stating plainly, since 'water-soluble, you just excrete the excess' is the standard and in this case wrong assumption.",
+      "mechanism": "Pyridoxal 5'-phosphate (P5P) is the active coenzyme for well over a hundred enzymes, concentrated in amino acid metabolism — transaminases, decarboxylases and the enzymes making neurotransmitters. It is required for the decarboxylation of 5-HTP to serotonin and L-DOPA to dopamine, for GABA synthesis via glutamate decarboxylase, for haem synthesis via ALA synthase, and for the transsulfuration arm of homocysteine disposal. THE FORM QUESTION: supplements sell either pyridoxine (cheap, requires hepatic conversion by pyridoxal kinase and pyridoxine 5'-phosphate oxidase) or P5P directly. P5P is often marketed as bypassing a conversion step, which is true, but circulating P5P is dephosphorylated before cellular uptake and rephosphorylated inside, so the bypass is smaller than claimed. The genuine case for P5P is in the rare inherited PNPO deficiency, not in ordinary supplementation.",
+      "targets": {
+        "primary": [
+          "Transaminases (ALT, AST)",
+          "Aromatic L-amino acid decarboxylase",
+          "Glutamate decarboxylase"
+        ],
+        "secondary": [
+          "ALA synthase (haem synthesis)",
+          "Cystathionine beta-synthase (transsulfuration)",
+          "Glycogen phosphorylase"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Amino acid transamination and decarboxylation",
+        "Serotonin and dopamine synthesis",
+        "GABA synthesis",
+        "Haem biosynthesis",
+        "Homocysteine transsulfuration",
+        "One-carbon metabolism"
+      ],
+      "neurotransmitters": [
+        "Serotonin",
+        "Dopamine",
+        "GABA",
+        "Norepinephrine"
+      ],
+      "hormones": [],
+      "organs": [
+        "Peripheral sensory nerves (the toxicity site)",
+        "Liver",
+        "Brain",
+        "Bone marrow"
+      ],
+      "biomarkers": [
+        "Plasma pyridoxal 5'-phosphate",
+        "Homocysteine",
+        "ALT and AST (B6-dependent enzymes)",
+        "Nerve conduction studies if neuropathy is suspected"
+      ],
+      "diseases": [
+        "B6 deficiency",
+        "Isoniazid-induced neuropathy (prophylaxis)",
+        "Pyridoxine-dependent epilepsy",
+        "Hyperemesis gravidarum (as an antiemetic adjunct)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of deficiency",
+          "Support for neurotransmitter and haem synthesis",
+          "Reduced homocysteine via transsulfuration when B6 is limiting"
+        ],
+        "sideEffects": [
+          "SENSORY PERIPHERAL NEUROPATHY at high or prolonged intake — numbness, tingling, gait unsteadiness, and in severe cases loss of proprioception. Usually but not always reversible on stopping.",
+          "Photosensitivity",
+          "Nausea",
+          "Paradoxical worsening of neuropathy, which is the trap: it is easily misread as a reason to take MORE"
+        ]
+      },
+      "contraindications": [
+        "Existing peripheral neuropathy of unknown cause, until B6 status has been checked — supplementing blindly can be the cause rather than the treatment"
+      ],
+      "interactions": [
+        "THE NEUROPATHY IS THE HEADLINE AND IT INVERTS THE USUAL INTUITION. B6 is used to TREAT some neuropathies (notably isoniazid-induced), and B6 EXCESS also CAUSES a neuropathy. Someone with tingling who reaches for a B-complex may be treating the cause with the cause. Anyone with unexplained sensory symptoms who is taking B6 should have the level measured before increasing the dose.",
+        "LEVODOPA without a decarboxylase inhibitor is the classic pharmacological interaction: B6 accelerates peripheral decarboxylation of levodopa to dopamine, which cannot cross the blood-brain barrier, so the drug is degraded before it reaches the brain. Modern combination products (carbidopa/levodopa) largely neutralise this, but the mechanism is worth knowing.",
+        "ISONIAZID, hydralazine, penicillamine and cycloserine all antagonise B6 and can induce deficiency — which is why isoniazid is routinely co-prescribed with pyridoxine.",
+        "5-HTP and L-tryptophan depend on B6 for decarboxylation to serotonin, so the pairing is mechanistically coherent — and by the same route B6 is additive to serotonergic load, which matters if [[ssri]] or another serotonergic agent is in the stack.",
+        "Phenytoin and phenobarbital levels can fall with high-dose B6.",
+        "Oral contraceptives and some diuretics may lower B6 status.",
+        "B-complex products are the common route to accidental excess: several supplements each containing B6 stack silently, and the total is what causes neuropathy."
+      ],
+      "evidence": {
+        "human": "The coenzyme role and the deficiency syndrome are established. Pyridoxine-induced sensory neuropathy is documented in case series and reviewed systematically, historically at gram-level doses but with reports at considerably lower chronic intakes, which is why regulators have set upper limits well below the doses commonly sold. Evidence that supplementation benefits anyone who is not deficient — or has one of the specific indications above — is weak.",
+        "animal": "Supports the neuropathy mechanism and the coenzyme biochemistry.",
+        "level": "systematic_review"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Long for a water-soluble vitamin — B6 is stored bound to enzymes, principally in muscle, so it accumulates with chronic intake rather than being freely excreted. This is precisely why 'water-soluble means you cannot overdo it' fails here.",
+        "bioavailability": "Well absorbed in all forms. Pyridoxine is converted hepatically to P5P; circulating P5P is dephosphorylated at the cell membrane and rephosphorylated intracellularly.",
+        "metabolism": "Interconversion between pyridoxine, pyridoxal, pyridoxamine and their phosphates; catabolised to 4-pyridoxic acid.",
+        "elimination": "Renal as 4-pyridoxic acid."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult dietary reference intakes are on the order of 1.3-1.7 mg/day. Tolerable upper intake levels set by different authorities range widely — commonly cited figures span roughly 10 to 100 mg/day — and that spread itself reflects genuine uncertainty about where neuropathy risk begins. Supplement products frequently supply 50-100 mg, i.e. at or above the upper limit, and often many multiples of the requirement.",
+        "notes": "COUNT EVERY SOURCE. B6 appears in B-complexes, multivitamins, energy drinks, and 'nerve support' formulas, and the totals add. If tingling or numbness develops, the correct response is to stop and get the level measured, not to increase the dose. Deficiency is uncommon in people eating adequate protein, so supplementation should follow a measured low level or a specific indication rather than being routine."
+      },
+      "unknowns": [
+        "The dose and duration at which neuropathy risk begins are not precisely defined, which is why upper limits differ severalfold between authorities.",
+        "Whether P5P is genuinely safer than pyridoxine at equivalent doses is often asserted and poorly evidenced — some case reports of neuropathy involve P5P too.",
+        "Why some people develop neuropathy at modest intakes while others tolerate much more is unexplained.",
+        "How completely the neuropathy reverses after prolonged exposure is variable and not well predicted."
+      ],
+      "safetyNotes": "The one water-soluble vitamin where the 'you just excrete the excess' assumption is wrong — B6 is stored bound to muscle enzymes and accumulates. Its toxicity is a sensory neuropathy, and the trap is that B6 also treats some neuropathies, so the symptom can be misread as a reason to take more. Count intake across every product, prefer a measured deficiency or a specific indication over routine use, and treat new numbness or tingling as a reason to stop and test.",
+      "references": [
+        {
+          "title": "The Role of Vitamin B6 in Peripheral Neuropathy: A Systematic Review (Nutrients)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37447150/",
+          "type": "systematic_review"
+        },
+        {
+          "title": "Pyridoxal 5'-phosphate — PubChem Compound Summary (CID 1051)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1051",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "coenzyme",
+        "neuropathy-risk",
+        "accumulates",
+        "p5p",
+        "levodopa-interaction",
+        "upper-limit-uncertainty"
+      ],
+      "lastVerified": "2026-08-12"
     },
     {
       "id": "b9",
@@ -4440,6 +4581,140 @@
         "tested-synergy"
       ],
       "lastVerified": "2026-08-11"
+    },
+    {
+      "id": "lugol",
+      "name": "Lugol's iodine (high-dose)",
+      "aliases": [
+        "Lugol's solution",
+        "aqueous iodine",
+        "strong iodine solution",
+        "potassium iodide + iodine"
+      ],
+      "libraryRef": "lugol",
+      "identifiers": {
+        "unavailable": true,
+        "reason": "A solution rather than a single chemical entity — elemental iodine dissolved in an aqueous potassium iodide carrier, conventionally 5% iodine with 10% KI. Both components have their own PubChem CIDs, but the preparation is defined by its concentration and the ratio between them, and products sold as 'Lugol's' vary widely in strength."
+      },
+      "class": "Inorganic iodine solution; thyroid-blocking agent at pharmacological dose",
+      "status": "otc",
+      "researchStatus": "A genuine pharmaceutical with narrow, legitimate clinical uses — pre-operative thyroid preparation before thyroidectomy, thyroid storm, and radiation-emergency thyroid blockade. It is also widely promoted online as a daily supplement at doses hundreds to thousands of times the dietary requirement, and that use is not supported by evidence and carries real thyroid risk. The distinction between the clinical indication and the supplement culture around it is the most important thing about this entry.",
+      "mechanism": "Iodine is the substrate for thyroid hormone synthesis, so a small amount is essential — but the thyroid's response to iodine is NON-MONOTONIC, which is what makes high-dose supplementation dangerous rather than simply unnecessary. At pharmacological doses the acute Wolff-Chaikoff effect transiently SHUTS DOWN organification and hormone release; a healthy thyroid then 'escapes' within days by downregulating its own iodide transporter and resumes normal function. A damaged, autoimmune, nodular or previously-treated thyroid frequently FAILS to escape, producing iodine-induced hypothyroidism. The opposite failure also occurs: in autonomous nodules or long-standing iodine deficiency, an iodine load can trigger the Jod-Basedow phenomenon — iodine-induced HYPERTHYROIDISM. Same exposure, opposite outcomes, determined by the state of the gland rather than the dose.",
+      "targets": {
+        "primary": [
+          "Sodium-iodide symporter (NIS)",
+          "Thyroid peroxidase / organification"
+        ],
+        "secondary": [
+          "Thyroid hormone release (acutely inhibited)",
+          "Thyroidal blood flow (reduced — the basis of pre-operative use)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Thyroid hormone biosynthesis",
+        "Wolff-Chaikoff autoregulation",
+        "Hypothalamic-pituitary-thyroid axis"
+      ],
+      "neurotransmitters": [],
+      "hormones": [
+        "Thyroxine (T4)",
+        "Triiodothyronine (T3)",
+        "TSH"
+      ],
+      "organs": [
+        "Thyroid",
+        "Salivary glands",
+        "Skin",
+        "Stomach"
+      ],
+      "biomarkers": [
+        "TSH",
+        "Free T4 and free T3",
+        "Thyroid antibodies (TPOAb, TgAb)",
+        "Urinary iodine concentration — the actual measure of iodine status"
+      ],
+      "diseases": [
+        "Pre-operative thyroidectomy preparation",
+        "Thyroid storm",
+        "Radiation emergency thyroid blockade",
+        "Iodine deficiency (at nutritional, not pharmacological, doses)"
+      ],
+      "effects": {
+        "expected": [
+          "Acute suppression of thyroid hormone release and reduced thyroid vascularity — the reason it is given before thyroid surgery",
+          "At nutritional doses, correction of genuine iodine deficiency"
+        ],
+        "sideEffects": [
+          "IODINE-INDUCED HYPOTHYROIDISM — failure to escape the Wolff-Chaikoff effect",
+          "IODINE-INDUCED HYPERTHYROIDISM (Jod-Basedow) in nodular or autonomous glands",
+          "Triggering or worsening of thyroid autoimmunity",
+          "Iodism — metallic taste, salivary gland swelling, rhinitis, acneiform rash",
+          "Gastrointestinal upset and, at high concentration, corrosive injury"
+        ]
+      },
+      "contraindications": [
+        "Existing thyroid disease of any kind without endocrinologist supervision — including Hashimoto's, Graves', nodular goitre, and any post-thyroidectomy or post-radioactive-iodine state",
+        "Dermatitis herpetiformis",
+        "Iodine hypersensitivity",
+        "Pregnancy and breastfeeding at pharmacological doses (the fetal thyroid is more susceptible to Wolff-Chaikoff block)"
+      ],
+      "interactions": [
+        "THIS APP IS BUILT AROUND A THYROID-CENTRED PROFILE, SO READ THIS ONE FIRST. In anyone on levothyroxine or liothyronine, a pharmacological iodine load can shift thyroid function in EITHER direction and destabilise a replacement dose that was previously stable. Post-thyroidectomy or post-radioactive-iodine, the gland has no capacity to autoregulate, and the usual reassurance that 'a healthy thyroid escapes' does not apply. See [[levo]] and [[liothy]].",
+        "ANTITHYROID DRUGS (carbimazole, methimazole, propylthiouracil): additive suppression, which is deliberate in thyroid storm and unsupervised risk otherwise.",
+        "AMIODARONE is a large chronic iodine load in drug form and causes both hypo- and hyperthyroidism by the same mechanisms; adding iodine on top compounds it.",
+        "RADIOACTIVE IODINE: an iodine load competes for uptake and can render scanning or therapy ineffective. Anyone with planned or recent RAI must not take supplemental iodine — this is a treatment-failure risk, not a side effect.",
+        "Lithium independently impairs thyroid hormone release and combines additively.",
+        "Potassium-sparing diuretics and ACE inhibitors: the potassium iodide carrier contributes a potassium load, which matters at high doses in renal impairment.",
+        "SELENIUM is the mechanistically relevant partner rather than an interaction to avoid: the deiodinases and glutathione peroxidase that protect the thyroid from peroxide damage are selenoenzymes, and iodine repletion in selenium deficiency is a recognised way to worsen thyroid injury. See [[selen]]."
+      ],
+      "evidence": {
+        "human": "Iodine-induced thyroid dysfunction — in both directions — is well documented in the endocrine literature and is the basis for the cautions above. The clinical uses (pre-operative preparation, thyroid storm, radiation blockade) are established. What is NOT established, and what the supplement marketing rests on, is any benefit from routine high-dose iodine in iodine-sufficient people; the evidence there is absent rather than merely weak.",
+        "animal": "Animal work characterises the Wolff-Chaikoff effect and the strain-dependent failure to escape it, which mirrors the human observation that susceptibility depends on the state of the gland.",
+        "level": "observational"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Iodide is cleared renally over hours, but the relevant timescale is the thyroid's, not the plasma's: a single large load suppresses organification for days, and repeated dosing sustains it.",
+        "bioavailability": "Essentially complete absorption of iodide from the gut.",
+        "metabolism": "Concentrated by the thyroid via the sodium-iodide symporter and organified onto thyroglobulin.",
+        "elimination": "Predominantly renal, which is why urinary iodine concentration is the standard measure of iodine status."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult dietary reference intakes are on the order of 150 mcg/day, with a commonly cited tolerable upper intake around 1100 mcg/day. Clinical Lugol's dosing for pre-operative preparation or thyroid storm is in the tens of milligrams — roughly a hundredfold above the upper intake — and is given for days under supervision, not indefinitely.",
+        "notes": "MIND THE UNIT. Dietary iodine is discussed in MICROGRAMS and Lugol's dosing in MILLIGRAMS; a single drop of 5% Lugol's supplies several milligrams, i.e. tens of times the daily requirement in one drop. If the goal is correcting iodine deficiency, iodised salt or a nutritional-dose supplement does it without the pharmacological effects, and urinary iodine can confirm whether a deficiency exists at all rather than assuming one. Anyone with any thyroid history should treat this as a drug requiring endocrinologist involvement."
+      },
+      "unknowns": [
+        "Why some individuals fail to escape the Wolff-Chaikoff effect and others do not is not fully explained, and there is no way to predict susceptibility in advance.",
+        "The dose threshold at which risk begins in a healthy iodine-sufficient adult is not precisely defined.",
+        "Whether iodine excess initiates thyroid autoimmunity or only unmasks it is unresolved.",
+        "Long-term consequences of chronic supra-nutritional intake in euthyroid people are not well characterised."
+      ],
+      "safetyNotes": "The framing that matters: iodine is essential in micrograms and a drug in milligrams, and Lugol's delivers milligrams. The thyroid's response is non-monotonic, so more is not a stronger version of enough — a load can push function in either direction, and which direction depends on the gland rather than the dose. That risk is highest in exactly the population most likely to be reading about it: people who already have thyroid disease. Given this knowledge base is thyroid-centred, treat high-dose iodine as requiring an endocrinologist rather than a decision to make alone, and note in particular that recent or planned radioactive iodine is a hard stop.",
+      "references": [
+        {
+          "title": "Iodine-induced thyroid dysfunction (Current Opinion in Endocrinology, Diabetes and Obesity)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22820214/",
+          "type": "review"
+        },
+        {
+          "title": "Iodine and thyroid disease (Medical Clinics of North America)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1987441/",
+          "type": "review"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "mineral",
+        "iodine",
+        "thyroid",
+        "wolff-chaikoff",
+        "jod-basedow",
+        "non-monotonic",
+        "prescription-strength",
+        "radioactive-iodine-conflict",
+        "endocrinologist-required"
+      ],
+      "lastVerified": "2026-08-12"
     },
     {
       "id": "maoi",
@@ -9816,6 +10091,279 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "vitd2",
+      "name": "Vitamin D2",
+      "aliases": [
+        "ergocalciferol",
+        "calciferol"
+      ],
+      "libraryRef": "vitd2",
+      "identifiers": {
+        "pubchemCID": 5280793,
+        "molecularFormula": "C28H44O",
+        "molecularWeight": "396.6",
+        "inchiKey": "MECHNRXZTMCUDQ-RKHKHRCZSA-N",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Secosteroid prohormone; plant/fungal-derived vitamin D",
+      "status": "otc",
+      "researchStatus": "The plant- and fungus-derived form of vitamin D, produced by UV irradiation of ergosterol in yeast. Randomised comparisons consistently find it LESS effective than D3 (cholecalciferol) at raising and sustaining serum 25-hydroxyvitamin D. It remains clinically relevant as the vegan-compatible option and, in some countries, as the high-dose prescription form.",
+      "mechanism": "Identical to D3 downstream: hydroxylated in the liver to 25-hydroxyvitamin D and then in the kidney to the active hormone calcitriol, which acts on the nuclear vitamin D receptor to regulate calcium and phosphate handling and a wide range of gene expression. THE DIFFERENCE IS UPSTREAM AND PHARMACOKINETIC, NOT FUNCTIONAL. D2 differs from D3 only in its side chain (a double bond and an extra methyl group), and that difference reduces its affinity for vitamin D binding protein, giving it a shorter circulating half-life and faster clearance. It also appears to accelerate the catabolism of existing 25(OH)D3. Both effects push the same direction: a given dose of D2 produces a lower and less durable rise in total 25(OH)D than the same dose of D3.",
+      "targets": {
+        "primary": [
+          "Vitamin D receptor (VDR), via calcitriol"
+        ],
+        "secondary": [
+          "Vitamin D binding protein (lower affinity than D3)",
+          "25-hydroxylase and 1-alpha-hydroxylase pathways"
+        ]
+      },
+      "receptors": [
+        "Vitamin D receptor (nuclear)"
+      ],
+      "pathways": [
+        "Vitamin D activation cascade",
+        "Calcium and phosphate homeostasis",
+        "Parathyroid hormone regulation",
+        "Bone mineralisation"
+      ],
+      "neurotransmitters": [],
+      "hormones": [
+        "Calcitriol (1,25-dihydroxyvitamin D)",
+        "Parathyroid hormone (suppressed as vitamin D status rises)"
+      ],
+      "organs": [
+        "Liver (25-hydroxylation)",
+        "Kidney (1-alpha-hydroxylation)",
+        "Bone",
+        "Gut (calcium absorption)",
+        "Parathyroid glands"
+      ],
+      "biomarkers": [
+        "Serum 25-hydroxyvitamin D — note that some older assays measure 25(OH)D3 and 25(OH)D2 unequally, which matters when supplementing D2",
+        "Serum calcium",
+        "PTH",
+        "Phosphate"
+      ],
+      "diseases": [
+        "Vitamin D deficiency",
+        "Rickets and osteomalacia",
+        "Hypoparathyroidism (high-dose prescription use)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of vitamin D deficiency, less efficiently per unit than D3",
+          "Suppression of secondary hyperparathyroidism as status is restored",
+          "Shorter-lived rise in 25(OH)D, so intermittent high-dose regimens hold up less well than with D3"
+        ],
+        "sideEffects": [
+          "Hypercalcaemia and hypercalciuria at excessive doses",
+          "Nausea, constipation, kidney stones with prolonged over-supplementation",
+          "Generally well tolerated at replacement doses"
+        ]
+      },
+      "contraindications": [
+        "Hypercalcaemia",
+        "Granulomatous disease (sarcoidosis, tuberculosis) where extrarenal 1-alpha-hydroxylation is unregulated",
+        "Some lymphomas, for the same reason"
+      ],
+      "interactions": [
+        "MAGNESIUM IS REQUIRED FOR ACTIVATION AND IS ROUTINELY OVERLOOKED. The hydroxylases that convert vitamin D to its active form are magnesium-dependent, so correcting vitamin D in a magnesium-deficient person works poorly. This library carries six magnesium forms — see [[mgcit]].",
+        "VITAMIN K DIRECTS WHERE THE CALCIUM GOES. Vitamin D increases calcium absorption; vitamin K carboxylates osteocalcin and matrix Gla protein, which determine whether that calcium is deposited in bone or in arterial wall. The concern about high-dose D without adequate K is mechanistically coherent though not firmly demonstrated in humans. See [[vitk2]] and [[mk4]].",
+        "THIAZIDE DIURETICS reduce urinary calcium excretion and combine with vitamin D to raise hypercalcaemia risk.",
+        "CYP3A4 INDUCERS — carbamazepine, phenytoin, rifampicin, St John's Wort — accelerate vitamin D catabolism and can drive deficiency.",
+        "Corticosteroids impair vitamin D metabolism and calcium absorption.",
+        "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake.",
+        "Digoxin: hypercalcaemia from over-supplementation increases digoxin toxicity risk.",
+        "D2 AND D3 ARE NOT INTERCHANGEABLE UNIT FOR UNIT — see [[vitd]]. Taking both is not additive in a simple way, since D2 appears to accelerate clearance of existing 25(OH)D3."
+      ],
+      "evidence": {
+        "human": "Randomised comparisons consistently show cholecalciferol (D3) raises and maintains serum 25(OH)D more effectively than equivalent doses of ergocalciferol. The downstream physiology, deficiency syndromes and toxicity are established for both forms.",
+        "animal": "Not the primary evidence base; the human comparative pharmacokinetics are decisive.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Shorter than D3, driven by lower affinity for vitamin D binding protein — which is the whole practical difference between the two forms.",
+        "bioavailability": "Absorbed with dietary fat, like all fat-soluble vitamins.",
+        "metabolism": "Hepatic 25-hydroxylation then renal 1-alpha-hydroxylation, identical in route to D3. Catabolised by CYP24A1.",
+        "elimination": "Biliary."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Dietary reference intakes for vitamin D are commonly cited around 600-800 IU/day for adults, with tolerable upper intakes around 4000 IU/day. High-dose prescription ergocalciferol (50,000 IU weekly) is a standard repletion regimen in some countries.",
+        "notes": "If a vegan source is not required, D3 is the better-evidenced choice for raising and holding 25(OH)D — vegan D3 from lichen exists and removes the main reason to choose D2. Take with a fat-containing meal, ensure magnesium status is adequate since the activating enzymes depend on it, and confirm repletion by measuring 25(OH)D rather than assuming. Because D2's effect is shorter-lived, intermittent high-dose regimens suit it less well than daily dosing."
+      },
+      "unknowns": [
+        "Whether the D2/D3 difference in raising 25(OH)D translates into any difference in clinical outcomes, as opposed to the biomarker, is not established.",
+        "The mechanism by which D2 appears to accelerate 25(OH)D3 catabolism is not fully explained.",
+        "Optimal target 25(OH)D concentration remains contested across guidelines for both forms.",
+        "Assay behaviour toward 25(OH)D2 varies between platforms, which complicates monitoring in people supplementing D2."
+      ],
+      "safetyNotes": "Safe at replacement doses, with hypercalcaemia the meaningful risk only at sustained excessive intake. The practical point is efficiency rather than safety: D2 does the same job as D3 less well per unit and for less time, so unless a plant or fungal source is specifically required, D3 is the better choice — and lichen-derived D3 covers the vegan case. Monitor 25(OH)D rather than assuming a dose worked, and note that granulomatous disease is a genuine contraindication because 1-alpha-hydroxylation there is unregulated.",
+      "references": [
+        {
+          "title": "Efficacy of plain cholecalciferol versus ergocalciferol in raising serum vitamin D levels (Osteoporosis and Sarcopenia)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36605166/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Ergocalciferol — PubChem Compound Summary (CID 5280793)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280793",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "fat-soluble",
+        "secosteroid",
+        "vegan-source",
+        "less-effective-than-d3",
+        "magnesium-dependent",
+        "hypercalcaemia-risk",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-12"
+    },
+    {
+      "id": "vite",
+      "name": "Vitamin E",
+      "aliases": [
+        "alpha-tocopherol",
+        "tocopherol",
+        "tocotrienol",
+        "d-alpha-tocopherol",
+        "dl-alpha-tocopherol"
+      ],
+      "libraryRef": "vite",
+      "identifiers": {
+        "pubchemCID": 14985,
+        "molecularFormula": "C29H50O2",
+        "molecularWeight": "430.7",
+        "inchiKey": "GVJHHUAWPYXKBD-IEOSBIPESA-N",
+        "iupacName": "(2R)-2,5,7,8-tetramethyl-2-[(4R,8R)-4,8,12-trimethyltridecyl]chroman-6-ol",
+        "source": "PubChem PUG REST (alpha-tocopherol, the form measured and supplemented; 'vitamin E' is a family of eight related compounds)",
+        "fetchedAt": "2026-08-12"
+      },
+      "class": "Fat-soluble vitamin (tocopherol/tocotrienol family); lipid-phase antioxidant",
+      "status": "otc",
+      "researchStatus": "An essential nutrient whose supplemental trial record is one of the clearest cautionary tales in nutrition. Deficiency is real but rare. Large randomised trials of supplementation have repeatedly failed to show benefit and in several cases showed HARM — the SELECT trial found a statistically significant increase in prostate cancer, and meta-analysis has associated high-dose supplementation with increased all-cause mortality. Supplementing is not a neutral bet.",
+      "mechanism": "The principal lipid-phase antioxidant: it sits in cell membranes and lipoproteins and terminates lipid peroxidation chain reactions by donating a hydrogen atom to a peroxyl radical, becoming a relatively stable tocopheryl radical that vitamin C then regenerates. That is the whole established function — it is a chain-breaking antioxidant, not a signalling molecule with broad effects. 'Vitamin E' is EIGHT compounds (four tocopherols, four tocotrienols); the liver's alpha-tocopherol transfer protein preferentially retains alpha-tocopherol and discards the rest, which is why supplements standardised on alpha-tocopherol actively LOWER circulating gamma-tocopherol — a form with its own distinct chemistry that mixed dietary intake supplies and isolated supplementation displaces.",
+      "targets": {
+        "primary": [
+          "Lipid peroxyl radicals (chain-breaking antioxidant)"
+        ],
+        "secondary": [
+          "Alpha-tocopherol transfer protein",
+          "Platelet aggregation (inhibited at high dose)",
+          "Vitamin K-dependent clotting (antagonised at high dose)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Lipid peroxidation chain termination",
+        "Antioxidant recycling with vitamin C",
+        "Platelet aggregation",
+        "Vitamin K cycle (antagonism at high dose)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Cell membranes throughout",
+        "Liver (alpha-tocopherol transfer protein)",
+        "Adipose tissue (storage)",
+        "Platelets",
+        "Peripheral nerves (deficiency site)"
+      ],
+      "biomarkers": [
+        "Serum alpha-tocopherol (interpreted relative to lipids)",
+        "Serum gamma-tocopherol — falls with alpha supplementation",
+        "INR if anticoagulated"
+      ],
+      "diseases": [
+        "Vitamin E deficiency (fat malabsorption, abetalipoproteinaemia, cystic fibrosis)",
+        "Ataxia with vitamin E deficiency"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of genuine deficiency, which is rare outside fat-malabsorption states",
+          "No demonstrated benefit from supplementation in replete people, across large randomised trials"
+        ],
+        "sideEffects": [
+          "Increased bleeding tendency — it antagonises vitamin K-dependent clotting and inhibits platelet aggregation",
+          "Haemorrhagic stroke signal in some trials",
+          "Increased prostate cancer incidence in the SELECT trial",
+          "Suppression of circulating gamma-tocopherol",
+          "Nausea and gastrointestinal upset at high dose"
+        ]
+      },
+      "contraindications": [
+        "Anticoagulant or antiplatelet therapy without supervision",
+        "Vitamin K deficiency",
+        "Planned surgery — discontinue in advance given the bleeding effect"
+      ],
+      "interactions": [
+        "BLEEDING IS THE INTERACTION THAT MATTERS AND IT COMPOUNDS QUIETLY. High-dose vitamin E antagonises vitamin K-dependent clotting factors and inhibits platelet aggregation, so it adds to warfarin, clopidogrel, aspirin and NSAIDs. It also stacks with the supplement-side antiplatelets already in this library — fish oil, curcumin, ginkgo, garlic — and this is an additive-risk situation where no single item looks alarming and the sum does. See [[clopid]], [[omega3]] and [[curcu]].",
+        "VITAMIN K: direct antagonism, which is the mechanism behind the bleeding effect rather than a separate concern. See [[vitk1]].",
+        "VITAMIN C regenerates the tocopheryl radical back to active tocopherol, so the two are genuinely complementary — this is one of the few antioxidant pairings with real mechanistic grounding rather than marketing. See [[vitc]].",
+        "STATINS and niacin: some trials report antioxidant combinations blunting the HDL response to niacin-statin therapy.",
+        "Bile acid sequestrants, orlistat and other fat-absorption blockers reduce uptake of all fat-soluble vitamins.",
+        "Chemotherapy and radiotherapy: as with other high-dose antioxidants, theoretical interference with treatments that rely on oxidative mechanisms. Unresolved and supervised-only.",
+        "Take with dietary fat — absorption is poor without it."
+      ],
+      "evidence": {
+        "human": "Deficiency and its neurological consequences are established. The supplementation record is where the weight sits: the SELECT randomised trial reported a significant increase in prostate cancer with alpha-tocopherol, meta-analysis has associated high-dose supplementation with increased all-cause mortality, and trials across cardiovascular and cancer endpoints have broadly failed to show benefit. The bleeding and vitamin K antagonism are well characterised.",
+        "animal": "Establishes the chain-breaking antioxidant mechanism and the role of the alpha-tocopherol transfer protein.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Long — stored in adipose tissue, so status changes slowly in either direction.",
+        "bioavailability": "Requires dietary fat and bile for absorption. Natural d-alpha-tocopherol is retained roughly twice as efficiently as synthetic dl-alpha-tocopherol, which is why the two are not interchangeable at equal milligrams.",
+        "metabolism": "Hepatic; the alpha-tocopherol transfer protein preferentially loads alpha-tocopherol into VLDL and the other seven forms are largely metabolised and excreted.",
+        "elimination": "Biliary, as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult dietary reference intakes are around 15 mg/day of alpha-tocopherol, readily met from nuts, seeds and vegetable oils. Trials showing harm used substantially higher doses — SELECT used 400 IU/day. Note the unit trap: IU-to-milligram conversion differs between the natural and synthetic forms.",
+        "notes": "The honest default for someone eating normally is not to supplement this at all. If there is a specific reason to — fat malabsorption, a measured deficiency — a mixed-tocopherol product avoids suppressing gamma-tocopherol the way isolated alpha does. Stop well before planned surgery, and treat it as part of the bleeding-risk total if any antiplatelet, anticoagulant or antiplatelet supplement is in the stack."
+      },
+      "unknowns": [
+        "Whether the harm signals reflect alpha-tocopherol specifically, the displacement of gamma-tocopherol, or supraphysiological antioxidant load in general is unresolved.",
+        "Whether mixed tocopherols or tocotrienols behave differently from isolated alpha-tocopherol in outcome trials is largely untested.",
+        "Whether high-dose antioxidants blunt exercise training adaptation remains open, as it does for vitamin C.",
+        "Why observational associations between dietary vitamin E and better outcomes fail to replicate in supplementation trials is the central unexplained gap."
+      ],
+      "safetyNotes": "The most important entry in this record is the absence of a benefit. Large randomised trials of supplementation have not shown one, and several showed harm — increased prostate cancer in SELECT, and an all-cause mortality association in meta-analysis. Against that, the bleeding effect is real and additive with a long list of things people already take. For most people eating a normal diet, the evidence-aligned decision is simply not to take it.",
+      "references": [
+        {
+          "title": "Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT) — JAMA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21990298/",
+          "type": "rct"
+        },
+        {
+          "title": "Vitamin E and all-cause mortality: a meta-analysis (Current Aging Science)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21235492/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Alpha-tocopherol — PubChem Compound Summary (CID 14985)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14985",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "fat-soluble",
+        "antioxidant",
+        "bleeding-risk",
+        "vitamin-k-antagonist",
+        "harm-signal",
+        "gamma-tocopherol-suppression",
+        "no-benefit-in-replete"
+      ],
+      "lastVerified": "2026-08-12"
+    },
+    {
       "id": "vitk1",
       "name": "Vitamin K1",
       "aliases": [
@@ -10767,6 +11315,131 @@
         "label": "B12 deficiency (pernicious anaemia and other causes)"
       },
       {
+        "id": "compound_b6",
+        "type": "compound",
+        "label": "Vitamin B6 (P5P)"
+      },
+      {
+        "id": "target_n_transaminases_alt_ast",
+        "type": "target",
+        "label": "Transaminases (ALT, AST)"
+      },
+      {
+        "id": "target_n_aromatic_l_amino_acid_decarboxylase",
+        "type": "target",
+        "label": "Aromatic L-amino acid decarboxylase"
+      },
+      {
+        "id": "target_n_glutamate_decarboxylase",
+        "type": "target",
+        "label": "Glutamate decarboxylase"
+      },
+      {
+        "id": "target_n_ala_synthase_haem_synthesis",
+        "type": "target",
+        "label": "ALA synthase (haem synthesis)"
+      },
+      {
+        "id": "target_n_cystathionine_beta_synthase_transsulfuration",
+        "type": "target",
+        "label": "Cystathionine beta-synthase (transsulfuration)"
+      },
+      {
+        "id": "target_n_glycogen_phosphorylase",
+        "type": "target",
+        "label": "Glycogen phosphorylase"
+      },
+      {
+        "id": "pathway_n_amino_acid_transamination_and_decarboxylation",
+        "type": "pathway",
+        "label": "Amino acid transamination and decarboxylation"
+      },
+      {
+        "id": "pathway_n_serotonin_and_dopamine_synthesis",
+        "type": "pathway",
+        "label": "Serotonin and dopamine synthesis"
+      },
+      {
+        "id": "pathway_n_gaba_synthesis",
+        "type": "pathway",
+        "label": "GABA synthesis"
+      },
+      {
+        "id": "pathway_n_haem_biosynthesis",
+        "type": "pathway",
+        "label": "Haem biosynthesis"
+      },
+      {
+        "id": "pathway_n_homocysteine_transsulfuration",
+        "type": "pathway",
+        "label": "Homocysteine transsulfuration"
+      },
+      {
+        "id": "pathway_n_one_carbon_metabolism",
+        "type": "pathway",
+        "label": "One-carbon metabolism"
+      },
+      {
+        "id": "neurotransmitter_n_serotonin",
+        "type": "neurotransmitter",
+        "label": "Serotonin"
+      },
+      {
+        "id": "neurotransmitter_n_dopamine",
+        "type": "neurotransmitter",
+        "label": "Dopamine"
+      },
+      {
+        "id": "neurotransmitter_n_norepinephrine",
+        "type": "neurotransmitter",
+        "label": "Norepinephrine"
+      },
+      {
+        "id": "organ_n_peripheral_sensory_nerves_the_toxicity_site",
+        "type": "organ",
+        "label": "Peripheral sensory nerves (the toxicity site)"
+      },
+      {
+        "id": "organ_n_bone_marrow",
+        "type": "organ",
+        "label": "Bone marrow"
+      },
+      {
+        "id": "biomarker_n_plasma_pyridoxal_5_phosphate",
+        "type": "biomarker",
+        "label": "Plasma pyridoxal 5'-phosphate"
+      },
+      {
+        "id": "biomarker_n_alt_and_ast_b6_dependent_enzymes",
+        "type": "biomarker",
+        "label": "ALT and AST (B6-dependent enzymes)"
+      },
+      {
+        "id": "biomarker_n_nerve_conduction_studies_if_neuropathy_is_suspected",
+        "type": "biomarker",
+        "label": "Nerve conduction studies if neuropathy is suspected"
+      },
+      {
+        "id": "disease_n_b6_deficiency",
+        "type": "disease",
+        "label": "B6 deficiency"
+      },
+      {
+        "id": "disease_n_isoniazid_induced_neuropathy_prophylaxis",
+        "type": "disease",
+        "label": "Isoniazid-induced neuropathy (prophylaxis)"
+      },
+      {
+        "id": "disease_n_pyridoxine_dependent_epilepsy",
+        "type": "disease",
+        "label": "Pyridoxine-dependent epilepsy"
+      },
+      {
+        "id": "disease_n_hyperemesis_gravidarum_as_an_antiemetic_adjunct",
+        "type": "disease",
+        "label": "Hyperemesis gravidarum (as an antiemetic adjunct)"
+      },
+      {
         "id": "compound_b9",
         "type": "compound",
         "label": "Methylfolate (B9)"
@@ -10780,11 +11453,6 @@
         "id": "pathway_n_homocysteine_remethylation_methionine_cycle",
         "type": "pathway",
         "label": "Homocysteine remethylation (methionine cycle)"
-      },
-      {
-        "id": "pathway_n_one_carbon_metabolism",
-        "type": "pathway",
-        "label": "One-carbon metabolism"
       },
       {
         "id": "organ_n_nervous_system_neural_tube_development",
@@ -10855,11 +11523,6 @@
         "id": "pathway_n_bdnf_signalling",
         "type": "pathway",
         "label": "BDNF signalling"
-      },
-      {
-        "id": "neurotransmitter_n_serotonin",
-        "type": "neurotransmitter",
-        "label": "Serotonin"
       },
       {
         "id": "hormone_n_thyroid_hormones_t4_increase_reported_in_animal_work_see_interactions",
@@ -12642,11 +13305,6 @@
         "label": "Kidney (calcineurin-inhibitor nephrotoxicity)"
       },
       {
-        "id": "organ_n_bone_marrow",
-        "type": "organ",
-        "label": "Bone marrow"
-      },
-      {
         "id": "biomarker_n_drug_trough_levels",
         "type": "biomarker",
         "label": "Drug trough levels"
@@ -12982,16 +13640,6 @@
         "label": "Glutamate (attenuated)"
       },
       {
-        "id": "neurotransmitter_n_dopamine",
-        "type": "neurotransmitter",
-        "label": "Dopamine"
-      },
-      {
-        "id": "neurotransmitter_n_norepinephrine",
-        "type": "neurotransmitter",
-        "label": "Norepinephrine"
-      },
-      {
         "id": "hormone_n_cortisol_caffeine_raises_acutely_theanine_attenuates_the_stress_response",
         "type": "hormone",
         "label": "Cortisol (caffeine raises acutely; theanine attenuates the stress response)"
@@ -13025,6 +13673,86 @@
         "id": "disease_n_none_used_for_cognitive_performance_rather_than_disease",
         "type": "disease",
         "label": "None — used for cognitive performance rather than disease"
+      },
+      {
+        "id": "compound_lugol",
+        "type": "compound",
+        "label": "Lugol's iodine (high-dose)"
+      },
+      {
+        "id": "target_n_sodium_iodide_symporter_nis",
+        "type": "target",
+        "label": "Sodium-iodide symporter (NIS)"
+      },
+      {
+        "id": "target_n_thyroid_peroxidase_organification",
+        "type": "target",
+        "label": "Thyroid peroxidase / organification"
+      },
+      {
+        "id": "target_n_thyroid_hormone_release_acutely_inhibited",
+        "type": "target",
+        "label": "Thyroid hormone release (acutely inhibited)"
+      },
+      {
+        "id": "target_n_thyroidal_blood_flow_reduced_the_basis_of_pre_operative_use",
+        "type": "target",
+        "label": "Thyroidal blood flow (reduced — the basis of pre-operative use)"
+      },
+      {
+        "id": "pathway_n_thyroid_hormone_biosynthesis",
+        "type": "pathway",
+        "label": "Thyroid hormone biosynthesis"
+      },
+      {
+        "id": "pathway_n_hypothalamic_pituitary_thyroid_axis",
+        "type": "pathway",
+        "label": "Hypothalamic-pituitary-thyroid axis"
+      },
+      {
+        "id": "hormone_n_tsh",
+        "type": "hormone",
+        "label": "TSH"
+      },
+      {
+        "id": "organ_n_salivary_glands",
+        "type": "organ",
+        "label": "Salivary glands"
+      },
+      {
+        "id": "biomarker_n_free_t4_and_free_t3",
+        "type": "biomarker",
+        "label": "Free T4 and free T3"
+      },
+      {
+        "id": "biomarker_n_thyroid_antibodies_tpoab_tgab",
+        "type": "biomarker",
+        "label": "Thyroid antibodies (TPOAb, TgAb)"
+      },
+      {
+        "id": "biomarker_n_urinary_iodine_concentration_the_actual_measure_of_iodine_status",
+        "type": "biomarker",
+        "label": "Urinary iodine concentration — the actual measure of iodine status"
+      },
+      {
+        "id": "disease_n_pre_operative_thyroidectomy_preparation",
+        "type": "disease",
+        "label": "Pre-operative thyroidectomy preparation"
+      },
+      {
+        "id": "disease_n_thyroid_storm",
+        "type": "disease",
+        "label": "Thyroid storm"
+      },
+      {
+        "id": "disease_n_radiation_emergency_thyroid_blockade",
+        "type": "disease",
+        "label": "Radiation emergency thyroid blockade"
+      },
+      {
+        "id": "disease_n_iodine_deficiency_at_nutritional_not_pharmacological_doses",
+        "type": "disease",
+        "label": "Iodine deficiency (at nutritional, not pharmacological, doses)"
       },
       {
         "id": "compound_maoi",
@@ -15657,6 +16385,181 @@
         "label": "Osteoporosis/osteomalacia (deficiency-related)"
       },
       {
+        "id": "compound_vitd2",
+        "type": "compound",
+        "label": "Vitamin D2"
+      },
+      {
+        "id": "target_n_vitamin_d_receptor_vdr_via_calcitriol",
+        "type": "target",
+        "label": "Vitamin D receptor (VDR), via calcitriol"
+      },
+      {
+        "id": "target_n_vitamin_d_binding_protein_lower_affinity_than_d3",
+        "type": "target",
+        "label": "Vitamin D binding protein (lower affinity than D3)"
+      },
+      {
+        "id": "target_n_25_hydroxylase_and_1_alpha_hydroxylase_pathways",
+        "type": "target",
+        "label": "25-hydroxylase and 1-alpha-hydroxylase pathways"
+      },
+      {
+        "id": "pathway_n_vitamin_d_activation_cascade",
+        "type": "pathway",
+        "label": "Vitamin D activation cascade"
+      },
+      {
+        "id": "pathway_n_calcium_and_phosphate_homeostasis",
+        "type": "pathway",
+        "label": "Calcium and phosphate homeostasis"
+      },
+      {
+        "id": "pathway_n_parathyroid_hormone_regulation",
+        "type": "pathway",
+        "label": "Parathyroid hormone regulation"
+      },
+      {
+        "id": "hormone_n_calcitriol_1_25_dihydroxyvitamin_d",
+        "type": "hormone",
+        "label": "Calcitriol (1,25-dihydroxyvitamin D)"
+      },
+      {
+        "id": "hormone_n_parathyroid_hormone_suppressed_as_vitamin_d_status_rises",
+        "type": "hormone",
+        "label": "Parathyroid hormone (suppressed as vitamin D status rises)"
+      },
+      {
+        "id": "organ_n_liver_25_hydroxylation",
+        "type": "organ",
+        "label": "Liver (25-hydroxylation)"
+      },
+      {
+        "id": "organ_n_kidney_1_alpha_hydroxylation",
+        "type": "organ",
+        "label": "Kidney (1-alpha-hydroxylation)"
+      },
+      {
+        "id": "organ_n_gut_calcium_absorption",
+        "type": "organ",
+        "label": "Gut (calcium absorption)"
+      },
+      {
+        "id": "organ_n_parathyroid_glands",
+        "type": "organ",
+        "label": "Parathyroid glands"
+      },
+      {
+        "id": "biomarker_n_serum_25_hydroxyvitamin_d_note_that_some_older_assays_measure_25_oh_d3_and_25_oh_d2_unequally_which_matters_when_supplementing_d2",
+        "type": "biomarker",
+        "label": "Serum 25-hydroxyvitamin D — note that some older assays measure 25(OH)D3 and 25(OH)D2 unequally, which matters when supplementing D2"
+      },
+      {
+        "id": "biomarker_n_serum_calcium",
+        "type": "biomarker",
+        "label": "Serum calcium"
+      },
+      {
+        "id": "biomarker_n_phosphate",
+        "type": "biomarker",
+        "label": "Phosphate"
+      },
+      {
+        "id": "disease_n_rickets_and_osteomalacia",
+        "type": "disease",
+        "label": "Rickets and osteomalacia"
+      },
+      {
+        "id": "disease_n_hypoparathyroidism_high_dose_prescription_use",
+        "type": "disease",
+        "label": "Hypoparathyroidism (high-dose prescription use)"
+      },
+      {
+        "id": "compound_vite",
+        "type": "compound",
+        "label": "Vitamin E"
+      },
+      {
+        "id": "target_n_lipid_peroxyl_radicals_chain_breaking_antioxidant",
+        "type": "target",
+        "label": "Lipid peroxyl radicals (chain-breaking antioxidant)"
+      },
+      {
+        "id": "target_n_alpha_tocopherol_transfer_protein",
+        "type": "target",
+        "label": "Alpha-tocopherol transfer protein"
+      },
+      {
+        "id": "target_n_platelet_aggregation_inhibited_at_high_dose",
+        "type": "target",
+        "label": "Platelet aggregation (inhibited at high dose)"
+      },
+      {
+        "id": "target_n_vitamin_k_dependent_clotting_antagonised_at_high_dose",
+        "type": "target",
+        "label": "Vitamin K-dependent clotting (antagonised at high dose)"
+      },
+      {
+        "id": "pathway_n_lipid_peroxidation_chain_termination",
+        "type": "pathway",
+        "label": "Lipid peroxidation chain termination"
+      },
+      {
+        "id": "pathway_n_antioxidant_recycling_with_vitamin_c",
+        "type": "pathway",
+        "label": "Antioxidant recycling with vitamin C"
+      },
+      {
+        "id": "pathway_n_platelet_aggregation",
+        "type": "pathway",
+        "label": "Platelet aggregation"
+      },
+      {
+        "id": "pathway_n_vitamin_k_cycle_antagonism_at_high_dose",
+        "type": "pathway",
+        "label": "Vitamin K cycle (antagonism at high dose)"
+      },
+      {
+        "id": "organ_n_cell_membranes_throughout",
+        "type": "organ",
+        "label": "Cell membranes throughout"
+      },
+      {
+        "id": "organ_n_liver_alpha_tocopherol_transfer_protein",
+        "type": "organ",
+        "label": "Liver (alpha-tocopherol transfer protein)"
+      },
+      {
+        "id": "organ_n_adipose_tissue_storage",
+        "type": "organ",
+        "label": "Adipose tissue (storage)"
+      },
+      {
+        "id": "organ_n_peripheral_nerves_deficiency_site",
+        "type": "organ",
+        "label": "Peripheral nerves (deficiency site)"
+      },
+      {
+        "id": "biomarker_n_serum_alpha_tocopherol_interpreted_relative_to_lipids",
+        "type": "biomarker",
+        "label": "Serum alpha-tocopherol (interpreted relative to lipids)"
+      },
+      {
+        "id": "biomarker_n_serum_gamma_tocopherol_falls_with_alpha_supplementation",
+        "type": "biomarker",
+        "label": "Serum gamma-tocopherol — falls with alpha supplementation"
+      },
+      {
+        "id": "disease_n_vitamin_e_deficiency_fat_malabsorption_abetalipoproteinaemia_cystic_fibrosis",
+        "type": "disease",
+        "label": "Vitamin E deficiency (fat malabsorption, abetalipoproteinaemia, cystic fibrosis)"
+      },
+      {
+        "id": "disease_n_ataxia_with_vitamin_e_deficiency",
+        "type": "disease",
+        "label": "Ataxia with vitamin E deficiency"
+      },
+      {
         "id": "compound_vitk1",
         "type": "compound",
         "label": "Vitamin K1"
@@ -16391,6 +17294,146 @@
       {
         "from": "compound_b12",
         "to": "disease_n_b12_deficiency_pernicious_anaemia_and_other_causes",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b6",
+        "to": "target_n_transaminases_alt_ast",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b6",
+        "to": "target_n_aromatic_l_amino_acid_decarboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b6",
+        "to": "target_n_glutamate_decarboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b6",
+        "to": "target_n_ala_synthase_haem_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b6",
+        "to": "target_n_cystathionine_beta_synthase_transsulfuration",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b6",
+        "to": "target_n_glycogen_phosphorylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b6",
+        "to": "pathway_n_amino_acid_transamination_and_decarboxylation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b6",
+        "to": "pathway_n_serotonin_and_dopamine_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b6",
+        "to": "pathway_n_gaba_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b6",
+        "to": "pathway_n_haem_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b6",
+        "to": "pathway_n_homocysteine_transsulfuration",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b6",
+        "to": "pathway_n_one_carbon_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b6",
+        "to": "neurotransmitter_n_serotonin",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_b6",
+        "to": "neurotransmitter_n_dopamine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_b6",
+        "to": "neurotransmitter_n_gaba",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_b6",
+        "to": "neurotransmitter_n_norepinephrine",
+        "type": "affects_neurotransmitter"
+      },
+      {
+        "from": "compound_b6",
+        "to": "organ_n_peripheral_sensory_nerves_the_toxicity_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b6",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b6",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b6",
+        "to": "organ_n_bone_marrow",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b6",
+        "to": "biomarker_n_plasma_pyridoxal_5_phosphate",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b6",
+        "to": "biomarker_n_homocysteine",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b6",
+        "to": "biomarker_n_alt_and_ast_b6_dependent_enzymes",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b6",
+        "to": "biomarker_n_nerve_conduction_studies_if_neuropathy_is_suspected",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b6",
+        "to": "disease_n_b6_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b6",
+        "to": "disease_n_isoniazid_induced_neuropathy_prophylaxis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b6",
+        "to": "disease_n_pyridoxine_dependent_epilepsy",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b6",
+        "to": "disease_n_hyperemesis_gravidarum_as_an_antiemetic_adjunct",
         "type": "affects_disease"
       },
       {
@@ -18941,6 +19984,116 @@
       {
         "from": "compound_lthecaff",
         "to": "disease_n_none_used_for_cognitive_performance_rather_than_disease",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "target_n_sodium_iodide_symporter_nis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "target_n_thyroid_peroxidase_organification",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "target_n_thyroid_hormone_release_acutely_inhibited",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "target_n_thyroidal_blood_flow_reduced_the_basis_of_pre_operative_use",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "pathway_n_thyroid_hormone_biosynthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "pathway_n_wolff_chaikoff_autoregulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "pathway_n_hypothalamic_pituitary_thyroid_axis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "hormone_n_thyroxine_t4",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "hormone_n_triiodothyronine_t3",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "hormone_n_tsh",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "organ_n_thyroid",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "organ_n_salivary_glands",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "organ_n_stomach",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "biomarker_n_tsh",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "biomarker_n_free_t4_and_free_t3",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "biomarker_n_thyroid_antibodies_tpoab_tgab",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "biomarker_n_urinary_iodine_concentration_the_actual_measure_of_iodine_status",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "disease_n_pre_operative_thyroidectomy_preparation",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "disease_n_thyroid_storm",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "disease_n_radiation_emergency_thyroid_blockade",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_lugol",
+        "to": "disease_n_iodine_deficiency_at_nutritional_not_pharmacological_doses",
         "type": "affects_disease"
       },
       {
@@ -22299,6 +23452,206 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_vitd2",
+        "to": "target_n_vitamin_d_receptor_vdr_via_calcitriol",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "target_n_vitamin_d_binding_protein_lower_affinity_than_d3",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "target_n_25_hydroxylase_and_1_alpha_hydroxylase_pathways",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "receptor_n_vitamin_d_receptor_nuclear",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "pathway_n_vitamin_d_activation_cascade",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "pathway_n_calcium_and_phosphate_homeostasis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "pathway_n_parathyroid_hormone_regulation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "pathway_n_bone_mineralisation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "hormone_n_calcitriol_1_25_dihydroxyvitamin_d",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "hormone_n_parathyroid_hormone_suppressed_as_vitamin_d_status_rises",
+        "type": "affects_hormone"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "organ_n_liver_25_hydroxylation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "organ_n_kidney_1_alpha_hydroxylation",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "organ_n_bone",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "organ_n_gut_calcium_absorption",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "organ_n_parathyroid_glands",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "biomarker_n_serum_25_hydroxyvitamin_d_note_that_some_older_assays_measure_25_oh_d3_and_25_oh_d2_unequally_which_matters_when_supplementing_d2",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "biomarker_n_serum_calcium",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "biomarker_n_pth",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "biomarker_n_phosphate",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "disease_n_vitamin_d_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "disease_n_rickets_and_osteomalacia",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vitd2",
+        "to": "disease_n_hypoparathyroidism_high_dose_prescription_use",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vite",
+        "to": "target_n_lipid_peroxyl_radicals_chain_breaking_antioxidant",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vite",
+        "to": "target_n_alpha_tocopherol_transfer_protein",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vite",
+        "to": "target_n_platelet_aggregation_inhibited_at_high_dose",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vite",
+        "to": "target_n_vitamin_k_dependent_clotting_antagonised_at_high_dose",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_vite",
+        "to": "pathway_n_lipid_peroxidation_chain_termination",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vite",
+        "to": "pathway_n_antioxidant_recycling_with_vitamin_c",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vite",
+        "to": "pathway_n_platelet_aggregation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vite",
+        "to": "pathway_n_vitamin_k_cycle_antagonism_at_high_dose",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_vite",
+        "to": "organ_n_cell_membranes_throughout",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vite",
+        "to": "organ_n_liver_alpha_tocopherol_transfer_protein",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vite",
+        "to": "organ_n_adipose_tissue_storage",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vite",
+        "to": "organ_n_platelets",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vite",
+        "to": "organ_n_peripheral_nerves_deficiency_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_vite",
+        "to": "biomarker_n_serum_alpha_tocopherol_interpreted_relative_to_lipids",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vite",
+        "to": "biomarker_n_serum_gamma_tocopherol_falls_with_alpha_supplementation",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vite",
+        "to": "biomarker_n_inr_if_anticoagulated",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_vite",
+        "to": "disease_n_vitamin_e_deficiency_fat_malabsorption_abetalipoproteinaemia_cystic_fibrosis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_vite",
+        "to": "disease_n_ataxia_with_vitamin_e_deficiency",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_vitk1",
         "to": "target_n_gamma_glutamyl_carboxylase",
         "type": "affects_target"
@@ -22707,6 +24060,11 @@
       "haystack": "vitamin b12 | methylcobalamin | hydroxocobalamin | cobalamin (essential vitamin) | vitamin | cobalamin | methylation | deficiency-risk-groups | otc | methionine synthase (cofactor) | methylmalonyl-coa mutase (cofactor) | homocysteine remethylation | propionate metabolism | b12 deficiency (pernicious anaemia and other causes)"
     },
     {
+      "id": "b6",
+      "name": "Vitamin B6 (P5P)",
+      "haystack": "vitamin b6 (p5p) | pyridoxal 5'-phosphate | p5p | pyridoxine | pyridoxamine | water-soluble b vitamin; transaminase and decarboxylase coenzyme | vitamin | b-vitamin | coenzyme | neuropathy-risk | accumulates | p5p | levodopa-interaction | upper-limit-uncertainty | transaminases (alt, ast) | aromatic l-amino acid decarboxylase | glutamate decarboxylase | ala synthase (haem synthesis) | cystathionine beta-synthase (transsulfuration) | glycogen phosphorylase | amino acid transamination and decarboxylation | serotonin and dopamine synthesis | gaba synthesis | haem biosynthesis | homocysteine transsulfuration | one-carbon metabolism | serotonin | dopamine | gaba | norepinephrine | b6 deficiency | isoniazid-induced neuropathy (prophylaxis) | pyridoxine-dependent epilepsy | hyperemesis gravidarum (as an antiemetic adjunct)"
+    },
+    {
       "id": "b9",
       "name": "Methylfolate (B9)",
       "haystack": "methylfolate (b9) | l-5-mthf | active folate (vitamin b9) form | vitamin | folate | methylation | methotrexate-interaction | otc | methionine synthase (methyl donor substrate) | homocysteine remethylation (methionine cycle) | one-carbon metabolism | neural tube defect prevention (established indication)"
@@ -22860,6 +24218,11 @@
       "id": "lthecaff",
       "name": "Caffeine + L-theanine",
       "haystack": "caffeine + l-theanine | theanine-caffeine stack | smooth caffeine | combination: adenosine antagonist stimulant + glutamate-analogue anxiolytic | combination | stimulant | anxiolytic | attention | adenosine | alpha-waves | cyp1a2 | sleep-disruption | tested-synergy | adenosine a1 and a2a receptors (caffeine, antagonism) | ionotropic glutamate receptors (theanine, weak antagonism) | cortical alpha oscillation | dopaminergic and noradrenergic signalling (disinhibited) | adenosine a1 receptor | adenosine a2a receptor | nmda/ampa/kainate receptors (weak) | adenosine signalling | glutamatergic neurotransmission | cortical alpha oscillation | sleep-wake homeostasis | adenosine (antagonised) | glutamate (attenuated) | dopamine | norepinephrine | gaba | cortisol (caffeine raises acutely; theanine attenuates the stress response) | none — used for cognitive performance rather than disease"
+    },
+    {
+      "id": "lugol",
+      "name": "Lugol's iodine (high-dose)",
+      "haystack": "lugol's iodine (high-dose) | lugol's solution | aqueous iodine | strong iodine solution | potassium iodide + iodine | inorganic iodine solution; thyroid-blocking agent at pharmacological dose | mineral | iodine | thyroid | wolff-chaikoff | jod-basedow | non-monotonic | prescription-strength | radioactive-iodine-conflict | endocrinologist-required | sodium-iodide symporter (nis) | thyroid peroxidase / organification | thyroid hormone release (acutely inhibited) | thyroidal blood flow (reduced — the basis of pre-operative use) | thyroid hormone biosynthesis | wolff-chaikoff autoregulation | hypothalamic-pituitary-thyroid axis | thyroxine (t4) | triiodothyronine (t3) | tsh | pre-operative thyroidectomy preparation | thyroid storm | radiation emergency thyroid blockade | iodine deficiency (at nutritional, not pharmacological, doses)"
     },
     {
       "id": "maoi",
@@ -23095,6 +24458,16 @@
       "id": "vitd",
       "name": "Vitamin D3",
       "haystack": "vitamin d3 | cholecalciferol | secosteroid prohormone | vitamin | fat-soluble | bone-health | well-studied | otc | vitamin d receptor | vitamin d receptor (nuclear) | calcium/phosphate absorption | rankl-mediated bone resorption | calcitriol (active metabolite) | parathyroid hormone (regulated inversely) | vitamin d deficiency | osteoporosis/osteomalacia (deficiency-related)"
+    },
+    {
+      "id": "vitd2",
+      "name": "Vitamin D2",
+      "haystack": "vitamin d2 | ergocalciferol | calciferol | secosteroid prohormone; plant/fungal-derived vitamin d | vitamin | fat-soluble | secosteroid | vegan-source | less-effective-than-d3 | magnesium-dependent | hypercalcaemia-risk | form-comparison | vitamin d receptor (vdr), via calcitriol | vitamin d binding protein (lower affinity than d3) | 25-hydroxylase and 1-alpha-hydroxylase pathways | vitamin d receptor (nuclear) | vitamin d activation cascade | calcium and phosphate homeostasis | parathyroid hormone regulation | bone mineralisation | calcitriol (1,25-dihydroxyvitamin d) | parathyroid hormone (suppressed as vitamin d status rises) | vitamin d deficiency | rickets and osteomalacia | hypoparathyroidism (high-dose prescription use)"
+    },
+    {
+      "id": "vite",
+      "name": "Vitamin E",
+      "haystack": "vitamin e | alpha-tocopherol | tocopherol | tocotrienol | d-alpha-tocopherol | dl-alpha-tocopherol | fat-soluble vitamin (tocopherol/tocotrienol family); lipid-phase antioxidant | vitamin | fat-soluble | antioxidant | bleeding-risk | vitamin-k-antagonist | harm-signal | gamma-tocopherol-suppression | no-benefit-in-replete | lipid peroxyl radicals (chain-breaking antioxidant) | alpha-tocopherol transfer protein | platelet aggregation (inhibited at high dose) | vitamin k-dependent clotting (antagonised at high dose) | lipid peroxidation chain termination | antioxidant recycling with vitamin c | platelet aggregation | vitamin k cycle (antagonism at high dose) | vitamin e deficiency (fat malabsorption, abetalipoproteinaemia, cystic fibrosis) | ataxia with vitamin e deficiency"
     },
     {
       "id": "vitk1",

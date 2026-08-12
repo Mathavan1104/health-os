@@ -1,0 +1,134 @@
+{
+  "id": "lugol",
+  "name": "Lugol's iodine (high-dose)",
+  "aliases": [
+    "Lugol's solution",
+    "aqueous iodine",
+    "strong iodine solution",
+    "potassium iodide + iodine"
+  ],
+  "libraryRef": "lugol",
+  "identifiers": {
+    "unavailable": true,
+    "reason": "A solution rather than a single chemical entity — elemental iodine dissolved in an aqueous potassium iodide carrier, conventionally 5% iodine with 10% KI. Both components have their own PubChem CIDs, but the preparation is defined by its concentration and the ratio between them, and products sold as 'Lugol's' vary widely in strength."
+  },
+  "class": "Inorganic iodine solution; thyroid-blocking agent at pharmacological dose",
+  "status": "otc",
+  "researchStatus": "A genuine pharmaceutical with narrow, legitimate clinical uses — pre-operative thyroid preparation before thyroidectomy, thyroid storm, and radiation-emergency thyroid blockade. It is also widely promoted online as a daily supplement at doses hundreds to thousands of times the dietary requirement, and that use is not supported by evidence and carries real thyroid risk. The distinction between the clinical indication and the supplement culture around it is the most important thing about this entry.",
+  "mechanism": "Iodine is the substrate for thyroid hormone synthesis, so a small amount is essential — but the thyroid's response to iodine is NON-MONOTONIC, which is what makes high-dose supplementation dangerous rather than simply unnecessary. At pharmacological doses the acute Wolff-Chaikoff effect transiently SHUTS DOWN organification and hormone release; a healthy thyroid then 'escapes' within days by downregulating its own iodide transporter and resumes normal function. A damaged, autoimmune, nodular or previously-treated thyroid frequently FAILS to escape, producing iodine-induced hypothyroidism. The opposite failure also occurs: in autonomous nodules or long-standing iodine deficiency, an iodine load can trigger the Jod-Basedow phenomenon — iodine-induced HYPERTHYROIDISM. Same exposure, opposite outcomes, determined by the state of the gland rather than the dose.",
+  "targets": {
+    "primary": [
+      "Sodium-iodide symporter (NIS)",
+      "Thyroid peroxidase / organification"
+    ],
+    "secondary": [
+      "Thyroid hormone release (acutely inhibited)",
+      "Thyroidal blood flow (reduced — the basis of pre-operative use)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Thyroid hormone biosynthesis",
+    "Wolff-Chaikoff autoregulation",
+    "Hypothalamic-pituitary-thyroid axis"
+  ],
+  "neurotransmitters": [],
+  "hormones": [
+    "Thyroxine (T4)",
+    "Triiodothyronine (T3)",
+    "TSH"
+  ],
+  "organs": [
+    "Thyroid",
+    "Salivary glands",
+    "Skin",
+    "Stomach"
+  ],
+  "biomarkers": [
+    "TSH",
+    "Free T4 and free T3",
+    "Thyroid antibodies (TPOAb, TgAb)",
+    "Urinary iodine concentration — the actual measure of iodine status"
+  ],
+  "diseases": [
+    "Pre-operative thyroidectomy preparation",
+    "Thyroid storm",
+    "Radiation emergency thyroid blockade",
+    "Iodine deficiency (at nutritional, not pharmacological, doses)"
+  ],
+  "effects": {
+    "expected": [
+      "Acute suppression of thyroid hormone release and reduced thyroid vascularity — the reason it is given before thyroid surgery",
+      "At nutritional doses, correction of genuine iodine deficiency"
+    ],
+    "sideEffects": [
+      "IODINE-INDUCED HYPOTHYROIDISM — failure to escape the Wolff-Chaikoff effect",
+      "IODINE-INDUCED HYPERTHYROIDISM (Jod-Basedow) in nodular or autonomous glands",
+      "Triggering or worsening of thyroid autoimmunity",
+      "Iodism — metallic taste, salivary gland swelling, rhinitis, acneiform rash",
+      "Gastrointestinal upset and, at high concentration, corrosive injury"
+    ]
+  },
+  "contraindications": [
+    "Existing thyroid disease of any kind without endocrinologist supervision — including Hashimoto's, Graves', nodular goitre, and any post-thyroidectomy or post-radioactive-iodine state",
+    "Dermatitis herpetiformis",
+    "Iodine hypersensitivity",
+    "Pregnancy and breastfeeding at pharmacological doses (the fetal thyroid is more susceptible to Wolff-Chaikoff block)"
+  ],
+  "interactions": [
+    "THIS APP IS BUILT AROUND A THYROID-CENTRED PROFILE, SO READ THIS ONE FIRST. In anyone on levothyroxine or liothyronine, a pharmacological iodine load can shift thyroid function in EITHER direction and destabilise a replacement dose that was previously stable. Post-thyroidectomy or post-radioactive-iodine, the gland has no capacity to autoregulate, and the usual reassurance that 'a healthy thyroid escapes' does not apply. See [[levo]] and [[liothy]].",
+    "ANTITHYROID DRUGS (carbimazole, methimazole, propylthiouracil): additive suppression, which is deliberate in thyroid storm and unsupervised risk otherwise.",
+    "AMIODARONE is a large chronic iodine load in drug form and causes both hypo- and hyperthyroidism by the same mechanisms; adding iodine on top compounds it.",
+    "RADIOACTIVE IODINE: an iodine load competes for uptake and can render scanning or therapy ineffective. Anyone with planned or recent RAI must not take supplemental iodine — this is a treatment-failure risk, not a side effect.",
+    "Lithium independently impairs thyroid hormone release and combines additively.",
+    "Potassium-sparing diuretics and ACE inhibitors: the potassium iodide carrier contributes a potassium load, which matters at high doses in renal impairment.",
+    "SELENIUM is the mechanistically relevant partner rather than an interaction to avoid: the deiodinases and glutathione peroxidase that protect the thyroid from peroxide damage are selenoenzymes, and iodine repletion in selenium deficiency is a recognised way to worsen thyroid injury. See [[selen]]."
+  ],
+  "evidence": {
+    "human": "Iodine-induced thyroid dysfunction — in both directions — is well documented in the endocrine literature and is the basis for the cautions above. The clinical uses (pre-operative preparation, thyroid storm, radiation blockade) are established. What is NOT established, and what the supplement marketing rests on, is any benefit from routine high-dose iodine in iodine-sufficient people; the evidence there is absent rather than merely weak.",
+    "animal": "Animal work characterises the Wolff-Chaikoff effect and the strain-dependent failure to escape it, which mirrors the human observation that susceptibility depends on the state of the gland.",
+    "level": "observational"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Iodide is cleared renally over hours, but the relevant timescale is the thyroid's, not the plasma's: a single large load suppresses organification for days, and repeated dosing sustains it.",
+    "bioavailability": "Essentially complete absorption of iodide from the gut.",
+    "metabolism": "Concentrated by the thyroid via the sodium-iodide symporter and organified onto thyroglobulin.",
+    "elimination": "Predominantly renal, which is why urinary iodine concentration is the standard measure of iodine status."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult dietary reference intakes are on the order of 150 mcg/day, with a commonly cited tolerable upper intake around 1100 mcg/day. Clinical Lugol's dosing for pre-operative preparation or thyroid storm is in the tens of milligrams — roughly a hundredfold above the upper intake — and is given for days under supervision, not indefinitely.",
+    "notes": "MIND THE UNIT. Dietary iodine is discussed in MICROGRAMS and Lugol's dosing in MILLIGRAMS; a single drop of 5% Lugol's supplies several milligrams, i.e. tens of times the daily requirement in one drop. If the goal is correcting iodine deficiency, iodised salt or a nutritional-dose supplement does it without the pharmacological effects, and urinary iodine can confirm whether a deficiency exists at all rather than assuming one. Anyone with any thyroid history should treat this as a drug requiring endocrinologist involvement."
+  },
+  "unknowns": [
+    "Why some individuals fail to escape the Wolff-Chaikoff effect and others do not is not fully explained, and there is no way to predict susceptibility in advance.",
+    "The dose threshold at which risk begins in a healthy iodine-sufficient adult is not precisely defined.",
+    "Whether iodine excess initiates thyroid autoimmunity or only unmasks it is unresolved.",
+    "Long-term consequences of chronic supra-nutritional intake in euthyroid people are not well characterised."
+  ],
+  "safetyNotes": "The framing that matters: iodine is essential in micrograms and a drug in milligrams, and Lugol's delivers milligrams. The thyroid's response is non-monotonic, so more is not a stronger version of enough — a load can push function in either direction, and which direction depends on the gland rather than the dose. That risk is highest in exactly the population most likely to be reading about it: people who already have thyroid disease. Given this knowledge base is thyroid-centred, treat high-dose iodine as requiring an endocrinologist rather than a decision to make alone, and note in particular that recent or planned radioactive iodine is a hard stop.",
+  "references": [
+    {
+      "title": "Iodine-induced thyroid dysfunction (Current Opinion in Endocrinology, Diabetes and Obesity)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22820214/",
+      "type": "review"
+    },
+    {
+      "title": "Iodine and thyroid disease (Medical Clinics of North America)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1987441/",
+      "type": "review"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "iodine",
+    "thyroid",
+    "wolff-chaikoff",
+    "jod-basedow",
+    "non-monotonic",
+    "prescription-strength",
+    "radioactive-iodine-conflict",
+    "endocrinologist-required"
+  ],
+  "lastVerified": "2026-08-12"
+}
