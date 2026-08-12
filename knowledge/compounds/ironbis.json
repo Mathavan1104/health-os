@@ -1,0 +1,156 @@
+{
+  "id": "ironbis",
+  "name": "Iron bisglycinate",
+  "aliases": [
+    "ferrous bisglycinate",
+    "ferrous bis-glycinate",
+    "iron bisglycinate chelate",
+    "ferrous glycinate",
+    "Ferrochel"
+  ],
+  "libraryRef": "ironbis",
+  "identifiers": {
+    "pubchemCID": 9837124,
+    "molecularFormula": "C4H8FeN2O4",
+    "molecularWeight": "203.96",
+    "smiles": "C(C(=O)[O-])N.C(C(=O)[O-])N.[Fe+2]",
+    "inchiKey": "GIPOFCXYHMWROH-UHFFFAOYSA-L",
+    "iupacName": "bis(2-aminoacetate);iron(2+)",
+    "source": "PubChem PUG REST (CID 9837124, titled 'Ferrous glycinate' on PubChem; the C4H8FeN2O4 formula confirms the 2:1 glycine-to-iron bis-chelate that is actually sold as bisglycinate)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Amino acid chelate of ferrous iron; oral iron supplement form",
+  "status": "otc",
+  "researchStatus": "A widely sold chelated iron form marketed on gastrointestinal tolerability. It has a real randomised evidence base, but a narrow one: the 2023 systematic review and meta-analysis found benefit over other iron supplements only in pregnant women, found nothing in children, and could only evaluate other populations qualitatively. This is a DELIVERY-FORM record — the physiology, the overload risk and the hepcidin dosing rule all belong to elemental iron and are covered in [[iron]]. Nothing here changes them.",
+  "mechanism": "Ferrous iron coordinated by two glycine molecules in stable heterocyclic rings, so the iron travels through the gut lumen bound rather than as a free divalent cation. THE PROPOSED ABSORPTION ADVANTAGE IS MECHANISTIC AND NOT SETTLED IN HUMANS: the chelate is thought to be partly protected from the phytates, tannins and polyphenols that precipitate ionic iron, and to be taken up in part via amino acid/peptide transport rather than solely through DMT1. That is a plausible explanation for better tolerability at a given absorbed dose — less unabsorbed reactive iron irritating the mucosa — but it is a hypothesis about route, not a demonstrated separate pathway. ONCE ABSORBED THE CHELATE IS IRRELEVANT. The iron is released into the same transferrin-bound pool as iron from any salt, and is governed by the same hepcidin–ferroportin feedback loop, which is why every systemic consideration in [[iron]] — overload, no excretory route, alternate-day dosing — applies here unchanged.",
+  "targets": {
+    "primary": ["Haemoglobin and myoglobin synthesis (via the common absorbed iron pool)"],
+    "secondary": [
+      "Intestinal DMT1 and, hypothetically, amino acid/peptide transport routes",
+      "Hepcidin–ferroportin absorption feedback loop"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Erythropoiesis",
+    "Hepcidin–ferroportin iron regulation",
+    "Amino acid chelate absorption (proposed, not established)",
+    "Divalent cation absorption competition (gut)"
+  ],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Gastrointestinal tract", "Bone marrow", "Liver", "Heart", "Pancreas"],
+  "biomarkers": [
+    "Ferritin — the gating test before any iron is taken, and an ACUTE PHASE REACTANT that rises with inflammation, infection, obesity and liver disease, so it can read normal or high in someone who is genuinely iron deficient",
+    "C-reactive protein, read alongside ferritin precisely to catch that falsely-reassuring ferritin",
+    "Transferrin saturation — less confounded by inflammation than ferritin",
+    "Full blood count, haemoglobin, MCV",
+    "TSH and free T4 if levothyroxine is being taken, because this interaction shows up as drifting TSH"
+  ],
+  "diseases": ["Iron deficiency", "Iron-deficiency anaemia", "Hereditary haemochromatosis (contraindication)", "Iron overload (contraindication)"],
+  "effects": {
+    "expected": [
+      "Correction of demonstrated iron deficiency, with efficacy per absorbed milligram no different from any other iron form",
+      "Fewer gastrointestinal complaints than ferrous sulfate or fumarate in the trials that have compared them — the actual selling point",
+      "Less stool darkening than sulphate or fumarate, which is cosmetic rather than clinical but is what people notice"
+    ],
+    "sideEffects": [
+      "Nausea, constipation, epigastric discomfort — reduced relative to iron salts but not eliminated",
+      "Dark stools",
+      "Cumulative tissue iron loading if taken without a demonstrated deficiency",
+      "Reduced absorption of levothyroxine, quinolones and tetracyclines taken near it — this follows the elemental iron and the chelate does NOT protect against it"
+    ]
+  },
+  "contraindications": [
+    "Hereditary haemochromatosis, transfusional iron overload, or any state of raised iron stores — the body has no regulated route to excrete iron, so supplementing into overload is purely additive damage",
+    "Supplementation without a ferritin result. Fatigue is not an indication; it is a symptom shared by hypothyroidism, sleep debt, depression and B12 deficiency, all of which are separate records in this library",
+    "Active infection, where iron withholding is part of the host response and supplementation is generally deferred"
+  ],
+  "interactions": [
+    "THYROID-CRITICAL AND THE MOST IMPORTANT LINE IN THIS RECORD. Iron and levothyroxine form a poorly soluble complex in the gut — Campbell et al. observed a purple precipitate when the two were mixed in vitro — and in fourteen hypothyroid patients on stable replacement, taking 300 mg ferrous sulfate simultaneously with their thyroxine for 12 weeks raised mean TSH from 1.6 to 5.4 mU/L, with nine of the fourteen developing more hypothyroid symptoms. Bisglycinate carries elemental iron and there is no evidence the chelate exempts it. Separate by at least 4 hours, exactly as for [[calcium]], and — the point people miss — be CONSISTENT day to day, because a levothyroxine dose is titrated against whatever absorption pattern you had when the blood was drawn. See [[levo]] and, if relevant, [[liothy]]. A 2026 case report is worth knowing about: a woman with TSH >100 mU/L despite 250 µg levothyroxine daily was taking ferrous sulphate at night with levothyroxine in the morning, i.e. correct separation, and a supervised absorption test excluded true malabsorption; TSH normalised to 0.42 mU/L within six weeks of stopping oral iron and switching to intravenous. That is a single case, not a rule, but it means unexplained refractory hypothyroidism in someone on oral iron should not be dismissed just because the timing looks right.",
+    "QUINOLONE ANTIBIOTICS are chelated by iron in the same way and lose meaningful bioavailability, which is an antibiotic-failure risk rather than a nuisance. Separate dosing or pause the iron for the course. See [[cipro]]. Tetracyclines behave the same way.",
+    "VITAMIN C increases absorption of non-haem iron by reducing ferric to ferrous iron and keeping it soluble; taking iron with a vitamin C source is the standard way to improve uptake. See [[vitc]]. Note that this argument is weaker for a chelate that is already protected from luminal precipitation, and it cannot override hepcidin — no co-factor makes a same-day second dose absorb well.",
+    "CALCIUM interferes with iron absorption; the two should be taken at different times of day, which combined with the levothyroxine rule means iron, calcium and levothyroxine each need their own slot. See [[calcium]].",
+    "ZINC and COPPER compete with iron for divalent metal transport, and sustained high-dose iron can worsen the status of both. See [[zinc]] and [[copper]].",
+    "PROTON PUMP INHIBITORS reduce gastric acidity and thereby reduce solubilisation of ionic iron. A chelate is theoretically less dependent on gastric acid, which is a real argument for preferring bisglycinate on acid suppression, but it is mechanistic rather than demonstrated. See [[ppi]].",
+    "Tea, coffee and phytate-rich meals inhibit non-haem iron absorption. The chelate is claimed to resist this better than salts; treat that as the manufacturer's mechanism rather than a proven clinical difference."
+  ],
+  "evidence": {
+    "human": "The best single source is Fischer et al. (Nutrition Reviews, 2023), a systematic review and meta-analysis of 17 RCTs comparing ferrous bisglycinate with other iron supplements. In pregnant women (9 trials) bisglycinate gave higher haemoglobin (SMD 0.54 g/dL, 95% CI 0.15-0.94, P<0.01) and fewer GI adverse events (IRR 0.36, 95% CI 0.17-0.76, P<0.01), with a non-significant trend for ferritin. In children (4 trials) there was NO significant difference in haemoglobin or ferritin. The remaining 4 trials, in men and non-pregnant women, could only be evaluated qualitatively — meaning the population most likely to be reading this record is the one with the least pooled evidence. The authors' own conclusion is 'some benefit' in pregnant women and a call for more trials elsewhere. Three caveats matter. First, the literature search ran only to July 2020. Second, one frequently-cited supporting trial (ferrous bis-glycinate vs ferrous glycine sulfate in pregnancy, J Matern Fetal Neonatal Med 2019, which reported a striking 2.48 vs 1.32 g/dL haemoglobin rise) has since been RETRACTED, and PubMed flags it as such — the bisglycinate efficacy signal is thinner than a naive literature search suggests. Third, the tolerability comparisons frequently confound form with dose: Milman and Bergholt (2024) found bisglycinate had the most favourable GI profile, but compared 25 mg elemental as bisglycinate against 40 mg as fumarate and 50 mg as sulphate, and their headline conclusion was that low-dose iron prophylaxis of ANY form caused no clinically significant GI complaints. On dosing rather than form, the evidence is much stronger and is the practice-changing part: Stoffel et al. (Haematologica, 2020) gave isotopically labelled iron to 19 women with iron-deficiency anaemia and found fractional absorption on alternate days was 40-50% higher than on the second of two consecutive days, with serum hepcidin correspondingly higher after consecutive dosing — confirming in frankly anaemic women what the 2017 trials cited in [[iron]] showed in iron-depleted non-anaemic women.",
+    "animal": "Not the decisive evidence base. The proposed peptide/amino-acid absorption route for the chelate rests largely on animal and in vitro work and has not been demonstrated as a distinct pathway in humans.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful framing, as in [[iron]]: there is no regulated excretory route, so what accumulates is total body stores rather than a clearing drug.",
+    "bioavailability": "Fractional absorption is low and falls as the dose rises and as hepcidin climbs. The chelate is proposed to absorb somewhat better than ionic salts in the presence of dietary inhibitors, which is the basis for products supplying lower elemental doses; head-to-head isotopic absorption data in the populations covered here are limited.",
+    "metabolism": "The chelate is dissociated and the iron enters the common transferrin-bound pool; the glycine is simply an amino acid. Downstream handling is identical to iron from any source.",
+    "elimination": "No regulated excretion. Losses occur only through bleeding, menstruation and shed cells — the reason overload is cumulative and phlebotomy, not cessation, is the treatment."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials of bisglycinate have used roughly 25 mg elemental iron/day for pregnancy prophylaxis (Milman and Bergholt) up to therapeutic doses in the meta-analysed RCTs. By formula mass, iron is about 27% of the anhydrous chelate, so a chelate-weight figure on a label is not the elemental dose — ALWAYS dose by the elemental iron figure, which is what every interaction and every trial is denominated in.",
+    "notes": "TAKE IT AS A SINGLE MORNING DOSE ON ALTERNATE DAYS, NOT DAILY AND NOT SPLIT. This is the highest-value instruction in the record and it is counterintuitive: an iron dose raises serum hepcidin for about 24 hours, which suppresses absorption of any dose given later the same day or the next morning. In anaemic women, fractional absorption on an alternate day was 40-50% higher than on a consecutive day (Stoffel 2020). If a given total intake is needed, the same trial found that doubling the dose on alternate days delivered roughly twice the absorbed iron of the smaller dose given on consecutive days. Alternate-day dosing also halves the number of GI exposures, so it compounds with the reason bisglycinate was chosen in the first place. Take fasted where tolerated; the whole point of this form is that it is usually tolerable fasted. Separate by at least 4 hours from levothyroxine, calcium and quinolone or tetracycline antibiotics, and keep that timing identical every day. Recheck ferritin rather than continuing indefinitely — iron is a course of treatment aimed at a number, not a daily supplement."
+  },
+  "unknowns": [
+    "Whether bisglycinate offers any advantage in non-pregnant adults is genuinely open: the 2023 meta-analysis could only assess those trials qualitatively, and found nothing in children.",
+    "Most tolerability comparisons pit a lower elemental dose of bisglycinate against a higher dose of a salt, so form and dose are confounded and the size of the true form effect at matched elemental doses is not well established.",
+    "The proposed peptide/amino-acid absorption route is not confirmed as a distinct pathway in humans.",
+    "Whether alternate-day dosing, demonstrated with isotopic absorption endpoints, converts into faster correction of haemoglobin and ferritin has been less studied than the absorption finding itself — and it has not been specifically tested with bisglycinate.",
+    "Whether the chelate reduces the magnitude of the levothyroxine interaction relative to ferrous sulfate has not, as far as this search found, been tested. Assume it does not."
+  ],
+  "safetyNotes": "FERRITIN FIRST — this is the spine of both this record and [[iron]]. The body has no route to excrete iron, so anything absorbed beyond need accumulates permanently in liver, heart and pancreas, and hereditary haemochromatosis is common enough that undiagnosed carriers taking supplemental iron on a hunch about fatigue are a real scenario rather than a theoretical one. Choosing a gentler form removes the symptom that would otherwise have made someone stop; it does not remove the risk, and a well-tolerated iron taken indefinitely without a lab result is arguably more dangerous than a badly-tolerated one. Two testing traps matter. Ferritin is an acute phase reactant and reads falsely high with inflammation, infection, obesity or liver disease, which is how genuine deficiency gets missed — read it with CRP and consider transferrin saturation. And once repleted, stop and recheck rather than continuing. Given the thyroid-centred profile this library serves, the levothyroxine interaction deserves equal weight: it is chemical complexation, it is documented to move TSH by several units in stable patients, and at least one case report describes it persisting despite correct 4-hour separation. Finally, adult-strength iron preparations are a leading cause of fatal paediatric poisoning from supplements; keep them out of reach.",
+  "references": [
+    {
+      "title": "The effects of oral ferrous bisglycinate supplementation on hemoglobin and ferritin concentrations in adults and children: a systematic review and meta-analysis of randomized controlled trials (Nutrition Reviews, 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36728680/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Iron absorption from supplements is greater with alternate day than with consecutive day dosing in iron-deficient anemic women (Haematologica, 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31413088/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Low-Dose Prophylactic Oral Iron Supplementation (Ferrous Fumarate, Ferrous Bisglycinate, and Ferrous Sulphate) in Pregnancy Is Not Associated With Clinically Significant Gastrointestinal Complaints: Results From Two Randomized Studies (Journal of Pregnancy, 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39582678/",
+      "type": "rct"
+    },
+    {
+      "title": "Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism (Annals of Internal Medicine, 1992)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1443969/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Unmasking Refractory Hypothyroidism: Persistent Iron-Levothyroxine Interaction Despite Appropriate Dose Separation (Cureus, 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42438581/",
+      "type": "case_report"
+    },
+    {
+      "title": "RETRACTED — Efficacy of ferrous bis-glycinate versus ferrous glycine sulfate in the treatment of iron deficiency anemia with pregnancy: a randomized double-blind clinical trial (J Matern Fetal Neonatal Med, 2019; PubMed flags this as a Retracted Publication, retraction notice J Matern Fetal Neonatal Med 2026;39(1):2649296)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29843553/",
+      "type": "research_integrity_notice"
+    },
+    {
+      "title": "Ferrous glycinate — PubChem Compound Summary (CID 9837124)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9837124",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": [
+    "mineral",
+    "iron",
+    "chelate",
+    "form-comparison",
+    "test-before-supplementing",
+    "ferritin-first",
+    "hepcidin",
+    "alternate-day-dosing",
+    "levothyroxine-interaction",
+    "quinolone-interaction",
+    "overload-risk",
+    "gi-tolerability",
+    "retracted-source-flagged",
+    "otc"
+  ],
+  "lastVerified": "2026-08-12"
+}

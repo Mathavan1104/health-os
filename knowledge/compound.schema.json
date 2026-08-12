@@ -23,7 +23,7 @@
             "smiles": { "type": "string" },
             "inchiKey": { "type": "string" },
             "iupacName": { "type": "string" },
-            "source": { "const": "PubChem PUG REST" },
+            "source": { "type": "string", "pattern": "^PubChem PUG REST", "description": "Must begin with the literal provenance string. A trailing parenthetical is allowed and often necessary, because the CID names ONE chemical species while the record covers a looser concept — 'vitamin E' is eight compounds and the CID is alpha-tocopherol, 'B6' is a family and the CID is the active coenzyme, omega-3 is two acids with two CIDs. Recording which species the identifiers actually describe is the difference between a real identifier and a misleading one." },
             "fetchedAt": { "type": "string" }
           }
         },

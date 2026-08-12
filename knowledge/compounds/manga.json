@@ -1,0 +1,206 @@
+{
+  "id": "manga",
+  "name": "Manganese",
+  "aliases": [
+    "Mn",
+    "Mn(II)",
+    "manganese gluconate",
+    "manganese sulfate",
+    "manganese citrate",
+    "manganese amino acid chelate",
+    "manganese picolinate"
+  ],
+  "libraryRef": "manga",
+  "identifiers": {
+    "pubchemCID": 23930,
+    "molecularFormula": "Mn",
+    "molecularWeight": "54.93804",
+    "smiles": "[Mn]",
+    "inchiKey": "PWHULOQIROXLJO-UHFFFAOYSA-N",
+    "iupacName": "manganese",
+    "source": "PubChem PUG REST (CID 23930 is the element itself. Supplements never contain elemental manganese — they contain Mn(II) salts, most often the gluconate, CID 22988, which was also resolved in this session, or the sulfate, citrate, picolinate or an amino-acid chelate. Labels state ELEMENTAL manganese content, so 5 mg of manganese gluconate salt is not 5 mg of manganese; the number on the panel is already the elemental figure and that is the one to count.)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Essential trace element; divalent metal enzyme cofactor",
+  "status": "otc",
+  "researchStatus": "THE RISK AND THE BENEFIT SIT ON OPPOSITE SIDES OF WHERE PEOPLE EXPECT THEM. Manganese is genuinely essential, but dietary deficiency is essentially undescribed in free-living people eating ordinary food — tea, whole grains, nuts and legumes supply it abundantly, and typical adult intakes already meet or exceed the adequate intake without any supplement. Meanwhile the toxicology is substantial, well characterised, and centred on the brain. So the realistic question for anyone holding a bottle is not whether manganese does something useful, but whether they are quietly stacking it from three products at once. No controlled human trial was identified showing that supplemental manganese improves antioxidant status, bone density, joint symptoms or cognition in a person eating a normal diet.",
+  "mechanism": "MANGANESE HAS NO STORAGE POOL AND NO RENAL ESCAPE VALVE, WHICH IS WHY EXCESS BECOMES A NEUROLOGICAL PROBLEM RATHER THAN A URINARY ONE. As Mn(II) it is the metal centre of manganese superoxide dismutase (SOD2), the mitochondrial enzyme that dismutates superoxide, and of arginase, pyruvate carboxylase, astrocytic glutamine synthetase, prolidase, and the glycosyltransferases that assemble the proteoglycan ground substance of bone and cartilage — the two roles the supplement marketing rests on. Homeostasis is defended at exactly two points: fractional absorption from the gut, which is low and is turned UP when body iron stores are low because manganese and iron share the divalent metal transporter DMT1; and biliary excretion into faeces, which is the dominant elimination route. The kidney contributes little. Fail either control point — iron deficiency opening the door, or cholestasis closing the drain — and manganese accumulates, preferentially in the globus pallidus and adjacent basal ganglia, where it is visible as T1-weighted hyperintensity on MRI. At that site it disrupts dopaminergic and glutamatergic signalling and produces a movement disorder, which is the whole story of manganese toxicity in one sentence.",
+  "targets": {
+    "primary": [
+      "Manganese superoxide dismutase (SOD2) — mitochondrial superoxide dismutation",
+      "Arginase (urea cycle)",
+      "Pyruvate carboxylase (gluconeogenesis)",
+      "Glutamine synthetase (astrocytic, glutamate handling)",
+      "Glycosyltransferases — proteoglycan and bone matrix synthesis",
+      "Prolidase (collagen turnover)"
+    ],
+    "secondary": [
+      "DMT1 / SLC11A2 — the shared iron–manganese uptake transporter, the basis of the iron-status interaction",
+      "ZIP8 / SLC39A8 and ZIP14 / SLC39A14 — manganese uptake",
+      "SLC30A10 — the principal manganese efflux transporter; loss-of-function causes inherited hypermanganesemia",
+      "Transferrin and the transferrin receptor, which carry Mn(III)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Mitochondrial superoxide detoxification",
+    "Urea cycle",
+    "Gluconeogenesis",
+    "Astrocytic glutamate–glutamine cycle",
+    "Glycosaminoglycan and proteoglycan synthesis (bone and cartilage matrix)",
+    "Divalent metal transport shared with iron (DMT1)",
+    "Basal ganglia dopaminergic signalling — the pathway disrupted at excess, not supported at adequacy"
+  ],
+  "neurotransmitters": [
+    "Dopamine (basal ganglia signalling disrupted by accumulation)",
+    "Glutamate (via astrocytic glutamine synthetase)",
+    "GABA"
+  ],
+  "hormones": [
+    "Thyroxine (T4) and triiodothyronine (T3) — cross-sectional association only, see interactions"
+  ],
+  "organs": [
+    "Liver — biliary excretion is the rate-limiting step for the whole body burden",
+    "Brain, specifically globus pallidus and basal ganglia",
+    "Bone and cartilage",
+    "Pancreas",
+    "Lung and olfactory epithelium (the inhalational route)",
+    "Kidney (minor contributor to elimination)"
+  ],
+  "biomarkers": [
+    "Whole blood manganese — the least bad blood measure, but still a poor index of brain burden",
+    "Serum or plasma manganese — reflects recent intake more than body stores; do not over-read it",
+    "Urinary manganese — not a reliable individual exposure marker, since excretion is biliary rather than renal",
+    "Ferritin and full iron studies — low iron stores raise manganese absorption, so this is the modifiable input that actually matters",
+    "Liver enzymes, bilirubin, ALP and GGT — cholestasis is the accumulation setting",
+    "Brain MRI T1 pallidal hyperintensity — the accumulation finding, a diagnostic clue rather than a screening test"
+  ],
+  "diseases": [
+    "Manganism (manganese-induced parkinsonism)",
+    "Parkinson disease — related but distinct, see safetyNotes",
+    "Cholestatic liver disease, cirrhosis, biliary atresia",
+    "Inherited hypermanganesemia (SLC30A10 and SLC39A14 loss of function)",
+    "Iron deficiency anaemia — as an amplifier of manganese absorption",
+    "Osteoporosis — cofactor relevance only, not a demonstrated treatment indication"
+  ],
+  "effects": {
+    "expected": [
+      "In a person already eating a normal diet, no perceptible effect — the enzymes that need manganese are already saturated",
+      "Correction of genuine depletion in the rare settings where it occurs: long-term parenteral nutrition without trace elements, or experimental depletion",
+      "Cofactor support for MnSOD and for the glycosyltransferases that build bone matrix, which is a mechanistic rationale rather than a demonstrated clinical benefit"
+    ],
+    "sideEffects": [
+      "MANGANISM — a parkinsonian syndrome with prominent dystonia, gait disturbance, and early psychiatric and cognitive change; documented from chronic high-level exposure, classically occupational inhalation",
+      "Accumulation with no symptoms for a long period, which is why it is caught late",
+      "Headache, fatigue and irritability reported in high-exposure occupational cohorts",
+      "Note honestly: manganism has NOT been documented from ordinary oral multivitamin use in people with normal liver function and normal iron status. The supplement risk is redundancy plus a narrow margin, compounded in specific populations — not a direct expectation of toxicity from one tablet"
+    ]
+  },
+  "contraindications": [
+    "Cholestatic liver disease, cirrhosis, biliary atresia or any condition impairing bile flow — the elimination route is closed and supplemental manganese accumulates",
+    "Long-term parenteral nutrition containing manganese without monitoring, since intravenous delivery bypasses regulated gut absorption entirely",
+    "Known SLC30A10 or SLC39A14 hypermanganesemia",
+    "Occupational manganese exposure — welding, smelting, ferroalloy, battery and mining work. Adding an oral supplement on top of an inhalational load is the wrong direction",
+    "Households on well water known or suspected to be high in manganese, until the water is tested"
+  ],
+  "interactions": [
+    "FOR A THYROID-CENTRED PROFILE, THE REAL ISSUE IS THE PILL THE MANGANESE ARRIVES IN, NOT THE MANGANESE. Manganese itself has not been shown to chelate levothyroxine, but the multivitamin or bone formula carrying it almost always also carries calcium and iron, and those two demonstrably impair levothyroxine absorption and can move TSH. Treat the whole mineral tablet as one object and separate it from the levothyroxine dose by roughly four hours, on the same schedule already applied to the other minerals. See [[levo]], [[liothy]], [[calcium]] and [[iron]].",
+    "MANGANESE AND THYROID HORMONE ITSELF: ASSOCIATION ONLY, AND WEAK. A cross-sectional NHANES 2011-2012 analysis of 1,360 participants found serum manganese positively associated with total T4, total T3 and free T3, while urinary manganese showed no association. The authors explicitly concluded the findings did not indicate clinical thyroid dysfunction, only subclinical shifts warranting further study. This is cross-sectional, serum manganese is a weak exposure marker, and no causal direction can be read from it. It is not a reason to take manganese and not a reason to fear a normal dietary intake — it is a flag that the relationship is unresolved.",
+    "IRON DEFICIENCY INCREASES MANGANESE ABSORPTION, AND THIS RUNS BACKWARDS FROM INTUITION. Because manganese and iron share DMT1 in the intestine, low iron stores upregulate the transporter and pull more manganese across with it. In young women, manganese absorption and retention were inversely associated with serum ferritin — the lower the iron stores, the more manganese absorbed. The practical consequence is uncomfortable: the person most likely to be over-absorbing manganese is an iron-deficient person, often a menstruating woman taking a multivitamin that contains both. Correcting iron status is itself a manganese-absorption control. See [[iron]] and [[ironbis]].",
+    "HIGH-DOSE IRON RUNS THE SAME COMPETITION IN REVERSE and reduces manganese absorption at the shared transporter. Between this and the ferritin effect, manganese absorption is a moving target set by iron status rather than a fixed percentage of the dose on the label. See [[iron]].",
+    "THE MULTIVITAMIN IS THE ACTUAL EXPOSURE — READ THE LABEL AND COUNT IT. Manganese is a near-default ingredient in multivitamins, bone and joint formulas, 'trace mineral' blends, greens powders and some protein powders, typically at a few milligrams per serving against an adequate intake of roughly 2 mg. Two products that each look reasonable in isolation can double or triple intake on top of a diet that already supplied enough. This is where nearly all unintended manganese comes from, and it is fixed by reading panels rather than by any clinical intervention.",
+    "CALCIUM, PHYTATE AND DIETARY FIBRE reduce manganese absorption, which is one reason the same intake produces different body burdens in different diets. See [[calcium]].",
+    "DOPAMINE-BLOCKING DRUGS (antipsychotics, metoclopramide, prochlorperazine) cause drug-induced parkinsonism by their own mechanism. Any additivity with manganese accumulation is mechanistic reasoning, not a documented interaction, but it complicates attribution if a movement disorder appears.",
+    "ALCOHOL AND ANY CAUSE OF HEPATIC IMPAIRMENT reduce biliary clearance and therefore raise retention, by the same logic as cholestasis."
+  ],
+  "evidence": {
+    "human": "THE EVIDENCE IS ASYMMETRIC: STRONG FOR HARM AT EXCESS, ABSENT FOR BENEFIT AT SUPPLEMENTATION. A 2020 systematic review and meta-analysis of 55 studies and 13,388 subjects found higher environmental manganese exposure adversely associated with childhood neurodevelopment; in the pooled analysis a 10-fold increase in hair manganese corresponded to a 2.51-point fall in Full Scale IQ (95% CI -4.58 to -0.45), while pooled blood- and water-manganese analyses did not reach significance — hair was the more reliable exposure indicator. The occupational literature on welders, miners and ferroalloy workers supplies the manganism syndrome itself. Human accumulation in cholestasis is documented directly: manganese deposition in the globus pallidus was demonstrated in patients with biliary atresia, and reversible parkinsonism with T1-weighted pallidal hyperintensity is described in acute liver failure. Manganese absorption and retention in young women tracks inversely with serum ferritin, which is the human basis for the iron-deficiency interaction. Against all of that, NO controlled human trial was identified showing benefit from supplemental manganese in a replete person, and no naturally occurring dietary deficiency syndrome is described in free-living adults.",
+    "animal": "Rodent work established the olfactory route: particle size determines uptake of insoluble manganese along the olfactory nerve directly into brain, bypassing the liver and therefore bypassing biliary excretion. This is the mechanistic explanation for why the inhalational occupational literature looks so much worse than the oral literature, and it is animal evidence — the human occupational data show the outcome, the rodent data show the route. Rodent and cell work also characterises mitochondrial dysfunction, oxidative stress and astrocytic injury in the basal ganglia at excess.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Whole-body clearance is slow and multi-compartment; brain manganese falls far more slowly than blood manganese, which is why blood levels can normalise after exposure ends while the neurological deficit and the MRI signal persist.",
+    "bioavailability": "Low from food and oral supplements — only a small percentage of an oral dose is absorbed, and that percentage is not fixed: it rises with iron deficiency and falls with high iron, calcium, phytate and fibre. Inhaled manganese is a different pharmacokinetic problem entirely, since lung and olfactory absorption bypass first-pass hepatic handling.",
+    "metabolism": "Not metabolised. Manganese is transported as Mn(II) and Mn(III), taken up by DMT1, ZIP8 and ZIP14, exported by SLC30A10, and distributed to mitochondria-rich tissue.",
+    "elimination": "PREDOMINANTLY BILIARY INTO FAECES, WITH NEGLIGIBLE RENAL EXCRETION. This single fact explains most of the clinical risk profile: cholestasis and liver disease cause accumulation, urinary manganese is a poor monitoring tool, and there is no way to force elimination the way there is for renally cleared substances."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult adequate intakes are commonly cited around 2.3 mg/day for men and 1.8 mg/day for women, matching the personal-stack entry, with a tolerable upper intake commonly cited around 11 mg/day for adults. Typical Western dietary intake already falls in roughly the 2-6 mg/day range from tea, whole grains, nuts and legumes, so the diet usually covers the requirement before any supplement is added. Note that this makes the gap between 'adequate' and 'upper limit' about fivefold — narrow by micronutrient standards, and narrower still once several supplements overlap.",
+    "notes": "THE PRACTICAL INSTRUCTION IS AN AUDIT, NOT A DOSE. Add up the manganese across every product taken — multivitamin, bone formula, joint blend, greens powder, protein powder — and compare the total to the roughly 2 mg/day adequate intake and the roughly 11 mg/day upper limit, remembering the diet already supplies most or all of the requirement. For most people eating normally, the correct supplemental dose is zero, and the useful action is deleting a duplicate rather than choosing a form. Where it genuinely matters, check iron status first, because iron deficiency silently raises how much of any given intake is absorbed. If there is any cholestatic liver disease, do not supplement without a clinician. No form (gluconate, sulfate, citrate, picolinate, chelate) has been shown superior for this element, and choosing between them is a distraction from the intake total."
+  },
+  "unknowns": [
+    "There is no reliable, accessible biomarker of individual manganese body burden. Blood reflects recent intake, urine reflects almost nothing because excretion is biliary, and hair — the best performer in the childhood meta-analysis — is not a routine clinical test.",
+    "The oral intake threshold at which neurological risk begins in a healthy adult with normal liver function is not defined. The upper intake level is derived conservatively, and whether chronic intake modestly above it does anything is unknown.",
+    "Whether manganese exposure contributes to idiopathic Parkinson disease risk, as opposed to causing the separate manganism syndrome, is unresolved.",
+    "The NHANES association between serum manganese and thyroid hormone concentrations has no established mechanism, no demonstrated causal direction and no known clinical significance, including in people on thyroid hormone replacement.",
+    "Whether early manganism is reversible after exposure ends is inconsistent across reports; brain manganese clears slowly and some deficits persist.",
+    "Individual variation in absorption and biliary clearance is wide and largely unexplained beyond iron status and liver function, so a population upper limit is a poor guide to any one person."
+  ],
+  "safetyNotes": "MANGANISM IS NOT PARKINSON DISEASE, AND CONFLATING THEM IS THE COMMONEST ERROR HERE. Both are parkinsonian syndromes, but the lesion and the clinical picture differ: manganism damages the globus pallidus and striatum while relatively sparing the nigrostriatal dopaminergic terminals, whereas Parkinson disease destroys the substantia nigra pars compacta. That anatomical difference is why manganism RESPONDS POORLY TO LEVODOPA — there is no dopaminergic terminal deficit for levodopa to replace — and why dopamine-transporter imaging tends to be normal in manganism and abnormal in Parkinson disease. Clinically, manganism shows more dystonia, a characteristic 'cock-walk' gait, a tendency to fall backwards rather than forwards, less resting tremor, and prominent early psychiatric and cognitive change. Beyond that distinction, three things carry the practical risk. Route matters more than dose: inhaled manganese from welding fume or ore dust reaches the brain partly by travelling along the olfactory nerve, bypassing the liver and its biliary excretion entirely, which is why the occupational literature looks far worse than anything seen with oral intake. Liver function matters because biliary excretion is the only meaningful exit — cholestatic disease turns a harmless intake into an accumulating one. And iron status matters because manganese shares DMT1 with iron, so iron deficiency quietly increases how much of every dose is absorbed. Contaminated drinking water is a real and under-appreciated exposure source, and it is the one worth testing rather than guessing at. For the ordinary supplement user with a healthy liver, the honest summary is not that manganese is dangerous but that it is unnecessary, easy to double up on without noticing, and has a smaller safety margin than most people assume — so read the panels, count the total, and delete the redundant product.",
+  "references": [
+    {
+      "title": "Biomarkers of environmental manganese exposure and associations with childhood neurodevelopment: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33008482/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Manganese-Induced Parkinsonism and Parkinson's Disease: Shared and Distinguishable Features.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26154659/",
+      "type": "review"
+    },
+    {
+      "title": "The role of manganese dysregulation in neurological disease: emerging evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34687639/",
+      "type": "review"
+    },
+    {
+      "title": "Manganese absorption and retention by young women is associated with serum ferritin concentration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10393136/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Manganese deposition in the globus pallidus in patients with biliary atresia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10868637/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Reversible Parkinsonism and T1W pallidal hyperintensities in acute liver failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16991145/",
+      "type": "case_report"
+    },
+    {
+      "title": "The relationship of particle size to olfactory nerve uptake of a non-soluble form of manganese into brain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12224759/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Manganese and thyroid function in the national health and nutrition examination survey, 2011-2012.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36709872/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Manganese — PubChem Compound Summary (CID 23930)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23930",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "trace-element",
+    "manganism",
+    "neurotoxicity",
+    "parkinsonism",
+    "globus-pallidus",
+    "biliary-excretion",
+    "cholestasis",
+    "dmt1",
+    "iron-interaction",
+    "narrow-margin",
+    "multivitamin-stacking",
+    "occupational-exposure",
+    "drinking-water",
+    "deficiency-rare"
+  ],
+  "lastVerified": "2026-08-12"
+}

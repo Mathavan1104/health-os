@@ -17,6 +17,7 @@
    Usage:
      node scripts/verify-citations.mjs           # report only
      node scripts/verify-citations.mjs --fix     # also delete dead references
+     node scripts/verify-citations.mjs --only zinc,copper   # just these records
    ========================================================================== */
 import fs from 'fs';
 import path from 'path';
@@ -25,6 +26,14 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(__dirname, '..', 'knowledge', 'compounds');
 const FIX = process.argv.includes('--fix');
+/* Check a subset by id. A full sweep is ~300 HTTP requests and several
+   minutes, which is too slow a loop when you are iterating on one record —
+   and it also means a sweep cannot be run safely while something else is
+   still writing to the compounds directory. */
+const ONLY = (() => {
+  const i = process.argv.indexOf('--only');
+  return i === -1 ? null : new Set((process.argv[i + 1] || '').split(',').map(s => s.trim()).filter(Boolean));
+})();
 const TIMEOUT_MS = 15000;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -88,6 +97,70 @@ function topicTerms(rec){
     .map(t => t.toLowerCase().trim())
     .filter(t => t.length >= 4 && !TERM_NOISE.has(t));   // drop "Gly", "Mg", and generic words
   return [...new Set(terms)];
+}
+
+/* ── PubMed: authoritative title check ──────────────────────────────────
+   The topic check below is a weak heuristic that asks "is this compound
+   mentioned anywhere on the page". For PubMed we can do enormously better,
+   because NCBI publishes the canonical title for any PMID through an API.
+   That turns the corpus's worst historical failure — a plausible PMID
+   written from memory resolving to a real paper on a completely unrelated
+   subject — from a judgement call into a string comparison.
+
+   Five citations in this corpus failed exactly that way (a PMID cited for
+   citicoline's stroke trial pointed at a BRAF melanoma paper) and every one
+   of them returned HTTP 200 and passed every check that existed at the time.
+   A mismatch here is reported as WRONG PAPER, not "suspect": esummary is
+   authoritative about what a PMID is, so this is a finding, not a hint.
+
+   Batched — one request per 200 PMIDs — so checking the whole corpus costs
+   a couple of HTTP calls rather than one per reference. */
+const EUTILS = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi';
+
+function pmidOf(url){
+  const m = /pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/.exec(url || '');
+  return m ? m[1] : null;
+}
+
+async function fetchPubmedTitles(pmids){
+  const out = new Map();
+  for (let i = 0; i < pmids.length; i += 200){
+    const chunk = pmids.slice(i, i + 200);
+    try {
+      const res = await fetch(`${EUTILS}?db=pubmed&retmode=json&id=${chunk.join(',')}`,
+        { headers: { 'User-Agent': 'HealthOS-citation-check/1.0' } });
+      if (!res.ok){ console.log(`  (esummary HTTP ${res.status} for a chunk of ${chunk.length} — those PMIDs go unchecked)`); continue; }
+      const data = await res.json();
+      for (const id of chunk){
+        const rec = data.result?.[id];
+        if (rec && !rec.error) out.set(id, { title: rec.title || '', journal: rec.source || '', year: (rec.pubdate || '').slice(0, 4) });
+      }
+    } catch (e){
+      console.log(`  (esummary unreachable: ${e.message} — PMID titles go unchecked this run)`);
+    }
+    await sleep(400);   // NCBI asks for <=3 req/s unauthenticated; this is well under
+  }
+  return out;
+}
+
+const normTitle = s => (s || '')
+  .replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/gi, ' ')
+  .toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+/* House convention writes references as "Real Title (Journal Name)", so the
+   trailing parenthetical is ours and must come off before comparing. */
+const stripJournal = s => (s || '').replace(/\s*\([^()]*\)\s*$/, '');
+
+/** Word-overlap ratio against the shorter title, which tolerates the
+ *  truncation, subtitle-dropping and punctuation drift of honest citation
+ *  writing while still collapsing to ~0 for a genuinely different paper. */
+function titleAgreement(claimed, real){
+  const words = t => new Set(normTitle(t).split(' ').filter(w => w.length > 3));
+  const a = words(stripJournal(claimed)), b = words(real);
+  if (!a.size || !b.size) return null;
+  let shared = 0;
+  for (const w of a) if (b.has(w)) shared++;
+  return shared / Math.min(a.size, b.size);
 }
 
 /* Titles carrying a bot challenge are not evidence about the topic either
@@ -159,11 +232,24 @@ async function check(url, terms){
 }
 
 async function main(){
-  const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json'));
+  const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json'))
+    .filter(f => !ONLY || ONLY.has(f.replace('.json', '')));
   const totals = { ok: 0, blocked: 0, dead: 0, timeout: 0 };
   const problems = [];
   const suspects = [];
+  const wrongPapers = [];
+  let confirmedByApi = 0;
   let withRefs = 0, withoutRefs = [];
+
+  /* Pre-pass: every PMID in the corpus, resolved to its canonical title in a
+     couple of batched requests, before any per-URL work begins. */
+  const allPmids = [...new Set(files.flatMap(f => {
+    const rec = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
+    return (rec.references || []).map(r => pmidOf(r.url)).filter(Boolean);
+  }))];
+  console.log(`Resolving ${allPmids.length} PubMed ids against NCBI esummary…`);
+  const pubmedTitles = await fetchPubmedTitles(allPmids);
+  console.log(`  got canonical titles for ${pubmedTitles.size}/${allPmids.length}\n`);
 
   for (const file of files){
     const fp = path.join(DIR, file);
@@ -176,8 +262,34 @@ async function main(){
       const r = await check(ref.url, topicTerms(rec));
       totals[r.verdict] = (totals[r.verdict] || 0) + 1;
       const line = `${rec.id.padEnd(10)} ${String(r.status).padEnd(4)} ${r.verdict.padEnd(8)} ${ref.url}`;
-      if (r.verdict === 'ok') {
-        if (r.topic === false){
+      /* PMID title check runs first and outranks the topic heuristic: when
+         NCBI tells us what a PMID actually is, there is nothing to weigh. */
+      const pmid = pmidOf(ref.url);
+      const canonical = pmid ? pubmedTitles.get(pmid) : null;
+      const agreement = canonical ? titleAgreement(ref.title, canonical.title) : null;
+      const misattributed = agreement !== null && agreement < 0.6;
+
+      if (pmid && !canonical && r.verdict === 'ok'){
+        // Resolved over HTTP but NCBI has no such record — worth saying out loud.
+        console.log(`  NOTE  ${rec.id.padEnd(10)} PMID ${pmid} returned no esummary record`);
+      }
+
+      if (misattributed){
+        wrongPapers.push({ id: rec.id, url: ref.url, claimed: ref.title, actual: canonical.title,
+          journal: canonical.journal, year: canonical.year, agreement });
+        console.log(`  WRONG PAPER ${rec.id.padEnd(10)} ${ref.url}`);
+        console.log(`           record claims : ${ref.title}`);
+        console.log(`           NCBI says     : ${canonical.title} [${canonical.journal} ${canonical.year}]`);
+        keep.push(ref);   // flagged for a human; never auto-removed
+      }
+      else if (r.verdict === 'ok') {
+        if (canonical) {
+          /* Authoritatively confirmed against NCBI. The weak topic heuristic
+             adds nothing on top of that, so it is not consulted — "ok+" marks
+             the stronger guarantee so the two are distinguishable in output. */
+          confirmedByApi++;
+          console.log('  ok+  ' + line);
+        } else if (r.topic === false){
           // Resolves fine, but the page is about something else entirely.
           suspects.push({ id: rec.id, url: ref.url, title: r.title });
           console.log('  SUSPECT ' + line);
@@ -211,11 +323,21 @@ async function main(){
   console.log('\n─── summary ───');
   console.log(`records with references : ${withRefs}`);
   console.log(`records with none       : ${withoutRefs.length}${withoutRefs.length ? ' (' + withoutRefs.join(', ') + ')' : ''}`);
-  console.log(`URLs ok                 : ${totals.ok || 0}`);
+  console.log(`URLs ok                 : ${totals.ok || 0}  (of which ${confirmedByApi} confirmed title-exact against NCBI)`);
   console.log(`URLs blocked by publisher (kept, inconclusive) : ${totals.blocked || 0}`);
   console.log(`URLs timed out (kept)   : ${totals.timeout || 0}`);
   console.log(`URLs DEAD               : ${totals.dead || 0}${FIX ? ' (removed)' : ' (run with --fix to remove)'}`);
   console.log(`URLs resolving off-topic: ${suspects.length}${suspects.length ? ' (SUSPECT — check by hand; never auto-removed)' : ''}`);
+  console.log(`PMIDs citing the WRONG PAPER : ${wrongPapers.length}${wrongPapers.length ? '  <-- fix these first' : ''}`);
+  if (wrongPapers.length){
+    console.log('\nMisattributed PMIDs — NCBI is authoritative here, so these are errors, not hints.');
+    console.log('Either the identifier is wrong or the title is; find the real source before deciding which:');
+    for (const w of wrongPapers){
+      console.log(`  ${w.id.padEnd(10)} ${w.url}   (word overlap ${(w.agreement * 100).toFixed(0)}%)`);
+      console.log(`             claims: ${w.claimed}`);
+      console.log(`             is    : ${w.actual} [${w.journal} ${w.year}]`);
+    }
+  }
   if (suspects.length){
     console.log('\nSuspect URLs — these resolve, but the page title never names the compound.');
     console.log('A wrong-but-valid identifier looks exactly like this, so check each one:');

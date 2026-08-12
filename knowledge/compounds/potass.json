@@ -1,0 +1,182 @@
+{
+  "id": "potass",
+  "name": "Potassium",
+  "aliases": ["potassium citrate", "potassium chloride", "potassium gluconate", "K+", "KCl"],
+  "libraryRef": "potass",
+  "identifiers": {
+    "pubchemCID": 2735208,
+    "molecularFormula": "C6H7K3O8",
+    "molecularWeight": "324.41",
+    "smiles": "C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O.O.[K+].[K+].[K+]",
+    "inchiKey": "PJAHUDTUZRZBKM-UHFFFAOYSA-K",
+    "iupacName": "tripotassium;2-hydroxypropane-1,2,3-tricarboxylate;hydrate",
+    "source": "PubChem PUG REST (CID 2735208 is potassium citrate monohydrate — the specific salt named in the personal-stack entry. The subject of this record is the potassium ION, which is supplied by many different salts and overwhelmingly by food, so no single CID describes it; potassium chloride, the salt that matters most for accidental exposure via salt substitutes, is CID 4873.)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Essential mineral; major intracellular cation and electrolyte",
+  "status": "otc",
+  "researchStatus": "Not a supplement question so much as a safety question. Potassium is an established essential nutrient with a real, RCT-supported blood-pressure effect at dietary intakes, and simultaneously one of the few things on a supplement shelf that can cause sudden cardiac death in the wrong person. Solid oral dose forms above 99 mg of potassium are prescription-only in the United States, so the OTC product is deliberately a token dose while the clinically meaningful exposures come from food, from salt substitutes, and from drugs that stop the kidney excreting what is already being eaten.",
+  "mechanism": "SERUM POTASSIUM IS A TINY, TIGHTLY DEFENDED POOL AND THE KIDNEY IS THE ONLY REAL EXIT — that single fact explains both the benefit and the lethality. Roughly 98% of body potassium is intracellular; the ratio across the cell membrane sets the resting membrane potential of every excitable cell, so the small extracellular fraction that a blood test measures is the part that determines whether cardiac conduction works. Two systems defend it. Minute to minute, Na+/K+-ATPase shifts potassium into cells — driven by insulin, beta-2 adrenergic stimulation and alkalosis — while acidosis, cell lysis, beta-blockade and digoxin (a direct Na+/K+-ATPase inhibitor) push it back out. Over hours to days, the distal nephron secretes potassium through ROMK and BK channels under aldosterone control, and that renal route is the only meaningful elimination pathway. Anything that blocks aldosterone signalling, reduces distal sodium delivery, or lowers GFR converts an ordinary dietary potassium load into a rising serum potassium. The blood-pressure benefit runs through the same plumbing in reverse: higher potassium intake promotes natriuresis and modulates vascular tone, which is why potassium and sodium reduction produce overlapping effects.",
+  "targets": {
+    "primary": [
+      "Na+/K+-ATPase (transcellular distribution)",
+      "ROMK (Kir1.1) and BK channels in the distal nephron (renal secretion)",
+      "Resting membrane potential of cardiac and skeletal muscle"
+    ],
+    "secondary": [
+      "Epithelial sodium channel (ENaC) — the target trimethoprim and amiloride block",
+      "Mineralocorticoid receptor signalling",
+      "Renal outer medullary potassium handling, which is magnesium-dependent"
+    ]
+  },
+  "receptors": ["Mineralocorticoid receptor (indirectly, via aldosterone-driven secretion)"],
+  "pathways": [
+    "Renin-angiotensin-aldosterone system",
+    "Transcellular potassium shift (insulin / beta-2 adrenergic / acid-base)",
+    "Cardiac action potential and repolarisation",
+    "Renal distal tubular potassium secretion",
+    "Sodium-potassium balance and blood pressure regulation"
+  ],
+  "neurotransmitters": [],
+  "hormones": ["Aldosterone", "Insulin", "Renin", "Catecholamines (beta-2 mediated cellular uptake)"],
+  "organs": ["Kidney", "Heart", "Skeletal muscle", "Gut", "Adrenal cortex"],
+  "biomarkers": [
+    "Serum potassium — conventionally 3.5-5.0 mmol/L, with hyperkalaemia usually flagged above about 5.5 mmol/L",
+    "Creatinine and eGFR — the single best predictor of whether a potassium load is survivable",
+    "Serum magnesium — hypokalaemia is frequently refractory until magnesium is repleted",
+    "ECG — peaked T waves, PR prolongation, QRS widening, sine wave; and on the low side, QT/QU prolongation and U waves",
+    "Serum sodium and bicarbonate (acid-base shifts move potassium without changing body stores)"
+  ],
+  "diseases": [
+    "Hyperkalaemia",
+    "Hypokalaemia",
+    "Chronic kidney disease",
+    "Hypertension",
+    "Heart failure (where RAAS inhibitors and potassium both matter)",
+    "Thyrotoxic periodic paralysis",
+    "Nephrolithiasis (potassium citrate is used as an alkalinising agent for stone prevention)"
+  ],
+  "effects": {
+    "expected": [
+      "Blood pressure reduction from increased dietary potassium intake — the best-supported benefit, demonstrated in a dose-response meta-analysis of randomised trials and larger in people with higher sodium intake",
+      "Reduced stroke and cardiovascular event rates when dietary salt is replaced with potassium-based salt substitutes, shown in randomised trials",
+      "Urinary alkalinisation and reduced stone recurrence (the specific clinical use of potassium citrate)",
+      "Correction of drug- or diarrhoea-induced hypokalaemia, which removes an arrhythmia risk factor rather than adding a benefit"
+    ],
+    "sideEffects": [
+      "HYPERKALAEMIA — the endpoint that matters, and the reason this record exists",
+      "Gastrointestinal mucosal injury from concentrated solid potassium salts: the FDA warning text for these products cites small-bowel ulceration, stenosis, obstruction, haemorrhage and perforation, with surgery frequently required and deaths reported",
+      "Nausea, vomiting and abdominal pain, which are also the warning signs that a coated potassium tablet should be stopped",
+      "Muscle weakness and palpitations — vague symptoms that are the only common ones before cardiac conduction fails"
+    ]
+  },
+  "contraindications": [
+    "Chronic kidney disease of any significant degree without specialist supervision — reduced GFR is the dominant risk factor for a fatal potassium load",
+    "Concurrent ACE inhibitor, ARB, renin inhibitor, or mineralocorticoid receptor antagonist (spironolactone, eplerenone) unless potassium is being actively monitored",
+    "Potassium-sparing diuretics (amiloride, triamterene)",
+    "Untreated adrenal insufficiency (Addison's disease)",
+    "Acute dehydration, rhabdomyolysis, tumour lysis, or any state of ongoing cell breakdown",
+    "Delayed gastrointestinal transit or existing structural GI disease, for solid concentrated potassium forms specifically"
+  ],
+  "interactions": [
+    "THE STACKING PROBLEM IS THE WHOLE RISK, AND IT IS INVISIBLE BECAUSE NO SINGLE ITEM LOOKS DANGEROUS. ACE inhibitors and ARBs suppress aldosterone; spironolactone and eplerenone block its receptor; amiloride and triamterene block the sodium channel it acts through; TRIMETHOPRIM blocks that same channel pharmacologically (it is structurally amiloride-like, which is why an antibiotic behaves like a potassium-sparing diuretic); HEPARIN inhibits adrenal aldosterone synthesis; calcineurin inhibitors (ciclosporin, tacrolimus) impair distal secretion — see [[immsup]]; and reduced eGFR removes the reserve that would absorb all of it. Each of these alone is usually tolerated. Two or three together, in someone whose kidney function has quietly declined, is the standard route to a fatal potassium. A population study of older patients on spironolactone found trimethoprim-sulfamethoxazole associated with sudden death, which is exactly this mechanism showing up as an outcome rather than a lab value.",
+    "SALT SUBSTITUTES ARE POTASSIUM CHLORIDE AND ARE AN INVISIBLE DOSE. 'Low-sodium', 'heart' or 'lite' salt replaces a large fraction of the sodium chloride with potassium chloride, and it is used by the teaspoon rather than the tablet. Someone can be scrupulously avoiding potassium supplements while shaking many times a 99 mg tablet's worth of potassium onto every meal. This is not a fringe concern: randomised trials deliberately use salt substitution as a cardiovascular intervention because it works, which means the dose is pharmacologically real. In anyone on a RAAS inhibitor or with CKD, the substitute in the kitchen is the more important exposure than anything in the supplement drawer.",
+    "NSAIDs reduce prostaglandin-mediated renin release, producing a functional hyporeninaemic hypoaldosteronism, and simultaneously reduce renal perfusion. That is a double hit on potassium excretion, and NSAIDs are the drug class most likely to be taken casually and not mentioned to a prescriber. See [[nsaid]].",
+    "DIGOXIN cuts both ways and is worth stating explicitly: digoxin toxicity causes hyperkalaemia by inhibiting Na+/K+-ATPase, while hypokalaemia makes the heart more sensitive to digoxin at any given level. Potassium abnormalities in either direction are dangerous in a digitalised patient.",
+    "NON-SELECTIVE BETA-BLOCKERS impair the beta-2-mediated shift of potassium into cells, blunting the body's fastest defence against an acute load; this is a mechanistic effect that matters mainly when it is stacked on the drugs above.",
+    "MAGNESIUM DEPLETION MAKES HYPOKALAEMIA UNCORRECTABLE. Low intracellular magnesium relieves the block on ROMK channels, so the kidney wastes potassium no matter how much is given; repleting magnesium first is standard practice. This library carries six magnesium forms — see [[mgcit]] and [[mggly]].",
+    "THE OPPOSITE FAILURE, HYPOKALAEMIA, IS A QT PROBLEM. Low potassium prolongs repolarisation and is a recognised risk factor for drug-induced long QT and torsades de pointes, which is why it multiplies the risk of every QT-prolonging drug in this library rather than adding to it — see [[clarith]], [[cipro]] and [[ssri]]. Thiazide and loop diuretics, vomiting, diarrhoea and chronic laxative use are the common causes.",
+    "NO INTERACTION WITH LEVOTHYROXINE ABSORPTION HAS BEEN IDENTIFIED, and that is worth saying plainly because it is the question a thyroid-centred reader will ask. Potassium salts are not in the class of cations that chelate levothyroxine in the gut — that is calcium and iron, see [[calcium]] and [[iron]]. The thyroid connection runs the other way, through thyroid STATUS rather than through the tablet: see the thyrotoxic periodic paralysis note in safetyNotes.",
+    "Insulin with glucose, nebulised salbutamol and sodium bicarbonate all shift potassium into cells and are used acutely to treat hyperkalaemia — useful to know as the mirror image of the mechanisms that cause it."
+  ],
+  "evidence": {
+    "human": "The benefit side is genuinely well evidenced and is about DIET, not tablets: a dose-response meta-analysis of randomised controlled trials establishes that higher potassium intake lowers blood pressure, and randomised trials of replacing table salt with potassium-based salt substitutes show effects on hard outcomes including recurrent stroke and death, with a Cochrane systematic review covering the same intervention. Note what those trials actually tested — a food-level intervention delivering grams of potassium, not a 99 mg supplement, and none of them supports supplementing potassium in someone already eating adequately. The harm side rests on pharmacology and observational data rather than trials, for obvious ethical reasons: drug-induced hyperkalaemia is documented in cohort studies (for example trimethoprim-sulfamethoxazole and sudden death in patients taking spironolactone) and in the FDA regulation that restricts solid oral potassium above 99 mg per unit to prescription status. Hypokalaemia as a risk factor for drug-induced long QT is established mechanistic and clinical knowledge.",
+    "animal": "Not the load-bearing evidence here. The channel and transporter biology (Na+/K+-ATPase, ROMK, ENaC) was worked out in animal and cell systems, but the human clinical picture is directly and abundantly documented.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not a meaningful concept for an ion under homeostatic control. The relevant timescales are minutes for transcellular shifts and hours to days for renal excretion — and in renal impairment the second timescale lengthens without limit, which is the entire danger.",
+    "bioavailability": "Essentially complete absorption from the gut regardless of the salt form. Citrate, chloride and gluconate differ in the accompanying anion (citrate is metabolised to bicarbonate and alkalinises the urine; chloride does not) and in how much salt weight carries a given amount of potassium, not in how much potassium reaches the blood.",
+    "metabolism": "Not metabolised. Distributed between the intracellular and extracellular compartments by Na+/K+-ATPase.",
+    "elimination": "Approximately 90% renal, under aldosterone control, with a minor faecal route that becomes proportionally more important in advanced CKD. There is no hepatic escape route and no way to clear a load faster than the kidney allows."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Commonly cited adult adequate intakes are in the region of 2600-3400 mg/day, and typical Western intakes fall well short of that — the deficit is a dietary pattern problem, solved by vegetables, legumes, fruit, dairy and potatoes. Against that, the OTC tablet supplies 99 mg. The 99 mg figure comes from 21 CFR 201.306, which makes any coated tablet or capsule supplying 100 milligrams or more of potassium per unit subject to prescription labelling carrying a warning about small-bowel ulceration, obstruction and perforation; liquid preparations hit the same threshold at 20 mg of potassium per millilitre. Clinical potassium chloride replacement, by contrast, is prescribed in doses of tens of millimoles under monitoring.",
+    "notes": "DO NOT READ 99 mg AS A TARGET — IT IS NOT A DOSE RECOMMENDATION, IT IS A CEILING ON SOLID ORAL DOSE FORMS IMPOSED BECAUSE CONCENTRATED POTASSIUM SALTS BURN A HOLE IN THE GUT. The regulation is about local mucosal injury from a concentrated tablet, and says nothing about what a safe daily intake is; daily intake targets are roughly thirty times higher and are supposed to come from food. Two practical consequences follow. First, a 99 mg tablet is nutritionally irrelevant — it cannot close a dietary gap of a thousand milligrams and is not worth taking for that purpose. Second, label arithmetic misleads: potassium citrate monohydrate is only about 36% potassium by weight (three potassium atoms in a molecular weight of 324.41), so 99 mg of potassium is roughly 275 mg of the salt, and a label quoting the salt weight looks like a much larger dose than it is. If potassium intake genuinely needs raising, food is the route, and if it needs raising in someone on a RAAS inhibitor or with any degree of renal impairment, that is a decision that requires a serum potassium and an eGFR first."
+  },
+  "unknowns": [
+    "How much of the cardiovascular benefit in salt-substitute trials comes from adding potassium versus removing sodium is not cleanly separable, because the intervention does both at once.",
+    "The population-level safety of promoting salt substitutes is not fully resolved: the same trials that show benefit are conducted in people largely without advanced CKD, and the hyperkalaemia risk in unselected real-world use — including people on RAAS inhibitors who were never told what the substitute contains — is less well characterised.",
+    "There is no reliable individual threshold at which serum potassium becomes arrhythmogenic; ECG changes correlate poorly with the measured level in a given person, and the rate of rise appears to matter as much as the absolute value.",
+    "No trial evidence supports low-dose (99 mg) potassium supplementation for any outcome, because no one has bothered to test a dose that small; absence of trials here is absence of a plausible effect, not an open question.",
+    "Whether potassium citrate's alkalinising effect confers bone or metabolic benefits beyond stone prevention remains contested."
+  ],
+  "safetyNotes": "THE SYMPTOMS ARE BLAND AND THE ENDPOINT IS DEATH, AND THAT ASYMMETRY IS THE POINT. Hyperkalaemia announces itself as vague muscle weakness, fatigue or palpitations — or as nothing at all — until the cardiac conduction effects appear, and by then the sequence from peaked T waves through QRS widening to a sine-wave rhythm, ventricular fibrillation or asystole can be quick. There is no reliable prodrome to wait for, which is why the management is anticipatory: know the eGFR, know every drug on the list that impairs potassium excretion, and count the salt substitute as a drug. The kitchen exposure is the one people miss. On the thyroid side, the relevant link is not the tablet but the hormone level: thyrotoxic periodic paralysis is an acute hypokalaemic paralysis triggered by thyrotoxicosis — characteristically described in men of East and Southeast Asian ancestry, and reported with iatrogenic as well as endogenous hyperthyroidism — which is worth knowing for anyone on TSH-suppressive levothyroxine after thyroid cancer, where mild deliberate thyrotoxicosis is the intended state; see [[levo]] and [[liothy]]. Notably, potassium given during such an attack can cause rebound hyperkalaemia once the shift reverses, so it is treated cautiously and by fixing the thyroid, not by loading potassium. In short: potassium from food is protective and worth increasing; potassium from a bottle or a salt shaker, in the presence of a RAAS inhibitor or a compromised kidney, is a cardiac risk that does not warn you first.",
+  "references": [
+    {
+      "title": "Salt Substitution and Recurrent Stroke and Death: A Randomized Clinical Trial (JAMA Cardiology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39908026/",
+      "type": "rct"
+    },
+    {
+      "title": "Potassium Intake and Blood Pressure: A Dose-Response Meta-Analysis of Randomized Controlled Trials (Journal of the American Heart Association)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32500831/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Replacing salt with low-sodium salt substitutes (LSSS) for cardiovascular health in adults, children and pregnant women (Cochrane Database of Systematic Reviews)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35944931/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Incidence of hyperkalemia RAASi and SGLT-2i treatment in individuals with diabetic kidney disease: a systematic review and network meta-analysis (Frontiers in Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39931516/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Trimethoprim-sulfamethoxazole and risk of sudden death among patients taking spironolactone (CMAJ)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25646289/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Metabolic and electrolyte abnormalities as risk factors in drug-induced long QT syndrome (Biophysical Reviews)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35103080/",
+      "type": "review"
+    },
+    {
+      "title": "Thyrotoxic Periodic Paralysis: A Case Report and Literature Review (Clinical Medicine & Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34531272/",
+      "type": "review"
+    },
+    {
+      "title": "21 CFR 201.306 — Potassium salt preparations intended for oral ingestion by man (Code of Federal Regulations, Title 21, 2024)",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol4/xml/CFR-2024-title21-vol4-sec201-306.xml",
+      "type": "regulatory_label"
+    },
+    {
+      "title": "Potassium Citrate — PubChem Compound Summary (CID 2735208)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2735208",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "electrolyte",
+    "hyperkalaemia",
+    "hypokalaemia",
+    "arrhythmia-risk",
+    "salt-substitute",
+    "raas-inhibitor-interaction",
+    "spironolactone",
+    "trimethoprim",
+    "nsaid-interaction",
+    "renal-function-dependent",
+    "qt-prolongation",
+    "thyrotoxic-periodic-paralysis",
+    "99mg-regulatory-ceiling",
+    "food-first",
+    "safety-record"
+  ],
+  "lastVerified": "2026-08-12"
+}

@@ -1,0 +1,273 @@
+{
+  "id": "lithor",
+  "name": "Lithium orotate (low dose)",
+  "aliases": [
+    "lithium orotate",
+    "LiOr",
+    "lithium salt of orotic acid",
+    "lithium 2,4-dioxo-1H-pyrimidine-6-carboxylate",
+    "microdose lithium",
+    "low-dose lithium"
+  ],
+  "libraryRef": "lithor",
+  "identifiers": {
+    "pubchemCID": 23686432,
+    "molecularFormula": "C5H3LiN2O4",
+    "molecularWeight": "162.1",
+    "smiles": "[Li+].C1=C(NC(=O)NC1=O)C(=O)[O-]",
+    "inchiKey": "IZJGDPULXXNWJP-UHFFFAOYSA-M",
+    "iupacName": "lithium 2,4-dioxo-1H-pyrimidine-6-carboxylate",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Lithium salt of orotic acid; monovalent cation mood stabiliser sold as a dietary supplement at sub-therapeutic doses",
+  "status": "otc",
+  "researchStatus": "The species indexed here is anhydrous lithium orotate, the salt actually sold in supplements; commercial material is often the monohydrate, which is why published elemental-lithium percentages run slightly below the value computed from the anhydrous formula weight. Lithium itself is an established prescription mood stabiliser with a narrow therapeutic index. Lithium orotate is NOT an approved medicine anywhere; it is sold as a supplement on the strength of a 1970s claim that orotate carries lithium into the brain more efficiently than carbonate. That claim has a traceable and unflattering provenance, set out under evidence.animal. Separately, and confusingly for anyone reading headlines, low-dose lithium has become a legitimate research question again — a 2025 Nature paper reported that endogenous brain lithium falls in mild cognitive impairment and used lithium orotate in mouse models — but that is preclinical work with a different rationale from the supplement marketing, and it has already drawn a chemistry-based rebuttal in the British Journal of Psychiatry.",
+  "mechanism": "Lithium acts as the free Li+ cation; the orotate is a counter-ion, not a pharmacophore, and no study has demonstrated a stable lithium orotate complex in physiological fluids. At prescription concentrations Li+ inhibits glycogen synthase kinase-3β — competing with magnesium at the enzyme's magnesium site, see [[mgcit]] — and inhibits inositol monophosphatase, depleting the phosphoinositide signalling cycle. Those are the established molecular actions behind mood stabilisation and behind the neuroprotection hypotheses. THE THYROID MECHANISM IS SEPARATE AND IS THE ONE THAT MATTERS IN THIS PROFILE: the thyroid actively concentrates lithium to roughly three to four times plasma levels, where it inhibits release of stored hormone from the gland, impairs colloid formation, alters thyroglobulin structure and weakens the iodination and coupling of tyrosines. That is the same organification chemistry described in [[lugol]], approached from the other side — iodine blocks it by flooding the system, lithium blocks it by accumulating in the follicular cell. Lithium additionally reduces free thyroxine clearance and lowers type 1 and type 2 deiodinase activity, which is a peripheral effect on T4 handling rather than a glandular one and therefore does not require a thyroid to be present. WHETHER ANY OF THIS IS ENGAGED AT 1-5 MG OF ELEMENTAL LITHIUM PER DAY IS UNKNOWN — every mechanism above is characterised at prescription concentrations, roughly thirty to a hundred times higher.",
+  "targets": {
+    "primary": [
+      "Glycogen synthase kinase-3β (magnesium-competitive inhibition)",
+      "Inositol monophosphatase / phosphoinositide cycle",
+      "Thyroid follicular cell — hormone release and organification"
+    ],
+    "secondary": [
+      "Type 1 and type 2 deiodinases (reduced activity; peripheral T4-to-T3 conversion)",
+      "Renal collecting duct vasopressin signalling (nephrogenic diabetes insipidus at therapeutic doses)",
+      "Parathyroid calcium set point",
+      "Sodium-iodide symporter-mediated iodide efflux (lithium increases thyroidal iodine retention)"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Wnt/β-catenin signalling (via GSK-3β)",
+    "Phosphoinositide / inositol depletion",
+    "Thyroid hormone biosynthesis and release",
+    "Hypothalamic-pituitary-thyroid axis",
+    "Renal sodium and water handling",
+    "Calcium and parathyroid hormone homeostasis"
+  ],
+  "neurotransmitters": [
+    "No direct receptor action — downstream changes in dopaminergic, serotonergic and glutamatergic signalling are described but are consequences of intracellular signalling changes, not receptor binding"
+  ],
+  "hormones": [
+    "TSH (raised — the best-documented endocrine effect of lithium)",
+    "Free T4 and free T3",
+    "Parathyroid hormone (raised at therapeutic doses)",
+    "Vasopressin signalling at the kidney (antagonised at therapeutic doses)"
+  ],
+  "organs": [
+    "Thyroid",
+    "Kidney",
+    "Parathyroid glands",
+    "Brain",
+    "Heart (conduction effects at toxic concentrations)"
+  ],
+  "biomarkers": [
+    "TSH — the single most important lab here, and the control variable for any levothyroxine or liothyronine dose",
+    "Free T4 and free T3",
+    "Serum lithium — with the caveat that routine assays are calibrated for the prescription therapeutic range, so an undetectable result at microdose intake is uninformative rather than reassuring",
+    "Creatinine and eGFR",
+    "Serum calcium and PTH",
+    "Serum sodium",
+    "Thyroid antibodies (TPOAb, TgAb) where functioning gland remains"
+  ],
+  "diseases": [
+    "Bipolar disorder (prescription lithium, not this product)",
+    "Major depressive disorder (lithium augmentation, prescription doses)",
+    "Lithium-induced hypothyroidism and goitre",
+    "Lithium-induced hyperparathyroidism and hypercalcaemia",
+    "Nephrogenic diabetes insipidus",
+    "Chronic kidney disease (long-term prescription use)",
+    "Alzheimer's disease and mild cognitive impairment (active research question, not established practice)"
+  ],
+  "effects": {
+    "expected": [
+      "At prescription doses: prophylaxis against manic and depressive recurrence, and reduced suicide risk — this is the real and well-established effect, and it is not what an OTC microdose delivers",
+      "At 1-5 mg elemental lithium per day: no effect on mood, cognition or any hard outcome has been demonstrated in a controlled trial in healthy adults",
+      "Brain lithium is at least detectable at microdose — 7Li-MRI found a brain signal in nine healthy men taking 5 mg/day of lithium orotate for up to 28 days, which establishes that something crosses, not that it does anything"
+    ],
+    "sideEffects": [
+      "HYPOTHYROIDISM AND GOITRE — the flagship adverse effect at prescription doses, documented at roughly 20% and up to 40% respectively in long-term treatment",
+      "Raised TSH without overt hypothyroidism (subclinical), which is the earliest and most common signal",
+      "Rarely hyperthyroidism, via thyroiditis or unmasked Graves' disease",
+      "Hyperparathyroidism and raised serum calcium",
+      "Reduced urinary concentrating ability, polyuria and polydipsia; nephrogenic diabetes insipidus",
+      "Fine tremor, nausea, weight gain",
+      "Progressive decline in eGFR over years of prescription use; end-stage renal failure is rare in absolute terms",
+      "At toxic concentrations: coarse tremor, ataxia, confusion, seizures, arrhythmia — a medical emergency",
+      "None of the above has been demonstrated at 1-5 mg/day, and none of it has been excluded there either"
+    ]
+  },
+  "contraindications": [
+    "Concurrent prescription lithium — absolute. The supplement is the same cation and adds to the level being carefully titrated.",
+    "Significant renal impairment, since lithium is cleared entirely by the kidney and has nowhere else to go",
+    "Sodium depletion, dehydration, or a deliberately low-sodium diet — lithium is reabsorbed in the proximal tubule alongside sodium, so sodium loss concentrates it",
+    "Pregnancy and breastfeeding. The Lancet meta-analysis recorded no significant increase in congenital malformations but explicitly described the teratogenic risk as uncertain, which is not the same as reassurance.",
+    "Existing thyroid disease, or thyroid hormone replacement, without a plan to monitor TSH",
+    "Untreated hypercalcaemia or hyperparathyroidism",
+    "Planned or recent radioactive iodine, where lithium is a deliberate pharmacological adjunct and should not be taken accidentally"
+  ],
+  "interactions": [
+    "THYROID FIRST — THIS IS THE HEADLINE, NOT A FOOTNOTE. Lithium is one of the best-documented drug causes of hypothyroidism and goitre: a Lancet systematic review and meta-analysis of 385 studies found clinical hypothyroidism roughly six times more common on lithium than placebo (OR 5.78, 95% CI 2.00-16.67), and a 2025 Hong Kong cohort found a doubled risk against other mood stabilisers (aHR 2.00, 95% CI 1.72-2.33). Anyone taking [[levo]] or [[liothy]] who adds lithium in any form should have TSH checked before starting and monitored afterwards, and should not attribute a TSH drift to dose timing, absorption or anything else without considering lithium first.",
+    "THE POST-THYROIDECTOMY / POST-RAI CASE IS DIFFERENT AND NEEDS SAYING PRECISELY. Lithium's classic mechanism is blockade of hormone release from the gland, which requires a gland — after total thyroidectomy plus radioiodine ablation that pathway largely has no substrate, so importing the 20% hypothyroidism figure wholesale would be wrong. Three things still apply. Residual functioning tissue is common after thyroid surgery and ablation, and a compromised remnant has the least reserve to absorb an insult. Lithium's reduction of free thyroxine clearance and of type 1 and 2 deiodinase activity is a peripheral effect that acts on administered levothyroxine, not on a gland. And TSH is the variable the whole replacement regimen is titrated against. Monitor it. Note that no study of lithium in athyreotic patients on replacement was identified — this reasoning is mechanistic, and it is flagged as such.",
+    "RADIOACTIVE IODINE: lithium increases thyroidal radioiodine retention and is used deliberately as an adjunct to boost the delivered dose in hyperthyroidism. That is a real pharmacological effect on iodine handling, which makes lithium something to declare rather than assume irrelevant before any scan or therapy involving radioiodine. See [[iodine]] and [[lugol]].",
+    "IODINE, ADDITIVELY: [[lugol]] and lithium both inhibit thyroid hormone release, by different routes, and their effects add. Taking high-dose iodine and lithium together compounds a suppression that either alone can produce.",
+    "NSAIDS ARE THE INTERACTION MOST LIKELY TO CATCH SOMEONE OUT, because they are bought without a prescription for a headache. They reduce renal prostaglandin-mediated blood flow, cutting lithium clearance and raising the level. In a retrospective analysis of 501 psychiatric inpatients, the number of potentially interacting drugs tracked with higher lithium concentrations, and NSAIDs were the only class independently associated. A 2026 case report describes severe lithium toxicity after concurrent nabumetone. See [[nsaid]].",
+    "ACE INHIBITORS, ANGIOTENSIN RECEPTOR BLOCKERS AND THIAZIDE DIURETICS raise lithium levels by the same renal logic — reduced perfusion or sodium-linked reabsorption means less lithium excreted. These are first-line antihypertensives, so the combination is common rather than exotic.",
+    "DEHYDRATION, SWEATING, SAUNA, VOMITING, DIARRHOEA AND LOW-SODIUM DIETS all concentrate lithium for the same reason. The classic pattern of prescription lithium toxicity is not an overdose, it is a normal dose during an illness or a hot week.",
+    "CAFFEINE moves lithium in the OTHER direction, increasing its renal clearance — the published evidence is two case reports in which patients cutting back on coffee developed worse lithium tremor. It is weak evidence but it matters for anyone whose caffeine intake varies. See [[caff]] and [[lthecaff]].",
+    "SEROTONERGIC ANTIDEPRESSANTS: lithium augmentation of [[ssri]] and [[snri]] treatment is standard prescribing practice rather than a prohibition, but the combination is monitored, and lithium adds to serotonergic load. [[maoi]] combinations belong to a prescriber.",
+    "CALCIUM AND PARATHYROID: the Lancet meta-analysis found lithium raised serum calcium (+0.09 mmol/L) and PTH (+7.32 pg/mL) consistently enough that its authors recommended checking calcium before and during treatment. Relevant to anyone supplementing [[calcium]] or taking vitamin D at higher doses — see [[vitd]].",
+    "PRESCRIPTION LITHIUM: never combine. The library entry already says this and it is the one rule with no nuance attached."
+  ],
+  "evidence": {
+    "human": "SPLIT CLEANLY IN TWO, AND THE HALVES POINT OPPOSITE WAYS. At prescription doses the harm evidence is strong and quantified: the Lancet systematic review and meta-analysis of 385 studies found clinical hypothyroidism about six times more common on lithium (OR 5.78, 95% CI 2.00-16.67), urinary concentrating ability reduced by about 15% of normal maximum, mean GFR reduced by 6.22 mL/min (not statistically significant), raised calcium and PTH, and renal replacement therapy in 18 of 3369 patients (0.5%). A 2025 population cohort of roughly 4700 patients with bipolar disorder found hypothyroidism aHR 2.00 and CKD stage 3+ aHR 1.35 against non-lithium mood stabilisers, with the association appearing above a mean serum level of about 0.5 mEq/L. A review of thyroid effects reports goitre in up to 40% and hypothyroidism in about 20% of long-term users, and notes that levothyroxine treats it effectively without stopping lithium. Real-world monitoring data show about one in five patients developing an out-of-range TSH, with over 90% of that dysfunction appearing within the first three years. AT SUPPLEMENT DOSES the benefit evidence is thin. One small randomised trial gave 300 µg/day for 15 months to Alzheimer's patients and reported stabilised MMSE scores against decline in controls. A meta-analysis of 15 ecological studies found an inverse association between naturally occurring drinking-water lithium and suicide rates (pooled β = -0.27, 95% CI -0.47 to -0.08, I² 83.3%), which its own authors flag as subject to ecological fallacy and explicitly call a hypothesis needing randomised community trials. A 7Li-MRI study in nine healthy men showed brain lithium is detectable after 5 mg/day of lithium orotate — supplying, in the authors' framing, 2-7% of the lithium content of a typical therapeutic carbonate dose. NO CONTROLLED HUMAN TRIAL SHOWS LITHIUM OROTATE IS SUPERIOR TO LITHIUM CARBONATE, and none shows a 1-5 mg/day supplement changes mood or cognition in a healthy adult.",
+    "animal": "The orotate-superiority claim is entirely animal-derived and its provenance is the most useful thing to know about this compound. In 1978 Kling and colleagues injected rats and reported brain lithium roughly three times higher at 24 hours after lithium orotate than after carbonate, suggesting lower doses might reach therapeutic brain concentrations. In 1979 Smith and Schou repeated the experiment and also measured kidney function: glomerular filtration rate and urine flow were markedly lower in the orotate animals, renal lithium clearance was lower, and lithium was higher in serum, kidney and heart. Their conclusion was that the higher concentrations were accounted for by the reduced kidney function, and that it seemed inadvisable to use lithium orotate in patients. In other words the original finding of 'more lithium retained' was real and was a toxicity signal, not a delivery advantage. Modern work from one group in Saskatchewan argues the other way — lithium orotate blocked amphetamine-induced hyperlocomotion in mice at about 1.5 mg/kg versus 15-20 mg/kg for carbonate, and over 14 days carbonate but not orotate produced polydipsia, raised creatinine in males and raised TSH in females — attributing the difference to organic anion transport and pentose-pathway handling of the orotate. The 2025 Nature Alzheimer's work used lithium orotate for a third and different reason again, that it binds amyloid less. An industry-associated 28-day rat gavage study found no target organ toxicity or genotoxicity up to 400 mg/kg/day.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Governed by renal function rather than by metabolism, and lengthening with age and falling GFR — which is why lithium kinetics are conventionally discussed in terms of creatinine clearance. The 1978 rat observation that orotate produced a longer-lasting lithium signal was shown the following year to reflect impaired kidney function in those animals rather than a favourable release profile.",
+    "bioavailability": "Lithium salts are well absorbed from the gut. On the acid-base argument set out in the 2026 British Journal of Psychiatry correspondence, lithium orotate should be largely protonated in the stomach and absorbed as free Li+ rather than as an intact complex, and experimental studies indicate comparable pharmacokinetics for the two salts after oral dosing. No study has demonstrated a stable lithium orotate species in physiological fluids — which is the crux of the case against the marketing claim.",
+    "metabolism": "None. Lithium is an element; it is not metabolised, is not protein bound, and distributes through total body water.",
+    "elimination": "Entirely renal — glomerular filtration with substantial proximal tubular reabsorption that follows sodium. THIS SINGLE FACT GENERATES THE WHOLE INTERACTION PROFILE: anything that reduces renal perfusion or makes the kidney retain sodium makes it retain lithium."
+  },
+  "dosing": {
+    "rangesFromLiterature": "OTC products supply roughly 1-5 mg of elemental lithium per day. The conversion matters and is routinely misread: computed from the confirmed anhydrous formula weight, lithium orotate is about 4.3% elemental lithium by weight, and a published figure for commercial material is 3.83 mg per 100 mg — against 18.8 mg per 100 mg for lithium carbonate. Orotate therefore carries roughly one fifth the lithium per unit weight, which is why a '120 mg' tablet delivers under 5 mg of lithium. For scale, a 7Li-MRI study described 5 mg/day of elemental lithium as 2-7% of the lithium content of a typical therapeutic lithium carbonate dose, and a toxicological evaluation put lithium-equivalent therapeutic doses at 5.5-67 times supplemental ones. The single human microdose trial used 300 µg once daily.",
+    "notes": "READ WHICH NUMBER THE LABEL IS QUOTING. '5 mg lithium (as lithium orotate)' and '5 mg lithium orotate' differ by about twentyfold in delivered lithium, and products are not standardised, so people genuinely do not know their own dose — no analytical survey of label accuracy for lithium supplements was found in this session's searches. The dose-response is not linear in the reassuring direction either: acute toxicity is achievable with these products, and a documented case involved a young woman who took 18 tablets of 120 mg lithium orotate and presented with nausea and tremor at a serum level of 0.31 rising to 0.40 mEq/L. If taking this at all: check TSH first and repeat it, since UK guidance for prescription lithium recommends six-monthly thyroid function testing and most lithium-associated thyroid dysfunction appears within the first three years; check creatinine; and treat any new NSAID, ACE inhibitor, ARB or thiazide as a reason to reconsider. See [[nsaid]]."
+  },
+  "unknowns": [
+    "Whether 1-5 mg/day of elemental lithium engages GSK-3β or inositol monophosphatase at all in humans is unknown. The mechanisms are characterised at prescription concentrations and the microdose case is currently an extrapolation.",
+    "Whether the thyroid effects have a threshold below which nothing happens, and where that threshold sits, is not established. The 2025 cohort located a signal at mean serum levels around 0.5 mEq/L — well below the usual prescription target — but there is no data at microdose concentrations in either direction.",
+    "Whether lithium orotate behaves as anything other than Li+ after ingestion is unresolved and currently unsupported: no stable complex has been demonstrated in physiological fluids, while one modern animal group reports transport-dependent differences that would require one.",
+    "Whether the 2025 Nature finding on endogenous brain lithium and amyloid sequestration translates to humans at any dose is entirely open — that work is mouse and human post-mortem tissue, not a trial.",
+    "The actual elemental lithium content of marketed products is not verifiable by the purchaser, and no published analytical survey of label accuracy was identified.",
+    "Whether a routine clinical serum lithium assay can meaningfully measure microdose intake is doubtful, so the 'lithium level' listed as a monitoring lab may return an uninformative result rather than a reassuring one.",
+    "There is no human data on lithium in people who have had thyroidectomy or radioiodine ablation and are on hormone replacement — the group this knowledge base is built around."
+  ],
+  "safetyNotes": "TWO THINGS OUTRANK EVERYTHING ELSE. First, thyroid: lithium is a well-documented cause of hypothyroidism and goitre, with meta-analytic and cohort evidence behind it, and it acts on both the gland and on peripheral T4 handling. In a thyroid-centred profile that makes TSH monitoring non-optional for anyone adding lithium in any form to [[levo]] or [[liothy]], even though the classic glandular mechanism is attenuated when little or no gland remains — the attenuation is a reason to reason carefully, not a reason to skip the test. Second, the orotate claim: the assertion that orotate delivers more lithium to the brain per milligram traces to a single 1978 rat injection study, and the 1979 replication that added kidney measurements found the extra lithium was explained by impaired renal clearance and concluded against clinical use. Modern animal work from one group argues the opposite, a 2025 Nature paper used orotate on a different rationale entirely, and a 2026 chemistry-based rebuttal notes no stable lithium orotate complex has ever been shown in body fluids. The honest summary is that the marketing claim is unproven in humans and the strongest early evidence for it was a toxicity finding misread as a delivery advantage. Practically: this is the same cation as a narrow-therapeutic-index drug, cleared entirely by the kidney, whose level is raised by NSAIDs, ACE inhibitors, ARBs, thiazides, dehydration and sodium restriction — all common and mostly available without a prescription. Therapeutic-dose toxicity has NOT been demonstrated at 1-5 mg/day and should not be assumed there; it has also not been excluded, and because product labelling is unstandardised, the person taking it often cannot say what dose they are on. That combination — real drug, unclear dose, unproven benefit — is the reason to be careful rather than any single documented harm at microdose.",
+  "references": [
+    {
+      "title": "Microdose lithium treatment stabilized cognitive impairment in patients with Alzheimer's disease (Current Alzheimer Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22746245/",
+      "type": "rct"
+    },
+    {
+      "title": "Lithium toxicity profile: a systematic review and meta-analysis (The Lancet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Association between naturally occurring lithium in drinking water and suicide rates: systematic review and meta-analysis of ecological studies (The British Journal of Psychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32716281/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Lithium for Bipolar Disorder and Risk of Thyroid Dysfunction and Chronic Kidney Disease (JAMA Network Open)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39932712/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Evaluation of thyroid function monitoring in people treated with lithium: Advice based on real-world data (Bipolar Disorders)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36645255/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Human brain (7)Li-MRI following low-dose lithium dietary supplementation in healthy participants (Journal of Affective Disorders)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38810780/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Drug-Drug Interactions Between Lithium and Cardiovascular as Well as Anti-Inflammatory Drugs (Pharmacopsychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32340061/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Rat brain and serum lithium concentrations after acute injections of lithium carbonate and orotate (Journal of Pharmacy and Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26768/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Kidney function and lithium concentrations of rats given an injection of lithium orotate or lithium carbonate (Journal of Pharmacy and Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34690/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Different pharmacokinetics of lithium orotate inform why it is more potent, effective, and less toxic than lithium carbonate in a mouse model of mania (Journal of Psychiatric Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37356352/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Lithium deficiency and the onset of Alzheimer's disease (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40770094/",
+      "type": "primary_study"
+    },
+    {
+      "title": "A toxicological evaluation of lithium orotate (Regulatory Toxicology and Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34146638/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Lithium and thyroid (Best Practice & Research Clinical Endocrinology & Metabolism)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19942149/",
+      "type": "review"
+    },
+    {
+      "title": "Effect of lithium carbonate on the function of the thyroid gland: mechanism of action and clinical implications (Journal of Physiology and Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32633237/",
+      "type": "review"
+    },
+    {
+      "title": "Lithium orotate: distinct compound or simply Li(+) after administration? (The British Journal of Psychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42312809/",
+      "type": "review"
+    },
+    {
+      "title": "Lithium orotate: A superior option for lithium therapy? (Brain and Behavior)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34196467/",
+      "type": "review"
+    },
+    {
+      "title": "Renal function related changes in lithium kinetics (Clinical Pharmacokinetics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6380872/",
+      "type": "review"
+    },
+    {
+      "title": "Lithium toxicity from an Internet dietary supplement (Journal of Medical Toxicology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18072162/",
+      "type": "case_report"
+    },
+    {
+      "title": "Lithium tremor and caffeine intake: two cases of drinking less and shaking more (The Journal of Clinical Psychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3338980/",
+      "type": "case_report"
+    },
+    {
+      "title": "Severe Lithium Toxicity Following Concurrent Lithium and Nabumetone Use in a Patient With Bipolar I Disorder: A Case Report (Cureus)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42559461/",
+      "type": "case_report"
+    },
+    {
+      "title": "Lithium orotate — PubChem Compound Summary (CID 23686432)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23686432",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "lithium",
+    "thyroid",
+    "hypothyroidism",
+    "goitre",
+    "tsh-monitoring",
+    "narrow-therapeutic-index",
+    "renal-clearance",
+    "nsaid-interaction",
+    "unstandardised-supplement",
+    "marketing-claim-unproven",
+    "gsk3b",
+    "microdose",
+    "radioiodine-relevant"
+  ],
+  "lastVerified": "2026-08-12"
+}

@@ -1,0 +1,172 @@
+{
+  "id": "copper",
+  "name": "Copper",
+  "aliases": ["copper bisglycinate", "cupric glycinate", "Cu", "copper gluconate", "copper sulfate"],
+  "libraryRef": "copper",
+  "identifiers": {
+    "pubchemCID": 3032611,
+    "molecularFormula": "C4H8CuN2O4",
+    "molecularWeight": "211.66",
+    "smiles": "C(C(=O)[O-])N.C(C(=O)[O-])N.[Cu+2]",
+    "inchiKey": "VVYPIVJZLVJPGU-UHFFFAOYSA-L",
+    "iupacName": "copper bis(2-aminoacetate)",
+    "source": "PubChem PUG REST (copper bisglycinate — the chelated form named in the personal stack, PubChem title 'Cupric Glycinate'. The element itself is CID 23978, MW 63.55. All doses in this record refer to ELEMENTAL copper: dividing those two molecular weights gives roughly 30% elemental copper by mass in the bisglycinate, so a 2 mg elemental dose is about 6.7 mg of the chelate — check which number a label is quoting.)",
+    "fetchedAt": "2026-08-12"
+  },
+  "class": "Essential trace mineral; cofactor for cuproenzymes (amino acid chelate form)",
+  "status": "otc",
+  "researchStatus": "Copper is an established essential nutrient with a defined deficiency syndrome, and correcting a real deficiency is well supported. What is NOT established is any benefit from supplementing a copper-replete person — no controlled human trials were identified showing that adding copper to an adequate diet improves connective tissue, hair pigmentation, energy or any other marketed endpoint. The strongest reason to take it is a specific one: as insurance against the copper deficiency that chronic high-dose zinc reliably produces.",
+  "mechanism": "Copper cycles between Cu(I) and Cu(II), which makes it a useful electron carrier and a dangerous free radical generator — the same chemistry underlies both its necessity and its toxicity, and it is why the body keeps almost no free copper, trafficking it via chaperones instead. Cuproenzymes: cytochrome c oxidase (complex IV of the respiratory chain), Cu/Zn superoxide dismutase, lysyl oxidase (crosslinks collagen and elastin — the connective tissue role), dopamine beta-hydroxylase (converts dopamine to norepinephrine), tyrosinase (melanin), and ceruloplasmin. THE CERULOPLASMIN FUNCTION IS THE ONE THAT EXPLAINS THE CLINICAL PICTURE: ceruloplasmin is a ferroxidase, oxidising Fe(II) to Fe(III) so that iron exported through ferroportin can be loaded onto transferrin. Without copper, ceruloplasmin is made but non-functional, iron cannot leave cells efficiently, plasma iron falls while tissue iron sits stranded, and the person becomes anaemic in a way that giving more iron does not fix. Absorption is via CTR1 in the stomach and proximal small intestine, export from the enterocyte via ATP7A (defective in Menkes disease), and disposal via ATP7B, which loads copper onto ceruloplasmin and excretes the excess into bile (defective in Wilson disease). Biliary excretion is the only meaningful way out.",
+  "targets": {
+    "primary": [
+      "Ceruloplasmin (ferroxidase — the iron-handling link)",
+      "Cytochrome c oxidase (mitochondrial complex IV)",
+      "Cu/Zn superoxide dismutase (SOD1)",
+      "Lysyl oxidase (collagen and elastin crosslinking)"
+    ],
+    "secondary": [
+      "Dopamine beta-hydroxylase (dopamine to norepinephrine)",
+      "Tyrosinase (melanin synthesis)",
+      "Hephaestin (intestinal ferroxidase)",
+      "CTR1/SLC31A1 uptake transporter; ATP7A and ATP7B efflux ATPases",
+      "Metallothionein — the binding protein through which zinc exerts its antagonism"
+    ]
+  },
+  "receptors": [],
+  "pathways": [
+    "Mitochondrial electron transport",
+    "Iron export and transferrin loading (ferroxidase step)",
+    "Extracellular matrix crosslinking",
+    "Catecholamine synthesis",
+    "Superoxide dismutation / redox defence",
+    "Metallothionein-mediated enterocyte metal handling"
+  ],
+  "neurotransmitters": ["Norepinephrine (via dopamine beta-hydroxylase)", "Dopamine (as the substrate consumed by that step)"],
+  "hormones": [],
+  "organs": ["Liver (storage and the only real excretory route, via bile)", "Bone marrow", "Spinal cord (dorsal columns)", "Peripheral nerve", "Gut (stomach and proximal small intestine)", "Connective tissue and vasculature", "Skin and hair"],
+  "biomarkers": [
+    "Serum copper — but roughly 90% of it is carried on ceruloplasmin, so the two move together and neither is independent of the other",
+    "Ceruloplasmin — READ THIS ONE CAUTIOUSLY: it is an acute-phase reactant and is raised by inflammation, oestrogen, oral contraceptives and pregnancy, so a normal value in an inflamed person does not exclude deficiency",
+    "Full blood count — anaemia with neutropenia is the characteristic pattern, and pancytopenia in severe or prolonged cases",
+    "Plasma zinc — the essential companion test when copper is low, because it identifies the cause",
+    "Ferritin and transferrin saturation, to distinguish copper-related from iron-deficiency anaemia",
+    "24-hour urinary copper (central to Wilson disease workup rather than to deficiency)",
+    "Liver function tests, if supplementing at the upper end or for long periods"
+  ],
+  "diseases": ["Acquired copper deficiency", "Zinc-induced copper deficiency", "Copper deficiency myelopathy / myeloneuropathy", "Wilson disease (as an absolute contraindication)", "Menkes disease", "Post-bariatric and post-gastrectomy micronutrient deficiency"],
+  "effects": {
+    "expected": [
+      "In genuine deficiency, haematologic recovery is the reliable part: across the case literature synthesised in the 2026 systematic review, stopping the zinc and giving copper restored the blood counts in the majority of patients, typically within weeks to months",
+      "Neurological recovery is the unreliable part — in the same review, neurological manifestations improved more slowly and were sometimes incomplete",
+      "In a copper-replete person: no demonstrated effect on anything. No controlled human trials were identified supporting the connective tissue, hair-colour or anti-ageing claims made for copper supplements"
+    ],
+    "sideEffects": [
+      "Nausea, vomiting and abdominal pain — the first and most common signs of taking too much at once, and the reason it is taken with food",
+      "Hepatotoxicity with sustained excess, since the liver is where copper accumulates when biliary excretion cannot keep up",
+      "Pro-oxidant tissue damage via redox cycling at high tissue concentrations",
+      "A metallic taste at higher doses"
+    ]
+  },
+  "contraindications": [
+    "WILSON DISEASE — absolute. ATP7B is defective, biliary copper excretion fails, and supplemental copper adds to a load the body already cannot clear. The entire treatment of the disease is copper removal; supplementing is doing the opposite of the therapy.",
+    "Any diagnosed or suspected copper overload state, and any first-degree relative of a Wilson patient who has not been screened",
+    "Cholestasis or significant biliary obstruction — mechanistic rather than trial-derived, but bile is the only meaningful exit route, so blocking it removes the body's regulatory capacity",
+    "Unexplained liver enzyme elevation with neurological or psychiatric symptoms in a young person: investigate for Wilson disease before supplementing anything containing copper"
+  ],
+  "interactions": [
+    "ZINC IS THE HEADLINE AND IT IS THE REASON THIS ENTRY EXISTS. Zinc induces metallothionein in the enterocyte; metallothionein binds copper far more avidly than zinc, so copper is trapped inside the intestinal cell and lost when that cell is shed into the lumen days later. It is a true induced malabsorption, not competition at a transporter, which is why splitting the doses across the day does not solve it. The doses involved are ordinary supplement doses, not exotic ones: the 2026 systematic review of 37 published cases found daily elemental zinc from roughly 50 mg upward, with exposures running from weeks to years. Anaemia was present in nearly all cases, serum copper was reduced in ALL of them, and the marrow showed vacuolated precursors and ring sideroblasts often enough that patients were initially misdiagnosed with myelodysplastic syndrome. If you take [[zinc]], [[zincpic]] or [[zincarn]] chronically at 25 mg/day or more, this is the specific thing to protect against. See also the reverse direction: copper taken at the same time as zinc blunts zinc absorption, so separating them by a few hours is sensible.",
+    "IRON — the connection runs through ceruloplasmin, not through absorption. Copper deficiency causes an anaemia that LOOKS like iron deficiency and DOES NOT RESPOND TO IRON, because the defect is the ferroxidase step that lets iron leave cells and reach transferrin, not a shortage of iron. Anyone who has been given [[iron]] or [[ironbis]] for an anaemia that stubbornly fails to correct should have copper and zinc measured before the iron dose is escalated further — continuing to push iron into someone whose problem is copper adds iron loading to an unresolved anaemia.",
+    "MOLYBDENUM, in one specific form only. Tetrathiomolybdate forms a complex with copper and protein that blocks absorption and sequesters circulating copper, and it has been studied in a randomised trial of copper metabolism in healthy volunteers and Wilson disease patients — it is a deliberate copper-lowering drug. THIS IS NOT TRUE OF DIETARY MOLYBDENUM at nutritional intakes, and conflating the two is a common error; see [[molyb]]. The distinction matters because it means a molybdenum supplement is not a copper antagonist, while the thiomolybdate drug very much is.",
+    "THYROID — THE HONEST POSITION, WHICH IS MOSTLY A NEGATIVE. Copper is not a thyroid nutrient in the way iodine and selenium are: it is not a substrate for hormone synthesis like [[iodine]]/[[lugol]], and it is not built into the deiodinases the way selenium is in [[selen]]. Nor is there a documented copper–levothyroxine absorption interaction — the systematic review of levothyroxine interactions with food and supplements identified calcium and iron among the supplements that reduce L-T4 absorption, and copper was not among the interactors it found. The practical risk is indirect and worth stating anyway: copper is almost always sold inside a multimineral that ALSO contains iron, calcium and zinc, and those are documented, so the four-hour separation rule from [[levo]] or [[liothy]] applies to the whole tablet regardless of the copper in it.",
+    "A SECOND THYROID POINT, WHICH IS DIAGNOSTIC RATHER THAN PHARMACOLOGICAL. In someone post-thyroidectomy or post-RAI, fatigue plus a mild anaemia gets attributed to the replacement dose almost by reflex, and months can go into chasing TSH. A zinc-induced copper deficiency produces exactly that picture, will not correct with iron, and does not care what the TSH is. It is worth excluding once rather than assuming, particularly since the neurological end of it is the part that may not fully reverse. This is reasoning about a differential, not a demonstrated interaction.",
+    "GASTRIC SURGERY is a well-documented cause of acquired copper deficiency — the older myelopathy literature is populated with post-gastrectomy and post-bariatric cases, because copper uptake depends on the stomach and proximal small bowel.",
+    "ACID SUPPRESSION: chronic [[ppi]] use plausibly reduces copper absorption by the same logic, since gastric acid helps liberate copper from food. This is mechanistic extrapolation from the surgical cases, not something demonstrated in a trial.",
+    "PENICILLAMINE and TRIENTINE are copper chelators used in Wilson disease and will strip supplemental copper; they are also a recognised cause of iatrogenic copper deficiency when over-dosed.",
+    "HIGH-DOSE VITAMIN C has been reported to interfere with copper status, but the human evidence is thin and I did not verify a controlled study for it — see [[vitc]] and treat this as unconfirmed rather than as a rule."
+  ],
+  "evidence": {
+    "human": "The deficiency syndrome is solidly characterised in humans, but almost entirely from case series rather than trials — no one randomises people into copper deficiency. The best synthesis is a 2026 systematic review of 34 publications and 37 individual cases of zinc-induced haematologic toxicity spanning 1972-2025, which found reduced serum copper in every case, anaemia in nearly all, frequent initial misdiagnosis as myelodysplastic syndrome, haematologic recovery in most on withdrawal plus repletion, and neurological recovery that was slower and sometimes incomplete. Copper deficiency myelopathy is a described clinical entity resembling subacute combined degeneration. THE ONLY RCT-GRADE EVIDENCE CITED HERE CONCERNS COPPER REMOVAL, NOT SUPPLEMENTATION — the tetrathiomolybdate trial in Wilson disease. There are no controlled trials identified showing benefit from supplementing copper in a replete person, and that absence is the most useful thing this record can tell someone who is not taking zinc.",
+    "animal": "Copper deficiency myelopathy has a long-recognised veterinary counterpart — 'swayback' in lambs — which is where the human syndrome's informal name comes from, and ruminant copper deficiency from thiomolybdate formation is the original observation behind tetrathiomolybdate's use as a chelator in humans. The mechanisms are consistent across species; the human case literature is the decisive evidence here.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not usefully expressed as a plasma half-life. Whole-body copper turnover is slow and buffered by the liver, and the clinically relevant timescale is the one over which zinc depletes stores — weeks to years, per the case literature.",
+    "bioavailability": "Fractional absorption is inversely related to intake, rising when stores are low and falling when intake is high — a genuine homeostatic adaptation that provides real protection against dietary excess in people with normal ATP7B. Amino acid chelates such as bisglycinate are marketed as better absorbed than inorganic salts; comparative human data supporting that specific claim for copper were not identified.",
+    "metabolism": "Not metabolised — trafficked. Bound to albumin and transcuprein in portal blood, taken up by the liver, loaded onto ceruloplasmin by ATP7B for export to the tissues, and distributed to cuproenzymes by dedicated chaperones so that essentially no free copper circulates.",
+    "elimination": "Biliary, and effectively only biliary — renal excretion is minimal in health. This single-route dependence is why Wilson disease (defective ATP7B) causes accumulation and why cholestasis is a caution."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult dietary reference intakes for copper are commonly cited around 0.9 mg/day of elemental copper, with tolerable upper intakes in the region of 5-10 mg/day depending on the authority — US and European bodies differ on the upper figure, and those reference values were not verified against a primary regulatory document in compiling this record. The personal-stack range of 0.9-2 mg/day sits at the nutritional end and is consistent with that. Doses used to treat established deficiency are higher and belong under medical supervision. Note that the deficiency-causing zinc exposures in the systematic review started at around 50 mg/day elemental zinc.",
+    "notes": "Take it as elemental copper, not as chelate weight — roughly 30% of copper bisglycinate is copper by mass. Separate it from zinc by a few hours, since they interfere with each other in both directions, and take it with food to avoid nausea. The widely repeated '1 mg copper per 15 mg zinc' ratio is a practical heuristic that circulates in supplement guidance rather than a trial-derived figure, and it was not verified here; treat it as a starting point and confirm with labs rather than trusting the arithmetic. If you are on chronic zinc, the useful action is not a fixed ratio but a periodic serum copper, ceruloplasmin and full blood count — and interpreting the ceruloplasmin with inflammation in mind. If you are not on chronic zinc and eat a varied diet, the case for supplementing copper at all is weak."
+  },
+  "unknowns": [
+    "Whether amino acid chelates such as bisglycinate are meaningfully better absorbed than copper gluconate or sulfate in humans — comparative trials were not identified.",
+    "Why some people on long-term zinc develop deficiency and others do not, and how long is 'too long' at a given dose. The case series show a wide range of doses and durations without a clear threshold.",
+    "Which patients recover neurologically and which are left with permanent deficit; the systematic review reports incomplete neurological recovery in some cases without identifying predictors.",
+    "Whether the copper-status effect attributed to high-dose vitamin C is real in humans at ordinary supplement doses.",
+    "Observational work reports associations between thyroid status and serum copper or ceruloplasmin, but no specific study was verified in compiling this record and the direction is confounded by ceruloplasmin behaving as an acute-phase and oestrogen-responsive protein. Do not treat a copper number as a thyroid measurement.",
+    "Whether Wilson disease heterozygous carriers — who are common and usually clinically silent — have a narrower safe range for supplemental copper is not established."
+  ],
+  "safetyNotes": "THE WINDOW IS NARROW BY THE STANDARDS OF SUPPLEMENTS, THOUGH NOT AS NARROW AS THE ELEMENT'S REPUTATION SUGGESTS: adult requirement is around 0.9 mg/day and the upper intake around 5-10 mg/day, so the margin is roughly six- to tenfold rather than the hundredfold-plus you get with many vitamins, and copper's redox chemistry means the failure mode at the top end is oxidative and hepatic rather than merely wasteful. Against that, absorption downregulates as intake rises and the liver dumps the excess into bile, so a person with intact ATP7B has real protection — the danger concentrates in those who do not: Wilson disease is an absolute contraindication and deserves to be excluded, not assumed away, before anyone takes copper deliberately. The reason to take it is narrow and specific. If you are on chronic zinc at 25 mg/day or more, you are running a documented risk of a deficiency whose blood picture recovers but whose spinal cord damage may not, and a small amount of copper is cheap insurance. If you are not on chronic zinc, there is no trial evidence that supplementing does anything for you, and the sensible dose is zero. Either way, measure rather than infer: serum copper, ceruloplasmin and a full blood count, with the ceruloplasmin read against any inflammation present.",
+  "references": [
+    {
+      "title": "Zinc-Induced Hematologic Toxicities: A Systematic Review of Descriptive Studies (Biological Trace Element Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42087025/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Effects of tetrathiomolybdate on copper metabolism in healthy volunteers and in patients with Wilson disease (Journal of Hepatology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38081365/",
+      "type": "rct"
+    },
+    {
+      "title": "Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review (Pharmaceuticals)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33801406/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Copper deficiency myelopathy (human swayback) (Mayo Clinic Proceedings)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17036563/",
+      "type": "review"
+    },
+    {
+      "title": "Discovering the hidden link: hematological disorders caused by copper deficiency (International Journal of Hematology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40653562/",
+      "type": "review"
+    },
+    {
+      "title": "Clinical practice guidelines in Wilson disease (Annals of Translational Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31179302/",
+      "type": "review"
+    },
+    {
+      "title": "Copper deficiency myelopathy induced by excessive zinc supplementation (Practical Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40866286/",
+      "type": "case_report"
+    },
+    {
+      "title": "Cupric Glycinate — PubChem Compound Summary (CID 3032611)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3032611",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "mineral",
+    "trace-element",
+    "copper",
+    "zinc-antagonism",
+    "metallothionein",
+    "ceruloplasmin",
+    "ferroxidase",
+    "iron-metabolism",
+    "anaemia-not-responding-to-iron",
+    "myelopathy",
+    "possibly-irreversible",
+    "wilson-disease",
+    "narrow-window",
+    "hepatotoxicity",
+    "cuproenzyme"
+  ],
+  "lastVerified": "2026-08-12"
+}

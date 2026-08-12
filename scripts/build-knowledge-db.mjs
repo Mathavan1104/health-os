@@ -49,6 +49,22 @@ function validate(record, schema, file) {
   if (levelEnum && record.evidence?.level && !levelEnum.includes(record.evidence.level)) {
     errors.push(`evidence.level "${record.evidence.level}" not in ${JSON.stringify(levelEnum)}`);
   }
+  /* `identifiers` is the one block that must never be hand-typed — it is
+     either a real PubChem response or an honest "unavailable". Checking the
+     provenance string is what keeps that promise enforceable rather than
+     aspirational: a plausible-looking CID typed from memory is exactly as
+     wrong as a fabricated citation, and looks exactly as normal. */
+  if (record.identifiers) {
+    const ids = record.identifiers;
+    const sourcePattern = schema.properties?.identifiers?.oneOf?.[0]?.properties?.source?.pattern;
+    if (ids.unavailable) {
+      if (!ids.reason) errors.push('identifiers.unavailable is set but no reason given — the reason IS the content of that branch');
+    } else if (!ids.pubchemCID) {
+      errors.push('identifiers has neither a pubchemCID nor an { unavailable, reason } flag');
+    } else if (sourcePattern && !new RegExp(sourcePattern).test(ids.source || '')) {
+      errors.push(`identifiers.source "${ids.source ?? '(missing)'}" must start with "PubChem PUG REST" — that string is a provenance claim, not decoration`);
+    }
+  }
   if (!Array.isArray(record.references) || record.references.length < 1) {
     errors.push('references must be a non-empty array — if truly nothing was verifiable, that itself belongs in evidence.human/animal as text, not an empty refs array');
   } else {
