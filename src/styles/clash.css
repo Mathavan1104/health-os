@@ -223,11 +223,24 @@ html[data-theme=clash] .sev{
   box-shadow:inset 0 2px 0 0 rgba(255,255,255,.35), 0 2px 0 0 rgba(0,0,0,.35);
 }
 html[data-theme=clash] .sev svg{stroke:#fff}
-html[data-theme=clash] .sev.crit{background:linear-gradient(180deg,#ff6b7d 0%, #c4132a 100%)}
-html[data-theme=clash] .sev.high{background:linear-gradient(180deg,#ffa04d 0%, #d2540e 100%)}
+/* CONTRAST REWORKED. The severity badge is the most safety-critical text in
+   the app and it was the least legible. Measured against WCAG, white text on
+   the TOP of each gradient came out at roughly 2.0:1 for high (#ffa04d) and
+   1.6:1 for low (#8fd6f5) — both far under the 4.5:1 floor. The bottom of the
+   gradient passed, which is exactly why it survived a look: half the chip was
+   fine. A text-shadow makes that feel readable without making it measurably
+   readable, and "feels legible" is not the bar for the word CRITICAL.
+
+   Crit keeps white on a darkened red. High and low switch to dark ink on a
+   light fill, the way mod already did, because no orange or sky blue light
+   enough to still read as orange or blue can carry white text at 4.5:1. */
+html[data-theme=clash] .sev.crit{background:linear-gradient(180deg,#e0263c 0%, #a8091f 100%)}
+html[data-theme=clash] .sev.high{background:linear-gradient(180deg,#ffb066 0%, #e88f33 100%);color:#4a2d14;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+html[data-theme=clash] .sev.high svg{stroke:#4a2d14}
 html[data-theme=clash] .sev.mod {background:linear-gradient(180deg,#ffd166 0%, #d99406 100%);color:#4a2d14;text-shadow:0 1px 0 rgba(255,255,255,.4)}
 html[data-theme=clash] .sev.mod svg{stroke:#4a2d14}
-html[data-theme=clash] .sev.low {background:linear-gradient(180deg,#8fd6f5 0%, #2e86c1 100%)}
+html[data-theme=clash] .sev.low {background:linear-gradient(180deg,#a5dcf7 0%, #57a8dd 100%);color:#0f2f42;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+html[data-theme=clash] .sev.low svg{stroke:#0f2f42}
 
 /* The card itself keeps a coloured left edge so severity is readable even
    before the badge is. */
@@ -236,14 +249,22 @@ html[data-theme=clash] .ix.high{border-left:10px solid var(--high)}
 html[data-theme=clash] .ix.mod {border-left:10px solid var(--warn)}
 html[data-theme=clash] .ix.low {border-left:10px solid var(--info)}
 
-html[data-theme=clash] .flag.crit,
-html[data-theme=clash] .sev.crit{
+/* .sev DELIBERATELY REMOVED FROM THESE TWO RULES. They pair a large pale
+   panel with a saturated border, which is right for .flag — a full-width
+   card — and catastrophic for .sev, a small badge carrying light text. The
+   grouped selector painted CRITICAL as white-on-pale-pink at roughly 1.2:1,
+   making the single most important word in a medication-safety tool the
+   least readable thing on the card. It also silently beat the correctly
+   contrasted .sev.crit rule earlier in this same file, which is why fixing
+   that rule alone changed nothing.
+   The severity badge colours live above, at .sev.crit / .sev.high, and are
+   contrast-checked against both ends of their gradient. */
+html[data-theme=clash] .flag.crit{
   background:linear-gradient(180deg,#ffe3e6 0%,#ffc9cf 100%);
   border-color:var(--crit);
   box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 5px 0 0 #8f1c2a, 0 12px 20px -8px rgba(90,0,10,.5);
 }
-html[data-theme=clash] .flag.high,
-html[data-theme=clash] .sev.high{
+html[data-theme=clash] .flag.high{
   background:linear-gradient(180deg,#ffe9d6 0%,#ffd2ac 100%);
   border-color:var(--high);
   box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 5px 0 0 #9c3f0d, 0 12px 20px -8px rgba(90,30,0,.45);

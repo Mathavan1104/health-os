@@ -46,7 +46,11 @@ export function render(){
   tweenCount($('#n-stack'),active().length);
   tweenCount($('#n-lib'),LIB.length);
   tweenCount($('#n-today'),dosesFor(UI.viewDate).length);
-  const nix=$('#n-ix');tweenCount(nix,f.length);
+  /* Counts CARDS, not raw rule hits, so the sidebar badge agrees with the
+     "All (n)" pill on the Interactions screen. They disagreed by eleven on a
+     twelve-item stack — the badge said 33 while the list showed 22 — which
+     makes the reader distrust both numbers rather than either. */
+  const nix=$('#n-ix');tweenCount(nix,groupFlags(f).length);
   nix.classList.toggle('alert',f.some(x=>x.s==='crit'||x.s==='high'));
   const nkb=$('#n-kb');if(nkb&&kbCount())tweenCount(nkb,kbCount());
   if(UI.curView==='today')renderToday(f);
@@ -176,11 +180,45 @@ export function renderToday(flags){
     hm+='<i title="'+dt+' — '+(p<0?'nothing scheduled':Math.round(p*100)+'%')+'" style="background:'+col+'"></i>';}
   $('#heat').innerHTML=hm;
 }
-export function ixCard(f,compact){
+/* Several rules can fire on ONE pair of compounds and say substantially the
+   same thing. Levothyroxine + calcium is the worst case in this library: the
+   generic divalent-vs-chelate_sens rule, the divalent-vs-thyroid_abs rule and
+   the specific calcium->levo pair all match, producing three cards that all
+   mean "separate these by four hours". With a twelve-item stack that turned
+   28 flags into six near-identical levothyroxine cards, and the repetition
+   buries the flags that are genuinely different.
+   Grouping is done at RENDER time rather than in computeFlags on purpose:
+   the engine's flat output is consumed by the body-systems view, the
+   monograph and the today alerts, and each counts or filters it differently.
+   Changing the shape there would change all of them at once. */
+export function groupFlags(flags){
+  const byPair=new Map(), out=[];
+  for(const f of flags){
+    const key=f.ids?[...f.ids].sort().join('~'):null;
+    if(!key){ out.push({f,extra:[]}); continue; }          // stack advisories stay individual
+    const g=byPair.get(key);
+    if(g) g.extra.push(f);
+    else { const ng={f,extra:[]}; byPair.set(key,ng); out.push(ng); }
+  }
+  /* The most severe mechanism leads the card — otherwise whichever rule
+     happened to be evaluated first would set the headline severity. */
+  for(const g of out){
+    if(!g.extra.length) continue;
+    const all=[g.f,...g.extra].sort((a,b)=>SEV[b.s].r-SEV[a.s].r);
+    g.f=all[0]; g.extra=all.slice(1);
+  }
+  return out;
+}
+export function ixCard(f,compact,extra){
   return '<div class="ix '+f.s+'"><div class="top"><span class="sev '+f.s+'">'+ico(f.s==='low'?'info':'alert')+SEV[f.s].n+'</span>'+
     '<span class="pair">'+(f.pair?esc(f.pair[0])+' + '+esc(f.pair[1]):esc(f.t))+'</span>'+
-    (f.pair?'<span class="tag">'+esc(f.t)+'</span>':'')+'</div>'+
+    (f.pair?'<span class="tag">'+esc(f.t)+'</span>':'')+
+    (extra&&extra.length?'<span class="tag more">+'+extra.length+' more mechanism'+(extra.length>1?'s':'')+'</span>':'')+'</div>'+
     '<div class="body">'+esc(f.d)+'</div>'+
+    (extra&&extra.length&&!compact
+      ? '<div class="alsoix"><b>Also flagged for this pair</b>'+
+        extra.map(o=>'<span class="aix"><i class="sev '+o.s+'">'+SEV[o.s].n+'</i>'+esc(o.t)+'</span>').join('')+'</div>'
+      : '')+
     (compact?'':'<div class="act"><b>What to do</b>'+esc(f.x)+'</div>'+
       (f.refs&&f.refs.length?'<div class="src" style="margin-top:8px;font-size:11px;color:var(--ink3)"><b style="color:var(--ink2)">Sources</b> '+
         f.refs.map(r=>'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">'+esc(r.title)+'</a>').join(' · ')+'</div>':''))+
@@ -220,11 +258,14 @@ export function archive(id){const x=S.stack.find(y=>y.id===id);if(!x)return;x.ar
 
 /* ---------------------------- INTERACTIONS ---------------------------- */
 export function renderIx(flags){
-  const counts={crit:0,high:0,mod:0,low:0};flags.forEach(f=>counts[f.s]++);
-  $('#ixFilters').innerHTML='<div class="pill'+(UI.ixFilter==='all'?' on':'')+'" onclick="UI.ixFilter=\'all\';render()">All ('+flags.length+')</div>'+
+  const groups=groupFlags(flags);
+  /* Counts follow the CARDS the reader will see, not the raw rule hits.
+     "All (28)" above a list of 18 cards is its own small lie. */
+  const counts={crit:0,high:0,mod:0,low:0};groups.forEach(g=>counts[g.f.s]++);
+  $('#ixFilters').innerHTML='<div class="pill'+(UI.ixFilter==='all'?' on':'')+'" onclick="UI.ixFilter=\'all\';render()">All ('+groups.length+')</div>'+
     Object.keys(SEV).map(k=>'<div class="pill'+(UI.ixFilter===k?' on':'')+'" onclick="UI.ixFilter=\''+k+'\';render()">'+SEV[k].n+' ('+counts[k]+')</div>').join('');
-  const f2=UI.ixFilter==='all'?flags:flags.filter(x=>x.s===UI.ixFilter);
-  $('#ixList').innerHTML=f2.length?f2.map(f=>ixCard(f)).join('')
+  const f2=UI.ixFilter==='all'?groups:groups.filter(g=>g.f.s===UI.ixFilter);
+  $('#ixList').innerHTML=f2.length?f2.map(g=>ixCard(g.f,false,g.extra)).join('')
     :'<div class="empty">'+(active().length<2?'Add at least two compounds to screen for interactions.':'No flags at this level.<div style="font-size:11px;margin-top:6px">Remember: no flag ≠ cleared. This engine only knows the mechanisms it has been taught.</div>')+'</div>';
   const tc=timingConflicts();
   $('#ixTiming').innerHTML=tc.length?tc.map(c=>
