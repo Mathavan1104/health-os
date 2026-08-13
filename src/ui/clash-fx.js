@@ -35,13 +35,19 @@ let rafPending = false;
    and the sky takes a full drift cycle to populate, so the first minute of
    the app looks broken rather than calm. Seeding the delay to a fraction of
    each cloud's own duration means the sky is already full on frame one. */
+/* Vertical bands are tuned to the sky strip that clash-pass3.css opens up
+   under the topbar (topbar ~63px + 104px of .page padding, so roughly 7%
+   to 18% of a 900px viewport). Scattering them further down looks better
+   in isolation and is invisible in practice, because the card grid starts
+   immediately below. Change the padding in that file and these must move
+   with it. */
 const CLOUDS = [
-  { y: '7%',  s: 1.15, dur: 165, o: .80 },
-  { y: '15%', s: .70,  dur: 240, o: .55 },
-  { y: '23%', s: 1.35, dur: 130, o: .85 },
-  { y: '31%', s: .55,  dur: 300, o: .42 },
-  { y: '12%', s: .92,  dur: 200, o: .66 },
-  { y: '27%', s: 1.05, dur: 150, o: .74 }
+  { y: '7.5%',  s: 1.15, dur: 165, o: .82 },
+  { y: '11%',   s: .68,  dur: 240, o: .52 },
+  { y: '14.5%', s: 1.32, dur: 130, o: .86 },
+  { y: '9%',    s: .55,  dur: 300, o: .44 },
+  { y: '16.5%', s: .92,  dur: 200, o: .68 },
+  { y: '12.5%', s: 1.05, dur: 150, o: .76 }
 ];
 
 function buildWorld(){

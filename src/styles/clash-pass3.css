@@ -556,3 +556,32 @@ html[data-theme=clash] .bsStage::after{
   html[data-theme=clash] .mod:hover{transform:none}
   .clCoin,.clRing{display:none}
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   9 · LETTING THE WORLD BE SEEN
+
+   Built and screenshotted, the world layer turned out to be roughly 80%
+   invisible. Not broken — measured, and every band was present, correctly
+   sized and painting. It was simply behind the card grid, which starts
+   26px under the topbar and fills the viewport. Clouds drifted behind
+   panels, the sun sat behind the top bar, and the only part anyone ever
+   saw was the grass below the last card, which reads as blank space rather
+   than as scenery.
+
+   The instinct is to make panels translucent so the scene shows through.
+   That trades legibility for decoration, which this file's own rule 3
+   forbids, and it would put moving clouds behind body text.
+
+   So the world becomes a HEADER SKY instead of a full backdrop: one clear
+   band under the topbar where the sun and the clouds actually live, with
+   content beginning below it. A strip of sky you can see beats a whole
+   scene you cannot. The cloud bands in ui/clash-fx.js are tuned to sit
+   inside this strip — the two are a matched pair and changing one alone
+   will hide the clouds again.
+
+   Not applied on narrow screens, where vertical space is too scarce to
+   spend on scenery and the grid goes single-column anyway.
+   ══════════════════════════════════════════════════════════════════════ */
+@media (min-width:721px){
+  html[data-theme=clash] .page{padding-top:104px}
+}
