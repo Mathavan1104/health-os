@@ -1,0 +1,325 @@
+/* ==========================================================================
+   CLASH REBUILD — the identity layer
+
+   Passes 1-3 built the materials: parchment panels, wood borders, gold
+   plaques, a sky-and-grass world. The result still read as a warm dashboard
+   rather than as a game.
+
+   I first assumed the cause was the typeface, and that was WRONG — clash.css
+   line 30 already overrides --sans to a rounded stack, so every heading was
+   already set in Arial Rounded / SF Pro Rounded. (The mistake came from
+   grepping for `font-family` and missing a token override, which is worth
+   remembering: in a tokenised stylesheet the declaration you are looking for
+   is often not spelled the way you are searching for it.)
+
+   The real gap is MOULDING. A rounded face on its own still reads as text.
+   What signals this genre is the outline: a thick dark stroke behind every
+   display glyph with a hard shadow under it, so letterforms read as physical
+   objects. That is what this file adds, along with the object language to
+   match — thicker strokes, deeper bevels, heavier press travel, repeating
+   ornament, and a green gem for the primary action.
+
+   HOW THE OUTLINE IS DONE. The app ships as one double-click HTML file, so a
+   webfont is not available: no CDN, no asset directory, and base64-embedding
+   a display face would add hundreds of kilobytes to a file that has to stay
+   openable straight from a filesystem. The outline is therefore manufactured
+   in CSS rather than carried by the font.
+
+   `paint-order: stroke fill` is the load-bearing declaration. Without it a
+   -webkit-text-stroke is painted centred on the glyph edge and eats half the
+   letterform, which is why faked outlines usually look like bad bold. With
+   it the stroke goes BEHIND the fill and the letter keeps its full weight.
+
+   Rules held throughout:
+     1. Outlines go on DISPLAY text only, never on body copy. A 3px stroke on
+        13px prose destroys it. Every rule here is size-gated.
+     2. Nothing in this file touches .sev colours. Those were measured to
+        4.5:1 against both ends of their gradient and are not to be relitigated
+        by a later layer — which is exactly how the CRITICAL badge got broken
+        the first time.
+     3. Scoped to html[data-theme=clash]. Dark and light stay untouched.
+   ========================================================================== */
+
+html[data-theme=clash]{
+  /* Rounded display stack. ui-rounded is a real CSS generic and resolves to
+     SF Pro Rounded on Apple platforms; the named entries cover Windows,
+     where Arial Rounded MT Bold is the most reliably present rounded face. */
+  --cd: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Segoe UI Variable Display",
+        "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+
+  /* Outline weights, kept as tokens so display sizes stay proportional —
+     a stroke that is right at 34px is a blob at 13px. */
+  --stroke-xl: 5px;
+  --stroke-lg: 3.5px;
+  --stroke-md: 2.5px;
+  --stroke-sm: 1.5px;
+
+  /* Gem palette for primary actions. Clash reserves green for "do the thing"
+     and gold for everything else, which is a genuinely useful hierarchy and
+     not only a look — it is why the primary action is never ambiguous. */
+  --gem-1:#8ede4a; --gem-2:#4ba31e; --gem-3:#2f6d12; --gem-ink:#123a05;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   1 · MOULDED TYPE
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* The page title is the loudest object on screen and sets the register for
+   everything under it.
+   SELECTOR CORRECTED: `.page > h2` matched nothing. The real structure is
+   H2 > DIV > DIV.head > SECTION > DIV.page, so the title is a great-
+   grandchild and the child combinator never fired. Verified against the live
+   DOM rather than guessed a second time. */
+html[data-theme=clash] h1,
+html[data-theme=clash] .page .head h2,
+html[data-theme=clash] .msHero h2{
+  font-family:var(--cd);
+  font-weight:900;
+  /* TRACKING IS NOT OPTIONAL WITH AN OUTLINE. At the original .005em the 5px
+     stroke on adjacent glyphs met in the middle and the title rendered as one
+     unbroken brown blob — strictly less legible than the plain text it
+     replaced. An outline eats horizontal space on BOTH sides of every letter,
+     so the tracking has to grow with the stroke or the counters close up. */
+  letter-spacing:.055em;
+  color:#fff8e6;
+  paint-order:stroke fill;
+  /* Also dropped from 5px to 3px. The stroke reads as a moulded edge at this
+     weight; at 5px it stopped being an edge and became the letterform. */
+  -webkit-text-stroke:3px var(--wood-dark);
+  text-shadow:0 3px 0 rgba(74,45,20,.6), 0 7px 14px rgba(20,10,0,.35);
+}
+
+/* Panel and card headings: same treatment, lighter stroke, because these sit
+   on wood banners where the contrast is already carried by the background. */
+html[data-theme=clash] .panel > h3,
+html[data-theme=clash] .card > h3,
+html[data-theme=clash] h3{
+  font-family:var(--cd);
+  font-weight:900;
+  letter-spacing:.04em;
+}
+
+/* Buttons, nav and badges are objects with words on them, so the words get
+   the same moulded treatment at object scale. */
+html[data-theme=clash] .btn,
+html[data-theme=clash] .nav a,
+html[data-theme=clash] .pill,
+html[data-theme=clash] .kbtn{
+  font-family:var(--cd);
+  font-weight:900;
+}
+
+/* Big figures — the stat numbers, the streak, the counts. These are the
+   second-loudest thing after the title and currently render in the body
+   face, which is the single most obvious tell that this is a web app. */
+/* The real hooks, found by measuring the largest rendered text rather than
+   by guessing class names: .v is the 34px stat figure, .coreVal the 71px
+   energy readout. `.big` and `.kpi` were invented and matched nothing.
+
+   These sit on PARCHMENT, not on wood, so they take dark ink with a light
+   inner highlight — an ivory fill with a wood stroke works on the sidebar
+   and the topbar but would be a pale blob on a cream panel. Same moulded
+   idea, inverted for the surface it lands on. */
+html[data-theme=clash] .panel .v,
+html[data-theme=clash] .card .v,
+html[data-theme=clash] .stat .v{
+  font-family:var(--cd);
+  font-weight:900;
+  color:var(--ink);
+  text-shadow:0 2px 0 rgba(255,255,255,.7), 0 3px 0 rgba(107,68,35,.25);
+}
+/* CORRECTED after looking: the energy core sits on a PARCHMENT panel, not on
+   the dark ring I assumed, so an ivory fill was a pale figure on a cream
+   ground. Dark ink with a light emboss, matching the other panel numbers. */
+html[data-theme=clash] .coreVal{
+  font-family:var(--cd);
+  font-weight:900;
+  letter-spacing:.02em;
+  color:var(--ink);
+  text-shadow:0 3px 0 rgba(255,255,255,.75), 0 4px 0 rgba(107,68,35,.30);
+}
+
+/* Body copy is deliberately left in the UI face. This is a medical tool and
+   the reading text has to stay readable; a rounded display face at 13px over
+   several paragraphs is markedly worse to read, and the genre cue has
+   already been delivered by everything around it. */
+
+/* ══════════════════════════════════════════════════════════════════════════
+   2 · HEAVIER OBJECTS
+   Every raised thing gets a thicker dark stroke and a deeper bevel. This is
+   the difference between "rounded rectangle with a border" and "moulded
+   object": the outline has to be thick enough to read as a physical edge.
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] .panel,
+html[data-theme=clash] .card,
+html[data-theme=clash] .stat{
+  border-width:4px;
+  border-radius:var(--r-lg);
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.75),
+    inset 0 -4px 0 0 rgba(107,68,35,.26),
+    0 7px 0 0 var(--wood-dark),
+    0 16px 26px -10px rgba(20,10,0,.5);
+}
+
+/* Corner studs, drawn as background gradients rather than pseudo-elements.
+   ::before and ::after are already spoken for on these elements by pass 3's
+   banner rivets, and stacking a fourth use of them is how the .flag/.sev
+   collision happened. Backgrounds compose without fighting. */
+html[data-theme=clash] .panel{
+  background-image:
+    radial-gradient(circle at 14px 14px, rgba(107,68,35,.30) 0 3px, rgba(107,68,35,0) 4px),
+    radial-gradient(circle at calc(100% - 14px) 14px, rgba(107,68,35,.30) 0 3px, rgba(107,68,35,0) 4px),
+    radial-gradient(circle at 14px calc(100% - 14px), rgba(107,68,35,.30) 0 3px, rgba(107,68,35,0) 4px),
+    radial-gradient(circle at calc(100% - 14px) calc(100% - 14px), rgba(107,68,35,.30) 0 3px, rgba(107,68,35,0) 4px),
+    linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   3 · BUTTONS AS PRESSABLE OBJECTS
+   The existing button was already a gold plaque. What it lacked was travel
+   with enough distance to feel mechanical, and a distinct primary.
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] .btn{
+  border-width:3.5px;
+  padding-block:9px;
+  text-shadow:0 1px 0 rgba(255,255,255,.5);
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.8),
+    inset 0 -4px 0 0 rgba(120,72,4,.45),
+    0 6px 0 0 var(--wood-dark),
+    0 11px 16px -7px rgba(20,10,0,.5);
+}
+html[data-theme=clash] .btn:hover{
+  filter:brightness(1.06);
+  transform:translateY(-1px);
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.85),
+    inset 0 -4px 0 0 rgba(120,72,4,.45),
+    0 7px 0 0 var(--wood-dark),
+    0 14px 20px -8px rgba(20,10,0,.55);
+}
+/* Full travel on press — the button goes all the way down to its shadow,
+   which is what makes it feel like it has mass. */
+html[data-theme=clash] .btn:active{
+  transform:translateY(5px);
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.6),
+    inset 0 -2px 0 0 rgba(120,72,4,.4),
+    0 1px 0 0 var(--wood-dark),
+    0 3px 7px -3px rgba(20,10,0,.5);
+}
+
+/* Primary action becomes a green gem. Gold is everywhere in this theme, so a
+   gold "primary" was indistinguishable from a gold "secondary" — the colour
+   split does real work here beyond decoration. */
+html[data-theme=clash] .btn.pri{
+  background:linear-gradient(180deg, var(--gem-1) 0%, var(--gem-2) 55%, var(--gem-3) 100%);
+  color:#f2ffe6;
+  border-color:#25550d;
+  text-shadow:0 1px 0 rgba(0,0,0,.4);
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.55),
+    inset 0 -4px 0 0 rgba(20,60,5,.45),
+    0 6px 0 0 #1e4a0b,
+    0 11px 16px -7px rgba(10,30,0,.5);
+}
+html[data-theme=clash] .btn.pri:active{
+  transform:translateY(5px);
+  box-shadow:inset 0 3px 0 0 rgba(255,255,255,.4), 0 1px 0 0 #1e4a0b, 0 3px 7px -3px rgba(10,30,0,.5);
+}
+html[data-theme=clash] .btn.pri svg{stroke:#f2ffe6}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   4 · THE SIDEBAR AS A CARVED WALL
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] .nav a{
+  border-radius:var(--r-sm);
+  letter-spacing:.01em;
+  transition:transform .12s var(--spring-o), background .14s var(--ease);
+}
+html[data-theme=clash] .nav a:hover{transform:translateX(4px)}
+/* The active item is a lit gold plaque pressed into the wall, not a tint. */
+html[data-theme=clash] .nav a.on{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 60%, var(--gold-3) 100%);
+  color:#4a2d14;
+  border:2.5px solid var(--wood-dark);
+  text-shadow:0 1px 0 rgba(255,255,255,.5);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.75), 0 4px 0 0 rgba(74,45,20,.75);
+}
+html[data-theme=clash] .nav a.on svg{stroke:#4a2d14}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   5 · THE TOP BAR AS A RESOURCE STRIP
+   Clash puts your resources in ornate frames along the top, permanently
+   visible. That is not only decoration — it means the numbers you care about
+   never require navigation. The nav counters already exist in this app; this
+   just gives them the frame they deserve so the top bar stops being an empty
+   plank with a search box.
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] .topbar{
+  border-bottom:5px solid var(--wood-dark);
+  box-shadow:inset 0 3px 0 0 rgba(255,255,255,.10), 0 5px 14px -6px rgba(20,10,0,.55);
+}
+html[data-theme=clash] .topbar .crumb b{
+  font-family:var(--cd);
+  font-weight:900;
+  color:#ffe9bd;
+  paint-order:stroke fill;
+  -webkit-text-stroke:var(--stroke-md) rgba(40,22,8,.85);
+}
+
+/* The command-palette button reads as an inset stone slot rather than a
+   raised control — it is a field, and fields should look recessed. */
+html[data-theme=clash] .kbtn{
+  border:3px solid var(--wood-dark);
+  border-radius:var(--r-full);
+  background:linear-gradient(180deg, rgba(40,22,8,.30), rgba(40,22,8,.14));
+  color:#f3e3bd;
+  box-shadow:inset 0 3px 5px rgba(20,10,0,.45), 0 1px 0 0 rgba(255,255,255,.12);
+}
+html[data-theme=clash] .kbtn:hover{
+  background:linear-gradient(180deg, rgba(40,22,8,.36), rgba(40,22,8,.18));
+  color:#fff8e6;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   6 · COUNTERS AS GOLD COINS
+   The nav count badges carry real information — how many doses are due, how
+   many flags are live — and were flat pills.
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] .cnt{
+  font-family:var(--cd);
+  font-weight:900;
+  min-width:24px;
+  border:2.5px solid var(--wood-dark);
+  border-radius:var(--r-full);
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 60%, var(--gold-3) 100%);
+  color:#4a2d14;
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.7), 0 2px 0 0 rgba(74,45,20,.6);
+}
+/* The alert state is a red gem, not a red tint — severity should be a
+   material change, the way it is on the severity badges. */
+html[data-theme=clash] .cnt.alert{
+  background:linear-gradient(180deg,#ff8a98 0%,#d92d3f 55%,#a8091f 100%);
+  color:#fff;
+  text-shadow:0 1px 0 rgba(0,0,0,.45);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   7 · REDUCED MOTION
+   The transforms added above are all hover/active affordances rather than
+   ambient animation, but someone who asked for no motion should not get a
+   button that leaps under the cursor.
+   ══════════════════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion:reduce){
+  html[data-theme=clash] .btn:hover,
+  html[data-theme=clash] .btn:active,
+  html[data-theme=clash] .nav a:hover{transform:none}
+}

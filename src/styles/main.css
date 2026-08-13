@@ -13,3 +13,7 @@
 @import './clash.css';
 @import './clash-pass2.css';
 @import './clash-pass3.css';
+/* Identity layer: display type, heavier objects, gem primary. Loaded last so
+   it can raise stroke weights without fighting the earlier passes — and it
+   deliberately does NOT restate .sev colours, which are contrast-measured. */
+@import './clash-rebuild.css';
