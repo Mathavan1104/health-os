@@ -1,0 +1,223 @@
+{
+  "id": "huper",
+  "name": "Huperzine A",
+  "aliases": [
+    "huperzine A",
+    "HupA",
+    "(-)-huperzine A",
+    "selagine",
+    "Huperzia serrata extract (standardised)",
+    "Qian Ceng Ta",
+    "Chinese club moss extract"
+  ],
+  "libraryRef": "huper",
+  "identifiers": {
+    "pubchemCID": 854026,
+    "molecularFormula": "C15H18N2O",
+    "molecularWeight": "242.32",
+    "smiles": "C/C=C/1\\[C@@H]2CC3=C([C@]1(CC(=C2)C)N)C=CC(=O)N3",
+    "inchiKey": "ZRJBHWIHUMBLCN-YQEJDHNASA-N",
+    "iupacName": "(1R,9R,13E)-1-amino-13-ethylidene-11-methyl-6-azatricyclo[7.3.1.02,7]trideca-2(7),3,10-trien-5-one",
+    "source": "PubChem PUG REST (queried by the name 'Huperzine A'; the CID returned is the single defined stereoisomer (-)-huperzine A, which is the natural alkaloid from Huperzia serrata and the enantiomer that carries essentially all the cholinesterase-inhibiting activity. Supplement labels reading 'huperzine A 1% Huperzia serrata extract' are describing a standardised botanical preparation containing this molecule, not the isolated compound.)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Lycopodium alkaloid; reversible, highly selective acetylcholinesterase inhibitor — the same pharmacological class as donepezil, rivastigmine and galantamine",
+  "status": "otc",
+  "researchStatus": "THE CENTRAL FACT ABOUT HUPERZINE A IS A REGULATORY ACCIDENT, NOT A PHARMACOLOGICAL ONE. It is a purified small-molecule cholinesterase inhibitor that has been through multicentre randomised placebo-controlled trials, has an NIH-funded phase II study behind it, and is an approved drug for Alzheimer disease and vascular dementia in China. In the United States and most of Europe it is sold as a dietary supplement, on a shelf beside magnesium and vitamin D, because it can be presented as a constituent of a plant. Nothing about the molecule changes across that border. The trial evidence is real but split by geography and quality: a body of mostly Chinese trials reports benefit and is uniformly criticised for methodological weakness, while the single rigorously conducted American trial missed its primary endpoint. A Cochrane review of huperzine A for mild cognitive impairment — the indication closest to what supplement buyers actually want — found no eligible randomised placebo-controlled trials at all.",
+  "mechanism": "Huperzine A binds reversibly in the catalytic gorge of acetylcholinesterase, blocking hydrolysis of acetylcholine and raising synaptic acetylcholine concentrations. It is described as potent, highly selective for acetylcholinesterase over butyrylcholinesterase, and reversible — the Cochrane review characterises it as a linearly competitive reversible inhibitor with BOTH central and peripheral activity, and that word 'peripheral' generates most of the adverse-effect and interaction profile below. Compared with tacrine, donepezil and rivastigmine, a review from the group that developed it reports better blood-brain barrier penetration, higher oral bioavailability and a longer duration of acetylcholinesterase inhibitory action. Secondary actions have been described in preclinical work — NMDA receptor antagonism, potassium-current effects, upregulation of nerve growth factor, interference with amyloid precursor protein processing, antioxidant and anti-apoptotic effects — but these are cell and animal findings and none of them is established as clinically operative in humans. THERE IS NO ESTABLISHED THYROID MECHANISM: acetylcholinesterase inhibition does not act on the hypothalamic-pituitary-thyroid axis, on thyroid hormone synthesis, on deiodinase activity, or on thyroid hormone binding.",
+  "targets": {
+    "primary": [
+      "Acetylcholinesterase (reversible, competitive inhibition at the catalytic site — central and peripheral)"
+    ],
+    "secondary": [
+      "Butyrylcholinesterase (much weaker; the selectivity for AChE over BuChE is the pharmacological signature of this molecule)",
+      "NMDA receptor (antagonism reported in preclinical work only)",
+      "Potassium currents (preclinical)",
+      "Nerve growth factor and its receptors (upregulation, preclinical)",
+      "Amyloid precursor protein processing (preclinical)"
+    ]
+  },
+  "receptors": [
+    "NMDA receptor (antagonism; animal and cell evidence only, not demonstrated in humans)",
+    "Muscarinic and nicotinic acetylcholine receptors — indirectly, via raised synaptic acetylcholine rather than by binding them"
+  ],
+  "pathways": [
+    "Cholinergic neurotransmission (central: basal forebrain to cortex and hippocampus)",
+    "Cholinergic neurotransmission (peripheral: cardiac vagal tone, bronchial smooth muscle, gastric acid secretion, gut motility, sweat glands, bladder detrusor)",
+    "Glutamatergic signalling (NMDA, preclinical)",
+    "Neurotrophin / NGF signalling (preclinical)",
+    "Amyloid precursor protein metabolism (preclinical)"
+  ],
+  "neurotransmitters": [
+    "Acetylcholine — increased synaptic availability by blocking its degradation, which is the whole of the established mechanism",
+    "Glutamate (indirect, via reported NMDA antagonism; preclinical)"
+  ],
+  "hormones": [
+    "No established effect on any hormone. Specifically, no effect on TSH, free T4, free T3 or thyroid hormone binding has been described."
+  ],
+  "organs": [
+    "Brain (cortex, hippocampus, basal forebrain cholinergic system)",
+    "Heart (sinoatrial and atrioventricular nodes — vagally mediated slowing)",
+    "Lung and airways (bronchial smooth muscle, secretions)",
+    "Stomach and gut (acid secretion, motility)",
+    "Bladder",
+    "Skeletal neuromuscular junction"
+  ],
+  "biomarkers": [
+    "Resting heart rate — the single most useful home measurement on this compound, because bradycardia is the dose-limiting peripheral effect and it is silent until it causes dizziness or syncope",
+    "Blood pressure, including sitting-to-standing, since syncope is the documented downstream event in the class",
+    "ECG where there is pre-existing conduction disease, sick sinus syndrome, or a bradycardic drug already on board",
+    "TSH, free T4, free T3 — NOT because huperzine A is expected to change them, but because in this profile a new symptom needs to be attributable to something, and having a recent baseline is what lets you exclude the thyroid dose as the cause",
+    "Symptom tracking of nausea, sweating, hypersalivation, cramps, diarrhoea and vivid dreams, which together form the cholinergic-excess signature",
+    "There is no routine clinical assay of red-cell or plasma cholinesterase activity in this setting, so the degree of enzyme inhibition a given dose produces is not measurable by the person taking it"
+  ],
+  "diseases": [
+    "Alzheimer disease (approved indication in China; investigational elsewhere)",
+    "Vascular dementia",
+    "Mild cognitive impairment (no eligible randomised placebo-controlled trials identified by Cochrane)",
+    "Myasthenia gravis (a cholinergic indication historically explored in China)",
+    "Organophosphate poisoning (huperzine A has been studied as a pretreatment/protective agent — relevant here only as proof of how real the cholinesterase inhibition is)",
+    "Asthma and COPD (relative contraindication)",
+    "Peptic ulcer disease and GORD (relative contraindication)",
+    "Bradyarrhythmia, sick sinus syndrome, AV block (relative contraindication)",
+    "Seizure disorders (caution)"
+  ],
+  "effects": {
+    "expected": [
+      "In Alzheimer disease, modest improvement in cognitive scores in the pooled Chinese trial literature: the 2013 PLoS One systematic review of 20 RCTs and 1823 participants found significant benefit on MMSE at 8, 12 and 16 weeks and on activities of daily living at 6, 12 and 16 weeks, and the 2008 Cochrane review of 6 trials and 454 patients found MMSE weighted mean difference 2.81 (95% CI 1.87 to 3.76) and ADAS-Cog 2.51 (95% CI 1.74 to 3.28) at 12 weeks. BOTH REVIEWS THEN SAY THE SAME THING ABOUT THEIR OWN RESULT — that the underlying trials are methodologically poor and the finding should be treated with caution.",
+      "In the one large well-conducted Western trial, no benefit at the dose most supplement users take: 200 µg twice daily did not change ADAS-Cog at 16 weeks in 210 randomised patients, and the paper is classified as Class III evidence that this dose has no demonstrable cognitive effect. A secondary analysis at 400 µg twice daily showed a 2.27-point ADAS-Cog improvement at 11 weeks (p = 0.001) that had weakened to non-significance by week 16 (p = 0.07), with no significant change in global impression, daily living or neuropsychiatric measures.",
+      "In healthy adults without cognitive impairment, no adequately powered controlled trial establishing a memory or focus benefit was identified in this session's searches. The whole trial base is in dementia and age-related memory complaint, and extrapolating it to a healthy nootropic user is an assumption, not a finding.",
+      "Subjective effects reported by users — sharper recall, more vivid or lucid dreaming — are consistent with raised cholinergic tone but are anecdotal and untested."
+    ],
+    "sideEffects": [
+      "CHOLINERGIC EXCESS IS THE OVERDOSE SIGNATURE AND IT IS RECOGNISABLE: nausea, vomiting, hypersalivation, sweating, abdominal cramping, diarrhoea, muscle twitching or cramps, blurred vision, bradycardia, hypotension and dizziness. Vivid or disturbing dreams and insomnia are the commonly reported central version. If several of these appear together after a dose increase, the explanation is almost always too much drug rather than a coincidence.",
+      "Bradycardia and syncope — the class effect with the hardest outcome data behind it. In a population cohort of 19,803 older adults with dementia taking prescription cholinesterase inhibitors versus 61,499 controls, hospital visits for syncope ran at 31.5 versus 18.6 per 1000 person-years (adjusted HR 1.76, 95% CI 1.57-1.98), bradycardia HR 1.69, permanent pacemaker insertion HR 1.49 and hip fracture HR 1.18. That study is of donepezil, rivastigmine and galantamine, not huperzine A — but huperzine A is the same mechanism with peripheral activity, so the burden of proof sits on anyone claiming it is exempt.",
+      "Bronchoconstriction and increased airway secretions in people with asthma or COPD, by the same muscarinic logic that makes cholinergic agents a problem in reactive airways.",
+      "Increased gastric acid secretion, relevant to peptic ulcer disease and to anyone on an acid-suppressing regimen — see [[ppi]].",
+      "Lowered seizure threshold is a recognised caution across the cholinesterase inhibitor class.",
+      "Urinary urgency and increased bladder contractility.",
+      "In the published trials, adverse events were consistently described as mild, with no significant excess over placebo in the 2008 Cochrane analysis and no severe adverse events reported in the 2013 review. Read that alongside the finding that most of those trials were of poor methodological quality — 'no severe adverse events reported' in trials that were not designed to capture them is weak reassurance, not strong safety data."
+    ]
+  },
+  "contraindications": [
+    "CONCURRENT PRESCRIPTION CHOLINESTERASE INHIBITOR — absolute. Donepezil, rivastigmine, galantamine, pyridostigmine and neostigmine all do the same thing to the same enzyme. Adding huperzine A to any of them is a dose increase disguised as a supplement, and the person prescribing the drug will not know it happened.",
+    "Symptomatic bradycardia, sick sinus syndrome, second- or third-degree AV block, or an unexplained history of syncope, unless a cardiologist has looked at it",
+    "Active peptic ulcer disease or significant upper gastrointestinal bleeding risk",
+    "Asthma or COPD with reactive airways, as a relative contraindication that scales with how brittle the airway is",
+    "Mechanical urinary or gastrointestinal obstruction",
+    "Seizure disorder, as a relative contraindication",
+    "Planned general anaesthesia or surgery — cholinesterase inhibition alters the response to depolarising and non-depolarising neuromuscular blockers, so this belongs on the pre-operative medication list rather than being omitted because it is a supplement",
+    "Pregnancy and breastfeeding — no adequate human data were identified"
+  ],
+  "interactions": [
+    "THYROID: NO ESTABLISHED INTERACTION, AND THAT IS THE ACCURATE ANSWER RATHER THAN A GAP IN THIS RECORD. A PubMed search for huperzine combined with thyroid returned zero records in this session. Acetylcholinesterase inhibition has no described action on the hypothalamic-pituitary-thyroid axis, on thyroid hormone synthesis or release, on deiodinase activity, or on thyroid hormone protein binding, and huperzine A does not chelate or bind levothyroxine in the way that [[iron]], [[calcium]] and [[mgcit]] do. Nothing here says separate it from [[levo]] by four hours. There is also nothing resembling the assay problem described in [[b7]] — huperzine A is not known to disturb thyroid immunoassays.",
+    "THE REAL THYROID-ADJACENT ISSUE IS ATTRIBUTION, NOT PHARMACOLOGY. Cholinergic excess produces nausea, sweating, fatigue, cramps, palpitations or a slow pulse, dizziness and disturbed sleep. Those overlap almost completely with the symptoms a person on thyroid replacement uses to judge whether their levothyroxine dose is right. The failure mode is starting huperzine A, feeling wrong, and adjusting the thyroid dose — chasing a symptom that came from a cholinesterase inhibitor. If a new symptom set appears within days of starting or increasing huperzine A, stop the huperzine A before touching [[levo]] or [[liothy]]. Note also that huperzine A slows the heart while under-replacement also slows the heart and over-replacement speeds it up, so the two can mask each other in either direction. THEORETICAL AND UNTESTED: raised cholinergic tone increases gut motility, and levothyroxine absorption depends on small-bowel transit, so a marked change in transit could in principle change how much levothyroxine is absorbed. No study has examined this and it should not be treated as an established effect — it is a reason to recheck TSH if a stable regimen becomes unstable, not a reason to expect a problem.",
+    "PRESCRIPTION CHOLINESTERASE INHIBITORS — THE ONE ABSOLUTE RULE. Donepezil, rivastigmine and galantamine are titrated slowly precisely because the cholinergic dose-response is steep at the peripheral end. Huperzine A stacked on top is additive inhibition of the same enzyme, with no label, no titration schedule and no prescriber aware of it. Pyridostigmine, used in myasthenia gravis, is the same problem. This is the interaction that turns a supplement into a clinical event.",
+    "BETA BLOCKERS AND OTHER BRADYCARDIC AGENTS. Cholinesterase inhibitors raise vagal tone at the sinoatrial and atrioventricular nodes; beta blockers remove sympathetic opposition at the same nodes. The two act on the same output from opposite directions and the effects add. Non-dihydropyridine calcium channel blockers (verapamil, diltiazem), digoxin, amiodarone and clonidine belong in the same bucket. Beta blockers are also given for palpitations in thyroid disease specifically, which is exactly the combination that could arise here. The class-level evidence for the hard outcome is the Ontario cohort above: syncope, bradycardia and pacemaker insertion all significantly increased on cholinesterase inhibitors. A published case report of apparent cardiotoxicity involving rivastigmine and beta blockers is the illustrative version of the same mechanism.",
+    "ANTICHOLINERGIC DRUGS ARE PHARMACOLOGICALLY OPPOSED and each cancels the other. Oxybutynin and tolterodine for bladder, first-generation antihistamines including diphenhydramine, tricyclic antidepressants, scopolamine, and antipsychotics with high muscarinic affinity all antagonise exactly what huperzine A is trying to produce. Worth noting that [[mirab]] is a beta-3 agonist chosen for bladder symptoms precisely to avoid antimuscarinic load, so it does not create this conflict — that is one of the reasons it is in this stack rather than an antimuscarinic.",
+    "CHOLINE DONORS ARE SUBSTRATE, HUPERZINE A IS THE BRAKE ON DEGRADATION, AND STACKING THEM IS ADDITIVE. [[agpc]] and [[citicol]] supply choline for acetylcholine synthesis; huperzine A stops the acetylcholine already made from being broken down. Combining them is the most common nootropic stack this compound appears in and it is also the most common way people produce cholinergic headache, nausea and irritability without recognising the cause. If both are being taken, change one at a time. [[bacopa]] is sometimes described as having cholinesterase-inhibiting activity of its own and belongs in the same consideration, though its effect is far weaker and less well characterised.",
+    "MEMANTINE is not a contraindication — [[memant]] is an NMDA antagonist and is deliberately combined with cholinesterase inhibitors in Alzheimer disease. The wrinkle worth knowing is that huperzine A itself has reported NMDA-antagonist activity in preclinical work, so the combination may be less orthogonal than it looks. That overlap has not been characterised in humans.",
+    "NEUROMUSCULAR BLOCKING AGENTS AND ANAESTHESIA. Cholinesterase inhibition prolongs the action of succinylcholine and antagonises non-depolarising blockers. This is a genuine peri-operative interaction and the reason huperzine A must be declared before surgery.",
+    "NSAIDS AND CORTICOSTEROIDS compound the gastric acid effect. Increased acid secretion from cholinergic stimulation plus mucosal injury from [[nsaid]] or [[cortic]] is a worse combination than either alone.",
+    "SUPPLEMENT ADULTERATION IS AN INTERACTION RISK IN ITS OWN RIGHT. In an analysis of 22 products listing huperzine A on the label, 73% contained at least one labelled ingredient that could not be detected and 73% contained compounds not on the label at all — among them stimulants such as 1,3- and 1,5-dimethylhexylamine, N-phenethyl dimethylamine, halostachine, higenamine and hordenine, plus [[noopept]], [[sulbut]] and vinpocetine. A cholinesterase inhibitor of unknown dose combined with undeclared sympathomimetics is a pharmacologically incoherent mixture, and the person taking it cannot know what is interacting with what."
+  ],
+  "evidence": {
+    "human": "REAL TRIALS EXIST, AND THE MOST RIGOROUS ONE IS NEGATIVE AT THE DOSE PEOPLE ACTUALLY BUY. The largest synthesis is a 2013 PLoS One systematic review and meta-analysis of 20 randomised trials in 1823 Alzheimer patients, which found significant benefit on MMSE at 8, 12 and 16 weeks, on the Hasegawa Dementia Scale and Wechsler Memory Scale at 8 and 12 weeks, and on activities of daily living at 6, 12 and 16 weeks — and which states plainly that most included trials had a high risk of bias and that the findings should be interpreted with caution. The 2008 Cochrane review of 6 trials and 454 patients reported MMSE weighted mean difference 2.81 (95% CI 1.87 to 3.76) and ADAS-Cog 2.51 (95% CI 1.74 to 3.28) at 12 weeks, and concluded that only one study was of adequate quality and size and that the evidence was therefore inadequate to make any recommendation. Against that sits the NIH-funded Alzheimer's Disease Cooperative Study phase II trial published in Neurology in 2011: 210 patients randomised to placebo, 200 µg twice daily or 400 µg twice daily for at least 16 weeks, in which the primary endpoint — ADAS-Cog change at 16 weeks on 200 µg twice daily — was not met, and which is formally classified as Class III evidence that this dose has no demonstrable cognitive effect. The 400 µg twice-daily arm showed a 2.27-point ADAS-Cog improvement at week 11 (p = 0.001) that faded to p = 0.07 by week 16, with no significant effect on any global, functional or behavioural measure. FOR THE INDICATION MOST SUPPLEMENT BUYERS HAVE IN MIND THERE IS NOTHING AT ALL: the 2012 Cochrane review of huperzine A for mild cognitive impairment searched Western and Chinese databases plus 20 hand-searched Chinese journals and identified NO eligible randomised placebo-controlled trials, so no meta-analysis was possible. No controlled trial of cognitive enhancement in healthy adults was identified in this session's searches. Human pharmacokinetic data come from small studies, including a 12-subject single-dose study of a 0.4 mg tablet. A 2020 laboratory analysis of 22 marketed huperzine A supplements found the measured content ranged from below the limit of quantification to 267.1 µg per serving, with only two products within 10% of their declared amount.",
+    "animal": "Extensive and consistently favourable, which is part of why the compound has persisted. Huperzine A improves cognitive performance across a broad range of rodent models, and preclinical work attributes to it protection against hydrogen peroxide, beta-amyloid, glutamate, ischaemic and staurosporine-induced cytotoxicity and apoptosis, mediated through reduced oxidative stress, modulation of Bcl-2, Bax, p53 and caspase-3, mitochondrial protection, upregulation of nerve growth factor and its receptors, and altered amyloid precursor protein processing. A 2022 systematic review of rodent models argues for disease-modifying activity in Alzheimer models. NONE OF THIS DISEASE-MODIFICATION STORY HAS BEEN DEMONSTRATED IN HUMANS, and the human trial that was best positioned to detect a symptomatic effect did not find one at 200 µg twice daily. Huperzine A has also been studied in animals and ex vivo human blood as a protective pretreatment against organophosphate nerve agents — which is not a use case here, but is a useful reminder of how substantial the enzyme inhibition is.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "THE LONG TAIL IS THE REASON THIS COMPOUND ACCUMULATES AND THE REASON PEOPLE CYCLE IT. In 12 healthy volunteers given a single 0.4 mg oral tablet, plasma kinetics fitted a two-compartment model with a rapid distribution half-life of about 21 minutes and a terminal (beta) half-life of about 716 minutes — roughly 12 hours. On top of that, the duration of acetylcholinesterase inhibition is reported to outlast the plasma curve and to be longer than that of tacrine, donepezil or rivastigmine, because what matters pharmacodynamically is how long the enzyme stays blocked rather than how long the drug is measurable. A ~12 hour terminal half-life means steady state is reached in roughly two to three days of once-daily dosing and that plasma concentration on day five is meaningfully higher than on day one at an unchanged dose. THAT IS THE ACTUAL PHARMACOLOGY BEHIND 'CYCLE IT': the person who felt fine on day one and nauseated and slow-pulsed on day six did not develop a sensitivity, they reached steady state. Whether scheduled cycling is the right response, and what an optimal on/off pattern would be, has never been tested in a trial — the folk advice is a reasonable inference from accumulation, not a validated protocol.",
+    "bioavailability": "Rapidly and well absorbed orally — detectable in plasma within 5 to 10 minutes of a tablet and peaking at a Cmax of about 2.59 ng/mL roughly 58 minutes after a 0.4 mg dose. Reviews describe higher oral bioavailability and better blood-brain barrier penetration than the marketed prescription cholinesterase inhibitors, which is precisely why microgram doses do anything at all.",
+    "metabolism": "Not well characterised in the human literature identified here. The reviews describe wide tissue distribution and elimination at a moderate rate with a slow, prolonged release profile after oral administration. Detailed CYP-mediated metabolism and transporter handling in humans were not established in this session's searches, which means CYP-based drug interaction predictions for huperzine A should be treated as unknown rather than as absent.",
+    "elimination": "Moderate rate, with the prolonged terminal phase described above. Route-specific human elimination data were not located in this session's searches."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials have used 200 µg and 400 µg twice daily (400 to 800 µg/day) in the American phase II study; Chinese trials in Alzheimer disease generally used doses in the region of 300 to 400 µg/day. The human pharmacokinetic study used a single 0.4 mg (400 µg) tablet. Supplement products commonly declare 50 to 200 µg per serving, which sits at or below the daily doses used in the trials — meaning the typical supplement dose is in the range where the best-conducted trial found no cognitive effect, while still being high enough to inhibit cholinesterase peripherally.",
+    "notes": "THE LABEL NUMBER IS NOT RELIABLE. In the 2020 analysis of 22 products, huperzine A content ranged from undetectable to 267.1 µg per serving and only two products were within 10% of the declared amount, so the practical dose is unknown to the person taking it. Beyond that: never take this alongside a prescription cholinesterase inhibitor; know your resting heart rate before starting and check it again after a week, because the effect that matters most is the one you cannot feel until it drops you; expect steady state rather than day-one effect, so judge tolerability at day five to seven rather than day one; introduce it separately from [[agpc]] or [[citicol]] rather than adding it to an existing choline stack, so that a cholinergic side effect can be attributed to something; and declare it before any surgery and in any emergency department, because it changes the response to neuromuscular blockers and can explain an unexplained bradycardia. The dose-limiting effects are peripheral and gastrointestinal, so taking it with food is reasonable, but that manages nausea rather than reducing the cardiac effect."
+  },
+  "unknowns": [
+    "Whether huperzine A produces any measurable cognitive benefit in healthy adults without cognitive impairment is untested — no adequately powered controlled trial in that population was identified, and the entire efficacy literature is in dementia or age-related memory complaint.",
+    "Why the pooled Chinese trials are positive and the one rigorously conducted American trial was negative at 200 µg twice daily is unresolved. Trial quality, outcome-measure differences (MMSE versus ADAS-Cog), population differences and publication bias are all candidate explanations and the reviews themselves flag methodological weakness as the leading one.",
+    "The optimal cycling schedule, or whether cycling is necessary at all, has never been studied. Accumulation to steady state over two to three days is a straightforward consequence of the terminal half-life, but no trial has compared continuous with intermittent dosing for either efficacy or tolerability.",
+    "Whether tolerance or receptor downregulation develops with continuous use is not established in humans, despite being the usual rationale offered for cycling.",
+    "Human metabolic pathways, CYP involvement and transporter handling are not well characterised in the literature located here, so drug-drug interaction predictions based on metabolism cannot currently be made in either direction.",
+    "Long-term safety beyond the duration of the published trials — most of which ran 6 to 16 weeks — is unknown, and the cohort evidence for syncope, bradycardia and pacemaker insertion in this drug class comes from prescription agents rather than from huperzine A itself.",
+    "Whether the reported NMDA antagonism, NGF upregulation and amyloid-processing effects operate at human doses is entirely open; they are preclinical findings and the human trial best able to detect a downstream benefit did not find one.",
+    "No study has examined whether cholinergically increased gut motility affects levothyroxine absorption. The mechanism is plausible enough to state as theoretical and there is no data on either side of it.",
+    "No study of huperzine A in people who have had thyroidectomy or radioiodine ablation was identified, which is unsurprising given there is no proposed thyroid mechanism, but it means the absence of interaction is inferred from mechanism rather than demonstrated."
+  ],
+  "safetyNotes": "TREAT THIS AS A DRUG THAT HAPPENS TO BE SOLD AS A SUPPLEMENT. Huperzine A is a potent, selective, reversible acetylcholinesterase inhibitor with central AND peripheral activity — pharmacologically the same category as donepezil and rivastigmine, which are prescribed with titration schedules and monitoring because of exactly that peripheral activity. Two rules carry most of the risk. First, never combine it with a prescription cholinesterase inhibitor or with pyridostigmine; that is additive inhibition of one enzyme and the prescriber will not know it is happening. Second, respect the cardiac end: the class is associated with syncope, bradycardia, pacemaker insertion and hip fracture in a large population cohort, the risk compounds with beta blockers, verapamil, diltiazem, digoxin and other bradycardic agents, and the warning sign is a slow pulse that produces no symptom until it produces a fall. The cholinergic-excess picture — nausea, sweating, hypersalivation, cramps, diarrhoea, bradycardia, vivid dreams — is the overdose signature and should be read as a dose problem rather than an idiosyncrasy, particularly around day five when steady state is reached. On the thyroid question specifically the honest answer is that there is no established interaction: no effect on TSH, on hormone synthesis or conversion, on absorption, or on thyroid immunoassays, and a PubMed search for huperzine and thyroid returned nothing. The relevant risk in a thyroid-centred profile is therefore not pharmacological but interpretive — cholinergic side effects mimic the symptoms used to judge thyroid replacement, and the mistake to avoid is adjusting [[levo]] or [[liothy]] in response to a symptom huperzine A caused. Finally, the dose on the label is frequently wrong: in the one published analysis, only 2 of 22 products were within 10% of their declared content, and three quarters contained undeclared compounds including stimulants. A cholinesterase inhibitor at an unknown dose alongside undeclared sympathomimetics is the practical hazard here, and it is a manufacturing problem rather than a pharmacological one.",
+  "references": [
+    {
+      "title": "Huperzine A for Alzheimer's disease: a systematic review and meta-analysis of randomized clinical trials (PLoS One)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24086396/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Huperzine A for Alzheimer's disease (Cochrane Database of Systematic Reviews)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18425924/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Huperzine A for mild cognitive impairment (Cochrane Database of Systematic Reviews)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23235666/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "A phase II trial of huperzine A in mild to moderate Alzheimer disease (Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21502597/",
+      "type": "rct"
+    },
+    {
+      "title": "Syncope and its consequences in patients with dementia receiving cholinesterase inhibitors: a population-based cohort study (Archives of Internal Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19433698/",
+      "type": "primary_study"
+    },
+    {
+      "title": "The scoop on brain health dietary supplement products containing huperzine A (Clinical Toxicology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31990212/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Pharmacokinetics of huperzine A following oral administration to human volunteers (European Journal of Drug Metabolism and Pharmacokinetics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18348466/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Progress in studies of huperzine A, a natural cholinesterase inhibitor from Chinese herbal medicine (Acta Pharmacologica Sinica)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16364207/",
+      "type": "review"
+    },
+    {
+      "title": "Potential cardiotoxic reaction involving rivastigmine and beta-blockers: a case report and review of the literature (Cardiovascular Toxicology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20865460/",
+      "type": "case_report"
+    },
+    {
+      "title": "Huperzine A — PubChem Compound Summary (CID 854026)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/854026",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "nootropic",
+    "cholinergic",
+    "acetylcholinesterase-inhibitor",
+    "drug-sold-as-supplement",
+    "alzheimers",
+    "donepezil-class",
+    "bradycardia-risk",
+    "syncope-risk",
+    "cholinergic-excess",
+    "accumulation",
+    "cycling",
+    "no-thyroid-interaction",
+    "symptom-attribution-error",
+    "label-accuracy-problem",
+    "adulteration",
+    "declare-before-surgery"
+  ],
+  "lastVerified": "2026-08-13"
+}

@@ -1,0 +1,229 @@
+{
+  "id": "preg",
+  "name": "Pregnenolone",
+  "aliases": [
+    "pregnenolone",
+    "P5",
+    "3beta-hydroxypregn-5-en-20-one",
+    "delta-5-pregnenolone",
+    "the mother hormone (marketing term)"
+  ],
+  "libraryRef": "preg",
+  "identifiers": {
+    "pubchemCID": 8955,
+    "molecularFormula": "C21H32O2",
+    "molecularWeight": "316.5",
+    "smiles": "CC(=O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C",
+    "inchiKey": "ORNBQBCIOKFOEO-QGVNFLHTSA-N",
+    "iupacName": "1-[(3S,8S,9S,10R,13S,14S,17S)-3-hydroxy-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-17-yl]ethanone",
+    "source": "PubChem PUG REST (free pregnenolone, the species in supplements and in every trial cited here; the sulfate ester pregnenolone sulfate discussed under mechanism is a different compound with its own CID and is not what is swallowed)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Endogenous C21 neurosteroid and the first committed product of steroidogenesis; sold OTC in the United States as a dietary supplement, and separately investigated as an adjunctive psychiatric drug",
+  "status": "otc",
+  "researchStatus": "Pregnenolone is not an approved medicine anywhere. It is an endogenous hormone precursor sold as a supplement in the US under DSHEA, and it has been studied in a genuine, if small, set of randomised placebo-controlled trials — mostly adjunctive treatment in schizophrenia, plus one 80-person trial in bipolar depression. Those trials are real and were mostly conducted by academic groups (Duke, UT Southwestern, Technion), which puts pregnenolone well above the typical supplement in evidence quality and well below an approved drug. The most honest summary of that literature is the one from the only quantitative synthesis identified: pooling four pregnenolone augmentation trials in schizophrenia, no overall effect was found. Note that the same neurosteroid pathway HAS produced approved drugs — brexanolone and zuranolone are synthetic allopregnanolone and are licensed for postpartum depression — but those are the metabolite given directly at controlled exposures, not a precursor swallowed in the hope of getting there.",
+  "mechanism": "PREGNENOLONE SITS AT THE TOP OF THE ENTIRE STEROIDOGENIC TREE, AND THAT IS THE CENTRAL FACT ABOUT SUPPLEMENTING IT. Cholesterol is converted by CYP11A1 (side-chain cleavage) in mitochondria to pregnenolone, and everything else descends from there: progesterone via 3beta-HSD, then mineralocorticoids and glucocorticoids down one branch; 17-hydroxypregnenolone to DHEA to androstenedione to testosterone and then to estradiol via aromatase down the other. Taking pregnenolone is therefore not like taking a drug with one target — it is adding substrate to the head of a branching network whose downstream enzyme activities (3beta-HSD, CYP17A1, 5alpha-reductase, aromatase) differ by sex, age, adiposity, genotype and time of day. WHERE THE EXTRA SUBSTRATE GOES IS NOT SOMETHING THE PERSON TAKING IT CONTROLS OR CAN PREDICT, and that is a mechanistic statement rather than a speculative one. It is the structural reason a precursor is less governable than a downstream hormone such as [[trt]] or [[dhea]], where at least the identity of the molecule reaching the receptor is known. Separately and genuinely, pregnenolone is a neurosteroid in its own right and acts through two metabolites in opposite directions: allopregnanolone (3alpha,5alpha-tetrahydroprogesterone) is a potent POSITIVE allosteric modulator of GABA-A receptors, and pregnenolone sulfate is a positive modulator of NMDA receptors and a negative modulator of GABA-A. So the same parent compound feeds both an inhibitory and an excitatory arm, and the net effect depends on which metabolite dominates in that person. The GABA-A arm is not theoretical: brexanolone is allopregnanolone itself and zuranolone is its oral analogue, both developed as antidepressants on exactly this mechanism.",
+  "targets": {
+    "primary": [
+      "GABA-A receptor — indirectly, as positive allosteric modulation by the metabolite allopregnanolone at the neurosteroid site",
+      "NMDA receptor — positive modulation by the metabolite pregnenolone sulfate",
+      "Substrate pool for CYP17A1, 3beta-HSD and the whole downstream steroidogenic cascade"
+    ],
+    "secondary": [
+      "Microtubule-associated protein 2 / microtubule polymerisation (a proposed direct action of pregnenolone itself)",
+      "Sigma-1 receptor (attributed mainly to sulfated neurosteroids, including DHEA-S)",
+      "Aromatase and 5alpha-reductase — not inhibited, but they determine where supplemented substrate ends up"
+    ]
+  },
+  "receptors": [
+    "GABA-A receptor (via allopregnanolone; positive allosteric)",
+    "NMDA receptor (via pregnenolone sulfate; positive allosteric)",
+    "Sigma-1 receptor",
+    "Androgen, estrogen, progesterone and glucocorticoid receptors — reached only indirectly, by conversion, and this is the uncontrolled part"
+  ],
+  "pathways": [
+    "Steroidogenesis (cholesterol to pregnenolone via CYP11A1, then all downstream branches)",
+    "Neurosteroidogenesis in brain",
+    "GABAergic inhibitory neurotransmission",
+    "Glutamatergic / NMDA receptor signalling",
+    "Hypothalamic-pituitary-adrenal axis",
+    "Hypothalamic-pituitary-gonadal axis"
+  ],
+  "neurotransmitters": [
+    "GABA (potentiated, via allopregnanolone)",
+    "Glutamate (NMDA receptor function enhanced, via pregnenolone sulfate)"
+  ],
+  "hormones": [
+    "Pregnenolone and pregnenolone sulfate",
+    "Allopregnanolone and pregnanolone",
+    "Progesterone",
+    "DHEA and DHEA-S",
+    "Testosterone and dihydrotestosterone",
+    "Estradiol",
+    "Cortisol",
+    "No established effect on TSH, free T4 or free T3"
+  ],
+  "organs": [
+    "Brain (neurosteroid synthesis and action)",
+    "Adrenal cortex",
+    "Gonads",
+    "Liver (first-pass metabolism and conjugation)",
+    "Placenta (in pregnancy)"
+  ],
+  "biomarkers": [
+    "Serum pregnenolone and pregnenolone sulfate — the trials measured these and found large increases on treatment, so they at least confirm the substrate arrived",
+    "Allopregnanolone — measured in the Marx and Brown trials and the metabolite most plausibly linked to effect",
+    "DHEA-S, total and free testosterone, estradiol — THE POINT OF CHECKING THESE IS THAT YOU CANNOT PREDICT THEM FROM THE DOSE, so measurement replaces prediction",
+    "SHBG",
+    "Morning cortisol",
+    "Lipid panel and haematocrit if androgenic conversion is substantial",
+    "TSH and free T4 — not because pregnenolone is known to move them, but because they are the control variable for the whole replacement regimen in this profile and because a change in circulating estrogens can change T4 requirement (see interactions)"
+  ],
+  "diseases": [
+    "Schizophrenia and schizoaffective disorder (adjunctive; the main trial literature)",
+    "Bipolar depression (one randomised trial)",
+    "Postpartum depression and major depressive disorder — relevant via allopregnanolone-based drugs, not via pregnenolone itself",
+    "Obsessive-compulsive disorder (one small pilot)",
+    "Congenital adrenal hyperplasia and other steroidogenic disorders — context for why precursor loading is not benign",
+    "Hormone-sensitive cancers (breast, prostate) — a contraindication rather than an indication"
+  ],
+  "effects": {
+    "expected": [
+      "A reliable, large rise in serum pregnenolone, pregnenolone sulfate and allopregnanolone — this is the best-replicated finding in the human literature and it is a pharmacokinetic result, not a clinical one",
+      "In schizophrenia, no consistent clinical benefit: pooling four augmentation trials found no overall effect, and the individual positive findings are scattered across different outcome measures",
+      "In bipolar depression, a single 80-person trial found a significant treatment-by-week interaction on clinician-rated HRSD and higher self-rated remission (61% vs 37%), but no effect on the self-report symptom scale as a continuous measure — a mixed result, not a clean positive",
+      "Possible mild sedative or anxiolytic effect by the allopregnanolone route, which is mechanistically expected but has not been isolated as an endpoint in these trials",
+      "MEMORY ENHANCEMENT IS THE CLAIM WITH THE WEAKEST HUMAN SUPPORT. The cognitive endpoints in the two Duke trials (BACS, MCCB composites) did not separate from placebo. The memory story traces to 1990s rodent work."
+    ],
+    "sideEffects": [
+      "Generally well tolerated in the trials, including at 500 mg/day for 8-12 weeks — every trial cited here reported acceptable tolerability, which is a real finding and also a short-term one",
+      "Androgenic effects from downstream conversion: acne, oily skin, scalp hair loss, facial hair in women, irritability",
+      "Estrogenic effects from aromatisation: breast tenderness, water retention, and in men gynaecomastia",
+      "Menstrual irregularity",
+      "Sedation, drowsiness or vivid dreams, consistent with GABA-A potentiation by allopregnanolone",
+      "Headache and, paradoxically in some, insomnia or agitation — plausibly the pregnenolone-sulfate/NMDA arm rather than the GABA arm",
+      "Suppression of endogenous gonadal output is a theoretical concern with any exogenous steroid load but has not been demonstrated for pregnenolone at supplement doses",
+      "No long-term safety data of any kind: the longest randomised exposure identified is 12 weeks"
+    ]
+  },
+  "contraindications": [
+    "Hormone-sensitive cancer — breast, endometrial, ovarian or prostate — present or in remission. Feeding the top of a pathway that terminates in estradiol and testosterone is the wrong move here and the conversion cannot be steered away from those endpoints.",
+    "Pregnancy and breastfeeding. Pregnenolone is central to placental steroidogenesis and exogenous loading has not been studied.",
+    "Known or suspected disorder of steroidogenesis, including congenital adrenal hyperplasia, where substrate loading has predictable consequences at the blocked step.",
+    "Concurrent hormone therapy that is being titrated — [[trt]], enclomiphene (see [[enclo]]), estrogen therapy, [[dhea]] — unless the intention is explicitly to add another uncontrolled input to the same axis.",
+    "Undiagnosed abnormal uterine bleeding.",
+    "Relative: any history of a mood destabilisation on hormonal agents, since allopregnanolone-pathway drugs have documented psychiatric effects in both directions."
+  ],
+  "interactions": [
+    "THYROID: NO ESTABLISHED DIRECT INTERACTION, AND SAYING SO PLAINLY IS THE ACCURATE ANSWER. Pregnenolone is not known to alter TSH, free T4, free T3, deiodinase activity, or the gastrointestinal absorption of levothyroxine, and searches of the thyroid literature in this session returned nothing linking pregnenolone supplementation to thyroid function. It is not iodine-containing, not a cation that binds levothyroxine in the gut, and not a hepatic enzyme inducer. On current evidence there is no reason to change [[levo]] or [[liothy]] timing around it.",
+    "THE ONE INDIRECT THYROID ROUTE THAT IS WORTH KNOWING, AND IT IS MECHANISTIC RATHER THAN DEMONSTRATED FOR THIS COMPOUND. Oral estrogen raises circulating thyroxine-binding globulin through a hepatic first-pass effect, which increases the bound fraction and lowers the free fraction of T4, and in women on thyroid hormone replacement this can increase the levothyroxine dose requirement — a well-described interaction reviewed in Thyroid. Pregnenolone is upstream of estradiol. IF a given person's downstream flux runs substantially toward aromatisation, the same TBG mechanism becomes available in principle. NO STUDY HAS MEASURED LEVOTHYROXINE REQUIREMENT OR TBG AFTER PREGNENOLONE SUPPLEMENTATION, so this is a theoretical chain, labelled as such. The practical implication is modest and specific: if TSH drifts after starting pregnenolone, this is a mechanism that exists, not a coincidence to dismiss — and it is checkable with a TSH.",
+    "[[dhea]] IS THE CLOSEST NEIGHBOUR AND THE COMPARISON IS INSTRUCTIVE. DHEA sits one branch below pregnenolone, so it has the same problem in a narrower form — fewer possible destinations, still no control over the androgen/estrogen split. Taking both stacks two uncontrolled inputs into one pathway. They have been compared head to head: an 8-week two-centre trial randomised patients to 30 mg/day pregnenolone, 200 mg/day pregnenolone, 400 mg/day DHEA or placebo, and the low-dose pregnenolone arm outperformed both DHEA and the higher pregnenolone dose on several measures.",
+    "[[trt]] AND OTHER ANDROGEN THERAPY: on exogenous testosterone the gonadal axis is already suppressed and the delivered androgen dose is being titrated to a target. Adding a precursor that may or may not convert toward androgens adds noise to a number someone is trying to read. The same logic applies to [[enclo]], where the entire point is manipulating endogenous output precisely.",
+    "BENZODIAZEPINES, Z-DRUGS, ALCOHOL AND OTHER GABA-A POSITIVE MODULATORS: allopregnanolone binds a distinct neurosteroid site on the same receptor complex and its effects are additive with those agents. Sedation, and impaired coordination or driving, are the expected consequence. See [[benzo]]. This is also the mechanism behind the boxed sedation warnings on the licensed allopregnanolone drugs, which is a useful indication of how real the effect is at sufficient exposure.",
+    "CYP3A4: pregnenolone is a steroid handled by hepatic oxidation and conjugation, and the licensed oral allopregnanolone analogue zuranolone is a CYP3A4 substrate with dose adjustment required alongside strong inhibitors. Extrapolating that specific handling to pregnenolone itself is reasonable to keep in mind but has not been characterised, and no clinically significant CYP interaction for pregnenolone has been established.",
+    "STEROID IMMUNOASSAYS: supplemented pregnenolone raises measured pregnenolone, pregnenolone sulfate, allopregnanolone and potentially downstream steroids, which can confuse an endocrine work-up ordered for another reason. This is a reporting problem rather than a physiological one and is a different failure mode from the assay interference described in [[b7]] — here the number is genuinely high, it is just being read as if it were endogenous.",
+    "ADRENAL AND CORTISOL-MODULATING SUPPLEMENTS such as [[ashwa]] act on the same axis from a different direction; combining them makes any cortisol measurement harder to attribute."
+  ],
+  "evidence": {
+    "human": "BETTER THAN MOST SUPPLEMENTS AND STILL NEGATIVE OR MIXED WHERE IT COUNTS. The largest body of controlled work is adjunctive treatment in schizophrenia. Marx and colleagues (2009, Neuropsychopharmacology) randomised 21 patients to pregnenolone titrated to 500 mg/day or placebo for 8 weeks; negative symptoms (SANS) improved more on pregnenolone (mean change 10.38 vs 2.33, p=0.048) but the cognitive primaries (BACS, MCCB composites) did not differ. The same group's larger proof-of-concept trial in Singapore (2014, Psychopharmacology) randomised 120 patients and found NO change in MCCB cognitive composite; functional capacity on the UPSA-B improved (p=0.03), a secondary-flavoured win on a three-primary design. Ritsner and colleagues (2010, J Clin Psychiatry) compared 30 mg/day pregnenolone, 200 mg/day pregnenolone, 400 mg/day DHEA and placebo in 58 patients: the 30 mg arm improved positive symptoms, extrapyramidal side effects, attention and working memory, while the 200 mg arm did not differ from placebo — a non-monotonic result from a small trial that has not been replicated. Kreinin and colleagues (2017) gave 50 mg/day to 60 recent-onset patients and reported improved visual attention (p=0.002, d=0.42). THE SYNTHESIS IS THE PART TO WEIGHT MOST: a quantitative review of hormone augmentation in schizophrenia (Heringa 2015, Schizophrenia Research, 24 studies, 1149 patients) pooled the pregnenolone trials (k=4) and found NO OVERALL EFFECT, in contrast to significant effects for estrogens and SERMs in the same analysis; it also judged the cognitive data across agents too heterogeneous to pool and saw no consistent benefit on inspection. In mood, Brown and colleagues (2014, Neuropsychopharmacology) randomised 80 adults with bipolar depression to pregnenolone titrated to 500 mg/day or placebo for 12 weeks: a significant treatment-by-week interaction on the clinician-rated HRSD (p=0.025) but not on the self-rated IDS-SR, and higher remission by IDS-SR (61% vs 37%, p=0.046) but not by HRSD. That is one trial with outcomes that disagree with each other, which is suggestive rather than established. Across all of these, serum pregnenolone and allopregnanolone rose substantially and tolerability was good. Nothing has been done in healthy adults for memory, mood or 'anti-ageing', and there is no trial of any length beyond 12 weeks. Separately, the allopregnanolone mechanism itself has strong human validation in a different form: a systematic review and meta-analysis of zuranolone versus placebo supports efficacy in postpartum depression and major depressive disorder — evidence that the GABA-A neurosteroid site is a real antidepressant target, NOT evidence that oral pregnenolone reaches it usefully.",
+    "animal": "This is where the memory claims come from and the dates matter. Rodent work from the 1990s onward showed that pregnenolone sulfate enhances learning and memory and blocks memory impairment produced by ethanol and by NMDA antagonists, and the sulfated neurosteroids were characterised as sigma-1-active in models of dizocilpine-induced learning impairment. Preclinical work also reports that pregnenolone is neuroprotective and promotes myelination and microtubule polymerisation, and that clozapine raises hippocampal pregnenolone in rodents — the observation that motivated the schizophrenia trials in the first place. All of this is a legitimate rationale for testing the compound in humans. It was tested, and the human cognitive endpoints did not follow. A 2011 review in Neuroscience lays out the preclinical case and the early clinical case together and is the best single entry point to that literature.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not well characterised for oral supplemental pregnenolone in the published human literature. What the trials do establish is that once-daily and twice-daily dosing produces sustained, markedly elevated serum pregnenolone, pregnenolone sulfate and allopregnanolone measured at week 8 or 12, so the practical duration of exposure at these doses is adequate; a specific t1/2 figure should not be quoted because no source found in this session provides one.",
+    "bioavailability": "Orally absorbed and demonstrably raises serum concentrations of pregnenolone and its metabolites — this is directly documented in the Marx and Brown trials, which measured them. Absolute oral bioavailability is not established. As a lipophilic steroid it is subject to first-pass metabolism, which is precisely the step that determines how much of an oral dose is converted before it ever reaches the circulation, and therefore part of why the downstream profile is unpredictable.",
+    "metabolism": "THE METABOLISM IS THE PHARMACOLOGY HERE, WHICH IS UNUSUAL AND IS THE WHOLE PROBLEM. Sulfation to pregnenolone sulfate (an NMDA positive modulator); 3beta-HSD conversion to progesterone and thence via 5alpha-reductase and 3alpha-HSD to allopregnanolone (a GABA-A positive modulator); CYP17A1 17alpha-hydroxylation and lyase activity toward DHEA and the androgens; aromatisation of those androgens to estrogens. The relative flux through these routes varies between individuals and is not measurable in advance.",
+    "elimination": "Hepatic conjugation with urinary and biliary excretion of the conjugates, in common with other C21 steroids. Not specifically characterised for supplemental doses."
+  },
+  "dosing": {
+    "rangesFromLiterature": "The controlled trials cluster at two very different levels. LOW: 30 mg/day (Ritsner 2010, the arm that produced the positive findings) and 50 mg/day (Kreinin 2017). HIGH: fixed escalation to 500 mg/day for 8 weeks (Marx 2009) and titration to 500 mg/day for 12 weeks (Brown 2014, bipolar depression). The 200 mg/day arm in Ritsner 2010 was the one that did nothing, sitting between two doses that did something — a genuinely odd dose-response that no trial has since resolved. The library entry's 10-50 mg/day is consistent with the lower end of the trial range; note that no trial has tested below 30 mg/day, so the bottom of that range is untested rather than validated.",
+    "notes": "IF TAKING THIS, TREAT IT AS A HORMONE AND MEASURE, BECAUSE THE DOSE DOES NOT TELL YOU THE OUTCOME. Get a baseline of DHEA-S, total and free testosterone, estradiol, SHBG and morning cortisol before starting and repeat them after 8-12 weeks; those numbers, not the milligrams on the label, are what says where the substrate went in this particular body. Keep TSH in the same panel — not because pregnenolone is known to move it, but because it is the variable everything else in this profile is titrated against and because the estrogen-TBG route described under interactions is mechanistically live. Take it in the morning if sedation appears, or in the evening if it is wanted. Do not start it in the same month as any other hormonal change, because two simultaneous uncontrolled inputs into one axis cannot be told apart afterwards. And be clear about what is being bought: the strongest human evidence for pregnenolone at any dose is that it raises neurosteroid levels, not that raising them accomplishes anything in a person without a psychiatric diagnosis."
+  },
+  "unknowns": [
+    "Where supplemented pregnenolone actually goes in a given individual — the ratio of flux toward allopregnanolone versus androgens versus estrogens — is the central unknown and is not predictable from dose, sex or any available pre-test.",
+    "Whether the GABA-A arm is engaged meaningfully by oral pregnenolone at supplement doses. Allopregnanolone rises measurably, but the licensed drugs built on that receptor site deliver the metabolite directly at controlled exposures, and no trial has compared the two routes.",
+    "The non-monotonic dose-response in the one trial that tested multiple doses (30 mg effective, 200 mg not) is unexplained and unreplicated. It may be a small-trial artefact; it may be real and reflect opposing GABAergic and NMDA-ergic metabolite arms dominating at different exposures.",
+    "There is no evidence of any kind in healthy adults. Every controlled trial identified was in a diagnosed psychiatric population on concurrent medication, so the memory and mood claims made for well people rest on no human data at all.",
+    "Long-term safety is entirely unknown — 12 weeks is the longest randomised exposure found, and the risks that would matter (hormone-sensitive tissue, axis suppression) are the slow kind that 12 weeks cannot detect.",
+    "No study has measured thyroid function, TBG or levothyroxine dose requirement in people taking pregnenolone, so the indirect estrogen-mediated route described above is unquantified in either direction.",
+    "Oral bioavailability, half-life and the extent of first-pass conversion are not established in the published human literature.",
+    "Product content is unverified: as a DSHEA supplement, label accuracy for pregnenolone has not been surveyed analytically in anything identified here."
+  ],
+  "safetyNotes": "THE RISK HERE IS NOT ACUTE TOXICITY, IT IS LOSS OF CONTROL OVER A HORMONE AXIS. Pregnenolone was well tolerated in every trial cited, including at 500 mg/day, so the ordinary safety questions have reassuring short-term answers. The real objection is structural: this is the substrate at the head of the pathway that produces progesterone, cortisol, DHEA, testosterone and estradiol, and adding to it means adding to all of them in a proportion set by enzymes you do not govern and cannot measure in advance. That makes it categorically less predictable than supplementing a downstream hormone like [[dhea]] or [[trt]], where at least you know what molecule you took. The practical consequence is that pregnenolone should not be taken blind: it needs before-and-after measurement of the downstream steroids, and it should not be started alongside any other hormonal change. It is contraindicated where a hormone-sensitive cancer is or has been present, and in pregnancy. On thyroid specifically the honest position is that there is NO established interaction with TSH, T4, T3 or levothyroxine absorption — this is one of the compounds in this library that simply does not touch the thyroid axis directly, and inventing a connection would be worse than saying so. The one caveat is indirect and clearly labelled as theoretical: oral estrogen is known to raise thyroxine-binding globulin and increase levothyroxine requirement, and pregnenolone sits upstream of estradiol, so a TSH drift after starting it has a mechanism available rather than being impossible. Keep TSH in the follow-up panel and the question answers itself. Finally, calibrate the expectation: the memory claims are rodent-derived, the human cognitive endpoints in the two best-powered trials were null, and the only quantitative synthesis of pregnenolone in schizophrenia found no overall effect.",
+  "references": [
+    {
+      "title": "Sex hormones and oxytocin augmentation strategies in schizophrenia: A quantitative review (Schizophrenia Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25914107/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "The efficacy of zuranolone versus placebo in postpartum depression and major depressive disorder: a systematic review and meta-analysis (International Journal of Clinical Pharmacy)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38489051/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Proof-of-concept trial with the neurosteroid pregnenolone targeting cognitive and negative symptoms in schizophrenia (Neuropsychopharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19339966/",
+      "type": "rct"
+    },
+    {
+      "title": "Proof-of-concept randomized controlled trial of pregnenolone in schizophrenia (Psychopharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25030803/",
+      "type": "rct"
+    },
+    {
+      "title": "A randomized, double-blind, placebo-controlled trial of pregnenolone for bipolar depression (Neuropsychopharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24917198/",
+      "type": "rct"
+    },
+    {
+      "title": "Pregnenolone and dehydroepiandrosterone as an adjunctive treatment in schizophrenia and schizoaffective disorder: an 8-week, double-blind, randomized, controlled, 2-center, parallel-group trial (The Journal of Clinical Psychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20584515/",
+      "type": "rct"
+    },
+    {
+      "title": "Adjunctive Pregnenolone Ameliorates the Cognitive Deficits in Recent-Onset Schizophrenia: An 8-Week, Randomized, Double-Blind, Placebo-Controlled Trial (Clinical Schizophrenia & Related Psychoses)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24496044/",
+      "type": "rct"
+    },
+    {
+      "title": "Pregnenolone as a novel therapeutic candidate in schizophrenia: emerging preclinical and clinical evidence (Neuroscience)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21756978/",
+      "type": "review"
+    },
+    {
+      "title": "Interaction of estrogen therapy and thyroid hormone replacement in postmenopausal women (Thyroid)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15142374/",
+      "type": "review"
+    },
+    {
+      "title": "Neurosteroids block the memory-impairing effects of ethanol in mice (Pharmacology Biochemistry and Behavior)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8848460/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Pregnenolone — PubChem Compound Summary (CID 8955)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/8955",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "neurosteroid",
+    "steroid-precursor",
+    "steroidogenesis",
+    "allopregnanolone",
+    "gaba-a-modulator",
+    "nmda-modulator",
+    "pregnenolone-sulfate",
+    "no-thyroid-interaction",
+    "uncontrolled-downstream-conversion",
+    "schizophrenia-adjunct",
+    "bipolar-depression",
+    "null-meta-analysis",
+    "animal-derived-memory-claim",
+    "hormone-measure-dont-guess",
+    "brexanolone-zuranolone-anchor"
+  ],
+  "lastVerified": "2026-08-13"
+}

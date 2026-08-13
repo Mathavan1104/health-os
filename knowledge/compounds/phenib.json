@@ -1,0 +1,223 @@
+{
+  "id": "phenib",
+  "name": "Phenibut",
+  "aliases": [
+    "β-phenyl-γ-aminobutyric acid",
+    "beta-phenyl-GABA",
+    "4-amino-3-phenylbutanoic acid",
+    "fenibut",
+    "Noofen",
+    "Anvifen",
+    "Fenibut",
+    "phenybut"
+  ],
+  "libraryRef": "phenib",
+  "identifiers": {
+    "pubchemCID": 14113,
+    "molecularFormula": "C10H13NO2",
+    "molecularWeight": "179.22",
+    "smiles": "C1=CC=C(C=C1)C(CC(=O)O)CN",
+    "inchiKey": "DAFOCGYVTAOKAJ-UHFFFAOYSA-N",
+    "iupacName": "4-amino-3-phenylbutanoic acid",
+    "source": "PubChem PUG REST (racemic phenibut, the species sold both as the post-Soviet prescription medicine and as the online supplement; the molecule has one stereocentre and the R-enantiomer carries most of the α2-δ calcium-channel binding, so enantiomer-specific pharmacology described below does not map onto this CID)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "GABA-B receptor agonist and α2-δ voltage-dependent calcium channel ligand; phenylated GABA analogue, structurally the para-unsubstituted sibling of baclofen",
+  "status": "prescription",
+  "researchStatus": "TWO COMPLETELY DIFFERENT DRUGS SHARE THIS NAME AND CONFLATING THEM IS THE CENTRAL ERROR PEOPLE MAKE. Phenibut was synthesised in Russia in the early 1960s and has been a licensed prescription anxiolytic and nootropic across post-Soviet states for more than half a century, dispensed at 0.25-2 g/day under medical supervision. In the United States, the United Kingdom and most of the EU it is not an approved medicine at all; it is legal, unscheduled and sold online as a 'nootropic' or 'dietary supplement' with no dosing supervision, no pharmacovigilance and no enforced content standard. The clinical-trial safety record belongs to the first drug and the intensive-care case series belongs to the second. A systematic review that examined both sides found adverse events in only 5.66% of 583 patients across 11 clinical trials — somnolence, at 1.89%, the commonest — while the parallel case-report literature documented intoxication and dependence at 0.5-100 g/day, up to fifty times the recommended dose. That is the same molecule producing a boring safety profile in one setting and intubation in the other, and the variable is not the chemistry, it is unsupervised self-escalation of an unregulated product.",
+  "mechanism": "Phenibut is GABA with a phenyl ring added at the β-carbon, which is what lets it cross the blood-brain barrier that GABA itself cannot. Its principal action is agonism at the GABA-B receptor, a G-protein-coupled receptor that opens inward-rectifier potassium channels and inhibits presynaptic calcium influx, producing anxiolysis, sedation, muscle relaxation and — at sufficient exposure — depression of consciousness and of respiratory drive. THIS IS THE SAME RECEPTOR BACLOFEN ACTS ON: baclofen is 4-amino-3-(4-chlorophenyl)butanoic acid, phenibut is 4-amino-3-phenylbutanoic acid, and the only structural difference is baclofen's para-chlorine. Baclofen is the licensed sibling with a real regulatory dossier, which is precisely why baclofen keeps appearing as the substitution agent in phenibut withdrawal management. A second mechanism separates phenibut from baclofen and explains its gabapentinoid flavour: the R-enantiomer binds the α2-δ subunit of voltage-dependent calcium channels — the gabapentin and pregabalin binding site — and produces gabapentin-like anti-nociceptive effects in animals. So phenibut is functionally a GABA-B agonist wearing part of a gabapentinoid's coat, which is why both drug classes turn up as adjuncts when clinicians try to substitute for it.",
+  "targets": {
+    "primary": [
+      "GABA-B receptor (agonist) — the dominant action and the source of both the anxiolysis and the dependence",
+      "α2-δ subunit of voltage-dependent calcium channels (R-phenibut; the gabapentinoid site)"
+    ],
+    "secondary": [
+      "GABA-A receptor — weak activity described at high concentrations, not the primary mechanism",
+      "Downstream dopaminergic modulation reported in the older Soviet-era literature, not independently characterised here"
+    ]
+  },
+  "receptors": [
+    "GABA-B receptor",
+    "α2-δ subunit of voltage-dependent calcium channels",
+    "GABA-A receptor (weak, high concentration)"
+  ],
+  "pathways": [
+    "GABA-B / Gi-coupled GIRK potassium channel signalling",
+    "Presynaptic calcium influx and neurotransmitter release",
+    "Voltage-dependent calcium channel trafficking via α2-δ",
+    "Neuroadaptive GABA-B receptor downregulation and desensitisation (the substrate of tolerance and withdrawal)"
+  ],
+  "neurotransmitters": [
+    "GABA (receptor agonism, not release)",
+    "Glutamate (indirect — rebound excitatory hyperactivity is the presumed driver of withdrawal seizures and psychosis)"
+  ],
+  "hormones": [
+    "No established effect on thyroid hormones, TSH, cortisol or any other axis was identified in this session's searches"
+  ],
+  "organs": [
+    "Brain",
+    "Brainstem — respiratory centres, the site that makes overdose lethal",
+    "Kidney (elimination route, not independently verified here)"
+  ],
+  "biomarkers": [
+    "THERE IS NO USEFUL BIOMARKER, AND THAT IS ITSELF A CLINICAL FACT: urine and plasma drug screening for phenibut is not widely available, so a phenibut-intoxicated or phenibut-withdrawing patient screens negative and the diagnosis rests entirely on the patient volunteering the history",
+    "Vital signs during withdrawal — heart rate, blood pressure, temperature, respiratory rate — the actual monitoring variables",
+    "Level of consciousness and airway adequacy in overdose",
+    "TSH and free T4 only insofar as a withdrawal state can be mistaken for over-replacement; phenibut itself has no documented effect on them"
+  ],
+  "diseases": [
+    "Generalised and social anxiety disorder (the licensed post-Soviet indication)",
+    "Insomnia",
+    "Alcohol withdrawal (a claimed post-Soviet indication)",
+    "Phenibut use disorder / physical dependence",
+    "Phenibut withdrawal syndrome — including delirium, hallucinations, psychosis and seizures",
+    "Acute phenibut toxicity with depressed consciousness requiring intubation"
+  ],
+  "effects": {
+    "expected": [
+      "Anxiolysis without the immediate cognitive dulling of a benzodiazepine, which is the effect people take it for and the honest reason it is popular",
+      "Sedation and improved sleep onset",
+      "Sociability and disinhibition at higher doses — the effect that drives recreational escalation",
+      "Muscle relaxation and anti-nociception",
+      "Onset is slow, commonly hours, which is a specific hazard: people redose believing the first dose failed, and stack an overdose"
+    ],
+    "sideEffects": [
+      "TOLERANCE AND PHYSICAL DEPENDENCE ARE THE PRINCIPAL ADVERSE EFFECT, NOT A RARE ONE — the shortest documented duration of use preceding a withdrawal syndrome was ONE WEEK, at 2-3 g/day",
+      "Withdrawal: anxiety, irritability and agitation, insomnia, and psychosis were the commonest reported features across 62 pooled cases",
+      "Withdrawal seizures — reported in 2 of 25 cases (8%) in one systematic review",
+      "Delirium and hallucinations",
+      "Acute toxicity: altered mental status, somnolence, psychosis and movement disorders, with 48.7% of pooled toxicity cases requiring intubation",
+      "Rebound anxiety worse than the anxiety originally being treated — the trap that converts intermittent use into daily use",
+      "At supervised prescription doses the picture is entirely different: 5.66% adverse events across 583 clinical-trial patients, most commonly somnolence"
+    ]
+  },
+  "contraindications": [
+    "Concurrent alcohol, benzodiazepines, opioids, barbiturates, GHB, sedating antihistamines or any other CNS depressant — this is the combination that kills, by additive respiratory depression",
+    "Any personal or family history suggesting a lowered seizure threshold, given that withdrawal seizures are documented",
+    "Existing substance use disorder — 63.2% of pooled cases involved concomitant substance use, most often benzodiazepines and alcohol",
+    "Driving, operating machinery, or any safety-critical task, particularly given the slow and unpredictable onset",
+    "Pregnancy and breastfeeding — no adequate human data was identified",
+    "Any situation where an upcoming hospital admission, surgery or travel would force an abrupt interruption of supply. Running out is the mechanism by which people end up in an emergency department.",
+    "NOT a contraindication but the most important negative statement: abrupt cessation after sustained use is itself contraindicated. Stopping is not the safe default here — tapering is."
+  ],
+  "interactions": [
+    "THYROID: NO ESTABLISHED INTERACTION, AND THIS IS AN HONEST FINDING RATHER THAN A GAP IN THE SEARCH. A PubMed query pairing phenibut with thyroid, TSH and levothyroxine returned exactly one record, and that record is a 2003 paper on cyclic GMP protein kinase activity in thyroxine-induced hypertrophic cardiac myocytes — a keyword collision with no phenibut content. Phenibut has no documented effect on thyroid hormone synthesis, on deiodination, on TSH, or on the absorption of [[levo]] or [[liothy]]. Nothing here should be read as a thyroid drug.",
+    "THE REAL THYROID-ADJACENT HAZARD IS DIAGNOSTIC CONFUSION, NOT PHARMACOLOGY, AND IT IS WORTH NAMING PRECISELY. Phenibut withdrawal presents as anxiety, agitation, irritability, insomnia, tremor and autonomic arousal. That is symptomatically indistinguishable from thyroid hormone over-replacement. Someone on [[levo]] or [[liothy]] who develops that picture after running out of phenibut may have their levothyroxine dose cut in response to symptoms that have nothing to do with their thyroid, or conversely may have a genuine over-replacement dismissed as withdrawal. Because phenibut does not appear on routine urine or plasma drug screens, no laboratory test will resolve the ambiguity — only disclosing the phenibut will. This is reasoning from symptom overlap, explicitly labelled as such, not a documented interaction.",
+    "SECOND PRACTICAL THYROID POINT, ALSO MECHANISTIC RATHER THAN DOCUMENTED: severe phenibut toxicity and withdrawal put people in hospital — 44% ICU admission and 24% intubation in one pooled series, with mean stays of 5.0 days for toxicity and 7.7 days for withdrawal. An intubated or vomiting patient is not taking their morning levothyroxine on an empty stomach, and replacement continuity through such an admission is something to plan for rather than discover. No study of levothyroxine absorption during phenibut use or withdrawal exists.",
+    "ALCOHOL, BENZODIAZEPINES AND OPIOIDS — THIS IS THE COMBINATION THAT CAUSES DEATHS AND IT DESERVES TO BE STATED WITHOUT HEDGING. Phenibut depresses the central nervous system through GABA-B; [[benzo]] drugs do it through GABA-A; alcohol does both; opioids do it through mu receptors acting on the same brainstem respiratory centres. These effects are additive and in places synergistic, and the endpoint of enough additive CNS depression is that breathing stops. The pooled case literature bears out how routine this stacking is: benzodiazepines and alcohol were the substances most commonly combined with phenibut, and 63.2% of cases involved concomitant substance use. Phenibut is also frequently taken specifically to self-treat alcohol withdrawal or benzodiazepine withdrawal, which places it in exactly the population where the additive risk is highest.",
+    "BACLOFEN AND GABAPENTINOIDS ARE THE SAME PHARMACOLOGY, NOT AN ALTERNATIVE TO IT. Baclofen is a GABA-B agonist differing from phenibut by a single chlorine atom, and gabapentin and pregabalin bind the α2-δ subunit that R-phenibut also binds. Taking any of these alongside phenibut is additive rather than substitutive. This matters in both directions, because these same drugs are the ones clinicians use to manage phenibut withdrawal — under supervision, as a deliberate substitution with a taper, which is a different act from adding them on top.",
+    "OTHER SEDATING AGENTS compound the same way in kind if not in degree: sedating antihistamines, antipsychotics, dexmedetomidine, barbiturates, and among the entries in this library [[melat]], [[thean]], [[ashwa]] and [[glycine]] all push in the same direction. None of these is remotely in the same risk class as alcohol or an opioid and none should be presented as such, but a person who has already normalised daily sedative use is the person least likely to notice the drift.",
+    "STIMULANTS DO NOT MAKE IT SAFER. Combining phenibut with [[caff]] or [[modaf]] can mask the subjective sedation while the respiratory depression continues underneath — the classic speedball error, where the felt level of intoxication stops tracking the physiological one. The stimulant also wears off first.",
+    "SEROTONERGIC AGENTS: no specific pharmacokinetic interaction with [[ssri]] or [[snri]] treatment was identified, but the population taking phenibut for anxiety overlaps heavily with the population already on an antidepressant for anxiety, and a prescriber who does not know about the phenibut cannot interpret either the response or a deterioration. Disclosure is the whole intervention here.",
+    "OTHER UNREGULATED NOOTROPICS: phenibut is bought from the same online suppliers as [[phenylp]], [[sulbut]] and [[noopept]] and is often taken in the same stack. It does not belong in that category of risk and should not inherit their reassurance. Product analysis found undeclared ingredients in every phenibut capsule tested, so the interaction question is not fully answerable from the label.",
+    "THE UNKNOWABLE-DOSE PROBLEM IS AN INTERACTION PROBLEM. High-performance liquid chromatography and mass spectrometry on six phenibut products from three internet suppliers found substantially less active ingredient than declared in three of them and considerably more in one, plus declared and undeclared additional ingredients in all of them. A person taking a fixed number of capsules is therefore not taking a fixed dose, which undermines every careful titration and every taper built on the label."
+  ],
+  "evidence": {
+    "human": "THE DEPENDENCE AND WITHDRAWAL EVIDENCE IS CONSISTENT ACROSS THREE INDEPENDENT SYSTEMATIC REVIEWS, BUT EVERY ONE OF THEM IS A SYSTEMATIC REVIEW OF CASE REPORTS — there is no controlled trial of phenibut withdrawal, no comparative study of any treatment for it, and no cohort study, so the strength of the conclusion comes from replication and consistency rather than from design. A 2023 Clinical Toxicology systematic review screened 515 articles and included 25, all case reports or conference abstracts: 100% male, median age 30, median daily dose before withdrawal 10 g (IQR 4.75-21.5 g, range 1-200 g). Withdrawal began as soon as two hours after the last dose; 64% showed progressive worsening within the first 24 hours of reaching healthcare; seizures occurred in 8%, intubation in 24% and ICU admission in 44%. Critically, only 3 of 25 cases (12%) were managed as outpatients and all three used a phenibut taper — every single patient managed by abrupt medication-assisted abstinence was admitted to hospital. Benzodiazepines were used in 68% of cases, baclofen in 60%, and 76% required at least two drug therapies. A 2023 Journal of Addiction Medicine systematic review pooled 62 cases from 36 studies: 80.7% male, mean age 30.9, 86.8% obtained the drug online, 63.2% used other substances concurrently; 48.7% of toxicity cases required intubation; mean hospital stay was 5.0 days for toxicity and 7.7 days for withdrawal; 69.6% of withdrawal cases needed multiple medications. THE COUNTERWEIGHT MUST BE STATED TOO OR THE RECORD IS DISHONEST: a 2020 Pharmacopsychiatry systematic review that examined both literatures found only 5.66% adverse events across 583 patients in 11 clinical trials, with somnolence at 1.89% the most common, and concluded that at therapeutic doses of 0.25-2 g/day phenibut is safe and well tolerated — while the case reports it reviewed involved 0.5-100 g/day. That review's authors are at the Latvian Institute of Organic Synthesis, the group that produces much of the favourable phenibut pharmacology; they declared no conflict of interest, and a related product-quality paper from the same group carries a declared co-author affiliation with the manufacturer of the phenibut medicine Noofen. Readers should weigh that alongside the finding rather than in place of it. The synthesis of all three: supervised gram-scale dosing looks unremarkable, self-directed escalation of an unlabelled online product does not, and the crossing point between the two is not defined anywhere in the literature.",
+    "animal": "The α2-δ mechanism is animal-derived and is the reason phenibut behaves partly like a gabapentinoid: a 2015 study in Pharmacology, Biochemistry and Behavior showed that R-phenibut binds the α2-δ subunit of voltage-dependent calcium channels and produces gabapentin-like anti-nociceptive effects, establishing that the two enantiomers do different things and that the racemate sold commercially is a mixture of two pharmacologies. Newer medicinal-chemistry work is explicitly trying to design GABA-B modulators that keep phenibut's anxiolysis without its dependence liability, which is a fair indication of how the field regards the parent compound. The GABA-B agonism itself is long-established pharmacology and is not in dispute.",
+    "level": "systematic_review"
+  },
+  "pharmacokinetics": {
+    "halfLife": "NOT VERIFIED IN THIS SESSION — specific half-life values circulate in review articles but none was independently confirmed here, and a number written from memory is exactly the kind of plausible-looking figure this knowledge base refuses to carry. What IS verified is the clinically load-bearing timing: withdrawal symptoms have begun as soon as two hours after a last dose, which means the interval between physiological effect and physiological rebound is short relative to how people space their doses. Onset in the other direction is slow, commonly hours, and the combination of slow onset with fast offset is the mechanism behind both accidental redosing overdoses and interdose withdrawal.",
+    "bioavailability": "Orally active — the phenyl ring is what carries it across the blood-brain barrier that GABA itself cannot cross. Quantitative oral bioavailability was not verified this session. Practical bioavailability is in any case unknowable for online product, since chromatographic analysis found three of six tested products contained substantially less phenibut than declared and one contained considerably more.",
+    "metabolism": "Not verified in this session. Phenibut is a simple amino acid analogue and is generally described as undergoing minimal hepatic metabolism, but no specific enzymatic pathway was confirmed here, so no cytochrome P450 interaction claim should be made in either direction from this record.",
+    "elimination": "Renal elimination is the route described in the review literature; not independently verified this session. No dose-adjustment data for renal impairment was identified."
+  },
+  "dosing": {
+    "rangesFromLiterature": "The recommended daily dose in post-Soviet clinical practice is 0.25-2 g/day, and that is the range in which the benign 5.66% adverse-event rate across 583 clinical-trial patients was observed. Case reports of dependence and intoxication involved 0.5-100 g/day — up to fifty times the top of the prescribing range. The median daily dose immediately preceding a withdrawal syndrome was 10 g/day (IQR 4.75-21.5 g, range 1-200 g). THE SINGLE MOST ALARMING NUMBER IN THE WHOLE LITERATURE IS NOT A DOSE BUT A DURATION: the shortest documented period of use before a withdrawal syndrome developed was ONE WEEK, at only 2-3 g/day. Note that this is the shortest interval actually documented in the pooled case reports, which is a floor on the published record rather than a measured tolerance onset — no study has prospectively measured how fast tolerance develops in humans, so 'within days' is a reasonable reading of the trajectory but 'one week at 2-3 g/day' is what is actually evidenced.",
+    "notes": "IF YOU ARE ALREADY TAKING THIS DAILY, THE CORRECT MOVE IS NOT TO STOP. Abrupt cessation after sustained use is the specific event that produces seizures, delirium and ICU admission, and in the pooled systematic-review data every patient managed by abrupt medication-assisted abstinence was admitted to hospital, while the only three cases managed successfully as outpatients all used a gradual phenibut taper. A published 2026 outpatient case took nine weeks to taper from approximately 2.5 g/day to zero, with baclofen and adjunctive gabapentin as supports that were themselves discontinued afterwards — nine weeks, for a dose at the low end of the reported range, is the realistic scale. There is NO standard protocol: the reviews explicitly state that treatment strategies varied widely, that no comparative studies exist, and that consultation with a toxicologist or addiction specialist is recommended. Benzodiazepines or phenobarbital with adjunctive baclofen are the most commonly used regimens for moderate to severe withdrawal, and phenobarbital may be preferred over baclofen in patients at seizure risk. Baclofen monotherapy in the outpatient setting has a documented failure mode: of two patients managed that way after initial stabilisation, one had a seizure and the other relapsed to phenibut and required hospital admission, which is why a 2024 letter in the Journal of Clinical Pharmacology was published specifically to raise concerns about baclofen's role. Two practical points that cost nothing: tell any clinician you see that you take phenibut, because it does not appear on routine drug screens and your presentation will otherwise be a diagnostic mystery; and never let supply run out unplanned, because an interrupted supply is functionally an abrupt cessation."
+  },
+  "unknowns": [
+    "How fast tolerance actually develops has never been measured prospectively in humans. The commonly repeated claim that it builds within days is directionally consistent with the case literature, but the shortest documented use-to-withdrawal interval on the published record is one week at 2-3 g/day, and this record follows the evidence rather than the stronger claim.",
+    "The dose and duration threshold at which supervised use becomes dependence is undefined. The clinical trials at 0.25-2 g/day look benign and the case reports at 0.5-100 g/day do not, but nothing in the literature locates the boundary.",
+    "No comparative study of any phenibut withdrawal treatment exists. The choice between benzodiazepines, phenobarbital, baclofen and gabapentinoids rests on accumulated case experience, and the reviews say so explicitly.",
+    "The entire withdrawal evidence base is case reports, subject to publication bias in the direction of severity — mild or self-resolving withdrawals would not be written up, so the 44% ICU figure describes published cases and not all users.",
+    "Pharmacokinetic parameters — half-life, oral bioavailability, metabolic route — were not verified in this session and are deliberately left blank rather than filled with remembered numbers.",
+    "Whether phenibut interacts with levothyroxine absorption, thyroid hormone metabolism, or the HPT axis in any way is unstudied. The absence of literature is a genuine absence, not a demonstrated absence of effect, though nothing in its mechanism suggests one should be expected.",
+    "The composition of any given online product is unknown to its purchaser: content deviated from the label in four of six analysed products and all six contained undeclared ingredients whose combination with phenibut has never been tested."
+  ],
+  "safetyNotes": "THIS IS THE MOST DANGEROUS COMPOUND IN THIS LIBRARY THAT CAN BE BOUGHT WITHOUT A PRESCRIPTION, AND THE DANGER IS NOT IN TAKING IT BUT IN STOPPING IT. Phenibut is sold beside vitamins as a nootropic and behaves like a dependence-forming GABA-B drug. Physical dependence has followed as little as one week of use at 2-3 g/day; withdrawal can begin two hours after a missed dose; it worsened progressively within the first 24 hours in 64% of published cases; and across the pooled literature it produced seizures in 8%, intubation in 24% and intensive-care admission in 44%, with psychosis and hallucinations as routine features rather than exotic ones. Anyone reading this who already takes phenibut daily should take one thing from it: DO NOT JUST STOP. Every published outpatient success used a gradual taper — one recent case needed nine weeks to come off 2.5 g/day — and every published case of abrupt medication-assisted abstinence ended up as an inpatient. Get a clinician involved before rather than after, and be aware that there is no standard protocol, so the reviews themselves recommend consulting a toxicologist or addiction specialist. The second lethal element is combination. Additive central nervous system depression with alcohol, [[benzo]] drugs and opioids acts on the same brainstem respiratory centres, and respiratory depression is the mechanism of death; benzodiazepines and alcohol are already the substances most commonly taken alongside phenibut, and phenibut is often taken to self-manage withdrawal from those very drugs, which puts the additive risk exactly where it can do most harm. Two quieter facts complete the picture: phenibut does not show up on routine urine or plasma drug screening, so a hospital cannot find it unless told, and the product itself is unlabelled in any meaningful sense, with measured content diverging from the declared content in most tested samples. On thyroid specifically, and this is a deliberate non-claim: phenibut has no established interaction with thyroid function, with TSH, or with the absorption of [[levo]] or [[liothy]]. The only thyroid-relevant risk is that a withdrawal state looks exactly like over-replacement, and a levothyroxine dose could be changed in response to symptoms a thyroid never caused.",
+  "references": [
+    {
+      "title": "A systematic review of phenibut withdrawal focusing on complications, therapeutic approaches, and single substance versus polysubstance withdrawal (Clinical Toxicology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38112312/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Clinical Presentations and Treatment of Phenibut Toxicity and Withdrawal: A Systematic Literature Review (Journal of Addiction Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37579098/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Safety and Tolerability of the Anxiolytic and Nootropic Drug Phenibut: A Systematic Review of Clinical Trials and Case Reports (Pharmacopsychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32340063/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "A Systematic Review of Phenibut Withdrawals (Cureus)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39376891/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Phenibut: Review and Pharmacologic Approaches to Treating Withdrawal (Journal of Clinical Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38339875/",
+      "type": "review"
+    },
+    {
+      "title": "Back Pedaling on Baclofen: Highlighting Concerns Surrounding Baclofen use in Phenibut Withdrawal (Journal of Clinical Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38752524/",
+      "type": "review"
+    },
+    {
+      "title": "Phenibut: A drug with one too many \"buts\" (Basic & Clinical Pharmacology & Toxicology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39197876/",
+      "type": "review"
+    },
+    {
+      "title": "Phenibut (β-Phenyl-γ-Aminobutyric Acid): an Easily Obtainable \"Dietary Supplement\" With Propensities for Physical Dependence and Addiction (Current Psychiatry Reports)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30852710/",
+      "type": "review"
+    },
+    {
+      "title": "Purchasing \"Nootropics\" Online: Identification and Quantification of Ingredients in Phenibut-Containing Products (Medicina)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39459348/",
+      "type": "primary_study"
+    },
+    {
+      "title": "R-phenibut binds to the α2-δ subunit of voltage-dependent calcium channels and exerts gabapentin-like anti-nociceptive effects (Pharmacology, Biochemistry, and Behavior)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26234470/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Outpatient Phenibut Taper Supported by Baclofen and Gabapentin (Cureus)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42395253/",
+      "type": "case_report"
+    },
+    {
+      "title": "Phenibut — PubChem Compound Summary (CID 14113)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14113",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "nootropic",
+    "gaba-b-agonist",
+    "alpha2delta",
+    "baclofen-analogue",
+    "gabapentinoid-like",
+    "physical-dependence",
+    "withdrawal-emergency",
+    "seizure-risk",
+    "do-not-stop-abruptly",
+    "taper-required",
+    "additive-cns-depression",
+    "respiratory-depression",
+    "unregulated-supplement",
+    "label-content-mismatch",
+    "invisible-on-drug-screens",
+    "no-thyroid-interaction",
+    "post-soviet-prescription-drug"
+  ],
+  "lastVerified": "2026-08-13"
+}

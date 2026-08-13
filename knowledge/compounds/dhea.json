@@ -1,0 +1,245 @@
+{
+  "id": "dhea",
+  "name": "DHEA",
+  "aliases": [
+    "dehydroepiandrosterone",
+    "prasterone",
+    "androstenolone",
+    "3beta-hydroxyandrost-5-en-17-one",
+    "DHEA-S (the sulfated circulating form)"
+  ],
+  "libraryRef": "dhea",
+  "identifiers": {
+    "pubchemCID": 5881,
+    "molecularFormula": "C19H28O2",
+    "molecularWeight": "288.4",
+    "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CC=C4[C@@]3(CC[C@@H](C4)O)C",
+    "inchiKey": "FMGSKLZLMKYGDP-USOAJAOKSA-N",
+    "iupacName": "(3S,8R,9S,10R,13S,14S)-3-hydroxy-10,13-dimethyl-1,2,3,4,7,8,9,11,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-17-one",
+    "source": "PubChem PUG REST (free dehydroepiandrosterone, the species in oral capsules; the dominant circulating form in blood is the sulfate DHEA-S, which is a different CID and is the analyte laboratories actually measure)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Endogenous C19 adrenal steroid; androgen and estrogen precursor (proandrogen), sold as a dietary supplement in the United States and prescription-only in much of the rest of the world",
+  "status": "otc",
+  "researchStatus": "THIS IS A HORMONE SOLD AS A SUPPLEMENT, AND THAT SENTENCE IS THE WHOLE RECORD IN MINIATURE. DHEA is the most abundant steroid the adrenal cortex makes, it raises testosterone measurably in controlled trials, and in the United States it sits on a shelf next to vitamin C, while in much of Europe, Canada and Australia the same molecule is a prescription medicine. The regulatory split is real; the specific statutory mechanism behind the US exemption was NOT verified against a primary regulatory document in this session, so it is described here as background rather than cited. Clinically, DHEA has one indication with a genuine physiological rationale — androgen replacement in adrenal insufficiency, where the adrenal cortex that normally makes it has failed — and even there the meta-analytic benefit is small enough that the authors of the pooled analysis concluded the evidence was insufficient to support routine use. For everything the bottle implies (anti-ageing, mood, libido, body composition in people with working adrenals) the best trial evidence is null. It is on the World Anti-Doping Agency's Prohibited List, and a review co-authored by the chair of WADA's Therapeutic Use Exemption Expert Group concluded that a TUE for DHEA is not justified even for female athletes with adrenal failure, because the health benefit is not convincing.",
+  "mechanism": "DHEA IS A SUBSTRATE, NOT AN AGONIST, AND THAT IS WHY THE DOSE ON THE LABEL DOES NOT DETERMINE THE EFFECT. It has little intrinsic activity at the androgen or estrogen receptor. What it does is enter peripheral tissues and get converted there — by 3beta-hydroxysteroid dehydrogenase, 17beta-hydroxysteroid dehydrogenase, 5alpha-reductase and aromatase — into androstenedione, testosterone, dihydrotestosterone, estrone and estradiol, which then act inside the same cells where they were made and are released only after inactivation. Labrie named this local synthesis 'intracrinology' and it is the accepted framework for how adrenal precursors produce sex-steroid effects in tissues that make no sex steroids of their own. The consequence is the practical one: the androgen-to-estrogen split from a given dose depends on which enzymes a given person's tissues express, on adiposity (adipose tissue is a major site of aromatase), on sex, on age and on baseline gonadal output — so 50 mg produces a different hormonal result in different people, and in the same person in different tissues. In circulation DHEA is rapidly sulfated to DHEA-S, a long-lived reservoir that is interconverted back to free DHEA by steroid sulfatase; DHEA-S, not DHEA, is what a laboratory measures.",
+  "targets": {
+    "primary": [
+      "Androgen receptor — reached indirectly, via local conversion to testosterone and dihydrotestosterone rather than by DHEA itself",
+      "Estrogen receptors alpha and beta — reached indirectly, via aromatisation of DHEA-derived androgens to estrone and estradiol",
+      "Tissue steroidogenic enzymes (3beta-HSD, 17beta-HSD, 5alpha-reductase, aromatase/CYP19A1) — the conversion machinery that decides what the dose becomes"
+    ],
+    "secondary": [
+      "SULT2A1 sulfotransferase and steroid sulfatase — the DHEA/DHEA-S interconversion that sets the size of the circulating reservoir",
+      "Sex hormone binding globulin — not a target as such, but the variable that decides how much of the resulting testosterone and estradiol is free",
+      "Hypothalamic-pituitary-gonadal axis — plausibly suppressed by DHEA-derived sex steroids, though not demonstrated at supplement doses"
+    ]
+  },
+  "receptors": [
+    "Androgen receptor (indirect, via converted metabolites)",
+    "Estrogen receptor alpha and beta (indirect, via aromatised metabolites)"
+  ],
+  "pathways": [
+    "Adrenal steroidogenesis (zona reticularis)",
+    "Intracrinology — peripheral tissue-local conversion of adrenal precursors to sex steroids",
+    "Aromatase (CYP19A1) pathway to estrone and estradiol",
+    "5alpha-reductase pathway to dihydrotestosterone",
+    "Steroid sulfation (SULT2A1) and desulfation (steroid sulfatase)",
+    "Hypothalamic-pituitary-adrenal axis",
+    "Hypothalamic-pituitary-gonadal axis"
+  ],
+  "neurotransmitters": [
+    "DHEA and DHEA-S are described as neurosteroids with reported modulatory effects at GABA-A and NMDA receptors — this is preclinical and no controlled human trial in this session's searches connected it to a clinical outcome, so it is flagged as theoretical"
+  ],
+  "hormones": [
+    "DHEA-S (rises substantially and durably on oral dosing — the monitoring analyte)",
+    "Testosterone (rises measurably, including in women)",
+    "Dihydrotestosterone",
+    "Estradiol and estrone (via aromatisation; the size of this conversion is the individually unpredictable part)",
+    "Sex hormone binding globulin",
+    "Cortisol and aldosterone — NOT replaced by DHEA, which is the single most dangerous misunderstanding available here"
+  ],
+  "organs": [
+    "Adrenal cortex",
+    "Liver (sulfation and conjugation)",
+    "Adipose tissue (aromatase)",
+    "Skin and pilosebaceous unit (acne, hirsutism)",
+    "Larynx / vocal folds",
+    "Breast",
+    "Prostate",
+    "Ovary",
+    "Bone"
+  ],
+  "biomarkers": [
+    "DHEA-S — the analyte to dose against, targeted to mid-normal for age and sex; if it is already normal there is no deficiency to correct, and the trials that showed anything at all enrolled people with LOW DHEA-S",
+    "Total and free testosterone — the effect that is actually reproducible in meta-analysis",
+    "Estradiol — the half of the conversion that is least predictable and matters most in men",
+    "Sex hormone binding globulin — needed to interpret the two above, and itself moved by thyroid status",
+    "PSA and haematocrit in men",
+    "Lipids, particularly HDL — an expected androgen class effect, though the Cochrane meta-analysis found no significant adverse signal beyond acne",
+    "TSH and free T4 — not because DHEA is known to disturb them, but because in this profile they are the control variables and a small unexplained drift should not be attributed to the levothyroxine dose without considering everything else that changed"
+  ],
+  "diseases": [
+    "Primary and secondary adrenal insufficiency (the one indication with a physiological rationale)",
+    "Menopausal and perimenopausal symptoms (studied; largely negative)",
+    "Age-related decline in DHEA-S ('adrenopause') — a real biochemical observation, not a demonstrated treatable condition",
+    "Hormone-sensitive cancers — breast, endometrial, ovarian, prostate (contraindication)",
+    "Polycystic ovary syndrome and other hyperandrogenic states (contraindication)",
+    "Hashimoto's thyroiditis (research context only, two small non-randomised studies)"
+  ],
+  "effects": {
+    "expected": [
+      "IN WOMEN WITH ADRENAL INSUFFICIENCY, A SMALL EFFECT THAT THE META-ANALYSTS THEMSELVES CALLED POSSIBLY TRIVIAL: pooling 10 randomised placebo-controlled trials, DHEA improved health-related quality of life with an effect size of 0.21 (95% CI 0.08 to 0.33, I² 32%), with a small benefit on depression and no significant effect on anxiety or sexual well-being. The authors concluded the evidence was insufficient to support routine use.",
+      "In peri- and postmenopausal women, no improvement in quality of life (SMD 0.16, 95% CI -0.03 to 0.34, 8 studies, 287 women, moderate-quality evidence) and a small improvement in sexual function (SMD 0.31, 95% CI 0.07 to 0.55, 5 studies, 261 women), from a Cochrane review of 28 trials in 1273 women.",
+      "IN HEALTHY OLDER ADULTS THE BEST TRIAL IS FLATLY NEGATIVE. Two years of DHEA in 87 elderly men and 57 elderly women with low DHEA-S produced no significant effect on body composition, peak oxygen consumption, muscle strength, insulin sensitivity or quality of life. The only positive signals were single-site: women on DHEA gained bone density at the ultradistal radius. The authors' conclusion was that neither DHEA nor low-dose testosterone had physiologically relevant beneficial effects.",
+      "The endocrine change is real even where the clinical change is not: in that trial DHEA-S rose by a median of 3.4 µg/mL in men and 3.8 µg/mL in women over placebo at 24 months, and a meta-analysis in elderly women found testosterone rose by a pooled 17.52 ng/dL (95% CI 6.61 to 28.43) with BMI falling 0.39 kg/m² — a body-composition change too small to notice."
+    ],
+    "sideEffects": [
+      "ANDROGENIC EFFECTS ARE THE CONFIRMED HARM: in the Cochrane meta-analysis DHEA was associated with androgenic side effects, mainly acne, at an odds ratio of 3.77 (95% CI 1.36 to 10.4, 5 studies, 376 women). No other adverse-effect association reached significance in that pooled data.",
+      "Hirsutism, oily skin and scalp hair thinning are the rest of the androgenic picture and follow from the same conversion.",
+      "VOICE DEEPENING IS THE ONE THAT MAY NOT REVERSE, AND THE EVIDENCE NEEDS STATING PRECISELY. A 2025 scoping review of androgen supplementation in cisgender women found dose-, duration- and route-dependent voice change: transdermal formulations showed minimal effect while intramuscular testosterone and anabolic steroids were associated with pitch lowering, voice instability, impaired vocal range, vocal fatigue and structural alteration, particularly in premenopausal women, and the authors described this as a 'potentially irreversible adverse effect'. That review is about androgens as a class, NOT about DHEA — the Cochrane DHEA meta-analysis did not identify voice change as a significant adverse effect. The honest position is that the risk is inherited from the class in proportion to how much testosterone a given person makes from a given DHEA dose, and that it has not been demonstrated for DHEA at 25-50 mg.",
+      "Estrogenic effects in men — breast tenderness and gynaecomastia — are the mechanistic mirror image, since DHEA-derived androgens are aromatisable. This session found no trial quantifying gynaecomastia on DHEA; the two-year trial in elderly men reported no major adverse effects in the 29 men who received it. The concern is real in mechanism and unquantified in humans, and should be labelled as such.",
+      "Suppression of endogenous production is asserted on the label and in the short library entry, and it deserves a caveat rather than an echo — see interactions."
+    ]
+  },
+  "contraindications": [
+    "HORMONE-SENSITIVE CANCER — breast, endometrial, ovarian or prostate, current or past. A compound that reliably raises testosterone and can be aromatised to estradiol has no business in that setting. Note the dissenting voice: Labrie's intracrinology review argues DHEA is 'free of the potential risk of breast and uterine cancer' because its conversion is androgen-predominant and it inhibited mammary carcinoma in rats and human breast-cancer xenografts in mice. That is a preclinical argument from the group that developed intravaginal DHEA, it is a minority position, and it does not displace the clinical rule.",
+    "Concurrent aromatase inhibitor or SERM therapy for a hormone-sensitive tumour — DHEA works directly against the point of the treatment.",
+    "Pregnancy and breastfeeding — virilisation of a female fetus is the class concern for any androgen.",
+    "Adrenal insufficiency being treated with DHEA INSTEAD OF glucocorticoid and mineralocorticoid replacement. DHEA is not a glucocorticoid and does not prevent an adrenal crisis; the Endocrine Society guideline's replacement regimen is hydrocortisone 15-25 mg/day (or cortisone acetate 20-35 mg/day) in divided doses plus once-daily fludrocortisone at a median of 0.1 mg. See [[cortic]].",
+    "Pre-existing hyperandrogenism — PCOS, unexplained hirsutism, acne under treatment — where DHEA-S is often already high and adding more is the wrong direction.",
+    "Competitive athletes in any sport under the World Anti-Doping Code. It is on the Prohibited List, and a therapeutic use exemption has been argued to be unjustifiable even for adrenal failure.",
+    "Anyone whose actual goal is 'more testosterone' and who has not first read [[trt]] and [[enclo]] — DHEA is the least controllable way to get there."
+  ],
+  "interactions": [
+    "THYROID: NO ESTABLISHED, CLINICALLY MEANINGFUL DHEA-THYROID INTERACTION EXISTS, AND THAT IS THE HONEST ANSWER. DHEA is not a chelator and there is no absorption interaction with [[levo]] of the kind [[iron]], [[calcium]] and [[ppi]] produce; no evidence was found that it alters T4-to-T3 conversion; and this session's searches identified no study of DHEA in athyreotic patients on hormone replacement at all. What exists is thin, one-directional and worth knowing about rather than acting on, and it is set out in the three notes below.",
+    "THE ONE DIRECT HUMAN SIGNAL, WITH ITS LIMITATIONS ATTACHED. A 2021 study gave 50 mg/day oral DHEA to 32 elderly men with Hashimoto's subclinical hypothyroidism and low DHEA-S; DHEA-S and testosterone rose, estradiol was unchanged, TPO and thyroglobulin antibody titres fell, and serum thyrotropin FELL, with Jostel's TSH index down and calculated thyroid secretory capacity up. A companion study from the same group added DHEA to vitamin D in 35 euthyroid women with Hashimoto's and again found slightly lower thyrotropin and lower antibody titres than vitamin D alone — see [[vitd]]. Both are small, single-centre, allocated by patient preference rather than randomised, from one research group, and unreplicated. More importantly for this profile, both mechanisms operate on a gland: autoimmune inflammation of thyroid tissue, and the secretory capacity of that tissue. After thyroidectomy and radioiodine ablation neither has a substrate, so importing those findings would be a category error. The residual practical point is cheap to act on: TSH went DOWN in both studies, and if that were real and generalised, starting DHEA on a levothyroxine dose titrated to a TSH target could nudge the number down and be misread as over-replacement. Recheck TSH six to eight weeks after starting anything hormonal. See [[liothy]].",
+    "SEX HORMONE BINDING GLOBULIN IS THE REAL THYROID LINK, AND IT RUNS THE OTHER WAY — THYROID STATUS IS AN INPUT TO DHEA'S EFFECT, NOT AN OUTPUT OF IT. A study measuring DHEA, its 7-hydroxylated metabolites, SHBG and thyroid parameters in 152 healthy adults found that free triiodothyronine was the only thyroid parameter tightly correlated with SHBG. Since SHBG sets what fraction of DHEA-derived testosterone and estradiol circulates free, thyroid replacement dose becomes a hidden variable in how much biological androgen a given DHEA dose delivers: more thyroid hormone, more SHBG, less free androgen. This is a mechanistic inference from a correlational study and is labelled as such — but it does mean that changing a levothyroxine or liothyronine dose can change what a stable DHEA dose feels like, which is exactly the sort of confound that gets blamed on the wrong bottle.",
+    "AT THE MOLECULAR LEVEL, T3 REGULATES THE ENZYME THAT SULFATES DHEA. In a thyroid hormone receptor-alpha-overexpressing hepatoma cell line, T3 raised SULT2A1 — DHEA-sulfotransferase — roughly 5-fold at protein and 9-fold at mRNA level via indirect induction of steroidogenic factor 1, and the same up-regulation was reproduced in thyroidectomised rats given T3. SULT2A1 governs the DHEA-to-DHEA-S balance, so thyroid hormone exposure plausibly shifts how much of a DHEA dose sits in the sulfated reservoir versus the free pool. The authors explicitly wrote that further study is required to establish the physiological importance of this. Cell and animal only, no human data, no dosing implication — included because it is the only mechanistic thyroid connection that survives scrutiny, and because the animal model happened to be thyroidectomised.",
+    "TESTOSTERONE THERAPY [[trt]] — additive and largely redundant. TRT delivers the endpoint that DHEA is merely a precursor for, at concentrations DHEA cannot approach; stacking them adds an uncontrolled second aromatisable substrate on top of a controlled one and makes estradiol harder to manage, not easier. If the goal is androgen replacement, DHEA is the imprecise version of a precise drug.",
+    "ENCLOMIPHENE [[enclo]] — opposite logic, same confound. Enclomiphene raises endogenous testosterone by blocking estrogen negative feedback at the pituitary so the axis works harder; DHEA supplies substrate peripherally and bypasses the axis entirely. Run together, a change in testosterone, estradiol or symptoms cannot be attributed to either, and the LH/FSH response that makes enclomiphene interpretable is no longer a clean readout.",
+    "THE 'SUPPRESSES YOUR OWN PRODUCTION' WARNING NEEDS QUALIFYING, AND THIS IS A POINT WHERE THE SHORT LIBRARY ENTRY OVERSTATES. That warning is solidly true for exogenous testosterone, where negative feedback on LH shuts down testicular output. Adrenal DHEA secretion is driven by ACTH, and DHEA is not itself a meaningful negative-feedback signal on ACTH — cortisol is — so the direct analogy does not hold, and this session found no trial demonstrating suppressed adrenal DHEA output after stopping supplementation. The more plausible suppression route is DHEA-derived testosterone and estradiol acting on the gonadal axis. Recorded as a discrepancy with the library entry and as mechanistic reasoning, not as a documented finding.",
+    "BIOTIN CAN CORRUPT EVERY LAB THIS COMPOUND IS DOSED AGAINST. DHEA-S, testosterone, estradiol and SHBG are measured by immunoassay on platforms that use streptavidin-biotin capture chemistry, the same architecture that makes high-dose biotin distort thyroid panels. Titrating a hormone against numbers produced by an interfered assay is a compounding error. See [[b7]].",
+    "GLUCOCORTICOID REPLACEMENT [[cortic]] — DHEA is an adjunct in adrenal insufficiency, never a substitute. It replaces the adrenal androgen limb only.",
+    "ANTI-DOPING: DHEA is on the World Anti-Doping Agency's Prohibited List, and a review co-authored by the chair of WADA's TUE Expert Group concluded that because there is no convincing clinical evidence for DHEA replacement in women with adrenal failure, a therapeutic use exemption is not justified for either primary or secondary adrenal failure. A tested athlete therefore cannot take it even for the indication that has a rationale.",
+    "INSULIN AND GLUCOSE: the two-year trial found no effect on insulin sensitivity, which directly contradicts the claim in Labrie's review that DHEA decreases insulin resistance. Where a mechanism-led review and a two-year RCT disagree, the RCT wins."
+  ],
+  "evidence": {
+    "human": "SUBSTANTIAL, AND MOSTLY NEGATIVE — WHICH IS UNUSUAL FOR A SUPPLEMENT AND IS THE MOST USEFUL THING ABOUT THIS RECORD. The adrenal insufficiency case, the strongest one available, rests on a 2009 systematic review and meta-analysis of 10 randomised placebo-controlled trials in women, which found a small improvement in health-related quality of life (effect size 0.21, 95% CI 0.08 to 0.33, I² 32%), a small effect on depression, no significant effect on anxiety or sexual well-being, and concluded that the evidence was insufficient to support routine use. The menopause case rests on a 2015 Cochrane review of 28 trials in 1273 women: no improvement in quality of life (SMD 0.16, 95% CI -0.03 to 0.34), a small improvement in sexual function (SMD 0.31, 95% CI 0.07 to 0.55), uncertainty about menopausal symptoms because the trials measured them incompatibly, and a clear association with androgenic side effects, mainly acne, at OR 3.77 (95% CI 1.36 to 10.4). The anti-ageing case is the one with the cleanest test and the clearest answer: a two-year double-blind placebo-controlled trial in 87 elderly men and 57 elderly women with low DHEA-S found no significant effect on body composition, VO2 peak, muscle strength, insulin sensitivity or quality of life, despite large sustained rises in DHEA-S. A separate meta-analysis in elderly women confirms the biochemistry works — testosterone up 17.52 ng/dL (95% CI 6.61 to 28.43), BMI down 0.39 kg/m² — while illustrating the gap between a measurable hormonal change and a meaningful clinical one. On thyroid specifically the human evidence is two small non-randomised studies from a single Polish centre in people with Hashimoto's thyroiditis and intact glands, plus one correlational study linking free T3 to SHBG; there is no human evidence at all in people without a thyroid.",
+    "animal": "The preclinical case for DHEA's safety in hormone-sensitive tissue comes largely from Labrie's group: DHEA prevented development of and inhibited growth of dimethylbenz(a)anthracene-induced mammary carcinoma in rats and inhibited human ZR-75-1 breast-cancer xenografts in nude mice, an effect attributed to locally made testosterone and dihydrotestosterone acting as androgens rather than estrogens. That is a mechanistic argument for androgen-dominant conversion in rodents and it does not establish safety in a human with a hormone-sensitive tumour, whose aromatase activity and tumour receptor profile are the variables that matter. Separately, thyroidectomised rats given T3 showed up-regulation of SULT2A1 and steroidogenic factor 1, matching the cell-line finding that thyroid hormone indirectly controls DHEA sulfation.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Free DHEA is short-lived in circulation and is rapidly sulfated; DHEA-S is the long-lived reservoir and the reason a once-daily oral dose produces a stable measurable change. No specific half-life figure is quoted here because no pharmacokinetic study was verified in this session — what is verified is the durability of the effect on the reservoir: DHEA-S remained elevated by a median of 3.4-3.8 µg/mL over placebo at 24 months of daily oral dosing.",
+    "bioavailability": "Oral DHEA undergoes extensive first-pass sulfation, so what reaches the circulation is largely DHEA-S rather than free DHEA. Route matters more than it does for most supplements: the Cochrane review's subgroup analysis compared oral against intravaginal administration for sexual function without finding a clear difference (test for subgroup differences P = 0.18), while the voice literature for androgens generally found transdermal delivery produced minimal vocal effect against marked effects from intramuscular dosing — a reminder that peak exposure, not just total dose, drives the androgenic adverse effects.",
+    "metabolism": "THE METABOLISM IS THE PHARMACOLOGY. Conversion happens in peripheral target tissues, not centrally: 3beta-HSD and 17beta-HSD to androstenedione and testosterone, 5alpha-reductase to dihydrotestosterone, aromatase to estrone and estradiol, with the balance set by which enzymes that person's tissues express and by adiposity. Hepatic conjugation and the SULT2A1/steroid sulfatase cycle govern the free-versus-sulfated split, and that sulfotransferase is itself under indirect thyroid hormone control in cell and rodent models.",
+    "elimination": "Hepatic conjugation with renal excretion of conjugated metabolites; no quantitative elimination data was verified in this session and none is invented here."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials and clinical use cluster at 25-50 mg/day orally, consistent with the short library entry; the study in men with Hashimoto's used 50 mg/day, and the Cochrane review pooled any dose and any route across 28 trials. The dose used in the two-year Mayo anti-ageing trial is not stated in the abstract read here and is therefore not quoted. Doses marketed for 'anti-ageing' sometimes run higher, with no trial support for the increment.",
+    "notes": "'TAKE 50 MG' IS NOT A COHERENT INSTRUCTION FOR THIS COMPOUND — DOSE AGAINST LABS OR DO NOT DOSE. Because the same milligram becomes different amounts of testosterone and estradiol in different people, the only defensible protocol is: measure DHEA-S, total and free testosterone, estradiol and SHBG before starting; take the smallest dose that moves DHEA-S into the mid-normal range for age and sex; recheck at roughly eight to twelve weeks, and recheck TSH at the same time so any drift is caught in the same blood draw rather than attributed to the levothyroxine dose. If baseline DHEA-S is already normal there is nothing to replace, and the trials that showed even small effects all enrolled people with low DHEA-S. In women, treat the first appearance of acne, hirsutism or ANY change in voice as a stop signal rather than a tolerable side effect, because the vocal change may not reverse. In men, watch estradiol, not just testosterone. Stop several days before blood tests that matter only if instructed — the assay problem here is biotin, not DHEA — but do declare it, because an unexpectedly high testosterone or DHEA-S has a benign explanation the laboratory cannot guess."
+  },
+  "unknowns": [
+    "Whether DHEA has any effect on thyroid function in a person without a thyroid gland is entirely unstudied. Every human thyroid observation available involves an intact, autoimmune-inflamed gland, and the mechanisms proposed require one.",
+    "Whether the falls in thyrotropin reported in the two Silesian studies are real, generalise beyond one centre and one non-randomised design, or would matter on a titrated replacement dose.",
+    "Whether the SHBG-thyroid relationship is large enough to change DHEA's clinical effect when a levothyroxine dose is adjusted — the underlying study is correlational, and the inference is mechanistic.",
+    "Whether the T3-driven up-regulation of SULT2A1 has any physiological consequence for DHEA handling in humans; the authors of that work said explicitly that this is unresolved.",
+    "Whether voice change occurs with DHEA specifically at 25-50 mg/day. The DHEA trials did not measure voice, and the irreversibility evidence comes from androgen supplementation generally.",
+    "Whether the small quality-of-life benefit in adrenal insufficiency is worth the androgenic risk in any individual; the meta-analysts declined to endorse routine use and the WADA TUE review went further and called the benefit unconvincing.",
+    "Long-term cancer safety in hormone-sensitive tissue is untested — no trial is large enough or long enough, and the reassuring data is rodent.",
+    "Whether exogenous DHEA suppresses endogenous adrenal DHEA output on withdrawal — asserted widely, not demonstrated in anything found here.",
+    "Label accuracy of marketed DHEA products. No analytical survey of content-versus-label was verified in this session, and for an unstandardised steroid sold as a supplement this is a material gap.",
+    "The widespread off-label use of DHEA for diminished ovarian reserve in fertility treatment was not assessed in this session and nothing here should be read as covering it.",
+    "The precise statutory basis for DHEA's US dietary-supplement status was not verified against a primary regulatory source this session."
+  ],
+  "safetyNotes": "THE DEFINING RISK IS NOT TOXICITY, IT IS UNCONTROLLED CONVERSION. DHEA has no impressive acute toxicity — a two-year randomised trial in elderly adults reported no major adverse effects — and that absence is precisely what allows a genuine steroid hormone to be taken casually for years without labs. What it reliably does is raise testosterone, and what it unpredictably does is raise estradiol, in a ratio nobody can predict from the dose. The confirmed harm signal in pooled randomised data is androgenic side effects at OR 3.77, dominated by acne; the harm that would be permanent, voice deepening, is documented for androgen supplementation as a class and described as potentially irreversible, but has not been demonstrated for DHEA at these doses — which is a reason for vigilance rather than reassurance, since the DHEA trials never measured it. Against that sits a benefit profile that is small in adrenal insufficiency, absent for quality of life in menopause, and null for body composition, strength, insulin sensitivity and wellbeing in healthy older adults over two years. On thyroid, the honest answer is the useful one: NO ESTABLISHED CLINICALLY MEANINGFUL DHEA-THYROID INTERACTION IS DOCUMENTED. There is no absorption interaction with [[levo]], no evidence of altered T4-to-T3 conversion, and no data whatsoever in people who have had thyroidectomy or radioiodine. The three real threads are a small unreplicated non-randomised signal that DHEA lowers thyrotropin and thyroid antibodies in Hashimoto's — mechanisms that need a gland — a correlational link between free T3 and SHBG that makes thyroid dose an input to DHEA's androgenic effect rather than the reverse, and a cell-and-rodent finding that T3 induces the sulfotransferase that converts DHEA to DHEA-S, whose physiological importance its own authors called unestablished. The practical consequence is small and cheap: if you start DHEA, put TSH on the same blood draw as the sex-hormone panel so that any drift is measured rather than guessed at. Finally, two hard lines. This is not a treatment for adrenal insufficiency on its own and does not prevent an adrenal crisis — the glucocorticoid and mineralocorticoid replacement in the Endocrine Society guideline does that. And it is prohibited in sport, with a therapeutic use exemption argued to be unjustifiable even in adrenal failure.",
+  "references": [
+    {
+      "title": "Dehydroepiandrosterone for women in the peri- or postmenopausal phase (Cochrane Database of Systematic Reviews)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25879093/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "A systematic review and meta-analysis of randomized placebo-controlled trials of DHEA treatment effects on quality of life in women with adrenal insufficiency (The Journal of Clinical Endocrinology and Metabolism)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19773400/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "DHEA in elderly women and DHEA or testosterone in elderly men (The New England Journal of Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17050889/",
+      "type": "rct"
+    },
+    {
+      "title": "Impact of dehydroepiandrosterone (DHEA) supplementation on testosterone concentrations and BMI in elderly women: A meta-analysis of randomized controlled trials (Complementary Therapies in Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33220453/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline (The Journal of Clinical Endocrinology and Metabolism)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26760044/",
+      "type": "clinical_guideline"
+    },
+    {
+      "title": "Doping Status of DHEA Treatment for Female Athletes with Adrenal Insufficiency (Clinical Journal of Sport Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26844622/",
+      "type": "review"
+    },
+    {
+      "title": "Voice Change as a Result of Androgen Supplementation in Cisgender Women: A Scoping Review (The Laryngoscope)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40641310/",
+      "type": "review"
+    },
+    {
+      "title": "Impact of dehydroepiandrosterone on thyroid autoimmunity and function in men with autoimmune hypothyroidism (International Journal of Clinical Pharmacy)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33245519/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Dehydroepiandrosterone potentiates the effect of vitamin D on thyroid autoimmunity in euthyroid women with autoimmune thyroiditis: A pilot study (Clinical and Experimental Pharmacology & Physiology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33007106/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Relationship of dehydroepiandrosterone and its 7-hydroxylated metabolites to thyroid parameters and sex hormone-binding globulin (SHBG) in healthy subjects (Clinical Chemistry and Laboratory Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12964818/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Indirect regulation of human dehydroepiandrosterone sulfotransferase family 1A member 2 by thyroid hormones (Endocrinology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16469813/",
+      "type": "primary_study"
+    },
+    {
+      "title": "DHEA and its transformation into androgens and estrogens in peripheral target tissues: intracrinology (Frontiers in Neuroendocrinology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11456468/",
+      "type": "review"
+    },
+    {
+      "title": "Dehydroepiandrosterone — PubChem Compound Summary (CID 5881)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5881",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "hormone",
+    "steroid",
+    "adrenal-androgen",
+    "prohormone",
+    "intracrinology",
+    "aromatisation",
+    "testosterone-precursor",
+    "estradiol-precursor",
+    "dose-against-labs",
+    "dhea-s-monitoring",
+    "androgenic-side-effects",
+    "voice-change-risk",
+    "hormone-sensitive-cancer-contraindication",
+    "wada-prohibited",
+    "adrenal-insufficiency",
+    "no-established-thyroid-interaction",
+    "shbg",
+    "sold-as-supplement-prescription-elsewhere"
+  ],
+  "lastVerified": "2026-08-13"
+}

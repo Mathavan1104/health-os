@@ -1,0 +1,260 @@
+{
+  "id": "nicot",
+  "name": "Nicotine (non-combusted)",
+  "aliases": [
+    "nicotine",
+    "(S)-nicotine",
+    "(-)-nicotine",
+    "L-nicotine",
+    "nicotine polacrilex (gum, lozenge)",
+    "transdermal nicotine (patch)",
+    "oral nicotine pouches (ONPs)",
+    "nicotine replacement therapy (NRT)",
+    "3-[(2S)-1-methylpyrrolidin-2-yl]pyridine"
+  ],
+  "libraryRef": "nicot",
+  "identifiers": {
+    "pubchemCID": 89594,
+    "molecularFormula": "C10H14N2",
+    "molecularWeight": "162.23",
+    "smiles": "CN1CCC[C@H]1C2=CN=CC=C2",
+    "inchiKey": "SNICXCGAKADSCV-JTQLQIEISA-N",
+    "iupacName": "3-[(2S)-1-methylpyrrolidin-2-yl]pyridine",
+    "source": "PubChem PUG REST ((S)-nicotine, CID 89594 — the natural levorotatory enantiomer, which is what tobacco-derived gum, patch and pouches deliver. This matters commercially: the 2025 American Heart Association policy statement notes that some brands now use SYNTHETIC nicotine, which is not necessarily the pure (S) enantiomer and whose health effects it describes as inadequately studied. The CID describes the molecule, not the product.)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Nicotinic acetylcholine receptor agonist (alkaloid); psychostimulant and the primary dependence-producing constituent of tobacco, here in non-combusted delivery forms",
+  "status": "otc",
+  "researchStatus": "Nicotine gum and patch are approved medicines with decades of trial data — but that data is almost entirely a SMOKING CESSATION literature, in which the population is smokers, the comparator is continued smoking or placebo-assisted quitting, and the outcome is abstinence. Almost none of it studies the use case in this library: a never-smoker or ex-smoker taking nicotine indefinitely for cognitive performance. The acute cognitive effect is separately well characterised in laboratory studies and is real. Oral nicotine pouches are the newest form and the least studied: the American Heart Association's 2025 policy statement states plainly that no data are available on their cardiovascular or health risks, despite their sales having risen substantially. So the honest position is that the short-term pharmacology is well understood, the cessation safety data is reassuring but off-target, and the long-term safety of daily pouch use in a non-smoker is simply unmeasured.",
+  "mechanism": "Nicotine is an agonist at nicotinic acetylcholine receptors — pentameric ligand-gated cation channels distributed across brain, autonomic ganglia, adrenal medulla, neuromuscular junction and immune cells. Two subtypes carry most of the story. The high-affinity α4β2 receptor mediates presynaptic facilitation of dopamine release in the mesolimbic pathway (reinforcement and dependence) and much of the attentional effect; it is the receptor that UPREGULATES in number under chronic exposure, which is the physical substrate of tolerance and withdrawal. The low-affinity, calcium-permeable, rapidly desensitising α7 receptor sits on cortical interneurons and also on macrophages and lymphocytes, where it constitutes the cholinergic anti-inflammatory pathway — and that immune arm is where the thyroid relevance begins. Downstream, nicotine facilitates release of dopamine, noradrenaline, acetylcholine and glutamate rather than acting on those systems directly. THE DEFINING KINETIC FEATURE IS DESENSITISATION: receptors close and stop responding within seconds to minutes of agonist exposure and recover during abstinence, so the same dose produces a large effect on a naive receptor population and a much smaller one on a saturated, upregulated one. That single fact generates both the enhancement and the addiction, and it is why the two cannot be separated by dosing strategy. Peripherally, nicotine stimulates sympathetic outflow and adrenal catecholamine release, producing the vasoconstriction, tachycardia and blood pressure rise noted in the library entry — and, in smokers, a small rise in free T4 and free T3 that is the most plausible nicotine-attributable thyroid effect.",
+  "targets": {
+    "primary": [
+      "α4β2 nicotinic acetylcholine receptor (high affinity; dependence, mesolimbic dopamine, attention; upregulated by chronic exposure)",
+      "α7 nicotinic acetylcholine receptor (low affinity, Ca2+-permeable; cortical signalling and the cholinergic anti-inflammatory pathway on immune cells)"
+    ],
+    "secondary": [
+      "α3β4 nicotinic receptors at autonomic ganglia and adrenal medulla (catecholamine release, cardiovascular and gastrointestinal effects)",
+      "α6-containing nicotinic receptors on dopaminergic terminals",
+      "CYP2A6 (substrate, not target — but the rate-limiting determinant of individual dose requirement)"
+    ]
+  },
+  "receptors": [
+    "Nicotinic acetylcholine receptor α4β2",
+    "Nicotinic acetylcholine receptor α7",
+    "Nicotinic acetylcholine receptor α3β4",
+    "Nicotinic acetylcholine receptor α6β2*"
+  ],
+  "pathways": [
+    "Mesolimbic dopamine reward pathway (ventral tegmental area to nucleus accumbens)",
+    "Locus coeruleus noradrenergic arousal",
+    "Basal forebrain cholinergic attention circuitry",
+    "Cholinergic anti-inflammatory pathway (vagal / α7 on macrophages and T cells)",
+    "Sympathetic nervous system and adrenal catecholamine release",
+    "Hypothalamic-pituitary-thyroid axis (indirectly, via sympathetically driven changes in circulating thyroid hormone in people with a functioning gland)"
+  ],
+  "neurotransmitters": [
+    "Acetylcholine (nicotine is a direct receptor agonist, not a precursor — this distinguishes it from [[agpc]] and [[citicol]], which raise choline supply and act largely through muscarinic as well as nicotinic signalling)",
+    "Dopamine (presynaptic facilitation; the reinforcement mechanism)",
+    "Noradrenaline",
+    "Glutamate",
+    "GABA (transiently facilitated then desensitised, contributing to the net excitatory shift)"
+  ],
+  "hormones": [
+    "Adrenaline and noradrenaline (adrenal medullary release)",
+    "Free T4 and free T3 — slightly RAISED in current smokers, attributed to sympathetic activation",
+    "TSH — slightly and dose-dependently LOWERED in current smokers, as feedback from the above",
+    "Cortisol (acute rise with nicotine administration)"
+  ],
+  "organs": [
+    "Brain",
+    "Heart and vasculature",
+    "Thyroid (in people who have one)",
+    "Orbit / extraocular tissue (Graves orbitopathy)",
+    "Skin and wound bed (microvascular perfusion)",
+    "Oral mucosa and gingiva (pouch and gum sites)",
+    "Placenta and fetal brain",
+    "Liver (CYP2A6 metabolism)"
+  ],
+  "biomarkers": [
+    "TSH — the control variable for the whole replacement regimen; see the interactions field for why the smoker data may not transfer to an athyreotic person",
+    "Free T4 and free T3",
+    "Resting heart rate and blood pressure — the two measurements that will actually change, and the cheapest way to see this compound acting on you",
+    "Cotinine (plasma, urine or saliva) — the standard biomarker of nicotine intake; the current plasma cut-point distinguishing smokers from non-smokers in the US general population is 3 ng/mL",
+    "TRAb / TSH receptor antibodies, if the thyroid history is Graves rather than cancer or nodular disease",
+    "Nothing routine tracks dependence — that is measured by trying to stop"
+  ],
+  "diseases": [
+    "Tobacco / nicotine use disorder",
+    "Graves' hyperthyroidism and Graves' orbitopathy (smoking is an established dose-dependent risk factor)",
+    "Autoimmune (Hashimoto's) hypothyroidism — smoking is associated with LOWER risk, which is the surprising direction",
+    "Non-toxic goitre and thyroid multinodularity (iodine-deficient populations; thiocyanate-mediated)",
+    "Ischaemic heart disease and cerebrovascular disease",
+    "Impaired wound healing and postoperative surgical site complications",
+    "Adverse fetal neurodevelopment following prenatal exposure"
+  ],
+  "effects": {
+    "expected": [
+      "ACUTE COGNITIVE ENHANCEMENT IS REAL AND MEASURED, AND IT IS SMALL. The Heishman meta-analysis of 41 double-blind, placebo-controlled laboratory studies found significant positive effects in six of nine performance domains, with effect sizes between 0.16 and 0.44 — fine motor, alerting attention (both accuracy and reaction time), orienting attention (reaction time), short-term episodic memory (accuracy) and working memory (reaction time).",
+      "READ THE WORKING MEMORY RESULT PRECISELY, BECAUSE THE LIBRARY ENTRY OVERSTATES IT SLIGHTLY. The working-memory benefit in that meta-analysis was in RESPONSE TIME, not accuracy — nicotine made people faster at working-memory tasks, not more accurate. The accuracy gain was in short-term episodic memory. 'Attention and working memory' is a fair shorthand but the mechanism is closer to faster, better-sustained processing than to a larger mental workspace.",
+      "The enhancement is not withdrawal relief, and this is the single most important design feature of the evidence: the meta-analysis included only healthy non-smokers or smokers who were non-deprived or minimally deprived (two hours or less), specifically so the effect could not be an artefact of relieving abstinence. Its authors concluded the effects 'likely represent true performance enhancement'.",
+      "Subjective arousal, appetite suppression, and a mild anxiolytic-then-stimulant sequence that varies by dose and by tolerance",
+      "Rise in resting heart rate and blood pressure with cutaneous and peripheral vasoconstriction — this is a reliable pharmacological effect, not a side effect in the incidental sense"
+    ],
+    "sideEffects": [
+      "DEPENDENCE, WHICH IS THE MAIN EVENT AND NOT A FOOTNOTE. Tolerance develops within a single day of repeated dosing via receptor desensitisation, and chronic exposure upregulates α4β2 receptor number, so abstinence leaves an upregulated, under-stimulated system. Withdrawal presents as irritability, anxiety, restlessness, low mood, increased appetite and — the cruel one — impaired concentration.",
+      "THE TRAP THE TENSION CREATES: once dependent, most of what a user experiences as 'nicotine helps me focus' is the reversal of a deficit that nicotine itself installed. The genuine above-baseline enhancement documented in the meta-analysis belongs to people who are not dependent, and using it daily is precisely what converts them into people for whom it no longer applies.",
+      "Cardiovascular: the Circulation network meta-analysis of 63 randomised trials found nicotine replacement associated with an increased risk of all cardiovascular disease events (RR 2.29, 95% CI 1.39-3.82), driven predominantly by LESS SERIOUS events — palpitations, tachycardia, arrhythmia. For major adverse cardiovascular events the point estimate was raised but not significant with a very wide interval (RR 1.95, 95% CI 0.26-4.30), and the paper's overall conclusion was that cessation therapies do not appear to raise the risk of serious cardiovascular events.",
+      "Impaired wound healing. A propensity-matched multicentre analysis of 227,098 breast surgery patients found documented non-tobacco nicotine dependence associated with higher rates of surgical site complications, wound dehiscence or delayed healing, infection and unplanned readmission at 30 days, 90 days and one year (all p<0.01) — with the caveat below that this cohort was largely vaping, not pure nicotine.",
+      "Nausea, dizziness, hiccups and dyspepsia, particularly on first exposure or on a too-strong pouch",
+      "Oral mucosal irritation, gingival recession and local lesions at the pouch site; jaw ache with gum",
+      "Sleep disruption — a stimulant with a short half-life used late in the day produces both a direct arousal effect and a small overnight withdrawal",
+      "Oral cancer risk from SMOKELESS TOBACCO products, which the AHA statement notes depends on the chemical composition of the specific product — the nitrosamine content of the tobacco leaf, not the nicotine"
+    ]
+  },
+  "contraindications": [
+    "Recent myocardial infarction, unstable angina, serious arrhythmia, or recent stroke — the sympathomimetic load is the concern, and the AHA policy statement notes increased mortality risk associated with some smokeless oral products in people with existing ischaemic heart or cerebrovascular disease",
+    "Pregnancy and breastfeeding — see the pregnancy entry under interactions; nicotine is not the safe part of a cigarette for a fetus",
+    "Adolescence and any age at which the brain is still developing, where the case against is developmental rather than acute",
+    "The perioperative period, for elective surgery involving flaps, grafts, implants or any wound where perfusion matters",
+    "Uncontrolled hypertension",
+    "ACTIVE OR PAST GRAVES' ORBITOPATHY — this is the contraindication specific to this profile, and it is discussed at length under interactions because whether it applies depends entirely on why the thyroid was removed",
+    "Any personal history of nicotine or tobacco dependence, where the realistic outcome of 'just pouches for focus' is a return to daily dependence"
+  ],
+  "interactions": [
+    "THYROID, AND THIS ONE GENUINELY EARNS ITS PLACE AT THE TOP — BUT THE ANSWER IS THAT MOST OF THE THYROID RISK BELONGS TO COMBUSTION, NOT TO NICOTINE, AND THE ONE EXCEPTION IS THE MOST SERIOUS ONE. Wiersinga's review of smoking and the thyroid separates the effects cleanly by mechanism, and the separation is exactly what someone choosing between a cigarette and a pouch needs. Goitre and thyroid enlargement in smokers are caused by THIOCYANATE competitively inhibiting thyroidal iodide uptake, and occur only in iodine-deficient populations. Thiocyanate is the detoxification product of cyanide in smoke; it is not a nicotine metabolite, and a pouch, gum or patch does not deliver it. That entire arm of the risk — the arm that competes with iodide at the same transporter [[iodine]] and [[lugol]] act on — is a combustion effect and drops out with combustion.",
+    "THE TSH AND FREE HORMONE SHIFT IS THE PART MOST PLAUSIBLY ATTRIBUTABLE TO NICOTINE ITSELF, AND IT LARGELY DOES NOT APPLY TO AN ATHYREOTIC PERSON. Current smoking is associated with a slight dose-dependent FALL in serum TSH, which Wiersinga attributes to a secondary rise in free T4 and free T3 driven by sympathetic nervous system activation — and nicotine is the sympathomimetic in tobacco, so this is the effect with the strongest claim to being nicotine-mediated. Its mechanism, however, is a gland secreting more hormone under sympathetic drive. After total thyroidectomy and radioiodine ablation there is little or no gland to do that, so importing the smoker TSH data wholesale onto someone on [[levo]] or [[liothy]] would be wrong. What remains theoretically live is the effect of chronic sympathetic activation on peripheral thyroid hormone handling and on symptom perception — a raised resting heart rate feels like over-replacement and could prompt a dose cut that the labs do not justify. NO STUDY OF NICOTINE IN ATHYREOTIC PATIENTS ON REPLACEMENT WAS IDENTIFIED; this reasoning is mechanistic and is flagged as such.",
+    "GRAVES' ORBITOPATHY IS THE REAL THYROID HAZARD AND WHETHER IT APPLIES DEPENDS ON WHY THE THYROID CAME OUT. Smoking is a dose-dependent risk factor for Graves' hyperthyroidism and especially for orbitopathy: a 2026 systematic review and meta-analysis of 22 studies found current smokers at OR 2.00 (95% CI 1.47-2.72) and former smokers still at OR 1.77 (95% CI 1.33-2.37) for orbitopathy compared with Graves patients without it, rising to OR 4.81 (95% CI 1.39-16.70) against healthy controls. Wiersinga adds that smokers have a higher risk of orbitopathy specifically AFTER 131I therapy and a less favourable response to steroid or orbital irradiation treatment. IF THE THYROIDECTOMY AND RADIOIODINE WERE FOR THYROID CANCER OR NODULAR DISEASE, THIS RISK IS NOT YOURS AND SHOULD NOT BE APPLIED. If the underlying disease was Graves', it is the most important paragraph in this record, because orbitopathy can appear or progress after both thyroidectomy and ablation — that same meta-analysis found thyroidectomy associated with Graves disease WITHOUT orbitopathy (OR 2.53, 95% CI 1.03-6.22, read by its authors as a protective effect) while radioiodine showed no significant association (OR 0.89, 95% CI 0.42-1.91). See [[selen]], the other entry in this library that touches orbitopathy.",
+    "IS THE ORBITOPATHY RISK NICOTINE OR SMOKE? THE ANSWER IS NOT SETTLED AND WHAT EXISTS DOES NOT EXONERATE NICOTINE. All the human epidemiology above is about SMOKING; no cohort or trial of nicotine pouches and orbitopathy exists. Two cell studies bear on it directly. A 1999 study of orbital fibroblasts taken from patients undergoing decompression for severe orbitopathy found that nicotine alone (25-300 ng/mL) did NOT induce HLA-DR expression, and tar alone (60-600 ng/mL) did not either — but nicotine at 25 ng/mL combined with interferon-gamma tripled HLA-DR expression, and tar with interferon-gamma more than doubled it. In other words nicotine is not inert in this tissue; it is a co-stimulator that requires an inflammatory cytokine already present, which is exactly the condition in active Graves disease. A 2022 real-time cell electronic sensing study compared conventional cigarette, heated tobacco product and e-cigarette extracts on orbital fibroblasts and found orbitopathy-derived fibroblasts hyper-responsive to all three, with peak cell index values of 5.38, 6.25 and 6.33 respectively against 2.62, 3.32 and 3.41 in non-orbitopathy cells — the non-combusted preparations were not the benign comparator one might expect, though the doubling of hyaluronan production was reported specifically after 50% conventional cigarette smoke extract. BOTH ARE CELL-ONLY EVIDENCE, the lowest tier but one in this project's hierarchy, and they cannot establish clinical risk. They are enough to say that 'the orbitopathy risk is just the smoke' is an assumption nobody has demonstrated.",
+    "THE AUTOIMMUNE HYPOTHYROIDISM ASSOCIATION RUNS THE OTHER WAY, AND NICOTINE IS THE SUSPECTED AGENT. Current smoking dose-dependently LOWERS the risk of developing thyroid peroxidase and thyroglobulin antibodies and of subclinical and overt autoimmune hypothyroidism, an effect that disappears within three years of quitting; an experimental autoimmune thyroiditis animal model implicates the anti-inflammatory effects of nicotine specifically, consistent with the α7 cholinergic anti-inflammatory pathway. THIS IS NOT A REASON TO TAKE NICOTINE. It is an observational association in people with intact glands, it is irrelevant after thyroidectomy, and the same immunomodulation is a candidate mechanism on the orbitopathy side of the ledger. It is recorded because it is the honest shape of the evidence and because a record that reported only the harms would be misrepresenting the source.",
+    "THYROID CANCER, RECORDED FOR COMPLETENESS AND NOT AS ADVICE: current smoking dose-dependently REDUCES thyroid cancer risk in population data, more for papillary than follicular disease, with former smokers approaching never-smokers; the lower TSH and lower body mass index of smokers are proposed contributors. This is an epidemiological association with smoking, is confounded in every obvious way, and has never been tested with nicotine alone.",
+    "LEVOTHYROXINE ABSORPTION — NO ESTABLISHED INTERACTION, AND THAT IS THE USEFUL ANSWER. Nicotine is metabolised by CYP2A6, UGT and FMO; [[levo]] and [[liothy]] are handled by deiodination and glucuronidation and are not CYP2A6 substrates, so there is no shared metabolic route. No study of nicotine and levothyroxine absorption was identified in this session's searches. The theoretical channel that remains is gastrointestinal: nicotine affects gut motility, and levothyroxine absorption is sensitive to transit and to gastric pH. That is speculation, is labelled as such, and would be visible as an unexplained TSH drift rather than as anything you could feel.",
+    "CAFFEINE AND THE CYP1A2 SURPRISE — RELEVANT PRECISELY BECAUSE IT IS A COMBUSTION EFFECT THAT NICOTINE DOES NOT REPRODUCE. Cigarette smoking is a strong dose-dependent inducer of CYP1A2: modelled hepatic CYP1A2 abundance rises from 52 pmol/mg microsomal protein in non-smokers to 94 pmol/mg in those smoking more than 20 cigarettes a day, correspondingly accelerating the clearance of caffeine, theophylline and clozapine. The induction is indexed to cigarettes per day, not to nicotine dose, and nothing in that work attributes it to nicotine. The practical consequence, flagged as inference: someone switching from cigarettes to pouches keeps the nicotine and loses the enzyme induction, so their usual caffeine intake will hit harder and last longer. Separately and non-theoretically, nicotine and caffeine are additive on heart rate and blood pressure — see [[caff]] and [[lthecaff]].",
+    "OTHER STIMULANTS AND WAKEFULNESS AGENTS: stacking nicotine with [[modaf]] or with caffeine compounds the cardiovascular load through independent mechanisms (nicotinic sympathetic drive, adrenergic and adenosine-receptor effects respectively) without any evidence that the cognitive effects add. If the goal is sustained attention, running two agents at once mostly buys tachycardia.",
+    "SURGERY AND WOUND HEALING: declare nicotine before any operation. The propensity-matched breast surgery analysis above found non-tobacco nicotine dependence associated with more wound complications and infection, and its cohort was principally e-cigarette and vaping users rather than pouch users — so the finding implicates non-combusted nicotine delivery as a category while not isolating nicotine from the rest of an aerosol. The mechanism proposed is vasoconstriction of the wound bed. Interestingly the same study found seroma, haematoma and postoperative bleeding LESS frequent in the nicotine group, which is what vasoconstriction would predict and which argues the signal is real rather than pure confounding by health behaviour.",
+    "PREGNANCY: nicotine crosses the placenta and the evidence points to harm independent of smoke. A 2026 systematic review and meta-analysis of prenatal nicotine exposure and postnatal cognitive outcomes found significant negative effects on spatial memory (Cohen's d = -1.117, 95% CI -2.112 to -0.123), reflex development (d = -1.126, 95% CI -1.737 to -0.514) and centre exploration (d = -1.054), with no significant effect on ambulation or rearing. READ THE COMPOSITION OF THAT EVIDENCE HONESTLY: it pooled nine studies of which eight were animal and one was human, and its own authors call the scarcity of human studies an urgent gap. It is animal-weighted evidence of a large effect, not human evidence of a small one, and it is the reason 'nicotine without the smoke' is not a pregnancy-safe framing.",
+    "ADOLESCENTS: a 2026 systematic review and meta-analysis of oral nicotine pouch use in adolescents found ever-use more prevalent than current use, concentrated in male, older and Hispanic adolescents, and strongly associated with co-use of other tobacco products and substances. That is uptake epidemiology rather than neurodevelopmental evidence, and it is what exists; the developmental argument against adolescent exposure rests on the same α4β2 upregulation biology described under mechanism, occurring in a brain still building those circuits."
+  ],
+  "evidence": {
+    "human": "TWO WELL-EVIDENCED FINDINGS THAT POINT IN OPPOSITE DIRECTIONS, AND THE RECORD REFUSES TO RESOLVE THEM. On the enhancement side, the Heishman meta-analysis pooled 41 double-blind, placebo-controlled laboratory studies published 1994-2008 in healthy adult non-smokers or non-deprived smokers, and found significant positive effects of nicotine in six of nine performance domains — fine motor, alerting attention accuracy and reaction time, orienting attention reaction time, short-term episodic memory accuracy, and working memory reaction time — with effect sizes from 0.16 to 0.44. That is a small to small-moderate benefit, three domains showed nothing, and the working-memory gain was speed rather than accuracy; but the deprivation control means it is a genuine effect above baseline and not withdrawal relief, which is more than most nootropics in this library can claim. On the other side, a systematic review and meta-analysis of 24 studies of chronic tobacco smokers versus non-smokers found cross-sectional associations with IMPAIRMENT across cognitive impulsivity (SMD 0.881, the largest), non-planning impulsivity, attention, intelligence (SMD 0.164, the smallest), short- and long-term memory and cognitive flexibility, with no association for motor impulsivity. That study is cross-sectional, concerns smoking rather than nicotine, and cannot establish direction of causation — its own authors call for work using alternative nicotine administration methods. The two results are compatible: an acute dose helps, and the chronic user profile does not look like enhancement. On cardiovascular safety the best human data is the Circulation network meta-analysis of 63 randomised trials (21 of nicotine replacement), which found more all-cause cardiovascular events with nicotine replacement (RR 2.29, 95% CI 1.39-3.82) driven by less serious events, no clear signal for major adverse cardiovascular events (RR 1.95, 95% CI 0.26-4.30), and concluded that cessation therapies do not appear to raise serious cardiovascular risk — but that population is smokers quitting, not never-smokers dosing indefinitely. Thyroid evidence is entirely observational and entirely about smoking: the 2026 orbitopathy meta-analysis and the Wiersinga review, discussed under interactions. For nicotine pouches specifically, the 2025 American Heart Association policy statement says no data are available on their cardiovascular or health risks.",
+    "animal": "The prenatal exposure literature is the animal evidence that matters most here, because it is where the harm signal is strongest and the human data thinnest — the 2026 meta-analysis of postnatal cognitive outcomes drew eight of its nine included studies from animal work and reported large negative effect sizes for spatial memory and reflex development. An experimental autoimmune thyroiditis model is the source for the claim that nicotine's anti-inflammatory action underlies the reduced autoimmune hypothyroidism seen in smokers. Receptor upregulation under chronic nicotine, the desensitisation cycle and mesolimbic dopamine facilitation are all established primarily in rodent work and are not controversial. Cell-level work on Graves orbital fibroblasts — nicotine plus interferon-gamma tripling HLA-DR expression, and non-combusted extracts activating orbitopathy-derived fibroblasts — is discussed under interactions and is cell-only, one tier below animal in this project's hierarchy.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short — a matter of hours, which is why oral products are dosed repeatedly through the day and why the patch exists at all. The practical consequence is that cotinine, not nicotine, is the exposure biomarker: it persists long enough to integrate intake over roughly a day, with a plasma cut-point of 3 ng/mL currently distinguishing smokers from non-smokers in the US general population. That cut-point has fallen substantially over the past few decades as clean-air policies reduced secondhand exposure. Exact half-life figures were not read off a source in this session and should be taken from the product label rather than from this record.",
+    "bioavailability": "ROUTE IS THE WHOLE STORY AND A PATCH IS NOT A POUCH. Nicotine crosses membranes in its unprotonated free-base form, so buccal absorption from gum and pouches depends on an alkaline oral pH — which is why those products are buffered, and why acidic drinks such as coffee, juice and cola reduce absorption if taken at the same time (mechanism-based reasoning; check the specific product's instructions). Ranked by how fast arterial nicotine rises: inhaled smoke or vapour is fastest by a wide margin, buccal pouch and gum are intermediate, and the transdermal patch is slowest and flattest. THAT GRADIENT IS THE ADDICTIVENESS GRADIENT. Rapid, pulsatile delivery pairs the dose tightly with the reinforcement it produces; the patch delivers a plateau that produces little of the reinforcing spike and is correspondingly the least habit-forming presentation of the same molecule at the same daily dose. Anyone treating pouches and patches as interchangeable because the milligrams match has missed the pharmacology.",
+    "metabolism": "Primarily hepatic, by CYP2A6 with contributions from UDP-glucuronosyltransferase and flavin-containing monooxygenase, mainly to cotinine. CYP2A6 activity varies enormously between individuals — the Benowitz review lists genetics, diet and meals, age, sex, oestrogen-containing hormone preparations, pregnancy, kidney disease, concomitant medication and smoking itself as influences, with substantial racial and ethnic differences. Fast metabolisers clear nicotine quickly, redose more often and are harder to treat for dependence; this is a real source of person-to-person variation in how addictive the same product is.",
+    "elimination": "Renal, largely as cotinine and other metabolites with a smaller fraction unchanged; urinary excretion of unchanged nicotine is pH-dependent."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Consumer and medicinal products cluster around 1-4 mg of delivered nicotine per unit, matching the library entry — nicotine gum is commonly sold at 2 mg and 4 mg, pouches are labelled anywhere from roughly 1.5 mg to well above 10 mg of nicotine content per pouch, and patches deliver a steady daily total over 16 or 24 hours. LABELLED CONTENT IS NOT DELIVERED DOSE for pouches, because how much crosses the mucosa depends on how long the pouch is kept in, oral pH and saliva flow. The medicinal dose-finding literature that produced the gum and patch strengths was designed to substitute for a smoker's existing intake, not to find an optimal cognitive dose in a non-smoker, and no such optimal dose has been established.",
+    "notes": "IF THE PURPOSE IS COGNITIVE AND NOT CESSATION, THE DOSING QUESTION IS FREQUENCY, NOT MILLIGRAMS. The Heishman effect was demonstrated with acute administration in non-deprived people; the receptor desensitisation and upregulation that produce dependence are driven by repeated exposure. Occasional use preserves the effect the evidence supports; daily use predictably converts it into maintenance dosing against withdrawal, at which point the measured benefit no longer applies to you. That is not a moral point, it is the pharmacology of the receptor. Practically: prefer the slowest delivery form that achieves the purpose, avoid dosing within several hours of sleep, expect a measurable rise in resting heart rate, and treat any pattern of use that has become daily and unplanned as dependence rather than as a dosing schedule. Start low — nausea and dizziness on a too-strong first pouch are common and are a dose signal, not an idiosyncrasy."
+  },
+  "unknowns": [
+    "Whether the Graves orbitopathy risk observed in smokers attaches to nicotine, to combustion products, or to both is UNRESOLVED. No epidemiology of nicotine pouches and orbitopathy exists; the only direct evidence is cell-level, it shows nicotine acting as a co-stimulator with interferon-gamma rather than as an inert bystander, and it cannot establish clinical risk in either direction. This is the largest gap in the record and it sits exactly on the question the owner would be asking.",
+    "There is no human data on nicotine in people who have had thyroidectomy and radioiodine ablation and are on hormone replacement. The reasoning that the smoker TSH shift largely does not transfer to an athyreotic person is mechanistic, not observed.",
+    "Whether nicotine affects levothyroxine absorption through gut motility or gastric pH has not been studied; no interaction is established and none can be excluded.",
+    "The long-term safety of daily oral nicotine pouch use is unmeasured. The AHA policy statement states directly that no data are available on their cardiovascular or health risks, and that synthetic rather than tobacco-derived nicotine — now used in some brands — has been inadequately studied.",
+    "Whether the acute cognitive effect can be sustained without dependence developing is not established by any trial. The two are produced by the same receptor biology and no dosing schedule has been shown to separate them.",
+    "Whether the impaired cognition seen in chronic smokers is caused by smoking, by nicotine specifically, or reflects reverse causation and confounding is unresolved — that meta-analysis was cross-sectional and its authors say so.",
+    "The wound-healing signal comes from a cohort whose nicotine exposure was largely vaping, so the contribution of nicotine as against the rest of an inhaled aerosol is not isolated.",
+    "The prenatal harm evidence is animal-weighted (eight of nine studies), so the magnitude of human effect at typical replacement-product doses is genuinely unknown even though the direction is not seriously in doubt."
+  ],
+  "safetyNotes": "THE TENSION IS THE POINT AND IT DOES NOT RESOLVE. The cognitive effect is real, replicated, and measured in placebo-controlled trials designed specifically to exclude withdrawal relief — effect sizes of 0.16 to 0.44 across attention, fine motor and memory speed. The dependence is equally real, arises from the same receptors, and reliably converts the enhancement into maintenance. Anyone who tells you nicotine is a harmless nootropic is ignoring the second half; anyone who tells you the cognitive effect is illusory is ignoring the first. FOR THIS PROFILE SPECIFICALLY, THREE THINGS MATTER MOST. First, the thyroid risks of tobacco separate cleanly by mechanism, and most of them belong to combustion: the goitre and iodide-uptake inhibition are thiocyanate effects that a pouch does not deliver, and the CYP1A2 induction that speeds caffeine clearance goes away too. Second, the exception is Graves orbitopathy, where the human evidence is strong but is entirely about smoking, and the only mechanistic work available shows nicotine acting on orbital fibroblasts as a co-stimulator alongside inflammatory cytokines rather than as a bystander. IF THE THYROIDECTOMY AND RADIOIODINE WERE FOR GRAVES DISEASE, treat nicotine in any form as contraindicated until better evidence exists; if they were for cancer or nodular disease, that specific risk is not yours and this record should not be read as saying otherwise. Third, the TSH shift seen in smokers runs through a gland secreting more hormone under sympathetic drive, so it largely has no substrate after ablation — but the sympathetic activation itself does not disappear, and a raised resting heart rate on nicotine can mimic over-replacement and prompt a [[levo]] or [[liothy]] dose change that the labs do not support. Check the heart rate, not the intuition. Beyond thyroid: declare nicotine before surgery, do not use it in pregnancy on the grounds that it is not smoke, keep it away from adolescents, and understand that a patch, a gum and a pouch differ in addictiveness by delivery speed even when the milligrams match.",
+  "references": [
+    {
+      "title": "Meta-analysis of the acute effects of nicotine and smoking on human performance (Psychopharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20414766/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Chronic tobacco smoking and neuropsychological impairments: A systematic review and meta-analysis (Neuroscience & Biobehavioral Reviews)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30502351/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Cardiovascular events associated with smoking cessation pharmacotherapies: a network meta-analysis (Circulation)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24323793/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Risk factors for graves' orbitopathy: A systematic review and meta-analysis (European Journal of Ophthalmology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42496198/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Nicotine Exposure During Pregnancy and Postnatal Cognitive Outcomes: A Systematic Review and Meta-Analysis (Acta Paediatrica)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42010928/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "The Use of Oral Nicotine Pouches in Adolescents: Systematic Review and Meta-Analysis (Journal of Adolescent Health)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42550119/",
+      "type": "systematic_review"
+    },
+    {
+      "title": "Impact of Smokeless Oral Nicotine Products on Cardiovascular Disease: Implications for Policy, Prevention, and Treatment: A Policy Statement From the American Heart Association (Circulation)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39624904/",
+      "type": "clinical_guideline"
+    },
+    {
+      "title": "Smoking and thyroid (Clinical Endocrinology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23581474/",
+      "type": "review"
+    },
+    {
+      "title": "Nicotine chemistry, metabolism, kinetics and biomarkers (Handbook of Experimental Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19184645/",
+      "type": "review"
+    },
+    {
+      "title": "The effect of cigarette smoke constituents on the expression of HLA-DR in orbital fibroblasts derived from patients with Graves ophthalmopathy (Ophthalmic Plastic and Reconstructive Surgery)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10432522/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Different Effects of Cigarette Smoke, Heated Tobacco Product and E-Cigarette Vapour on Orbital Fibroblasts in Graves' Orbitopathy; a Study by Real Time Cell Electronic Sensing (Molecules)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35566351/",
+      "type": "primary_study"
+    },
+    {
+      "title": "The Impact of Nontobacco Nicotine Dependence on Postoperative Complications in Reconstructive and Aesthetic Breast Surgery Procedures: A Multicenter Propensity-Score Matched Analysis (Annals of Plastic Surgery)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42424161/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Prediction of drug clearance in a smoking population: modeling the impact of variable cigarette consumption on the induction of CYP1A2 (European Journal of Clinical Pharmacology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22258279/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Nicotine — PubChem Compound Summary (CID 89594)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/89594",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": [
+    "nicotinic-acetylcholine-receptor",
+    "stimulant",
+    "nootropic",
+    "dependence",
+    "withdrawal",
+    "attention",
+    "working-memory",
+    "thyroid",
+    "graves-orbitopathy",
+    "thiocyanate",
+    "combustion-vs-nicotine",
+    "cardiovascular",
+    "vasoconstriction",
+    "wound-healing",
+    "pregnancy-contraindicated",
+    "adolescent-risk",
+    "route-matters",
+    "pouches",
+    "cyp2a6",
+    "cyp1a2-not-nicotine",
+    "harm-reduction"
+  ],
+  "lastVerified": "2026-08-13"
+}
