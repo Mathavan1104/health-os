@@ -45,6 +45,7 @@ import { CONCEPTS, semanticSearch, completeness, contradictions, questionsFor, r
 import { ico, hydrateIcons } from './ui/icons.js';
 import { countUp } from './ui/charts.js';
 import { setTheme, toggleTheme } from './ui/theme.js';
+import { initClashFx } from './ui/clash-fx.js';
 import { VIEWS, cmdOpen, cmdClose, cmdFilter, cmdRun, cmdMove, initCmdk } from './ui/cmdk.js';
 import {
   RMQ, FX, fxAdd, fxDel, energyCore, corePulse, celebrate, burst, sfx, adaptTheme,
@@ -205,6 +206,9 @@ function boot(){
   if (!/Mac|iPhone|iPad/.test(navigator.platform || '')) $('#kHint').textContent = 'Ctrl K';
 
   adaptTheme();
+  /* The clash world layer, payout particles and badge pops. Inert under
+     dark and light, and self-removing when the theme changes away. */
+  initClashFx();
   jvBuild();
   jvChips();
   bootSequence();

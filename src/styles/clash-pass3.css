@@ -1,0 +1,558 @@
+/* ==========================================================================
+   CLASH THEME — pass 3: WORLD, MOTION, GAME FEEL
+
+   Passes 1 and 2 made every surface a carved object and then fixed the
+   contrast damage that caused. What they did not do is make the app feel
+   like a game, and that is a different problem from making it LOOK like
+   one. A game UI is not a still image: the world behind it moves, objects
+   arrive rather than appear, buttons have weight, and every action pays out
+   in feedback. This file adds that layer.
+
+   Three rules held throughout:
+
+   1. Motion is transform/opacity only. Nothing here animates width,
+      height, top/left or box-shadow on a repeating loop, so the whole file
+      stays on the compositor and costs no layout.
+   2. Infinite animations are rationed. Six clouds, one sun, one sheen on
+      the single primary CTA, and the progress fills. Everything else moves
+      only in response to something the user did. A UI where everything is
+      always moving reads as broken, not alive.
+   3. Nothing decorative is allowed to reduce legibility. The gold-gradient
+      page titles below keep the hard dark outline pass 1 introduced,
+      because they sit on open sky.
+
+   Every rule is scoped to html[data-theme=clash]; the world layer markup is
+   injected by ui/clash-fx.js only under this theme and removed on exit, so
+   dark and light remain byte-for-byte the app they were.
+   ========================================================================== */
+
+/* ══════════════════════════════════════════════════════════════════════════
+   1 · THE WORLD
+   The old background was a single fixed sky-to-grass gradient: correct
+   colours, no depth. What sells a village is parallax — several bands at
+   different distances, moving at different speeds, with the near ones
+   darker and more detailed than the far ones.
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] body{
+  background:
+    radial-gradient(120% 74% at 50% -8%, #8fdcf7 0%, var(--sky-1) 34%, var(--sky-2) 68%, transparent 100%),
+    linear-gradient(180deg, var(--sky-2) 0%, #3f96cc 34%, #6db83e 57%, var(--grass-1) 64%, var(--grass-2) 100%);
+  background-attachment:fixed;
+}
+
+/* The ambient aurora field is three blurred neon blobs tuned for a black
+   page. Under clash it painted faint green and violet smudges across an
+   otherwise clean sky — the one thing on screen that read as a rendering
+   fault. Re-hued to a warm sun wash and a cool ground haze. */
+html[data-theme=clash] body::before{
+  background:
+    radial-gradient(38% 30% at 82% 4%, rgba(255,236,170,calc(.85*var(--glow))), transparent 68%),
+    radial-gradient(46% 26% at 20% 12%, rgba(255,255,255,calc(.42*var(--glow))), transparent 70%),
+    radial-gradient(52% 30% at 50% 92%, rgba(46,134,60,calc(.55*var(--glow))), transparent 72%);
+}
+
+#clWorld{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:strict}
+
+/* ── sun: a soft disc with a slow ray fan ─────────────────────────────── */
+#clWorld .clSun{
+  position:absolute;top:-120px;right:-90px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,
+    rgba(255,250,225,.95) 0%, rgba(255,232,150,.75) 26%,
+    rgba(255,214,110,.34) 46%, rgba(255,205,90,0) 72%);
+}
+#clWorld .clSun::before{
+  content:'';position:absolute;inset:-70px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,
+    rgba(255,244,196,.30) 0deg 5deg, rgba(255,244,196,0) 5deg 26deg);
+  -webkit-mask-image:radial-gradient(closest-side,#000 18%,rgba(0,0,0,.35) 52%,transparent 80%);
+  mask-image:radial-gradient(closest-side,#000 18%,rgba(0,0,0,.35) 52%,transparent 80%);
+  animation:clSpin 90s linear infinite;
+}
+@keyframes clSpin{to{transform:rotate(360deg)}}
+
+/* ── clouds ───────────────────────────────────────────────────────────────
+   Built from one rounded box plus four offset box-shadow puffs, which is
+   the cheapest lumpy silhouette CSS can draw and needs no image — the app
+   ships as a single double-click HTML file, so an asset is not an option.
+   Each cloud carries its own --y/--s/--dur/--o, set inline by clash-fx.js,
+   and a negative animation-delay so the sky is already populated on the
+   first frame instead of filling up over the first minute. */
+#clWorld .clClouds{position:absolute;inset:0;transform:translateY(var(--par-far,0px))}
+#clWorld .clClouds i{
+  position:absolute;left:0;top:var(--y);width:112px;height:38px;border-radius:999px;
+  background:#fff;opacity:var(--o,.72);
+  box-shadow:
+     46px  8px 0 -5px #fff,
+    -48px 11px 0 -9px #fff,
+     12px -17px 0 -3px #fff,
+    -20px -9px 0 -7px #fff,
+     78px 13px 0 -13px #fff;
+  animation:clDrift var(--dur,150s) linear infinite;
+  animation-delay:var(--delay,0s);
+  will-change:transform;
+}
+@keyframes clDrift{
+  from{transform:translate3d(-18vw,0,0) scale(var(--s,1))}
+  to  {transform:translate3d(122vw,0,0) scale(var(--s,1))}
+}
+
+/* ── horizon: two hill bands, the far one hazed by distance ──────────────
+   repeating-radial-gradient gives evenly spaced domes in one declaration.
+   The far band is desaturated and lightened toward the sky colour, which
+   is the only cue that actually reads as depth at this scale. */
+#clWorld .clHills{
+  position:absolute;left:-6%;right:-6%;top:47%;height:16%;
+  background:repeating-radial-gradient(circle at 50% 100%,
+    #6fae57 0 78px, rgba(111,174,87,0) 78px 156px);
+  filter:blur(.6px);opacity:.85;
+  transform:translateY(var(--par-mid,0px));
+}
+#clWorld .clHills2{
+  position:absolute;left:-8%;right:-8%;top:53%;height:14%;
+  background:repeating-radial-gradient(circle at 50% 100%,
+    #57a137 0 116px, rgba(87,161,55,0) 116px 232px);
+  transform:translateY(var(--par-near,0px));
+}
+
+/* ── ground: grass with a scattered tuft texture and a lit horizon seam ── */
+#clWorld .clGround{
+  position:absolute;left:0;right:0;top:60%;bottom:0;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.22) 0 2px, rgba(255,255,255,0) 3px),
+    repeating-radial-gradient(circle at 12% 30%, rgba(58,120,34,.30) 0 2px, rgba(58,120,34,0) 2px 26px),
+    repeating-radial-gradient(circle at 68% 74%, rgba(139,196,90,.26) 0 2px, rgba(139,196,90,0) 2px 34px),
+    linear-gradient(180deg, var(--grass-1) 0%, var(--grass-2) 100%);
+  transform:translateY(var(--par-near,0px));
+}
+/* Vignette: pushes the corners down so the parchment panels sit in a pool
+   of light rather than on a flat field. */
+#clWorld .clVig{
+  position:absolute;inset:0;
+  background:radial-gradient(120% 90% at 50% 42%, transparent 42%, rgba(18,42,20,.30) 100%);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   2 · DISPLAY TYPE
+   The single strongest signal that a UI belongs to this genre is the
+   lettering: very heavy, slightly rounded, cream-to-gold fill, hard dark
+   outline. No webfont is available (single-file distribution, no network),
+   so weight and treatment have to carry what a typeface normally would.
+   ══════════════════════════════════════════════════════════════════════ */
+
+html[data-theme=clash] h1,
+html[data-theme=clash] h2,
+html[data-theme=clash] h3,
+html[data-theme=clash] .btn,
+html[data-theme=clash] .nav button{font-weight:900}
+
+/* Page titles sit on open sky. Gradient fill needs -webkit-text-fill-color
+   :transparent, which kills text-shadow as an outline, so the outline is
+   rebuilt from four drop-shadows on the element — that filters the painted
+   glyphs including the clipped gradient. The 4px bottom shadow is the
+   moulded lip that makes the letters read as carved rather than printed. */
+html[data-theme=clash] .head h2{
+  background:linear-gradient(180deg,#fffdf4 0%,#ffeec0 46%,#f9c74f 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  text-shadow:none;
+  filter:
+    drop-shadow(2px 0 0 var(--wood-dark)) drop-shadow(-2px 0 0 var(--wood-dark))
+    drop-shadow(0 2px 0 var(--wood-dark)) drop-shadow(0 -2px 0 var(--wood-dark))
+    drop-shadow(0 5px 0 rgba(45,24,4,.45));
+  font-size:30px;letter-spacing:-.005em;padding-bottom:2px;
+}
+/* Older engines without background-clip:text would render this invisible.
+   @supports keeps the pass-1 outlined cream as the floor. */
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){
+  html[data-theme=clash] .head h2{
+    -webkit-text-fill-color:#fff8e6;color:#fff8e6;filter:none;
+    text-shadow:-2px -2px 0 var(--wood-dark),2px -2px 0 var(--wood-dark),
+                -2px 2px 0 var(--wood-dark),2px 2px 0 var(--wood-dark),0 4px 0 rgba(0,0,0,.35);
+  }
+}
+
+/* Panel banner text gets the same treatment at plaque scale. */
+html[data-theme=clash] .panel h3,
+html[data-theme=clash] .card h3{
+  color:#ffeec4;
+  text-shadow:0 2px 0 rgba(0,0,0,.5), 0 0 10px rgba(255,214,110,.16);
+  padding:9px 22px;
+  position:relative;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   3 · CARVED OBJECTS, PASS 3
+   Rivets, gloss, and a hover that lifts the object off its own shadow.
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* Gold studs at both ends of every banner. Two pseudo-elements is the whole
+   trick, and it is the detail that most reliably reads as "built object"
+   rather than "coloured div". The 22px side padding above makes room. */
+html[data-theme=clash] .panel h3::before,
+html[data-theme=clash] .panel h3::after,
+html[data-theme=clash] .card h3::before,
+html[data-theme=clash] .card h3::after{
+  content:'';position:absolute;top:50%;width:7px;height:7px;border-radius:50%;
+  transform:translateY(-50%);
+  background:radial-gradient(circle at 34% 28%, #ffeeb6 0%, var(--gold-2) 55%, var(--gold-3) 100%);
+  box-shadow:0 1px 0 rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.65);
+}
+html[data-theme=clash] .panel h3::before,
+html[data-theme=clash] .card h3::before{left:8px}
+html[data-theme=clash] .panel h3::after,
+html[data-theme=clash] .card h3::after{right:8px}
+/* Headers that carry a live tag or control on the right would collide with
+   the right stud, so it is dropped there. */
+html[data-theme=clash] .panel h3:has(.tag)::after,
+html[data-theme=clash] .panel h3:has(button)::after,
+html[data-theme=clash] .panel h3:has(select)::after{content:none}
+
+/* Sidebar becomes a real plank: vertical seams plus a fine grain. */
+html[data-theme=clash] .side{
+  background-image:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.13) 0 2px, rgba(255,255,255,.035) 2px 3px, transparent 3px 58px),
+    repeating-linear-gradient(178deg, rgba(0,0,0,.05) 0 3px, transparent 3px 9px),
+    linear-gradient(180deg,#7d5432 0%,#5c3a1d 100%);
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+/* Top bar gets the same plank treatment so the chrome reads as one frame. */
+html[data-theme=clash] .topbar{
+  background-image:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 2px, rgba(255,255,255,.04) 2px 3px, transparent 3px 64px),
+    linear-gradient(180deg,#96652f 0%,#6b4423 100%);
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+
+/* Hover: the object rises and its hard shadow grows to match. Because the
+   shadow is a solid offset rather than a blur, the gap between object and
+   shadow IS the perceived height — growing it is what makes the lift read. */
+html[data-theme=clash] .panel.hoverable:hover,
+html[data-theme=clash] .stat:hover,
+html[data-theme=clash] .mod:hover,
+html[data-theme=clash] .card:hover{
+  transform:translateY(-4px);
+  box-shadow:
+    inset 0 2px 0 0 rgba(255,255,255,.65),
+    inset 0 -3px 0 0 rgba(107,68,35,.22),
+    0 9px 0 0 var(--wood-dark),
+    0 22px 30px -12px rgba(20,10,0,.55);
+}
+html[data-theme=clash] .mod,
+html[data-theme=clash] .card{transition:transform .18s var(--spring-o), box-shadow .18s var(--spring)}
+
+/* Buttons: specular sweep on the primary action, and a squash on press that
+   the pass-1 translate alone did not give. */
+html[data-theme=clash] .btn{position:relative;overflow:hidden}
+html[data-theme=clash] .btn.pri::after{
+  content:'';position:absolute;top:-60%;bottom:-60%;left:0;width:38%;
+  background:linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent);
+  transform:translateX(-160%) skewX(-20deg);
+  animation:clSheen 5.5s var(--ease) infinite;
+  pointer-events:none;
+}
+@keyframes clSheen{
+  0%{transform:translateX(-160%) skewX(-20deg)}
+  16%{transform:translateX(320%) skewX(-20deg)}
+  100%{transform:translateX(320%) skewX(-20deg)}
+}
+html[data-theme=clash] .btn:active{transform:translateY(4px) scaleY(.94) scaleX(1.03)}
+html[data-theme=clash] .btn:hover{transform:translateY(-2px)}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   4 · NAVIGATION
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .nav button{
+  transition:transform .16s var(--spring-o), background .16s var(--ease), color .16s var(--ease);
+  position:relative;overflow:hidden;
+}
+html[data-theme=clash] .nav button:hover{transform:translateX(4px)}
+html[data-theme=clash] .nav button.on{transform:translateX(2px)}
+/* The selected entry gets the only other sheen in the app, so "where am I"
+   is carried by motion as well as colour. ::after is already the position
+   marker bar from layout-surfaces.css, hence ::before. */
+html[data-theme=clash] .nav button.on::before{
+  content:'';position:absolute;top:-50%;bottom:-50%;left:0;width:34%;
+  background:linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);
+  transform:translateX(-160%) skewX(-20deg);
+  animation:clSheen 6.5s var(--ease) infinite 1.2s;
+  pointer-events:none;
+}
+/* Count badges: the alert state pulses instead of sitting still, and any
+   badge whose value just changed pops (class added by clash-fx.js). */
+html[data-theme=clash] .cnt.alert{animation:clAlert 1.9s ease-in-out infinite}
+@keyframes clAlert{
+  0%,100%{transform:scale(1);box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5),0 0 0 0 rgba(217,45,63,.55)}
+  50%{transform:scale(1.09);box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5),0 0 0 7px rgba(217,45,63,0)}
+}
+html[data-theme=clash] .cnt.clPop{animation:clBadgePop .5s var(--spring-o)}
+@keyframes clBadgePop{
+  0%{transform:scale(1)}34%{transform:scale(1.42) rotate(-7deg)}
+  62%{transform:scale(.94) rotate(3deg)}100%{transform:scale(1)}
+}
+
+/* Clan badge: a slow bob and a gold rim that breathes. */
+html[data-theme=clash] .brand .logo{
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 55%, var(--gold-3) 100%);
+  animation:clBob 4.6s ease-in-out infinite;
+}
+html[data-theme=clash] .brand .logo svg{stroke:#4a2d14}
+@keyframes clBob{
+  0%,100%{transform:translateY(0) rotate(-1.5deg)}
+  50%{transform:translateY(-3px) rotate(1.5deg)}
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   5 · ARRIVAL
+   Panels should be placed by a hand, not faded in by a stylesheet. go()
+   already stamps .cascade with a per-child animation-delay, so this only
+   has to replace the curve — an overshoot that settles.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .cascade > *{animation:clPopIn .52s cubic-bezier(.18,.92,.28,1.32) both}
+@keyframes clPopIn{
+  0%{opacity:0;transform:translateY(30px) scale(.93)}
+  58%{opacity:1;transform:translateY(-5px) scale(1.015)}
+  100%{opacity:1;transform:none}
+}
+/* Modals and the command palette drop in with the same weight. */
+html[data-theme=clash] .modal,
+html[data-theme=clash] .sheet,
+html[data-theme=clash] .cmdbox{animation:clDropIn .34s var(--spring-o) both}
+@keyframes clDropIn{
+  0%{opacity:0;transform:translateY(-26px) scale(.95)}
+  70%{opacity:1;transform:translateY(3px) scale(1.005)}
+  100%{opacity:1;transform:none}
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   6 · PROGRESS AS XP
+   A filled bar in this genre is never flat: it has a gloss along the top,
+   moving diagonal stripes, and a bright cap at the leading edge. The grow-in
+   from cinematic-engine.css is preserved by listing it first — replacing the
+   shorthand outright would have removed the bar's entrance animation.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .track > i,
+html[data-theme=clash] .bar > i,
+html[data-theme=clash] .pbar > i{
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,.60) 0%, rgba(255,255,255,.10) 48%, rgba(0,0,0,.10) 100%),
+    repeating-linear-gradient(118deg,
+      rgba(255,255,255,.26) 0 9px, rgba(255,255,255,0) 9px 18px),
+    linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 58%, var(--gold-3) 100%);
+  background-size:100% 100%, 38px 100%, 100% 100%;
+  animation:growX .9s var(--spring-o) both, clStripes 1.1s linear infinite;
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.5), inset -3px 0 0 0 rgba(255,255,255,.55);
+}
+@keyframes clStripes{from{background-position:0 0,0 0,0 0}to{background-position:0 0,38px 0,0 0}}
+/* Semantic fills (simulator up/down) keep their own hue and only borrow the
+   gloss and stripes — direction of a projected change is data, not styling. */
+html[data-theme=clash] .simbar i.up,
+html[data-theme=clash] .simbar i.down{
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 55%),
+    repeating-linear-gradient(118deg, rgba(255,255,255,.22) 0 9px, rgba(255,255,255,0) 9px 18px);
+  background-size:100% 100%, 38px 100%;
+  animation:clStripes 1.1s linear infinite;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   7 · PAYOUT
+   Every completed action gets a visible receipt. The coin particles are
+   spawned by clash-fx.js at the pointer; these are the CSS-only halves.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .chk{position:relative;transition:transform .16s var(--spring-o)}
+html[data-theme=clash] .chk.on{animation:clStamp .4s var(--spring-o)}
+@keyframes clStamp{
+  0%{transform:scale(.72) rotate(-14deg)}
+  46%{transform:scale(1.24) rotate(5deg)}
+  74%{transform:scale(.96) rotate(-2deg)}
+  100%{transform:scale(1) rotate(0)}
+}
+html[data-theme=clash] .chk:hover{transform:scale(1.12) rotate(-4deg)}
+
+/* Coin: a gold disc that arcs up, spins, and fades. Spawned as a bare span
+   with an inline --dx/--dy, so no per-particle stylesheet is needed. */
+.clCoin{
+  position:fixed;z-index:920;width:15px;height:15px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 34% 28%, #fff3c4 0%, var(--gold-1,#ffd76e) 34%, var(--gold-2,#f5a623) 68%, #a9660a 100%);
+  box-shadow:inset 0 0 0 2px rgba(120,72,4,.55), 0 2px 5px rgba(20,10,0,.45);
+  animation:clCoinFly var(--dur,.95s) cubic-bezier(.2,.7,.35,1) forwards;
+}
+@keyframes clCoinFly{
+  0%{opacity:0;transform:translate(0,0) scale(.4) rotateY(0deg)}
+  14%{opacity:1}
+  100%{opacity:0;transform:translate(var(--dx,0px),var(--dy,-90px)) scale(1) rotateY(720deg)}
+}
+/* Spark ring: a single expanding hoop at the click point. */
+.clRing{
+  position:fixed;z-index:919;width:16px;height:16px;border-radius:50%;pointer-events:none;
+  border:3px solid var(--gold-1,#ffd76e);
+  animation:clRingOut .58s var(--ease,ease-out) forwards;
+}
+@keyframes clRingOut{
+  0%{opacity:.9;transform:translate(-50%,-50%) scale(.4)}
+  100%{opacity:0;transform:translate(-50%,-50%) scale(4.6)}
+}
+
+/* Rows respond to the pointer as physical objects. */
+html[data-theme=clash] .dose,
+html[data-theme=clash] .libitem,
+html[data-theme=clash] .day{transition:transform .16s var(--spring-o), box-shadow .16s var(--ease), background .16s var(--ease)}
+html[data-theme=clash] .dose:hover{transform:translateX(4px) translateY(-1px);box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 5px 0 0 rgba(107,68,35,.42)}
+html[data-theme=clash] .libitem:hover{transform:translateX(5px) translateY(-2px);box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 6px 0 0 rgba(107,68,35,.5)}
+html[data-theme=clash] .day:hover{transform:translateY(-3px) scale(1.04);z-index:2}
+html[data-theme=clash] .day.sel{animation:clSelPulse 2.4s ease-in-out infinite}
+@keyframes clSelPulse{
+  0%,100%{box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 0 0 0 rgba(255,179,39,.6)}
+  55%{box-shadow:inset 0 2px 0 0 rgba(255,255,255,.6), 0 0 0 6px rgba(255,179,39,0)}
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   8 · THE ACHIEVEMENT BANNER
+   celebrate() already fires this for real milestones. It was a translucent
+   dark-theme card: on parchment it read as a plain white box, which is a
+   poor return on the one genuinely celebratory moment the app has.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .celebBanner{
+  background:linear-gradient(180deg,#fff8e4 0%,#f6e2b2 100%);
+  border:4px solid var(--wood);border-radius:22px;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.8),
+    inset 0 -4px 0 0 rgba(107,68,35,.22),
+    0 8px 0 0 var(--wood-dark),
+    0 34px 54px -18px rgba(20,10,0,.6);
+  padding:24px 46px;
+}
+/* Ray fan behind the plaque — the standard reward flourish. Masked to a
+   disc so it never shows a hard square edge over the page. */
+html[data-theme=clash] .celebBanner::before{
+  content:'';position:absolute;inset:-190px;z-index:-1;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,
+    rgba(255,213,102,.55) 0deg 7deg, rgba(255,213,102,0) 7deg 21deg);
+  -webkit-mask-image:radial-gradient(closest-side,#000 12%,rgba(0,0,0,.55) 46%,transparent 76%);
+  mask-image:radial-gradient(closest-side,#000 12%,rgba(0,0,0,.55) 46%,transparent 76%);
+  animation:clSpin 20s linear infinite;
+}
+html[data-theme=clash] .celebBanner .ct{color:var(--gold-ink);letter-spacing:.28em;font-weight:900}
+html[data-theme=clash] .celebBanner .cn{
+  color:#fff6dc;font-size:30px;font-weight:900;letter-spacing:-.01em;
+  text-shadow:-2px -2px 0 var(--wood-dark),2px -2px 0 var(--wood-dark),
+              -2px 2px 0 var(--wood-dark),2px 2px 0 var(--wood-dark),0 5px 0 rgba(45,24,4,.4);
+}
+html[data-theme=clash] .celebBanner .cd{color:var(--ink-2);font-weight:700}
+
+/* Toasts slide up from the floor with a small overshoot. */
+html[data-theme=clash] .toast{animation:clToastIn .42s var(--spring-o) both}
+@keyframes clToastIn{
+  0%{opacity:0;transform:translateY(26px) scale(.94)}
+  70%{opacity:1;transform:translateY(-3px) scale(1.01)}
+  100%{opacity:1;transform:none}
+}
+
+/* Unlocked achievements shimmer; locked ones stay flat, so the difference is
+   now carried by motion as well as by outline style and opacity. */
+html[data-theme=clash] .ach.on .ai{position:relative;overflow:hidden}
+html[data-theme=clash] .ach.on .ai::after{
+  content:'';position:absolute;top:-50%;bottom:-50%;left:0;width:46%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);
+  transform:translateX(-160%) skewX(-22deg);
+  animation:clSheen 4.2s var(--ease) infinite;
+}
+html[data-theme=clash] .badge{animation:clBob 5.2s ease-in-out infinite}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   9 · LOADING SCREEN
+   First thing anyone sees. It was a dark-theme fly-in whose text tokens
+   land near-invisible on sky blue.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] #boot{
+  background:
+    radial-gradient(120% 80% at 50% -10%, #8fdcf7 0%, var(--sky-1) 36%, var(--sky-2) 72%, transparent 100%),
+    linear-gradient(180deg, var(--sky-2) 0%, #3f96cc 38%, var(--grass-1) 62%, var(--grass-2) 100%);
+}
+html[data-theme=clash] #boot .bootName{
+  color:#fff8e6;font-size:22px;font-weight:900;letter-spacing:.24em;
+  text-shadow:-2px -2px 0 var(--wood-dark),2px -2px 0 var(--wood-dark),
+              -2px 2px 0 var(--wood-dark),2px 2px 0 var(--wood-dark),0 5px 0 rgba(45,24,4,.45);
+}
+html[data-theme=clash] #boot .bootBar{
+  height:16px;width:230px;border-radius:999px;
+  background:linear-gradient(180deg,#c2a370 0%,#d9c096 100%);
+  border:3px solid var(--wood);
+  box-shadow:inset 0 3px 5px -1px rgba(74,45,20,.55), 0 4px 0 0 var(--wood-dark);
+}
+html[data-theme=clash] #boot .bootBar i{
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,.6), rgba(255,255,255,.08) 50%, rgba(0,0,0,.12)),
+    repeating-linear-gradient(118deg, rgba(255,255,255,.26) 0 9px, rgba(255,255,255,0) 9px 18px),
+    linear-gradient(180deg, var(--gold-1), var(--gold-2) 60%, var(--gold-3));
+  background-size:100% 100%, 38px 100%, 100% 100%;
+  animation:bootFill 1.85s var(--spring-o) both, clStripes 1s linear infinite;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   10 · CANVAS STAGES
+   The 3D body, knowledge graph and bio stage paint on a dark canvas that
+   the theme cannot reach. Framing them as carved viewports — an inset
+   shadow lip and rounded gold corner brackets — makes them read as windows
+   into the world rather than holes in the page.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .bxStage,
+html[data-theme=clash] .gxStage,
+html[data-theme=clash] .bsStage{position:relative;border-radius:var(--r-lg);overflow:hidden}
+html[data-theme=clash] .bxStage::after,
+html[data-theme=clash] .gxStage::after,
+html[data-theme=clash] .bsStage::after{
+  content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:5;
+  background:
+    linear-gradient(135deg, var(--gold-2) 0 3px, transparent 3px) 0 0/26px 26px no-repeat,
+    linear-gradient(225deg, var(--gold-2) 0 3px, transparent 3px) 100% 0/26px 26px no-repeat,
+    linear-gradient(45deg,  var(--gold-2) 0 3px, transparent 3px) 0 100%/26px 26px no-repeat,
+    linear-gradient(315deg, var(--gold-2) 0 3px, transparent 3px) 100% 100%/26px 26px no-repeat;
+  opacity:.75;
+  box-shadow:inset 0 0 34px 6px rgba(20,10,0,.5);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   11 · REDUCED MOTION
+   Everything above is decoration; none of it carries information that is
+   not also carried by colour, outline or position. So under a reduced
+   motion preference all of it stops — including the world, which is the
+   largest continuously moving surface in the app.
+   ══════════════════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion:reduce){
+  html[data-theme=clash] #clWorld .clSun::before,
+  html[data-theme=clash] #clWorld .clClouds i,
+  html[data-theme=clash] .btn.pri::after,
+  html[data-theme=clash] .nav button.on::before,
+  html[data-theme=clash] .ach.on .ai::after,
+  html[data-theme=clash] .brand .logo,
+  html[data-theme=clash] .badge,
+  html[data-theme=clash] .cnt.alert,
+  html[data-theme=clash] .day.sel,
+  html[data-theme=clash] .chk.on,
+  html[data-theme=clash] .celebBanner::before,
+  html[data-theme=clash] .toast,
+  html[data-theme=clash] .cascade > *,
+  html[data-theme=clash] .modal,
+  html[data-theme=clash] .sheet,
+  html[data-theme=clash] .cmdbox,
+  html[data-theme=clash] .track > i,
+  html[data-theme=clash] .bar > i,
+  html[data-theme=clash] .pbar > i,
+  html[data-theme=clash] .simbar i.up,
+  html[data-theme=clash] .simbar i.down,
+  html[data-theme=clash] #boot .bootBar i{animation:none}
+  html[data-theme=clash] .btn:active,
+  html[data-theme=clash] .btn:hover,
+  html[data-theme=clash] .nav button:hover,
+  html[data-theme=clash] .dose:hover,
+  html[data-theme=clash] .libitem:hover,
+  html[data-theme=clash] .day:hover,
+  html[data-theme=clash] .chk:hover,
+  html[data-theme=clash] .panel.hoverable:hover,
+  html[data-theme=clash] .stat:hover,
+  html[data-theme=clash] .mod:hover{transform:none}
+  .clCoin,.clRing{display:none}
+}

@@ -4,6 +4,7 @@
 import { S, $, save } from '../state/store.js';
 import { ico } from './icons.js';
 import { render } from './views/today.js';
+import { syncClashFx } from './clash-fx.js';
 
 /** Theme order for the cycle. `clash` is the default look; dark and light
  *  are the original clinical themes and remain fully intact — the redesign
@@ -18,6 +19,10 @@ export function setTheme(t){
   S.profile.theme=t; save();
   const b=$('#themeBtn');
   if(b){ b.innerHTML=ico(THEME_ICON[t]); b.title='Theme: '+t+' — click to cycle'; }
+  /* Build or tear down the clash world layer to match. Doing it here
+     rather than in the caller means every route into a theme change —
+     the cycle button, boot, a restored profile — stays in sync. */
+  syncClashFx();
   if(typeof render==='function')render();
 }
 /* Cycles rather than toggles, now that there are three. */
