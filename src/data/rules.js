@@ -352,8 +352,17 @@ export const ADVISE = [
  d:'Folate corrects the anaemia of B12 deficiency while the neurological damage continues undetected. That damage can become permanent.',
  x:'Pair folate with B12, or confirm your B12 status with a blood test first.'},
 {if:s=>has(s,'b7'),s:'mod',t:'Biotin distorts blood tests',
- d:'High-dose biotin interferes with many immunoassays. It can produce falsely low troponin — potentially masking a heart attack — and falsely abnormal thyroid results that lead to wrong treatment.',
+ d:'High-dose biotin competes with the biotin–streptavidin chemistry many immunoassays are built on. The result is a wrong number reported with no flag that anything went wrong — most dangerously a falsely low troponin, which can make a real heart attack look like a normal result.',
  x:'Stop biotin 3–5 days before any blood test and tell the phlebotomist you take it.'},
+/* Escalated when a thyroid dose is actually being titrated against TSH. The
+   general advisory above is 'mod' because for most people a distorted assay
+   means a repeat test; here it means changing a correct dose to a wrong one,
+   and the error is silent in both directions. A 2026 European Thyroid
+   Association guideline exists specifically on immunoassay interference in
+   thyroid testing, which is a fair measure of how routine this has become. */
+{if:s=>has(s,'b7')&&(has(s,'levo')||has(s,'liothy')||has(s,'thyroidn')),s:'high',t:'Biotin can fake the thyroid result you dose against',
+ d:'On many analysers biotin pushes TSH falsely LOW and free T4/T3 falsely HIGH at the same time — indistinguishable on paper from over-replacement or thyrotoxicosis. The rational response to that panel is to cut the thyroid dose, which is how a vitamin causes real hypothyroidism. Interference presenting as apparently treatment-refractory hypothyroidism is also documented, where the dose gets chased upward against a number that was never real.',
+ x:'Stop biotin at least 3–5 days before thyroid bloods and tell the lab you take it — they can run a biotin-insensitive assay. Never change a thyroid dose on a surprising result until biotin has been ruled out.'},
 {if:s=>has(s,'creat'),s:'low',t:'Creatine raises serum creatinine',
  d:'Creatine supplementation raises measured creatinine without any kidney damage. Misread, this can trigger unnecessary investigation or a wrong kidney-disease label.',
  x:'Tell any doctor ordering kidney function tests that you take creatine. Cystatin C is the cleaner marker if clarity is needed.'},

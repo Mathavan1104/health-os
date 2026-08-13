@@ -1,0 +1,100 @@
+{
+  "id": "b3nam",
+  "name": "Nicotinamide",
+  "aliases": ["niacinamide", "vitamin B3 (amide form)", "nicotinic acid amide"],
+  "libraryRef": "b3nam",
+  "identifiers": {
+    "pubchemCID": 936,
+    "molecularFormula": "C6H6N2O",
+    "molecularWeight": "122.12",
+    "inchiKey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N",
+    "iupacName": "pyridine-3-carboxamide",
+    "source": "PubChem PUG REST (nicotinamide, CID 936 — the amide of nicotinic acid, CID 938. Same vitamin activity, different molecule, and almost entirely different pharmacology; see [[b3nia]])",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Water-soluble B vitamin; NAD+ precursor; oral skin-cancer chemopreventive at pharmacological dose",
+  "status": "otc",
+  "researchStatus": "The amide form of vitamin B3, and the clearer-headed member of the pair. It has none of niacin's flushing and none of niacin's lipid activity, which makes it useless as a cholesterol intervention and pleasant as a vitamin. Its one substantial pharmacological claim is well-supported and narrowly scoped: a phase 3 randomised trial found that 500 mg twice daily reduced new non-melanoma skin cancers in high-risk patients. That is a real result in a defined population, not a general anti-cancer or anti-ageing finding.",
+  "mechanism": "Nicotinamide is a direct precursor to NAD+ through the salvage pathway, entering via nicotinamide phosphoribosyltransferase without requiring the Preiss-Handler route that nicotinic acid uses. NAD+ is the substrate consumed by PARP enzymes during DNA repair, and ultraviolet radiation both damages keratinocyte DNA and depletes cellular ATP, which impairs repair and produces local immunosuppression. Supplying nicotinamide replenishes NAD+ and supports PARP-mediated repair and the energy-dependent recovery of immune function in UV-exposed skin — which is the proposed basis for the skin cancer result. CRUCIALLY IT DOES NOT ACTIVATE GPR109A, the receptor responsible for niacin's flush; that single receptor difference explains both why nicotinamide is comfortable to take and why it has no effect whatsoever on lipids, since in niacin the flush and the lipid action come from the same pharmacology.",
+  "targets": {
+    "primary": ["NAD+ salvage pathway (via NAMPT)", "PARP-mediated DNA repair"],
+    "secondary": ["Sirtuins (NAD+-dependent)", "Nicotinamide N-methyltransferase (NNMT) — the clearance route, and the reason for the methyl-group question"]
+  },
+  "receptors": [],
+  "pathways": ["NAD+ salvage pathway", "PARP DNA repair", "Sirtuin signalling", "One-carbon metabolism (as a methyl acceptor via NNMT)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Skin", "Liver", "Kidney"],
+  "biomarkers": ["Liver function tests at gram doses", "No routine monitoring is required at 500 mg twice daily"],
+  "diseases": ["Pellagra", "Actinic keratosis and non-melanoma skin cancer (chemoprevention in high-risk patients)", "Acne and rosacea (topical use)"],
+  "effects": {
+    "expected": [
+      "Vitamin B3 activity without flushing",
+      "Reduced incidence of new non-melanoma skin cancers in high-risk patients at 500 mg twice daily, demonstrated in a phase 3 randomised trial",
+      "NO effect on LDL, HDL, triglycerides or Lp(a) — this is the most commonly mistaken point about it"
+    ],
+    "sideEffects": [
+      "Generally very well tolerated at the studied dose",
+      "Hepatotoxicity at high gram-level doses",
+      "Nausea at high doses",
+      "Theoretical methyl-group consumption via NNMT at sustained high intake"
+    ]
+  },
+  "contraindications": ["Active liver disease at pharmacological doses"],
+  "interactions": [
+    "THE ERROR TO AVOID IS TREATING IT AS INTERCHANGEABLE WITH NIACIN. Product labels use 'vitamin B3' for both, and people who want niacin's lipid effect frequently buy nicotinamide because it does not flush. It has no lipid activity at all — no LDL, HDL, triglyceride or Lp(a) effect — so as a cholesterol intervention it does nothing. The converse also holds: someone who wants the skin-cancer or NAD+ effect gains nothing from suffering through niacin's flush. See [[b3nia]].",
+    "THE SKIN CANCER BENEFIT DOES NOT PERSIST AFTER STOPPING, which is the practical caveat on the trial result — it behaves as ongoing suppression of new lesion formation in high-risk skin rather than a durable change, so the effect ends with the treatment.",
+    "METHYL GROUP CONSUMPTION IS THE ONE MECHANISTIC CAUTION AND IT IS THEORETICAL, NOT DEMONSTRATED. Nicotinamide is cleared by nicotinamide N-methyltransferase using S-adenosylmethionine as the methyl donor, so sustained high intake consumes methyl groups. Whether this matters clinically in people is not established, and it is stated here as a mechanism worth knowing rather than a documented harm. It is the reason nicotinamide is sometimes discussed alongside methyl donors — see [[tmg]] — and alongside [[b9]] and [[b12]], which run the same one-carbon economy.",
+    "NAD+ PRECURSORS OVERLAP. Nicotinamide, nicotinic acid, nicotinamide riboside and nicotinamide mononucleotide all raise NAD+ by different entry points, and taking several at once stacks the same endpoint at considerable cost. Nicotinamide is by far the cheapest of them. See [[nmn]].",
+    "ALCOHOL and hepatic disease raise the relevance of the high-dose liver caution.",
+    "NOT A THYROID INTERACTANT. No effect on thyroid function or on thyroid hormone absorption is established, and none is claimed.",
+    "CARBAMAZEPINE and some other drugs have reported interactions with high-dose nicotinamide; this was not verified for this record and is flagged rather than asserted."
+  ],
+  "evidence": {
+    "human": "A phase 3 randomised controlled trial in high-risk patients found that oral nicotinamide 500 mg twice daily reduced the rate of new non-melanoma skin cancers over 12 months; a companion analysis of the same trial examined neurocognitive and quality-of-life outcomes. That is the strongest evidence for any pharmacological use of this compound and it is specific to a high-risk skin cancer population, not a general one. The vitamin role and pellagra treatment are settled. The absence of lipid effect is well established and is the defining pharmacological contrast with nicotinic acid.",
+    "animal": "Supports the NAD+/PARP DNA-repair mechanism and the prevention of UV-induced immunosuppression that underlies the skin cancer work.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short; the trial regimen was twice daily, which reflects that.",
+    "bioavailability": "Well absorbed orally.",
+    "metabolism": "Converted to NAD+ via the salvage pathway; excess is methylated by NNMT to N-methylnicotinamide using S-adenosylmethionine.",
+    "elimination": "Renal, chiefly as N-methylnicotinamide and its oxidation products."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Nutritional requirement is on the order of 14-16 mg/day as niacin equivalents. The skin-cancer chemoprevention trial used 500 mg twice daily. Liver enzyme elevation becomes a concern in the gram-per-day range, commonly cited around 3 g/day and above.",
+    "notes": "If the goal is skin cancer risk reduction in someone with a genuine high-risk history, 500 mg twice daily is the studied regimen and it is cheap and well tolerated — but the benefit stops when the treatment stops, and it does not replace sun protection or dermatological surveillance. If the goal is cholesterol, this is the wrong molecule entirely. If the goal is raising NAD+, this is the least expensive way to do it, and whether raising NAD+ achieves anything is a separate open question rather than a settled benefit."
+  },
+  "unknowns": [
+    "Whether the skin-cancer benefit extends to people at ordinary rather than high risk is untested.",
+    "Whether the NAD+ increase produces any longevity or metabolic benefit in humans is unresolved, and applies equally to the more expensive precursors.",
+    "Whether sustained high-dose nicotinamide meaningfully depletes methyl groups in people, and whether that has any consequence, is theoretical.",
+    "Whether nicotinamide and the newer NAD+ precursors differ in any outcome that matters, as opposed to differing in the biochemistry of how they enter the pathway, has not been shown."
+  ],
+  "safetyNotes": "One of the better-behaved entries in this library: well tolerated, inexpensive, with a genuine randomised result behind a narrow and clearly defined use. The two things to keep straight are that it is NOT niacin and will do nothing for lipids, and that its skin-cancer benefit is confined to high-risk patients and lasts only while it is being taken. Liver enzymes are worth attention only in the gram-per-day range, well above the 500 mg twice daily that was actually studied.",
+  "references": [
+    {
+      "title": "A Phase 3 Randomized Trial of Nicotinamide for Skin-Cancer Chemoprevention (New England Journal of Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26488693/",
+      "type": "rct"
+    },
+    {
+      "title": "Neurocognitive Function and Quality of Life Outcomes in the ONTRAC Study for Skin Cancer Chemoprevention by Nicotinamide (Geriatrics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30934630/",
+      "type": "rct"
+    },
+    {
+      "title": "Effects of formulation design on niacin therapeutics: mechanism of action, metabolism, and drug delivery (International Journal of Pharmaceutics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25987211/",
+      "type": "review"
+    },
+    {
+      "title": "Nicotinamide — PubChem Compound Summary (CID 936)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "b-vitamin", "nad-precursor", "no-flush", "no-lipid-effect", "skin-cancer-chemoprevention", "parp", "methyl-sink-theoretical", "form-comparison"],
+  "lastVerified": "2026-08-13"
+}

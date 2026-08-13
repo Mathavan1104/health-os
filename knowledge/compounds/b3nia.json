@@ -1,0 +1,115 @@
+{
+  "id": "b3nia",
+  "name": "Niacin (B3)",
+  "aliases": ["nicotinic acid", "vitamin B3", "Niaspan", "extended-release niacin"],
+  "libraryRef": "b3nia",
+  "identifiers": {
+    "pubchemCID": 938,
+    "molecularFormula": "C6H5NO2",
+    "molecularWeight": "123.11",
+    "inchiKey": "PVNIIMVLHYAWGP-UHFFFAOYSA-N",
+    "iupacName": "pyridine-3-carboxylic acid",
+    "source": "PubChem PUG REST (nicotinic acid, CID 938 — the flushing, lipid-active form. Nicotinamide is a chemically distinct compound with its own CID 936 and its own record, [[b3nam]]; the two share vitamin activity and share almost nothing else)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Water-soluble B vitamin at nutritional dose; hepatic lipid-modifying drug at pharmacological dose",
+  "status": "otc",
+  "researchStatus": "Two completely different things wearing one name. At roughly 16 mg/day it is a vitamin preventing pellagra. At 1,500-2,000 mg/day it is a lipid drug, and as a lipid drug it is one of the most instructive failures in cardiovascular medicine: it reliably improves every lipid number it was supposed to improve, and two large outcome trials on top of statin therapy found no cardiovascular benefit while one found a significant excess of serious adverse events. It is the standard worked example of a surrogate marker moving without the patient benefiting.",
+  "mechanism": "At nutritional doses, niacin is a precursor to NAD+ and NADP+, the electron carriers used by hundreds of dehydrogenases — deficiency produces pellagra, classically dermatitis, diarrhoea and dementia. At pharmacological doses an entirely separate set of effects appears: inhibition of hepatic diacylglycerol acyltransferase-2 reduces triglyceride synthesis and VLDL secretion, which lowers triglycerides and LDL and raises HDL, and lipoprotein(a) falls as well. THE FLUSH IS A SEPARATE MECHANISM AND NOT AN ALLERGY: nicotinic acid activates the GPR109A receptor on skin Langerhans cells, releasing prostaglandin D2 and causing cutaneous vasodilation with burning and redness. Nicotinamide does not activate GPR109A, does not flush, and correspondingly has none of the lipid effects — the flush and the lipid action are two faces of the same pharmacology, which is why a non-flushing version of the lipid drug has never materialised.",
+  "targets": {
+    "primary": ["Diacylglycerol acyltransferase-2 (DGAT2)", "GPR109A (HM74A) — flushing", "NAD+/NADP+ biosynthesis"],
+    "secondary": ["Hepatic VLDL secretion", "Lipoprotein(a)", "Adipocyte lipolysis"]
+  },
+  "receptors": ["GPR109A (hydroxycarboxylic acid receptor 2)"],
+  "pathways": ["NAD+ biosynthesis (Preiss-Handler pathway)", "Hepatic triglyceride and VLDL assembly", "Reverse cholesterol transport", "Prostaglandin D2 signalling in skin"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver", "Skin", "Adipose tissue", "Pancreas (glucose effects)"],
+  "biomarkers": ["Liver function tests — the one that matters most with sustained-release forms", "HbA1c and fasting glucose", "Uric acid", "Full lipid panel including Lp(a)", "Creatine kinase if combined with a statin"],
+  "diseases": ["Pellagra", "Dyslipidaemia (historical indication)", "Hypertriglyceridaemia"],
+  "effects": {
+    "expected": [
+      "At nutritional dose: prevention and treatment of pellagra",
+      "At gram doses: reliable and substantial improvement in HDL, triglycerides, LDL and Lp(a)",
+      "NO cardiovascular outcome benefit when added to statin therapy, despite all of the above"
+    ],
+    "sideEffects": [
+      "Intense cutaneous flushing — burning, itching and redness, worst on first exposure and with alcohol or hot drinks",
+      "HEPATOTOXICITY, concentrated in sustained- and extended-release formulations, up to fulminant liver failure",
+      "Raised blood glucose and new-onset diabetes",
+      "Raised uric acid and precipitation of gout",
+      "Excess infections and bleeding reported in HPS2-THRIVE",
+      "Additive myopathy risk with statins",
+      "Gastrointestinal upset and activation of peptic ulcer disease"
+    ]
+  },
+  "contraindications": ["Active liver disease or unexplained transaminase elevation", "Active peptic ulcer disease", "Arterial bleeding", "Gout, relatively — it raises urate"],
+  "interactions": [
+    "STATINS ARE THE CENTRAL INTERACTION AND THE CENTRAL DISAPPOINTMENT. Niacin was added to statin therapy in two large randomised trials on the theory that raising HDL on top of lowered LDL would help. It did not: neither trial showed cardiovascular benefit, and HPS2-THRIVE reported a significant excess of serious adverse events including diabetes, infection and bleeding. There is also a mechanistic postscript worth knowing — in statin-treated subjects, niacin was found to increase atherogenic proteins within the HDL particle, so the HDL got larger without getting better, which is one explanation for why the number moved and the outcome did not. Myopathy risk is additive on top of that. See [[statin]].",
+    "THE FORMULATION TRADE-OFF IS INVERSE AND CATCHES PEOPLE OUT. Immediate-release niacin flushes hard but is comparatively kind to the liver. Sustained-release niacin flushes less, which is why people prefer it, and carries the real hepatotoxicity risk — including reports of fulminant hepatic failure. The tolerable version is the dangerous one. 'No-flush niacin' sold as inositol hexanicotinate is a third case: it does not flush because it does not release much nicotinic acid, and it correspondingly does not do anything to lipids either.",
+    "ALCOHOL amplifies flushing and adds independent hepatic risk; hot drinks and hot showers do the same for flushing.",
+    "ASPIRIN taken beforehand blunts the flush because the flush is prostaglandin-mediated — this is a mechanistic fix, not a masking of harm.",
+    "DIABETES MEDICATIONS: niacin raises glucose and can unmask or worsen diabetes, working against insulin, metformin and the glucose-lowering supplements in this library.",
+    "URIC ACID: additive with thiazides and with anything else raising urate; relevant to anyone with gout and to [[allopu]].",
+    "NOT A THYROID INTERACTANT. Niacin has no established effect on thyroid hormone absorption or thyroid function, and none is claimed here. Its monitoring burden is hepatic and glycaemic.",
+    "NICOTINAMIDE IS NOT A SUBSTITUTE AND NOT AN EQUIVALENT — see [[b3nam]]. It shares the vitamin activity and has none of the lipid pharmacology. Someone taking nicotinamide for cholesterol is taking nothing for cholesterol.",
+    "NAD+ PRECURSORS: niacin is the cheapest and best-established route to raising NAD+, which is worth weighing against the newer precursors — see [[nmn]]."
+  ],
+  "evidence": {
+    "human": "Pellagra and its treatment are settled. The lipid effects are robust and reproducible. The outcome evidence is where the weight sits and it is negative: added to statin therapy, niacin did not reduce cardiovascular events in large randomised trials, and analysis of HPS2-THRIVE found serious adverse effects including excess diabetes, infection and bleeding. A US FDA Mini-Sentinel safety assessment examined niacin in routine practice. Hepatotoxicity, concentrated in sustained-release formulations, is documented in the pharmaceutical and clinical literature.",
+    "animal": "Established the DGAT2 and GPR109A mechanisms underlying the lipid effect and the flush respectively.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short for immediate-release nicotinic acid, which is why dosing was divided and why extended-release formulations were developed in the first place.",
+    "bioavailability": "Well absorbed. Formulation dominates the clinical behaviour far more than absorption does — release rate determines both the flush and the hepatic risk.",
+    "metabolism": "Two competing hepatic routes: a conjugative pathway producing nicotinuric acid, associated with flushing, and an amidation pathway producing nicotinamide and its metabolites, associated with hepatotoxicity. Slower release pushes metabolism toward the amidation route, which is the mechanistic reason sustained-release forms are the hepatotoxic ones.",
+    "elimination": "Renal, as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Nutritional requirement is on the order of 16 mg/day for adult men and 14 mg/day for adult women, trivially met by diet. Lipid dosing sits at 1,500-2,000 mg/day, roughly a hundredfold higher, and was titrated up slowly to manage flushing. HPS2-THRIVE used 2,000 mg of extended-release niacin combined with laropiprant, an anti-flushing agent.",
+    "notes": "MIND WHICH DRUG YOU ARE TAKING. A B-complex supplies niacin in milligrams as a vitamin and raises no issues. Gram doses are a supervised medical decision with liver and glucose monitoring, and given two negative outcome trials the case for starting them today is weak. If a number on a lipid panel is the motivation, the honest framing is that this drug reliably improves the number and did not improve outcomes. Never switch between immediate-release and sustained-release at the same milligram dose — they are not interchangeable and the substitution runs toward the hepatotoxic form."
+  },
+  "unknowns": [
+    "Whether niacin has any outcome benefit in people NOT already on a statin, or with specific lipid phenotypes such as high Lp(a), is not resolved by the statin-background trials.",
+    "How much of the HPS2-THRIVE adverse event excess belongs to laropiprant rather than to niacin is disputed, since the two were given together.",
+    "Whether raising NAD+ with nutritional-range niacin has any long-term benefit is a separate and largely untested question from the lipid work.",
+    "The dose and duration thresholds for sustained-release hepatotoxicity are not precisely defined."
+  ],
+  "safetyNotes": "The most useful thing this record can tell you is that niacin is the textbook case of a drug that fixes the measurement and not the disease. Every lipid number moves in the desired direction, and the cardiovascular outcome trials on top of statins were negative, with a significant excess of serious harm in the larger one. Against that, the risks are concrete: liver injury that is worst in exactly the sustained-release formulation people choose for comfort, higher glucose, higher urate, and additive myopathy risk with statins. As a vitamin in a B-complex it is unremarkable. As a self-directed gram-dose lipid intervention it is a poor bet with a real downside, and it belongs to a prescriber if it is used at all.",
+  "references": [
+    {
+      "title": "Serious Adverse Effects of Extended-release Niacin/Laropiprant: Results From the Heart Protection Study 2-Treatment of HDL to Reduce the Incidence of Vascular Events (HPS2-THRIVE) Trial (Clinical Therapeutics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31447131/",
+      "type": "rct"
+    },
+    {
+      "title": "HPS2-THRIVE, AIM-HIGH and dal-OUTCOMES: HDL-cholesterol under attack (Global Cardiology Science and Practice)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25763374/",
+      "type": "review"
+    },
+    {
+      "title": "Niacin Increases Atherogenic Proteins in High-Density Lipoprotein of Statin-Treated Subjects (Arteriosclerosis, Thrombosis, and Vascular Biology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34134520/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Effects of formulation design on niacin therapeutics: mechanism of action, metabolism, and drug delivery (International Journal of Pharmaceutics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25987211/",
+      "type": "review"
+    },
+    {
+      "title": "Safety assessment of niacin in the US Food and Drug Administration's mini-sentinel system (Pharmacoepidemiology and Drug Safety)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29108128/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Nicotinic acid — PubChem Compound Summary (CID 938)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/938",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "b-vitamin", "nad-precursor", "lipid-drug", "flushing", "gpr109a", "hepatotoxicity", "sustained-release-risk", "surrogate-marker-failure", "form-comparison"],
+  "lastVerified": "2026-08-13"
+}

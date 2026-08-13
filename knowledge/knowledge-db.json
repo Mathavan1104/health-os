@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-08-12",
-  "compoundCount": 103,
+  "generatedAt": "2026-08-13",
+  "compoundCount": 106,
   "compounds": [
     {
       "id": "agpc",
@@ -739,6 +739,310 @@
       "lastVerified": "2026-08-05"
     },
     {
+      "id": "b3nam",
+      "name": "Nicotinamide",
+      "aliases": [
+        "niacinamide",
+        "vitamin B3 (amide form)",
+        "nicotinic acid amide"
+      ],
+      "libraryRef": "b3nam",
+      "identifiers": {
+        "pubchemCID": 936,
+        "molecularFormula": "C6H6N2O",
+        "molecularWeight": "122.12",
+        "inchiKey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N",
+        "iupacName": "pyridine-3-carboxamide",
+        "source": "PubChem PUG REST (nicotinamide, CID 936 — the amide of nicotinic acid, CID 938. Same vitamin activity, different molecule, and almost entirely different pharmacology; see [[b3nia]])",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Water-soluble B vitamin; NAD+ precursor; oral skin-cancer chemopreventive at pharmacological dose",
+      "status": "otc",
+      "researchStatus": "The amide form of vitamin B3, and the clearer-headed member of the pair. It has none of niacin's flushing and none of niacin's lipid activity, which makes it useless as a cholesterol intervention and pleasant as a vitamin. Its one substantial pharmacological claim is well-supported and narrowly scoped: a phase 3 randomised trial found that 500 mg twice daily reduced new non-melanoma skin cancers in high-risk patients. That is a real result in a defined population, not a general anti-cancer or anti-ageing finding.",
+      "mechanism": "Nicotinamide is a direct precursor to NAD+ through the salvage pathway, entering via nicotinamide phosphoribosyltransferase without requiring the Preiss-Handler route that nicotinic acid uses. NAD+ is the substrate consumed by PARP enzymes during DNA repair, and ultraviolet radiation both damages keratinocyte DNA and depletes cellular ATP, which impairs repair and produces local immunosuppression. Supplying nicotinamide replenishes NAD+ and supports PARP-mediated repair and the energy-dependent recovery of immune function in UV-exposed skin — which is the proposed basis for the skin cancer result. CRUCIALLY IT DOES NOT ACTIVATE GPR109A, the receptor responsible for niacin's flush; that single receptor difference explains both why nicotinamide is comfortable to take and why it has no effect whatsoever on lipids, since in niacin the flush and the lipid action come from the same pharmacology.",
+      "targets": {
+        "primary": [
+          "NAD+ salvage pathway (via NAMPT)",
+          "PARP-mediated DNA repair"
+        ],
+        "secondary": [
+          "Sirtuins (NAD+-dependent)",
+          "Nicotinamide N-methyltransferase (NNMT) — the clearance route, and the reason for the methyl-group question"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "NAD+ salvage pathway",
+        "PARP DNA repair",
+        "Sirtuin signalling",
+        "One-carbon metabolism (as a methyl acceptor via NNMT)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Skin",
+        "Liver",
+        "Kidney"
+      ],
+      "biomarkers": [
+        "Liver function tests at gram doses",
+        "No routine monitoring is required at 500 mg twice daily"
+      ],
+      "diseases": [
+        "Pellagra",
+        "Actinic keratosis and non-melanoma skin cancer (chemoprevention in high-risk patients)",
+        "Acne and rosacea (topical use)"
+      ],
+      "effects": {
+        "expected": [
+          "Vitamin B3 activity without flushing",
+          "Reduced incidence of new non-melanoma skin cancers in high-risk patients at 500 mg twice daily, demonstrated in a phase 3 randomised trial",
+          "NO effect on LDL, HDL, triglycerides or Lp(a) — this is the most commonly mistaken point about it"
+        ],
+        "sideEffects": [
+          "Generally very well tolerated at the studied dose",
+          "Hepatotoxicity at high gram-level doses",
+          "Nausea at high doses",
+          "Theoretical methyl-group consumption via NNMT at sustained high intake"
+        ]
+      },
+      "contraindications": [
+        "Active liver disease at pharmacological doses"
+      ],
+      "interactions": [
+        "THE ERROR TO AVOID IS TREATING IT AS INTERCHANGEABLE WITH NIACIN. Product labels use 'vitamin B3' for both, and people who want niacin's lipid effect frequently buy nicotinamide because it does not flush. It has no lipid activity at all — no LDL, HDL, triglyceride or Lp(a) effect — so as a cholesterol intervention it does nothing. The converse also holds: someone who wants the skin-cancer or NAD+ effect gains nothing from suffering through niacin's flush. See [[b3nia]].",
+        "THE SKIN CANCER BENEFIT DOES NOT PERSIST AFTER STOPPING, which is the practical caveat on the trial result — it behaves as ongoing suppression of new lesion formation in high-risk skin rather than a durable change, so the effect ends with the treatment.",
+        "METHYL GROUP CONSUMPTION IS THE ONE MECHANISTIC CAUTION AND IT IS THEORETICAL, NOT DEMONSTRATED. Nicotinamide is cleared by nicotinamide N-methyltransferase using S-adenosylmethionine as the methyl donor, so sustained high intake consumes methyl groups. Whether this matters clinically in people is not established, and it is stated here as a mechanism worth knowing rather than a documented harm. It is the reason nicotinamide is sometimes discussed alongside methyl donors — see [[tmg]] — and alongside [[b9]] and [[b12]], which run the same one-carbon economy.",
+        "NAD+ PRECURSORS OVERLAP. Nicotinamide, nicotinic acid, nicotinamide riboside and nicotinamide mononucleotide all raise NAD+ by different entry points, and taking several at once stacks the same endpoint at considerable cost. Nicotinamide is by far the cheapest of them. See [[nmn]].",
+        "ALCOHOL and hepatic disease raise the relevance of the high-dose liver caution.",
+        "NOT A THYROID INTERACTANT. No effect on thyroid function or on thyroid hormone absorption is established, and none is claimed.",
+        "CARBAMAZEPINE and some other drugs have reported interactions with high-dose nicotinamide; this was not verified for this record and is flagged rather than asserted."
+      ],
+      "evidence": {
+        "human": "A phase 3 randomised controlled trial in high-risk patients found that oral nicotinamide 500 mg twice daily reduced the rate of new non-melanoma skin cancers over 12 months; a companion analysis of the same trial examined neurocognitive and quality-of-life outcomes. That is the strongest evidence for any pharmacological use of this compound and it is specific to a high-risk skin cancer population, not a general one. The vitamin role and pellagra treatment are settled. The absence of lipid effect is well established and is the defining pharmacological contrast with nicotinic acid.",
+        "animal": "Supports the NAD+/PARP DNA-repair mechanism and the prevention of UV-induced immunosuppression that underlies the skin cancer work.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short; the trial regimen was twice daily, which reflects that.",
+        "bioavailability": "Well absorbed orally.",
+        "metabolism": "Converted to NAD+ via the salvage pathway; excess is methylated by NNMT to N-methylnicotinamide using S-adenosylmethionine.",
+        "elimination": "Renal, chiefly as N-methylnicotinamide and its oxidation products."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Nutritional requirement is on the order of 14-16 mg/day as niacin equivalents. The skin-cancer chemoprevention trial used 500 mg twice daily. Liver enzyme elevation becomes a concern in the gram-per-day range, commonly cited around 3 g/day and above.",
+        "notes": "If the goal is skin cancer risk reduction in someone with a genuine high-risk history, 500 mg twice daily is the studied regimen and it is cheap and well tolerated — but the benefit stops when the treatment stops, and it does not replace sun protection or dermatological surveillance. If the goal is cholesterol, this is the wrong molecule entirely. If the goal is raising NAD+, this is the least expensive way to do it, and whether raising NAD+ achieves anything is a separate open question rather than a settled benefit."
+      },
+      "unknowns": [
+        "Whether the skin-cancer benefit extends to people at ordinary rather than high risk is untested.",
+        "Whether the NAD+ increase produces any longevity or metabolic benefit in humans is unresolved, and applies equally to the more expensive precursors.",
+        "Whether sustained high-dose nicotinamide meaningfully depletes methyl groups in people, and whether that has any consequence, is theoretical.",
+        "Whether nicotinamide and the newer NAD+ precursors differ in any outcome that matters, as opposed to differing in the biochemistry of how they enter the pathway, has not been shown."
+      ],
+      "safetyNotes": "One of the better-behaved entries in this library: well tolerated, inexpensive, with a genuine randomised result behind a narrow and clearly defined use. The two things to keep straight are that it is NOT niacin and will do nothing for lipids, and that its skin-cancer benefit is confined to high-risk patients and lasts only while it is being taken. Liver enzymes are worth attention only in the gram-per-day range, well above the 500 mg twice daily that was actually studied.",
+      "references": [
+        {
+          "title": "A Phase 3 Randomized Trial of Nicotinamide for Skin-Cancer Chemoprevention (New England Journal of Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26488693/",
+          "type": "rct"
+        },
+        {
+          "title": "Neurocognitive Function and Quality of Life Outcomes in the ONTRAC Study for Skin Cancer Chemoprevention by Nicotinamide (Geriatrics)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30934630/",
+          "type": "rct"
+        },
+        {
+          "title": "Effects of formulation design on niacin therapeutics: mechanism of action, metabolism, and drug delivery (International Journal of Pharmaceutics)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25987211/",
+          "type": "review"
+        },
+        {
+          "title": "Nicotinamide — PubChem Compound Summary (CID 936)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/936",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "nad-precursor",
+        "no-flush",
+        "no-lipid-effect",
+        "skin-cancer-chemoprevention",
+        "parp",
+        "methyl-sink-theoretical",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-13"
+    },
+    {
+      "id": "b3nia",
+      "name": "Niacin (B3)",
+      "aliases": [
+        "nicotinic acid",
+        "vitamin B3",
+        "Niaspan",
+        "extended-release niacin"
+      ],
+      "libraryRef": "b3nia",
+      "identifiers": {
+        "pubchemCID": 938,
+        "molecularFormula": "C6H5NO2",
+        "molecularWeight": "123.11",
+        "inchiKey": "PVNIIMVLHYAWGP-UHFFFAOYSA-N",
+        "iupacName": "pyridine-3-carboxylic acid",
+        "source": "PubChem PUG REST (nicotinic acid, CID 938 — the flushing, lipid-active form. Nicotinamide is a chemically distinct compound with its own CID 936 and its own record, [[b3nam]]; the two share vitamin activity and share almost nothing else)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Water-soluble B vitamin at nutritional dose; hepatic lipid-modifying drug at pharmacological dose",
+      "status": "otc",
+      "researchStatus": "Two completely different things wearing one name. At roughly 16 mg/day it is a vitamin preventing pellagra. At 1,500-2,000 mg/day it is a lipid drug, and as a lipid drug it is one of the most instructive failures in cardiovascular medicine: it reliably improves every lipid number it was supposed to improve, and two large outcome trials on top of statin therapy found no cardiovascular benefit while one found a significant excess of serious adverse events. It is the standard worked example of a surrogate marker moving without the patient benefiting.",
+      "mechanism": "At nutritional doses, niacin is a precursor to NAD+ and NADP+, the electron carriers used by hundreds of dehydrogenases — deficiency produces pellagra, classically dermatitis, diarrhoea and dementia. At pharmacological doses an entirely separate set of effects appears: inhibition of hepatic diacylglycerol acyltransferase-2 reduces triglyceride synthesis and VLDL secretion, which lowers triglycerides and LDL and raises HDL, and lipoprotein(a) falls as well. THE FLUSH IS A SEPARATE MECHANISM AND NOT AN ALLERGY: nicotinic acid activates the GPR109A receptor on skin Langerhans cells, releasing prostaglandin D2 and causing cutaneous vasodilation with burning and redness. Nicotinamide does not activate GPR109A, does not flush, and correspondingly has none of the lipid effects — the flush and the lipid action are two faces of the same pharmacology, which is why a non-flushing version of the lipid drug has never materialised.",
+      "targets": {
+        "primary": [
+          "Diacylglycerol acyltransferase-2 (DGAT2)",
+          "GPR109A (HM74A) — flushing",
+          "NAD+/NADP+ biosynthesis"
+        ],
+        "secondary": [
+          "Hepatic VLDL secretion",
+          "Lipoprotein(a)",
+          "Adipocyte lipolysis"
+        ]
+      },
+      "receptors": [
+        "GPR109A (hydroxycarboxylic acid receptor 2)"
+      ],
+      "pathways": [
+        "NAD+ biosynthesis (Preiss-Handler pathway)",
+        "Hepatic triglyceride and VLDL assembly",
+        "Reverse cholesterol transport",
+        "Prostaglandin D2 signalling in skin"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver",
+        "Skin",
+        "Adipose tissue",
+        "Pancreas (glucose effects)"
+      ],
+      "biomarkers": [
+        "Liver function tests — the one that matters most with sustained-release forms",
+        "HbA1c and fasting glucose",
+        "Uric acid",
+        "Full lipid panel including Lp(a)",
+        "Creatine kinase if combined with a statin"
+      ],
+      "diseases": [
+        "Pellagra",
+        "Dyslipidaemia (historical indication)",
+        "Hypertriglyceridaemia"
+      ],
+      "effects": {
+        "expected": [
+          "At nutritional dose: prevention and treatment of pellagra",
+          "At gram doses: reliable and substantial improvement in HDL, triglycerides, LDL and Lp(a)",
+          "NO cardiovascular outcome benefit when added to statin therapy, despite all of the above"
+        ],
+        "sideEffects": [
+          "Intense cutaneous flushing — burning, itching and redness, worst on first exposure and with alcohol or hot drinks",
+          "HEPATOTOXICITY, concentrated in sustained- and extended-release formulations, up to fulminant liver failure",
+          "Raised blood glucose and new-onset diabetes",
+          "Raised uric acid and precipitation of gout",
+          "Excess infections and bleeding reported in HPS2-THRIVE",
+          "Additive myopathy risk with statins",
+          "Gastrointestinal upset and activation of peptic ulcer disease"
+        ]
+      },
+      "contraindications": [
+        "Active liver disease or unexplained transaminase elevation",
+        "Active peptic ulcer disease",
+        "Arterial bleeding",
+        "Gout, relatively — it raises urate"
+      ],
+      "interactions": [
+        "STATINS ARE THE CENTRAL INTERACTION AND THE CENTRAL DISAPPOINTMENT. Niacin was added to statin therapy in two large randomised trials on the theory that raising HDL on top of lowered LDL would help. It did not: neither trial showed cardiovascular benefit, and HPS2-THRIVE reported a significant excess of serious adverse events including diabetes, infection and bleeding. There is also a mechanistic postscript worth knowing — in statin-treated subjects, niacin was found to increase atherogenic proteins within the HDL particle, so the HDL got larger without getting better, which is one explanation for why the number moved and the outcome did not. Myopathy risk is additive on top of that. See [[statin]].",
+        "THE FORMULATION TRADE-OFF IS INVERSE AND CATCHES PEOPLE OUT. Immediate-release niacin flushes hard but is comparatively kind to the liver. Sustained-release niacin flushes less, which is why people prefer it, and carries the real hepatotoxicity risk — including reports of fulminant hepatic failure. The tolerable version is the dangerous one. 'No-flush niacin' sold as inositol hexanicotinate is a third case: it does not flush because it does not release much nicotinic acid, and it correspondingly does not do anything to lipids either.",
+        "ALCOHOL amplifies flushing and adds independent hepatic risk; hot drinks and hot showers do the same for flushing.",
+        "ASPIRIN taken beforehand blunts the flush because the flush is prostaglandin-mediated — this is a mechanistic fix, not a masking of harm.",
+        "DIABETES MEDICATIONS: niacin raises glucose and can unmask or worsen diabetes, working against insulin, metformin and the glucose-lowering supplements in this library.",
+        "URIC ACID: additive with thiazides and with anything else raising urate; relevant to anyone with gout and to [[allopu]].",
+        "NOT A THYROID INTERACTANT. Niacin has no established effect on thyroid hormone absorption or thyroid function, and none is claimed here. Its monitoring burden is hepatic and glycaemic.",
+        "NICOTINAMIDE IS NOT A SUBSTITUTE AND NOT AN EQUIVALENT — see [[b3nam]]. It shares the vitamin activity and has none of the lipid pharmacology. Someone taking nicotinamide for cholesterol is taking nothing for cholesterol.",
+        "NAD+ PRECURSORS: niacin is the cheapest and best-established route to raising NAD+, which is worth weighing against the newer precursors — see [[nmn]]."
+      ],
+      "evidence": {
+        "human": "Pellagra and its treatment are settled. The lipid effects are robust and reproducible. The outcome evidence is where the weight sits and it is negative: added to statin therapy, niacin did not reduce cardiovascular events in large randomised trials, and analysis of HPS2-THRIVE found serious adverse effects including excess diabetes, infection and bleeding. A US FDA Mini-Sentinel safety assessment examined niacin in routine practice. Hepatotoxicity, concentrated in sustained-release formulations, is documented in the pharmaceutical and clinical literature.",
+        "animal": "Established the DGAT2 and GPR109A mechanisms underlying the lipid effect and the flush respectively.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short for immediate-release nicotinic acid, which is why dosing was divided and why extended-release formulations were developed in the first place.",
+        "bioavailability": "Well absorbed. Formulation dominates the clinical behaviour far more than absorption does — release rate determines both the flush and the hepatic risk.",
+        "metabolism": "Two competing hepatic routes: a conjugative pathway producing nicotinuric acid, associated with flushing, and an amidation pathway producing nicotinamide and its metabolites, associated with hepatotoxicity. Slower release pushes metabolism toward the amidation route, which is the mechanistic reason sustained-release forms are the hepatotoxic ones.",
+        "elimination": "Renal, as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Nutritional requirement is on the order of 16 mg/day for adult men and 14 mg/day for adult women, trivially met by diet. Lipid dosing sits at 1,500-2,000 mg/day, roughly a hundredfold higher, and was titrated up slowly to manage flushing. HPS2-THRIVE used 2,000 mg of extended-release niacin combined with laropiprant, an anti-flushing agent.",
+        "notes": "MIND WHICH DRUG YOU ARE TAKING. A B-complex supplies niacin in milligrams as a vitamin and raises no issues. Gram doses are a supervised medical decision with liver and glucose monitoring, and given two negative outcome trials the case for starting them today is weak. If a number on a lipid panel is the motivation, the honest framing is that this drug reliably improves the number and did not improve outcomes. Never switch between immediate-release and sustained-release at the same milligram dose — they are not interchangeable and the substitution runs toward the hepatotoxic form."
+      },
+      "unknowns": [
+        "Whether niacin has any outcome benefit in people NOT already on a statin, or with specific lipid phenotypes such as high Lp(a), is not resolved by the statin-background trials.",
+        "How much of the HPS2-THRIVE adverse event excess belongs to laropiprant rather than to niacin is disputed, since the two were given together.",
+        "Whether raising NAD+ with nutritional-range niacin has any long-term benefit is a separate and largely untested question from the lipid work.",
+        "The dose and duration thresholds for sustained-release hepatotoxicity are not precisely defined."
+      ],
+      "safetyNotes": "The most useful thing this record can tell you is that niacin is the textbook case of a drug that fixes the measurement and not the disease. Every lipid number moves in the desired direction, and the cardiovascular outcome trials on top of statins were negative, with a significant excess of serious harm in the larger one. Against that, the risks are concrete: liver injury that is worst in exactly the sustained-release formulation people choose for comfort, higher glucose, higher urate, and additive myopathy risk with statins. As a vitamin in a B-complex it is unremarkable. As a self-directed gram-dose lipid intervention it is a poor bet with a real downside, and it belongs to a prescriber if it is used at all.",
+      "references": [
+        {
+          "title": "Serious Adverse Effects of Extended-release Niacin/Laropiprant: Results From the Heart Protection Study 2-Treatment of HDL to Reduce the Incidence of Vascular Events (HPS2-THRIVE) Trial (Clinical Therapeutics)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31447131/",
+          "type": "rct"
+        },
+        {
+          "title": "HPS2-THRIVE, AIM-HIGH and dal-OUTCOMES: HDL-cholesterol under attack (Global Cardiology Science and Practice)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25763374/",
+          "type": "review"
+        },
+        {
+          "title": "Niacin Increases Atherogenic Proteins in High-Density Lipoprotein of Statin-Treated Subjects (Arteriosclerosis, Thrombosis, and Vascular Biology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34134520/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Effects of formulation design on niacin therapeutics: mechanism of action, metabolism, and drug delivery (International Journal of Pharmaceutics)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25987211/",
+          "type": "review"
+        },
+        {
+          "title": "Safety assessment of niacin in the US Food and Drug Administration's mini-sentinel system (Pharmacoepidemiology and Drug Safety)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29108128/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Nicotinic acid — PubChem Compound Summary (CID 938)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/938",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "nad-precursor",
+        "lipid-drug",
+        "flushing",
+        "gpr109a",
+        "hepatotoxicity",
+        "sustained-release-risk",
+        "surrogate-marker-failure",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-13"
+    },
+    {
       "id": "b6",
       "name": "Vitamin B6 (P5P)",
       "aliases": [
@@ -878,6 +1182,158 @@
         "upper-limit-uncertainty"
       ],
       "lastVerified": "2026-08-12"
+    },
+    {
+      "id": "b7",
+      "name": "Biotin (B7)",
+      "aliases": [
+        "vitamin B7",
+        "vitamin H",
+        "D-biotin",
+        "coenzyme R"
+      ],
+      "libraryRef": "b7",
+      "identifiers": {
+        "pubchemCID": 171548,
+        "molecularFormula": "C10H16N2O3S",
+        "molecularWeight": "244.31",
+        "inchiKey": "YBJHBAHKTGYVGT-ZKWXMUAHSA-N",
+        "iupacName": "5-[(3aS,4S,6aR)-2-oxo-1,3,3a,4,6,6a-hexahydrothieno[3,4-d]imidazol-4-yl]pentanoic acid",
+        "source": "PubChem PUG REST (D-biotin, CID 171548 — the natural stereoisomer and the only one with vitamin activity; supplements are sold as D-biotin regardless of how the label words it)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Water-soluble B vitamin; carboxylase coenzyme",
+      "status": "otc",
+      "researchStatus": "A genuine essential nutrient with an almost non-existent deficiency problem in people who eat normally, sold in doses hundreds of times the requirement for hair and nail benefits that the evidence does not support. Its importance in a knowledge base like this one has almost nothing to do with its nutritional role: high-dose biotin is the single most consequential supplement in the library for the RELIABILITY OF BLOOD TESTS, and it distorts thyroid panels in a pattern that mimics real disease.",
+      "mechanism": "Biotin is the covalently bound coenzyme for five human carboxylases — acetyl-CoA carboxylase, pyruvate carboxylase, propionyl-CoA carboxylase, methylcrotonyl-CoA carboxylase and the mitochondrial acetyl-CoA carboxylase — which between them run fatty acid synthesis, gluconeogenesis and the catabolism of leucine and odd-chain fatty acids. That biochemistry is settled and is not why this record matters. THE LOAD-BEARING FACT IS ANALYTICAL, NOT PHYSIOLOGICAL: an enormous share of clinical immunoassays are built on the biotin-streptavidin binding pair as their capture chemistry, because that bond is one of the strongest non-covalent interactions in biology. Circulating biotin from a supplement competes with the assay's own biotinylated reagents for streptavidin binding sites, and the assay reports a wrong number without any flag that anything went wrong.",
+      "targets": {
+        "primary": [
+          "Acetyl-CoA carboxylase",
+          "Pyruvate carboxylase",
+          "Propionyl-CoA carboxylase",
+          "Methylcrotonyl-CoA carboxylase"
+        ],
+        "secondary": [
+          "Streptavidin-biotin capture chemistry in clinical immunoassays (an analytical target, not a physiological one)"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Fatty acid synthesis",
+        "Gluconeogenesis",
+        "Leucine catabolism",
+        "Odd-chain fatty acid catabolism"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver",
+        "Skin",
+        "Hair follicle",
+        "Nervous system (deficiency site)"
+      ],
+      "biomarkers": [
+        "THE POINT OF THIS RECORD IS THAT BIOTIN CORRUPTS BIOMARKERS RATHER THAN BEING TRACKED BY ONE",
+        "TSH — falsely LOW on affected sandwich assays",
+        "Free T4 and free T3 — falsely HIGH on affected competitive assays",
+        "Troponin — falsely LOW, which is the dangerous direction",
+        "PTH, hCG, cortisol, ferritin and many others, depending on platform"
+      ],
+      "diseases": [
+        "Biotinidase deficiency",
+        "Biotin deficiency (rare)",
+        "Multiple carboxylase deficiency"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of genuine deficiency, which is uncommon outside biotinidase deficiency, prolonged raw-egg-white consumption, long-term anticonvulsant use and parenteral nutrition",
+          "No demonstrated benefit for hair, skin or nails in people who are not deficient"
+        ],
+        "sideEffects": [
+          "ANALYTICAL INTERFERENCE — the principal adverse effect of this vitamin is that it makes laboratory results wrong, and the results look entirely plausible",
+          "Direct toxicity is essentially absent even at large doses, which is precisely why the dose creep happened and why the assay problem is so widespread"
+        ]
+      },
+      "contraindications": [
+        "No pharmacological contraindication. The functional one is timing: do not take high-dose biotin in the days before blood tests that matter"
+      ],
+      "interactions": [
+        "READ THIS FIRST IF YOU ARE ON THYROID HORMONE. Biotin does not touch thyroid physiology at all — it changes what the thyroid ASSAY reports, which is arguably worse because there is no symptom to contradict it. The direction of the error depends on assay architecture. Sandwich (immunometric) assays, used for large analytes like TSH, read FALSELY LOW. Competitive assays, used for small analytes like free T4 and free T3, read FALSELY HIGH. Those two errors point the same way at once, so the classic biotin picture is a suppressed TSH with raised free hormones — indistinguishable on paper from thyrotoxicosis or Graves' disease. People have been started on antithyroid drugs, and had ablative treatment considered, on the strength of a hair supplement. A 2026 European Thyroid Association guideline exists specifically on interference in thyroid immunoassays, which indicates how routine this problem has become.",
+        "THE FAILURE MODE THAT APPLIES TO THIS PROFILE SPECIFICALLY: on [[levo]] or [[liothy]], a falsely LOW TSH reads as over-replacement, and the rational response to that number is to CUT the dose — producing real hypothyroidism from a lab artefact. The reverse presentation is documented too; a 2026 case report describes immunoassay interference presenting as apparently treatment-refractory hypothyroidism, where the dose is chased upward against a number that was never real. If a TSH result does not fit how you feel, biotin is one of the first things to rule out, and this matters more here than in most libraries because thyroid replacement is titrated to exactly that number.",
+        "TROPONIN IS THE ONE THAT CAN KILL. Troponin is measured on a sandwich assay, so biotin pushes it FALSELY LOW — meaning a real heart attack can be reported as a normal result. This is the reason regulators became involved, and it is the reason to mention biotin in an emergency department rather than assume a vitamin is irrelevant.",
+        "OTHER AFFECTED ASSAYS include PTH, cortisol, hCG, ferritin, vitamin D and many tumour markers, varying by manufacturer and platform. Newer platform generations are progressively more biotin-tolerant, so whether a given result is affected depends on the specific analyser, which is not something a patient can know.",
+        "ANTICONVULSANTS (carbamazepine, phenytoin, phenobarbital, primidone) lower biotin status with long-term use, and this is one of the few genuine reasons to supplement it.",
+        "RAW EGG WHITE contains avidin, which binds biotin irreversibly in the gut; chronic consumption is the classical cause of dietary deficiency and cooking destroys avidin.",
+        "ALCOHOL USE DISORDER and long-term parenteral nutrition are the other recognised deficiency settings.",
+        "No meaningful pharmacokinetic interaction with the other B vitamins in this library — see [[b9]] and [[b12]] — biotin's problem is analytical rather than metabolic."
+      ],
+      "evidence": {
+        "human": "The carboxylase biochemistry and the deficiency syndrome are settled. The immunoassay interference is well characterised in laboratory-medicine studies of routine clinical platforms, is the subject of a 2026 European Thyroid Association guideline on interference in thyroid function testing, and is documented in case reports where interference produced apparent thyroid disease. Evidence that supplementation improves hair, skin or nails in people without a deficiency is weak: a review of biotin for hair loss found that reported benefit came from cases with an underlying deficiency or a specific pathology, not from healthy people.",
+        "animal": "Not the relevant evidence base; the carboxylase role was established biochemically and the interference problem is analytical.",
+        "level": "clinical_guideline"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short in plasma — which is what makes the interference manageable, because stopping for a few days clears it. Reported washout guidance commonly sits in the range of two to several days, and longer after very large doses or in renal impairment, so specific figures should come from the testing laboratory rather than from a general rule.",
+        "bioavailability": "Well absorbed, and absorption remains substantial even at the very large doses sold, which is why supplement doses translate into circulating concentrations high enough to disturb assays.",
+        "metabolism": "Recycled by biotinidase, which releases biotin from carboxylases for reuse; biotinidase deficiency is the main inherited cause of true deficiency.",
+        "elimination": "Renal, largely unchanged."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adequate intake for adults is on the order of 30 mcg/day and is met easily by an ordinary diet. Hair and nail products routinely supply 5,000 to 10,000 mcg — that is 5 to 10 mg, roughly 150 to 300 times the adequate intake — and it is these doses, not nutritional ones, that cause assay interference.",
+        "notes": "STOP BEFORE BLOOD TESTS AND SAY THAT YOU TAKE IT. Common practical guidance is to stop several days before testing, but the right interval depends on the dose and on the laboratory's platform, so the reliable move is to tell the lab rather than to guess — they can run a biotin-insensitive assay or interpret accordingly. Do not stop thyroid hormone or change its dose on the strength of a surprising result until biotin has been excluded. If the reason for taking it is hair or nails and there is no diagnosed deficiency, the honest reading of the evidence is that the expected benefit is close to nil while the cost is a corrupted thyroid panel in someone whose thyroid panel is the main thing being managed."
+      },
+      "unknowns": [
+        "Which specific assays on which specific analysers are affected, and at what threshold, varies by manufacturer and generation and is not knowable from the patient side.",
+        "The washout interval needed before testing is not standardised across doses, renal function or platforms.",
+        "Whether any hair or nail benefit exists in people with low-normal rather than deficient biotin status is untested.",
+        "How often biotin interference goes entirely undetected — producing a wrong clinical decision that is never traced back — is unmeasured by design, since the failure is silent."
+      ],
+      "safetyNotes": "Biotin is close to non-toxic and that is exactly what makes it dangerous here: because nothing bad happens to the person, nobody thinks to stop it before a blood test. The harm is displaced onto the laboratory result. In a profile built around titrating thyroid hormone to a TSH number, a supplement that pushes TSH falsely low and free T4 falsely high is not a minor interference — it can imitate thyrotoxicosis convincingly enough to change treatment, or mask the true picture in the other direction. Treat high-dose biotin as something to declare before any blood draw, and treat any thyroid result that contradicts how you feel as a reason to ask about it.",
+      "references": [
+        {
+          "title": "2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function (European Thyroid Journal)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42466561/",
+          "type": "clinical_guideline"
+        },
+        {
+          "title": "Biotin interference in routine clinical immunoassays (Practical Laboratory Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40417451/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Thyroid-Stimulating Hormone Immunoassay Interference Presenting as Treatment-Refractory Hypothyroidism: A Case Report (Cureus)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42306371/",
+          "type": "case_report"
+        },
+        {
+          "title": "Apparent Hyperthyroidism Caused by Biotin-Like Interference from IgM Anti-Streptavidin Antibodies (Thyroid)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29808739/",
+          "type": "case_report"
+        },
+        {
+          "title": "A Review of the Use of Biotin for Hair Loss (Skin Appendage Disorders)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28879195/",
+          "type": "review"
+        },
+        {
+          "title": "Biotin — PubChem Compound Summary (CID 171548)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/171548",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "coenzyme",
+        "assay-interference",
+        "thyroid-lab-artifact",
+        "falsely-low-tsh",
+        "troponin-masking",
+        "stop-before-bloods",
+        "weak-hair-evidence"
+      ],
+      "lastVerified": "2026-08-13"
     },
     {
       "id": "b9",
@@ -13427,6 +13883,191 @@
         "label": "B12 deficiency (pernicious anaemia and other causes)"
       },
       {
+        "id": "compound_b3nam",
+        "type": "compound",
+        "label": "Nicotinamide"
+      },
+      {
+        "id": "target_n_nad_salvage_pathway_via_nampt",
+        "type": "target",
+        "label": "NAD+ salvage pathway (via NAMPT)"
+      },
+      {
+        "id": "target_n_parp_mediated_dna_repair",
+        "type": "target",
+        "label": "PARP-mediated DNA repair"
+      },
+      {
+        "id": "target_n_sirtuins_nad_dependent",
+        "type": "target",
+        "label": "Sirtuins (NAD+-dependent)"
+      },
+      {
+        "id": "target_n_nicotinamide_n_methyltransferase_nnmt_the_clearance_route_and_the_reason_for_the_methyl_group_question",
+        "type": "target",
+        "label": "Nicotinamide N-methyltransferase (NNMT) — the clearance route, and the reason for the methyl-group question"
+      },
+      {
+        "id": "pathway_n_nad_salvage_pathway",
+        "type": "pathway",
+        "label": "NAD+ salvage pathway"
+      },
+      {
+        "id": "pathway_n_parp_dna_repair",
+        "type": "pathway",
+        "label": "PARP DNA repair"
+      },
+      {
+        "id": "pathway_n_sirtuin_signalling",
+        "type": "pathway",
+        "label": "Sirtuin signalling"
+      },
+      {
+        "id": "pathway_n_one_carbon_metabolism_as_a_methyl_acceptor_via_nnmt",
+        "type": "pathway",
+        "label": "One-carbon metabolism (as a methyl acceptor via NNMT)"
+      },
+      {
+        "id": "organ_n_skin",
+        "type": "organ",
+        "label": "Skin"
+      },
+      {
+        "id": "organ_n_kidney",
+        "type": "organ",
+        "label": "Kidney"
+      },
+      {
+        "id": "biomarker_n_liver_function_tests_at_gram_doses",
+        "type": "biomarker",
+        "label": "Liver function tests at gram doses"
+      },
+      {
+        "id": "biomarker_n_no_routine_monitoring_is_required_at_500_mg_twice_daily",
+        "type": "biomarker",
+        "label": "No routine monitoring is required at 500 mg twice daily"
+      },
+      {
+        "id": "disease_n_pellagra",
+        "type": "disease",
+        "label": "Pellagra"
+      },
+      {
+        "id": "disease_n_actinic_keratosis_and_non_melanoma_skin_cancer_chemoprevention_in_high_risk_patients",
+        "type": "disease",
+        "label": "Actinic keratosis and non-melanoma skin cancer (chemoprevention in high-risk patients)"
+      },
+      {
+        "id": "disease_n_acne_and_rosacea_topical_use",
+        "type": "disease",
+        "label": "Acne and rosacea (topical use)"
+      },
+      {
+        "id": "compound_b3nia",
+        "type": "compound",
+        "label": "Niacin (B3)"
+      },
+      {
+        "id": "target_n_diacylglycerol_acyltransferase_2_dgat2",
+        "type": "target",
+        "label": "Diacylglycerol acyltransferase-2 (DGAT2)"
+      },
+      {
+        "id": "target_n_gpr109a_hm74a_flushing",
+        "type": "target",
+        "label": "GPR109A (HM74A) — flushing"
+      },
+      {
+        "id": "target_n_nad_nadp_biosynthesis",
+        "type": "target",
+        "label": "NAD+/NADP+ biosynthesis"
+      },
+      {
+        "id": "target_n_hepatic_vldl_secretion",
+        "type": "target",
+        "label": "Hepatic VLDL secretion"
+      },
+      {
+        "id": "target_n_lipoprotein_a",
+        "type": "target",
+        "label": "Lipoprotein(a)"
+      },
+      {
+        "id": "target_n_adipocyte_lipolysis",
+        "type": "target",
+        "label": "Adipocyte lipolysis"
+      },
+      {
+        "id": "receptor_n_gpr109a_hydroxycarboxylic_acid_receptor_2",
+        "type": "receptor",
+        "label": "GPR109A (hydroxycarboxylic acid receptor 2)"
+      },
+      {
+        "id": "pathway_n_nad_biosynthesis_preiss_handler_pathway",
+        "type": "pathway",
+        "label": "NAD+ biosynthesis (Preiss-Handler pathway)"
+      },
+      {
+        "id": "pathway_n_hepatic_triglyceride_and_vldl_assembly",
+        "type": "pathway",
+        "label": "Hepatic triglyceride and VLDL assembly"
+      },
+      {
+        "id": "pathway_n_reverse_cholesterol_transport",
+        "type": "pathway",
+        "label": "Reverse cholesterol transport"
+      },
+      {
+        "id": "pathway_n_prostaglandin_d2_signalling_in_skin",
+        "type": "pathway",
+        "label": "Prostaglandin D2 signalling in skin"
+      },
+      {
+        "id": "organ_n_adipose_tissue",
+        "type": "organ",
+        "label": "Adipose tissue"
+      },
+      {
+        "id": "organ_n_pancreas_glucose_effects",
+        "type": "organ",
+        "label": "Pancreas (glucose effects)"
+      },
+      {
+        "id": "biomarker_n_liver_function_tests_the_one_that_matters_most_with_sustained_release_forms",
+        "type": "biomarker",
+        "label": "Liver function tests — the one that matters most with sustained-release forms"
+      },
+      {
+        "id": "biomarker_n_hba1c_and_fasting_glucose",
+        "type": "biomarker",
+        "label": "HbA1c and fasting glucose"
+      },
+      {
+        "id": "biomarker_n_uric_acid",
+        "type": "biomarker",
+        "label": "Uric acid"
+      },
+      {
+        "id": "biomarker_n_full_lipid_panel_including_lp_a",
+        "type": "biomarker",
+        "label": "Full lipid panel including Lp(a)"
+      },
+      {
+        "id": "biomarker_n_creatine_kinase_if_combined_with_a_statin",
+        "type": "biomarker",
+        "label": "Creatine kinase if combined with a statin"
+      },
+      {
+        "id": "disease_n_dyslipidaemia_historical_indication",
+        "type": "disease",
+        "label": "Dyslipidaemia (historical indication)"
+      },
+      {
+        "id": "disease_n_hypertriglyceridaemia",
+        "type": "disease",
+        "label": "Hypertriglyceridaemia"
+      },
+      {
         "id": "compound_b6",
         "type": "compound",
         "label": "Vitamin B6 (P5P)"
@@ -13550,6 +14191,106 @@
         "id": "disease_n_hyperemesis_gravidarum_as_an_antiemetic_adjunct",
         "type": "disease",
         "label": "Hyperemesis gravidarum (as an antiemetic adjunct)"
+      },
+      {
+        "id": "compound_b7",
+        "type": "compound",
+        "label": "Biotin (B7)"
+      },
+      {
+        "id": "target_n_acetyl_coa_carboxylase",
+        "type": "target",
+        "label": "Acetyl-CoA carboxylase"
+      },
+      {
+        "id": "target_n_pyruvate_carboxylase",
+        "type": "target",
+        "label": "Pyruvate carboxylase"
+      },
+      {
+        "id": "target_n_propionyl_coa_carboxylase",
+        "type": "target",
+        "label": "Propionyl-CoA carboxylase"
+      },
+      {
+        "id": "target_n_methylcrotonyl_coa_carboxylase",
+        "type": "target",
+        "label": "Methylcrotonyl-CoA carboxylase"
+      },
+      {
+        "id": "target_n_streptavidin_biotin_capture_chemistry_in_clinical_immunoassays_an_analytical_target_not_a_physiological_one",
+        "type": "target",
+        "label": "Streptavidin-biotin capture chemistry in clinical immunoassays (an analytical target, not a physiological one)"
+      },
+      {
+        "id": "pathway_n_fatty_acid_synthesis",
+        "type": "pathway",
+        "label": "Fatty acid synthesis"
+      },
+      {
+        "id": "pathway_n_gluconeogenesis",
+        "type": "pathway",
+        "label": "Gluconeogenesis"
+      },
+      {
+        "id": "pathway_n_leucine_catabolism",
+        "type": "pathway",
+        "label": "Leucine catabolism"
+      },
+      {
+        "id": "pathway_n_odd_chain_fatty_acid_catabolism",
+        "type": "pathway",
+        "label": "Odd-chain fatty acid catabolism"
+      },
+      {
+        "id": "organ_n_hair_follicle",
+        "type": "organ",
+        "label": "Hair follicle"
+      },
+      {
+        "id": "organ_n_nervous_system_deficiency_site",
+        "type": "organ",
+        "label": "Nervous system (deficiency site)"
+      },
+      {
+        "id": "biomarker_n_the_point_of_this_record_is_that_biotin_corrupts_biomarkers_rather_than_being_tracked_by_one",
+        "type": "biomarker",
+        "label": "THE POINT OF THIS RECORD IS THAT BIOTIN CORRUPTS BIOMARKERS RATHER THAN BEING TRACKED BY ONE"
+      },
+      {
+        "id": "biomarker_n_tsh_falsely_low_on_affected_sandwich_assays",
+        "type": "biomarker",
+        "label": "TSH — falsely LOW on affected sandwich assays"
+      },
+      {
+        "id": "biomarker_n_free_t4_and_free_t3_falsely_high_on_affected_competitive_assays",
+        "type": "biomarker",
+        "label": "Free T4 and free T3 — falsely HIGH on affected competitive assays"
+      },
+      {
+        "id": "biomarker_n_troponin_falsely_low_which_is_the_dangerous_direction",
+        "type": "biomarker",
+        "label": "Troponin — falsely LOW, which is the dangerous direction"
+      },
+      {
+        "id": "biomarker_n_pth_hcg_cortisol_ferritin_and_many_others_depending_on_platform",
+        "type": "biomarker",
+        "label": "PTH, hCG, cortisol, ferritin and many others, depending on platform"
+      },
+      {
+        "id": "disease_n_biotinidase_deficiency",
+        "type": "disease",
+        "label": "Biotinidase deficiency"
+      },
+      {
+        "id": "disease_n_biotin_deficiency_rare",
+        "type": "disease",
+        "label": "Biotin deficiency (rare)"
+      },
+      {
+        "id": "disease_n_multiple_carboxylase_deficiency",
+        "type": "disease",
+        "label": "Multiple carboxylase deficiency"
       },
       {
         "id": "compound_b9",
@@ -14347,11 +15088,6 @@
         "label": "Small intestine"
       },
       {
-        "id": "organ_n_kidney",
-        "type": "organ",
-        "label": "Kidney"
-      },
-      {
         "id": "organ_n_parathyroid_glands",
         "type": "organ",
         "label": "Parathyroid glands"
@@ -14442,11 +15178,6 @@
         "label": "Stomach"
       },
       {
-        "id": "organ_n_skin",
-        "type": "organ",
-        "label": "Skin"
-      },
-      {
         "id": "organ_n_bladder",
         "type": "organ",
         "label": "Bladder"
@@ -14535,11 +15266,6 @@
         "id": "hormone_n_thyroxine_t4_via_an_absorption_interaction_not_an_endocrine_one",
         "type": "hormone",
         "label": "Thyroxine (T4) — via an absorption interaction, not an endocrine one"
-      },
-      {
-        "id": "organ_n_adipose_tissue",
-        "type": "organ",
-        "label": "Adipose tissue"
       },
       {
         "id": "organ_n_kidney_route_of_elimination",
@@ -16692,11 +17418,6 @@
         "label": "Mitochondrial superoxide detoxification"
       },
       {
-        "id": "pathway_n_gluconeogenesis",
-        "type": "pathway",
-        "label": "Gluconeogenesis"
-      },
-      {
         "id": "pathway_n_astrocytic_glutamate_glutamine_cycle",
         "type": "pathway",
         "label": "Astrocytic glutamate–glutamine cycle"
@@ -17897,16 +18618,6 @@
         "label": "PARP enzymes (via NAD+ availability)"
       },
       {
-        "id": "pathway_n_nad_salvage_pathway",
-        "type": "pathway",
-        "label": "NAD+ salvage pathway"
-      },
-      {
-        "id": "pathway_n_sirtuin_signalling",
-        "type": "pathway",
-        "label": "Sirtuin signalling"
-      },
-      {
         "id": "biomarker_n_whole_blood_nad",
         "type": "biomarker",
         "label": "Whole-blood NAD+"
@@ -18065,11 +18776,6 @@
         "id": "biomarker_n_omega_3_index",
         "type": "biomarker",
         "label": "Omega-3 index"
-      },
-      {
-        "id": "disease_n_hypertriglyceridaemia",
-        "type": "disease",
-        "label": "Hypertriglyceridaemia"
       },
       {
         "id": "disease_n_atrial_fibrillation_as_a_dose_dependent_adverse_signal_not_an_indication",
@@ -20789,6 +21495,201 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_b3nam",
+        "to": "target_n_nad_salvage_pathway_via_nampt",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "target_n_parp_mediated_dna_repair",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "target_n_sirtuins_nad_dependent",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "target_n_nicotinamide_n_methyltransferase_nnmt_the_clearance_route_and_the_reason_for_the_methyl_group_question",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "pathway_n_nad_salvage_pathway",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "pathway_n_parp_dna_repair",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "pathway_n_sirtuin_signalling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "pathway_n_one_carbon_metabolism_as_a_methyl_acceptor_via_nnmt",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "organ_n_kidney",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "biomarker_n_liver_function_tests_at_gram_doses",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "biomarker_n_no_routine_monitoring_is_required_at_500_mg_twice_daily",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "disease_n_pellagra",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "disease_n_actinic_keratosis_and_non_melanoma_skin_cancer_chemoprevention_in_high_risk_patients",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b3nam",
+        "to": "disease_n_acne_and_rosacea_topical_use",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "target_n_diacylglycerol_acyltransferase_2_dgat2",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "target_n_gpr109a_hm74a_flushing",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "target_n_nad_nadp_biosynthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "target_n_hepatic_vldl_secretion",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "target_n_lipoprotein_a",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "target_n_adipocyte_lipolysis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "receptor_n_gpr109a_hydroxycarboxylic_acid_receptor_2",
+        "type": "affects_receptor"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "pathway_n_nad_biosynthesis_preiss_handler_pathway",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "pathway_n_hepatic_triglyceride_and_vldl_assembly",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "pathway_n_reverse_cholesterol_transport",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "pathway_n_prostaglandin_d2_signalling_in_skin",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "organ_n_adipose_tissue",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "organ_n_pancreas_glucose_effects",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "biomarker_n_liver_function_tests_the_one_that_matters_most_with_sustained_release_forms",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "biomarker_n_hba1c_and_fasting_glucose",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "biomarker_n_uric_acid",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "biomarker_n_full_lipid_panel_including_lp_a",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "biomarker_n_creatine_kinase_if_combined_with_a_statin",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "disease_n_pellagra",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "disease_n_dyslipidaemia_historical_indication",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b3nia",
+        "to": "disease_n_hypertriglyceridaemia",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_b6",
         "to": "target_n_transaminases_alt_ast",
         "type": "affects_target"
@@ -20926,6 +21827,111 @@
       {
         "from": "compound_b6",
         "to": "disease_n_hyperemesis_gravidarum_as_an_antiemetic_adjunct",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b7",
+        "to": "target_n_acetyl_coa_carboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b7",
+        "to": "target_n_pyruvate_carboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b7",
+        "to": "target_n_propionyl_coa_carboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b7",
+        "to": "target_n_methylcrotonyl_coa_carboxylase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b7",
+        "to": "target_n_streptavidin_biotin_capture_chemistry_in_clinical_immunoassays_an_analytical_target_not_a_physiological_one",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b7",
+        "to": "pathway_n_fatty_acid_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b7",
+        "to": "pathway_n_gluconeogenesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b7",
+        "to": "pathway_n_leucine_catabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b7",
+        "to": "pathway_n_odd_chain_fatty_acid_catabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b7",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b7",
+        "to": "organ_n_skin",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b7",
+        "to": "organ_n_hair_follicle",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b7",
+        "to": "organ_n_nervous_system_deficiency_site",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b7",
+        "to": "biomarker_n_the_point_of_this_record_is_that_biotin_corrupts_biomarkers_rather_than_being_tracked_by_one",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b7",
+        "to": "biomarker_n_tsh_falsely_low_on_affected_sandwich_assays",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b7",
+        "to": "biomarker_n_free_t4_and_free_t3_falsely_high_on_affected_competitive_assays",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b7",
+        "to": "biomarker_n_troponin_falsely_low_which_is_the_dangerous_direction",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b7",
+        "to": "biomarker_n_pth_hcg_cortisol_ferritin_and_many_others_depending_on_platform",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b7",
+        "to": "disease_n_biotinidase_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b7",
+        "to": "disease_n_biotin_deficiency_rare",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b7",
+        "to": "disease_n_multiple_carboxylase_deficiency",
         "type": "affects_disease"
       },
       {
@@ -28984,6 +29990,11 @@
         "type": "related_compound"
       },
       {
+        "from": "compound_b3nam",
+        "to": "compound_nmn",
+        "type": "related_compound"
+      },
+      {
         "from": "compound_caff",
         "to": "compound_lthecaff",
         "type": "related_compound"
@@ -29122,9 +30133,24 @@
       "haystack": "vitamin b12 | methylcobalamin | hydroxocobalamin | cobalamin (essential vitamin) | vitamin | cobalamin | methylation | deficiency-risk-groups | otc | methionine synthase (cofactor) | methylmalonyl-coa mutase (cofactor) | homocysteine remethylation | propionate metabolism | b12 deficiency (pernicious anaemia and other causes)"
     },
     {
+      "id": "b3nam",
+      "name": "Nicotinamide",
+      "haystack": "nicotinamide | niacinamide | vitamin b3 (amide form) | nicotinic acid amide | water-soluble b vitamin; nad+ precursor; oral skin-cancer chemopreventive at pharmacological dose | vitamin | b-vitamin | nad-precursor | no-flush | no-lipid-effect | skin-cancer-chemoprevention | parp | methyl-sink-theoretical | form-comparison | nad+ salvage pathway (via nampt) | parp-mediated dna repair | sirtuins (nad+-dependent) | nicotinamide n-methyltransferase (nnmt) — the clearance route, and the reason for the methyl-group question | nad+ salvage pathway | parp dna repair | sirtuin signalling | one-carbon metabolism (as a methyl acceptor via nnmt) | pellagra | actinic keratosis and non-melanoma skin cancer (chemoprevention in high-risk patients) | acne and rosacea (topical use)"
+    },
+    {
+      "id": "b3nia",
+      "name": "Niacin (B3)",
+      "haystack": "niacin (b3) | nicotinic acid | vitamin b3 | niaspan | extended-release niacin | water-soluble b vitamin at nutritional dose; hepatic lipid-modifying drug at pharmacological dose | vitamin | b-vitamin | nad-precursor | lipid-drug | flushing | gpr109a | hepatotoxicity | sustained-release-risk | surrogate-marker-failure | form-comparison | diacylglycerol acyltransferase-2 (dgat2) | gpr109a (hm74a) — flushing | nad+/nadp+ biosynthesis | hepatic vldl secretion | lipoprotein(a) | adipocyte lipolysis | gpr109a (hydroxycarboxylic acid receptor 2) | nad+ biosynthesis (preiss-handler pathway) | hepatic triglyceride and vldl assembly | reverse cholesterol transport | prostaglandin d2 signalling in skin | pellagra | dyslipidaemia (historical indication) | hypertriglyceridaemia"
+    },
+    {
       "id": "b6",
       "name": "Vitamin B6 (P5P)",
       "haystack": "vitamin b6 (p5p) | pyridoxal 5'-phosphate | p5p | pyridoxine | pyridoxamine | water-soluble b vitamin; transaminase and decarboxylase coenzyme | vitamin | b-vitamin | coenzyme | neuropathy-risk | accumulates | p5p | levodopa-interaction | upper-limit-uncertainty | transaminases (alt, ast) | aromatic l-amino acid decarboxylase | glutamate decarboxylase | ala synthase (haem synthesis) | cystathionine beta-synthase (transsulfuration) | glycogen phosphorylase | amino acid transamination and decarboxylation | serotonin and dopamine synthesis | gaba synthesis | haem biosynthesis | homocysteine transsulfuration | one-carbon metabolism | serotonin | dopamine | gaba | norepinephrine | b6 deficiency | isoniazid-induced neuropathy (prophylaxis) | pyridoxine-dependent epilepsy | hyperemesis gravidarum (as an antiemetic adjunct)"
+    },
+    {
+      "id": "b7",
+      "name": "Biotin (B7)",
+      "haystack": "biotin (b7) | vitamin b7 | vitamin h | d-biotin | coenzyme r | water-soluble b vitamin; carboxylase coenzyme | vitamin | b-vitamin | coenzyme | assay-interference | thyroid-lab-artifact | falsely-low-tsh | troponin-masking | stop-before-bloods | weak-hair-evidence | acetyl-coa carboxylase | pyruvate carboxylase | propionyl-coa carboxylase | methylcrotonyl-coa carboxylase | streptavidin-biotin capture chemistry in clinical immunoassays (an analytical target, not a physiological one) | fatty acid synthesis | gluconeogenesis | leucine catabolism | odd-chain fatty acid catabolism | biotinidase deficiency | biotin deficiency (rare) | multiple carboxylase deficiency"
     },
     {
       "id": "b9",

@@ -1,0 +1,116 @@
+{
+  "id": "b7",
+  "name": "Biotin (B7)",
+  "aliases": ["vitamin B7", "vitamin H", "D-biotin", "coenzyme R"],
+  "libraryRef": "b7",
+  "identifiers": {
+    "pubchemCID": 171548,
+    "molecularFormula": "C10H16N2O3S",
+    "molecularWeight": "244.31",
+    "inchiKey": "YBJHBAHKTGYVGT-ZKWXMUAHSA-N",
+    "iupacName": "5-[(3aS,4S,6aR)-2-oxo-1,3,3a,4,6,6a-hexahydrothieno[3,4-d]imidazol-4-yl]pentanoic acid",
+    "source": "PubChem PUG REST (D-biotin, CID 171548 — the natural stereoisomer and the only one with vitamin activity; supplements are sold as D-biotin regardless of how the label words it)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Water-soluble B vitamin; carboxylase coenzyme",
+  "status": "otc",
+  "researchStatus": "A genuine essential nutrient with an almost non-existent deficiency problem in people who eat normally, sold in doses hundreds of times the requirement for hair and nail benefits that the evidence does not support. Its importance in a knowledge base like this one has almost nothing to do with its nutritional role: high-dose biotin is the single most consequential supplement in the library for the RELIABILITY OF BLOOD TESTS, and it distorts thyroid panels in a pattern that mimics real disease.",
+  "mechanism": "Biotin is the covalently bound coenzyme for five human carboxylases — acetyl-CoA carboxylase, pyruvate carboxylase, propionyl-CoA carboxylase, methylcrotonyl-CoA carboxylase and the mitochondrial acetyl-CoA carboxylase — which between them run fatty acid synthesis, gluconeogenesis and the catabolism of leucine and odd-chain fatty acids. That biochemistry is settled and is not why this record matters. THE LOAD-BEARING FACT IS ANALYTICAL, NOT PHYSIOLOGICAL: an enormous share of clinical immunoassays are built on the biotin-streptavidin binding pair as their capture chemistry, because that bond is one of the strongest non-covalent interactions in biology. Circulating biotin from a supplement competes with the assay's own biotinylated reagents for streptavidin binding sites, and the assay reports a wrong number without any flag that anything went wrong.",
+  "targets": {
+    "primary": ["Acetyl-CoA carboxylase", "Pyruvate carboxylase", "Propionyl-CoA carboxylase", "Methylcrotonyl-CoA carboxylase"],
+    "secondary": ["Streptavidin-biotin capture chemistry in clinical immunoassays (an analytical target, not a physiological one)"]
+  },
+  "receptors": [],
+  "pathways": ["Fatty acid synthesis", "Gluconeogenesis", "Leucine catabolism", "Odd-chain fatty acid catabolism"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver", "Skin", "Hair follicle", "Nervous system (deficiency site)"],
+  "biomarkers": [
+    "THE POINT OF THIS RECORD IS THAT BIOTIN CORRUPTS BIOMARKERS RATHER THAN BEING TRACKED BY ONE",
+    "TSH — falsely LOW on affected sandwich assays",
+    "Free T4 and free T3 — falsely HIGH on affected competitive assays",
+    "Troponin — falsely LOW, which is the dangerous direction",
+    "PTH, hCG, cortisol, ferritin and many others, depending on platform"
+  ],
+  "diseases": ["Biotinidase deficiency", "Biotin deficiency (rare)", "Multiple carboxylase deficiency"],
+  "effects": {
+    "expected": [
+      "Correction of genuine deficiency, which is uncommon outside biotinidase deficiency, prolonged raw-egg-white consumption, long-term anticonvulsant use and parenteral nutrition",
+      "No demonstrated benefit for hair, skin or nails in people who are not deficient"
+    ],
+    "sideEffects": [
+      "ANALYTICAL INTERFERENCE — the principal adverse effect of this vitamin is that it makes laboratory results wrong, and the results look entirely plausible",
+      "Direct toxicity is essentially absent even at large doses, which is precisely why the dose creep happened and why the assay problem is so widespread"
+    ]
+  },
+  "contraindications": [
+    "No pharmacological contraindication. The functional one is timing: do not take high-dose biotin in the days before blood tests that matter"
+  ],
+  "interactions": [
+    "READ THIS FIRST IF YOU ARE ON THYROID HORMONE. Biotin does not touch thyroid physiology at all — it changes what the thyroid ASSAY reports, which is arguably worse because there is no symptom to contradict it. The direction of the error depends on assay architecture. Sandwich (immunometric) assays, used for large analytes like TSH, read FALSELY LOW. Competitive assays, used for small analytes like free T4 and free T3, read FALSELY HIGH. Those two errors point the same way at once, so the classic biotin picture is a suppressed TSH with raised free hormones — indistinguishable on paper from thyrotoxicosis or Graves' disease. People have been started on antithyroid drugs, and had ablative treatment considered, on the strength of a hair supplement. A 2026 European Thyroid Association guideline exists specifically on interference in thyroid immunoassays, which indicates how routine this problem has become.",
+    "THE FAILURE MODE THAT APPLIES TO THIS PROFILE SPECIFICALLY: on [[levo]] or [[liothy]], a falsely LOW TSH reads as over-replacement, and the rational response to that number is to CUT the dose — producing real hypothyroidism from a lab artefact. The reverse presentation is documented too; a 2026 case report describes immunoassay interference presenting as apparently treatment-refractory hypothyroidism, where the dose is chased upward against a number that was never real. If a TSH result does not fit how you feel, biotin is one of the first things to rule out, and this matters more here than in most libraries because thyroid replacement is titrated to exactly that number.",
+    "TROPONIN IS THE ONE THAT CAN KILL. Troponin is measured on a sandwich assay, so biotin pushes it FALSELY LOW — meaning a real heart attack can be reported as a normal result. This is the reason regulators became involved, and it is the reason to mention biotin in an emergency department rather than assume a vitamin is irrelevant.",
+    "OTHER AFFECTED ASSAYS include PTH, cortisol, hCG, ferritin, vitamin D and many tumour markers, varying by manufacturer and platform. Newer platform generations are progressively more biotin-tolerant, so whether a given result is affected depends on the specific analyser, which is not something a patient can know.",
+    "ANTICONVULSANTS (carbamazepine, phenytoin, phenobarbital, primidone) lower biotin status with long-term use, and this is one of the few genuine reasons to supplement it.",
+    "RAW EGG WHITE contains avidin, which binds biotin irreversibly in the gut; chronic consumption is the classical cause of dietary deficiency and cooking destroys avidin.",
+    "ALCOHOL USE DISORDER and long-term parenteral nutrition are the other recognised deficiency settings.",
+    "No meaningful pharmacokinetic interaction with the other B vitamins in this library — see [[b9]] and [[b12]] — biotin's problem is analytical rather than metabolic."
+  ],
+  "evidence": {
+    "human": "The carboxylase biochemistry and the deficiency syndrome are settled. The immunoassay interference is well characterised in laboratory-medicine studies of routine clinical platforms, is the subject of a 2026 European Thyroid Association guideline on interference in thyroid function testing, and is documented in case reports where interference produced apparent thyroid disease. Evidence that supplementation improves hair, skin or nails in people without a deficiency is weak: a review of biotin for hair loss found that reported benefit came from cases with an underlying deficiency or a specific pathology, not from healthy people.",
+    "animal": "Not the relevant evidence base; the carboxylase role was established biochemically and the interference problem is analytical.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short in plasma — which is what makes the interference manageable, because stopping for a few days clears it. Reported washout guidance commonly sits in the range of two to several days, and longer after very large doses or in renal impairment, so specific figures should come from the testing laboratory rather than from a general rule.",
+    "bioavailability": "Well absorbed, and absorption remains substantial even at the very large doses sold, which is why supplement doses translate into circulating concentrations high enough to disturb assays.",
+    "metabolism": "Recycled by biotinidase, which releases biotin from carboxylases for reuse; biotinidase deficiency is the main inherited cause of true deficiency.",
+    "elimination": "Renal, largely unchanged."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adequate intake for adults is on the order of 30 mcg/day and is met easily by an ordinary diet. Hair and nail products routinely supply 5,000 to 10,000 mcg — that is 5 to 10 mg, roughly 150 to 300 times the adequate intake — and it is these doses, not nutritional ones, that cause assay interference.",
+    "notes": "STOP BEFORE BLOOD TESTS AND SAY THAT YOU TAKE IT. Common practical guidance is to stop several days before testing, but the right interval depends on the dose and on the laboratory's platform, so the reliable move is to tell the lab rather than to guess — they can run a biotin-insensitive assay or interpret accordingly. Do not stop thyroid hormone or change its dose on the strength of a surprising result until biotin has been excluded. If the reason for taking it is hair or nails and there is no diagnosed deficiency, the honest reading of the evidence is that the expected benefit is close to nil while the cost is a corrupted thyroid panel in someone whose thyroid panel is the main thing being managed."
+  },
+  "unknowns": [
+    "Which specific assays on which specific analysers are affected, and at what threshold, varies by manufacturer and generation and is not knowable from the patient side.",
+    "The washout interval needed before testing is not standardised across doses, renal function or platforms.",
+    "Whether any hair or nail benefit exists in people with low-normal rather than deficient biotin status is untested.",
+    "How often biotin interference goes entirely undetected — producing a wrong clinical decision that is never traced back — is unmeasured by design, since the failure is silent."
+  ],
+  "safetyNotes": "Biotin is close to non-toxic and that is exactly what makes it dangerous here: because nothing bad happens to the person, nobody thinks to stop it before a blood test. The harm is displaced onto the laboratory result. In a profile built around titrating thyroid hormone to a TSH number, a supplement that pushes TSH falsely low and free T4 falsely high is not a minor interference — it can imitate thyrotoxicosis convincingly enough to change treatment, or mask the true picture in the other direction. Treat high-dose biotin as something to declare before any blood draw, and treat any thyroid result that contradicts how you feel as a reason to ask about it.",
+  "references": [
+    {
+      "title": "2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function (European Thyroid Journal)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42466561/",
+      "type": "clinical_guideline"
+    },
+    {
+      "title": "Biotin interference in routine clinical immunoassays (Practical Laboratory Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40417451/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Thyroid-Stimulating Hormone Immunoassay Interference Presenting as Treatment-Refractory Hypothyroidism: A Case Report (Cureus)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42306371/",
+      "type": "case_report"
+    },
+    {
+      "title": "Apparent Hyperthyroidism Caused by Biotin-Like Interference from IgM Anti-Streptavidin Antibodies (Thyroid)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29808739/",
+      "type": "case_report"
+    },
+    {
+      "title": "A Review of the Use of Biotin for Hair Loss (Skin Appendage Disorders)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28879195/",
+      "type": "review"
+    },
+    {
+      "title": "Biotin — PubChem Compound Summary (CID 171548)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/171548",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "b-vitamin", "coenzyme", "assay-interference", "thyroid-lab-artifact", "falsely-low-tsh", "troponin-masking", "stop-before-bloods", "weak-hair-evidence"],
+  "lastVerified": "2026-08-13"
+}
