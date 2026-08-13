@@ -1,0 +1,92 @@
+{
+  "id": "tocotri",
+  "name": "Tocotrienols",
+  "aliases": ["alpha-tocotrienol", "gamma-tocotrienol", "delta-tocotrienol", "annatto tocotrienol", "tocotrienol-rich fraction"],
+  "libraryRef": "tocotri",
+  "identifiers": {
+    "pubchemCID": 5282349,
+    "molecularFormula": "C28H42O2",
+    "molecularWeight": "410.6",
+    "inchiKey": "OTXNTMVVOOBZCV-WAZJVIJMSA-N",
+    "source": "PubChem PUG REST (gamma-tocotrienol, CID 5282349 — chosen as the most-studied single member. 'Tocotrienols' are four compounds, alpha, beta, gamma and delta, and commercial products differ substantially in their ratio: annatto-derived material is largely delta and gamma with little or no alpha, while palm-derived material contains alpha as well)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Vitamin E subfamily; unsaturated-side-chain tocols",
+  "status": "otc",
+  "researchStatus": "The other half of vitamin E, and the half almost nobody takes. 'Vitamin E' is eight compounds — four tocopherols and four tocotrienols — and essentially all of the large supplementation trials, including the ones that found harm, used alpha-tocopherol alone. Tocotrienols therefore sit in an unusual position: they are not implicated in that negative record, but they also have nothing remotely comparable behind them. Human evidence is limited, and the meta-analytic lipid data are modest.",
+  "mechanism": "Tocotrienols differ from tocopherols by an unsaturated isoprenoid side chain, which changes how they move in membranes and gives them a shorter half-life and lower affinity for the hepatic alpha-tocopherol transfer protein. The proposed distinctive action is inhibition of HMG-CoA reductase — the statin target — but by a different route: rather than competing at the active site as a statin does, tocotrienols are described as promoting degradation of the reductase protein and suppressing its processing. That mechanistic difference is the basis for interest in them for lipids, and it is a mechanism story with only modest human confirmation behind it. Antioxidant activity in the lipid phase is shared with the tocopherols.",
+  "targets": {
+    "primary": ["HMG-CoA reductase (degradation and processing, not active-site competition)", "Lipid peroxyl radicals"],
+    "secondary": ["Alpha-tocopherol transfer protein (low affinity — the reason for the short half-life)", "Platelet aggregation"]
+  },
+  "receptors": [],
+  "pathways": ["Cholesterol biosynthesis (mevalonate pathway)", "Lipid peroxidation chain termination"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver", "Adipose tissue", "Cell membranes", "Platelets"],
+  "biomarkers": ["Lipid panel", "Serum alpha-tocopherol and gamma-tocopherol", "Liver enzymes if combined with a statin"],
+  "diseases": ["Dyslipidaemia (investigational)", "Non-alcoholic fatty liver disease (investigational)"],
+  "effects": {
+    "expected": [
+      "Modest effects on the lipid profile, per meta-analysis of randomised trials",
+      "Lipid-phase antioxidant activity",
+      "No demonstrated effect on cardiovascular events — nothing at that scale has been run"
+    ],
+    "sideEffects": [
+      "Antiplatelet activity, additive with other agents affecting bleeding",
+      "Generally well tolerated in the short trials conducted",
+      "Long-term safety at supplemental doses is not characterised"
+    ]
+  },
+  "contraindications": ["Anticoagulant or antiplatelet therapy without supervision, on the basis of the antiplatelet activity", "Planned surgery — the same bleeding consideration that applies to vitamin E generally"],
+  "interactions": [
+    "ALPHA-TOCOPHEROL INTERFERES WITH TOCOTRIENOLS, WHICH MAKES MOST COMBINATION PRODUCTS SELF-DEFEATING. The two compete, and alpha-tocopherol is preferentially retained by the hepatic transfer protein while tocotrienols are not. The practical consequence is that taking a conventional vitamin E supplement alongside tocotrienols, or taking a product that contains both, undercuts the tocotrienols. Direct experimental demonstration of the interference that I verified for this record comes from an ANIMAL feeding study — annatto tocotrienols in laying hens, where added alpha-tocopherol reduced tocotrienol transfer to egg yolk — so the mechanism is established outside humans and is consistent with the human transfer-protein biology, but it is animal evidence and is labelled as such. This is the reason annatto-derived, alpha-tocopherol-free products exist. See [[vite]].",
+    "STATINS: the shared HMG-CoA reductase target makes the combination mechanistically plausible and also means effects are not necessarily additive in a simple way, since the two act on the enzyme differently. Do not treat tocotrienols as a statin substitute — nothing in the evidence base supports that, and the outcome data that exist for statins have no counterpart here. See [[statin]].",
+    "BLEEDING RISK IS ADDITIVE and easy to under-count. Tocotrienols have antiplatelet activity that stacks with the other bleeding-relevant items in this library — fish oil, curcumin, and alpha-tocopherol itself. See [[omega3]], [[curcu]] and [[clopid]].",
+    "FAT-SOLUBLE ABSORPTION: take with dietary fat. Bile acid sequestrants and fat-absorption blockers reduce uptake, as with all tocols.",
+    "NOT A THYROID INTERACTANT. No established effect on thyroid function or thyroid hormone absorption is claimed here.",
+    "GAMMA-TOCOPHEROL SUPPRESSION is a concern that attaches to isolated alpha-tocopherol rather than to tocotrienols, and is covered in [[vite]]."
+  ],
+  "evidence": {
+    "human": "A meta-analysis of randomised controlled trials examined the effect of tocotrienol supplementation on the lipid profile; that is the strongest human evidence available and the effects reported are modest. There are no cardiovascular outcome trials, no long-term safety data at supplemental doses, and nothing approaching the scale of the alpha-tocopherol trials — which cuts both ways, since it also means tocotrienols were not the compound implicated in those trials' harm signals. Much of the wider tocotrienol literature is preclinical, including work on radiation countermeasures in nonhuman primates that has no bearing on supplemental use.",
+    "animal": "Substantial. Establishes the HMG-CoA reductase degradation mechanism and the alpha-tocopherol interference with tocotrienol uptake, the latter demonstrated in a poultry feeding study.",
+    "level": "meta_analysis"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short relative to alpha-tocopherol, driven by low affinity for the alpha-tocopherol transfer protein — tocotrienols are not retained and recirculated the way alpha-tocopherol is.",
+    "bioavailability": "Requires dietary fat. Substantially reduced by concurrent alpha-tocopherol, which is the central formulation issue.",
+    "metabolism": "Hepatic, via the same omega-oxidation route used for tocopherols.",
+    "elimination": "Biliary, as metabolites."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Trials have generally used doses in the range of tens to a few hundred milligrams per day of a tocotrienol-rich fraction. No dietary requirement exists for tocotrienols specifically — vitamin E requirements are defined in terms of alpha-tocopherol — so there is no deficiency to correct and any use is pharmacological rather than nutritional.",
+    "notes": "If taking them at all, take them apart from any alpha-tocopherol-containing vitamin E and prefer an annatto-derived product if the aim is to avoid alpha-tocopherol entirely. Take with fat. Treat the lipid effect as modest and unproven at the outcome level, count the antiplatelet activity into the total bleeding risk of the stack, and stop before planned surgery. There is no basis for using these in place of a statin where a statin is indicated."
+  },
+  "unknowns": [
+    "Whether the modest lipid changes translate into any clinical outcome is entirely untested.",
+    "Whether the four tocotrienols differ meaningfully from one another in humans, and whether annatto delta/gamma products behave differently from palm-derived mixtures, is not resolved.",
+    "Long-term safety at supplemental doses is uncharacterised, and the alpha-tocopherol experience is a caution against assuming a vitamin E family member is safe at pharmacological dose merely because it is a vitamin.",
+    "The magnitude of the alpha-tocopherol interference in humans, as opposed to the direction of it, is not well quantified."
+  ],
+  "safetyNotes": "The honest summary is thin evidence rather than bad evidence. Tocotrienols are not the compound behind vitamin E's negative trial record, but they also have no outcome data of their own, no long-term safety characterisation, and only modest meta-analytic lipid effects. Two practical points carry: taking them with ordinary alpha-tocopherol vitamin E works against the reason for taking them, and their antiplatelet activity is real and adds to a bleeding-risk total that people rarely tally across supplements.",
+  "references": [
+    {
+      "title": "The effects of tocotrienol supplementation on lipid profile: A meta-analysis of randomized controlled trials (Complementary Therapies in Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32951713/",
+      "type": "meta_analysis"
+    },
+    {
+      "title": "Supplementation of laying-hen feed with annatto tocotrienols and impact of α-tocopherol on tocotrienol transfer to egg yolk (Journal of Agricultural and Food Chemistry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25688649/",
+      "type": "primary_study"
+    },
+    {
+      "title": "gamma-Tocotrienol — PubChem Compound Summary (CID 5282349)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5282349",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": ["vitamin", "fat-soluble", "vitamin-e-family", "tocotrienol", "hmg-coa-reductase", "alpha-tocopherol-interference", "annatto", "bleeding-risk", "thin-human-evidence"],
+  "lastVerified": "2026-08-13"
+}

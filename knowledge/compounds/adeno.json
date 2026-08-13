@@ -1,0 +1,92 @@
+{
+  "id": "adeno",
+  "name": "Adenosylcobalamin",
+  "aliases": ["adenosylcobalamin", "coenzyme B12", "dibencozide", "cobamamide", "5'-deoxyadenosylcobalamin"],
+  "libraryRef": "adeno",
+  "identifiers": {
+    "pubchemCID": 70678541,
+    "molecularFormula": "C72H100CoN18O17P-3",
+    "molecularWeight": "1579.6",
+    "inchiKey": "DFDCDQDATCDZSO-OUCXYWSSSA-L",
+    "source": "PubChem PUG REST (adenosylcobalamin; the recorded formula and mass are for the anionic form as PubChem represents it, and the molecule is the same coenzyme sold as dibencozide or cobamamide)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Cobalamin coenzyme form; mitochondrial B12",
+  "status": "otc",
+  "researchStatus": "One of the two coenzyme forms of vitamin B12 — the mitochondrial one, paired in marketing with methylcobalamin as the 'active' or 'bioidentical' alternative to cyanocobalamin. The marketing outruns the evidence. A review of the question concluded that the cobalamin coenzyme forms are NOT likely to be superior to cyanocobalamin or hydroxocobalamin for preventing or treating B12 deficiency, and no head-to-head human trial establishes otherwise. The biochemistry the claim rests on is real; the clinical superiority is not demonstrated.",
+  "mechanism": "Humans have exactly two B12-dependent enzymes, and each uses a different coenzyme form. Methylcobalamin serves methionine synthase in the cytosol, remethylating homocysteine to methionine. ADENOSYLCOBALAMIN SERVES METHYLMALONYL-CoA MUTASE IN THE MITOCHONDRION, converting methylmalonyl-CoA to succinyl-CoA so that propionate from odd-chain fatty acids and several amino acids can enter the citric acid cycle. That is why methylmalonic acid rises in B12 deficiency and why it is the more specific deficiency marker. THE ARGUMENT AGAINST THE SUPPLEMENT CLAIM IS ALSO MECHANISTIC: whatever form is swallowed is processed intracellularly through a common route — the cytosolic chaperone MMACHC strips the upper axial ligand from incoming cobalamins, producing a common intermediate that is then converted to whichever coenzyme form the cell needs. The cell makes its own adenosylcobalamin regardless of what was ingested, so supplying it preformed does not obviously bypass anything in a person with normal processing.",
+  "targets": {
+    "primary": ["Methylmalonyl-CoA mutase (mitochondrial)"],
+    "secondary": ["Intracellular cobalamin processing via MMACHC"]
+  },
+  "receptors": [],
+  "pathways": ["Propionate catabolism to succinyl-CoA", "Citric acid cycle entry from odd-chain fatty acids and branched-chain amino acids", "Cobalamin trafficking and coenzyme synthesis"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Mitochondria throughout", "Liver", "Nervous system", "Bone marrow"],
+  "biomarkers": ["Methylmalonic acid — the specific marker of the pathway this form serves, and the most useful test here", "Serum B12, which is insensitive and can be normal in functional deficiency", "Homocysteine — raised in B12 deficiency but not specific to it, since folate deficiency raises it too", "Full blood count for macrocytosis"],
+  "diseases": ["Vitamin B12 deficiency", "Methylmalonic acidaemia (inherited, where the distinction between forms genuinely matters)", "Pernicious anaemia"],
+  "effects": {
+    "expected": [
+      "Correction of B12 deficiency, as any cobalamin form does",
+      "Normalisation of methylmalonic acid where it was raised",
+      "NO demonstrated advantage over cyanocobalamin or hydroxocobalamin for preventing or treating deficiency"
+    ],
+    "sideEffects": [
+      "Essentially none; B12 in all forms has no established toxicity",
+      "The realistic cost is financial and the risk is misplaced confidence in a form choice that has not been shown to matter"
+    ]
+  },
+  "contraindications": ["None meaningful. Leber hereditary optic neuropathy is the traditional caution against cyanocobalamin specifically, and is one of the few places a form choice has a rationale"],
+  "interactions": [
+    "THE FORM DEBATE IS THE CONTENT OF THIS RECORD, SO STATE IT PLAINLY: a published assessment concluded that the coenzyme forms are not likely to be superior to cyanocobalamin or hydroxocobalamin in preventing or treating cobalamin deficiency. Intracellular processing converts ingested cobalamins through a common intermediate before the cell builds whichever coenzyme it needs, so the 'skip the conversion step' rationale has limited force in someone with normal processing. Hydroxocobalamin remains the best-evidenced injectable form. If a coenzyme form is chosen for tolerability or preference, that is reasonable; presenting it as therapeutically superior is not supported. See [[b12]].",
+    "METHYLMALONIC ACID IS THE TEST THAT MATTERS for this pathway, and it is more specific for B12 status than serum B12, which is insensitive and frequently normal in functional deficiency. If the question is whether B12 status is genuinely adequate, MMA answers it better than the number most people are shown.",
+    "FOLATE MASKS B12 DEFICIENCY, and this is the interaction with real consequences. Folate corrects the anaemia while neurological damage continues and can become permanent. Anyone supplementing folate should have B12 status established first. See [[b9]] and [[folinic]].",
+    "METFORMIN reduces B12 absorption with long-term use and is one of the most common causes of acquired deficiency in people who look otherwise well nourished.",
+    "PROTON PUMP INHIBITORS and H2 blockers reduce the gastric acid needed to release B12 from food protein, lowering absorption from food while leaving supplement absorption largely intact. See [[ppi]].",
+    "NITROUS OXIDE irreversibly oxidises cobalamin and can precipitate acute, sometimes severe neurological deficiency in someone already marginal — a genuinely under-recognised interaction.",
+    "NOT A THYROID INTERACTANT, although B12 deficiency is more common in autoimmune thyroid disease because pernicious anaemia and autoimmune thyroiditis cluster together. That is a shared-association point worth knowing rather than a drug interaction, and it is a reason to check B12 in anyone with autoimmune thyroid disease rather than a reason to take this particular form. See [[levo]]."
+  ],
+  "evidence": {
+    "human": "That adenosylcobalamin is the coenzyme for methylmalonyl-CoA mutase is settled biochemistry, as is the resulting rise in methylmalonic acid during deficiency. The claim that supplementing this form is superior to cyanocobalamin or hydroxocobalamin is not supported: a published assessment concluded the coenzyme forms are not likely to be superior for prevention or treatment of deficiency, and no head-to-head randomised comparison establishes an advantage. Work on intracellular cobalamin processing describes the common trafficking route through which all ingested forms pass, which undercuts the mechanistic rationale for preformed coenzyme supplementation in people with normal processing.",
+    "animal": "Not the decisive evidence base; the trafficking biochemistry and the inherited disorders of cobalamin processing were characterised in human genetics and cell biology.",
+    "level": "theoretical"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Long overall for body cobalamin — hepatic stores are measured in years, which is why deficiency from malabsorption develops slowly and why acute repletion urgency is rare outside neurological presentation.",
+    "bioavailability": "Absorption of physiological doses depends on intrinsic factor and is saturable; a small percentage of very large oral doses crosses by passive diffusion, which is why high-dose oral B12 works even in pernicious anaemia.",
+    "metabolism": "Processed intracellularly via MMACHC and related chaperones to a common intermediate, then converted to methylcobalamin in the cytosol or adenosylcobalamin in the mitochondrion according to need.",
+    "elimination": "Biliary with substantial enterohepatic recirculation; renal loss of excess."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult requirement is on the order of 2.4 mcg/day. Supplement doses of 500-1,000 mcg are common and reflect the low fractional absorption of large oral doses rather than a need for that quantity. Treatment of established deficiency, particularly with neurological features, is a clinical decision and is often parenteral.",
+    "notes": "If the reason for choosing this form over cyanocobalamin is a belief that it works better, the evidence does not support that belief. Reasonable reasons to choose it do exist — preference, tolerability, or avoiding the cyanide moiety in specific situations such as Leber hereditary optic neuropathy or renal impairment. Measure methylmalonic acid rather than serum B12 if the real question is whether status is adequate. If deficiency is established and there are neurological symptoms, that is a clinical situation rather than a supplement decision, and hydroxocobalamin injection is the best-evidenced route."
+  },
+  "unknowns": [
+    "Whether any coenzyme form offers an advantage in specific subgroups — inherited processing defects aside — is untested by head-to-head trial.",
+    "Whether combining adenosylcobalamin with methylcobalamin, as many products do, achieves anything beyond either alone is unstudied.",
+    "Optimal oral dosing to normalise methylmalonic acid in people with malabsorption is not well defined.",
+    "How much of the reported subjective difference between B12 forms is pharmacological rather than expectation has not been tested."
+  ],
+  "safetyNotes": "Safety is a non-issue: B12 has no established toxicity in any form. The thing to get right is the reasoning rather than the risk. This is the mitochondrial coenzyme form, and the biochemistry behind that is genuine, but the leap from 'this is the active form in the cell' to 'therefore supplementing it is better' does not survive contact with the evidence — the cell processes all ingested forms through a common route and builds what it needs. Choose it for preference or tolerability if you like; do not choose it expecting superiority, and use methylmalonic acid rather than serum B12 if the question is whether your status is actually adequate.",
+  "references": [
+    {
+      "title": "Cobalamin coenzyme forms are not likely to be superior to cyano- and hydroxyl-cobalamin in prevention or treatment of cobalamin deficiency (Molecular Nutrition & Food Research)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25820384/",
+      "type": "review"
+    },
+    {
+      "title": "Intracellular processing of vitamin B12 by MMACHC (CblC) (Vitamins and Hormones)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35337623/",
+      "type": "review"
+    },
+    {
+      "title": "Adenosylcobalamin — PubChem Compound Summary (CID 70678541)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/70678541",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": ["vitamin", "b12", "coenzyme-form", "mitochondrial", "methylmalonyl-coa-mutase", "methylmalonic-acid", "form-claim-unsupported", "no-toxicity", "form-comparison"],
+  "lastVerified": "2026-08-13"
+}

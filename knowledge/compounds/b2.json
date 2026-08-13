@@ -1,0 +1,102 @@
+{
+  "id": "b2",
+  "name": "Riboflavin (B2)",
+  "aliases": ["vitamin B2", "riboflavin-5'-phosphate", "FAD precursor", "FMN precursor"],
+  "libraryRef": "b2",
+  "identifiers": {
+    "pubchemCID": 493570,
+    "molecularFormula": "C17H20N4O6",
+    "molecularWeight": "376.4",
+    "inchiKey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+    "source": "PubChem PUG REST",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Water-soluble B vitamin; flavin coenzyme precursor",
+  "status": "otc",
+  "researchStatus": "Nutritionally dull and pharmacologically more interesting than it looks. Deficiency is uncommon in developed diets and the vitamin is essentially non-toxic. Two things give it a real record: a randomised trial supporting high-dose riboflavin for migraine prophylaxis, and a genuinely elegant gene-nutrient interaction in which riboflavin lowers blood pressure specifically in people carrying the MTHFR 677TT genotype and not in others.",
+  "mechanism": "Riboflavin is the precursor to FMN and FAD, the flavin coenzymes that carry electrons in the respiratory chain and in a long list of flavoenzymes. Two consequences matter clinically. FIRST, MITOCHONDRIAL: complex I and complex II both depend on flavins, and the migraine hypothesis rests on the idea that migraine involves impaired mitochondrial energy reserve in the brain, which high-dose riboflavin may partially compensate. SECOND, AND MORE ELEGANT: MTHFR is a FAD-dependent enzyme, and the common 677C>T variant produces an enzyme that binds its FAD cofactor more weakly. That makes the variant enzyme unusually sensitive to riboflavin status — supplying more riboflavin stabilises the enzyme in people who carry it. This is why riboflavin's blood pressure effect is genotype-specific rather than general, and it is one of the cleaner examples of a nutrient effect that only appears in the right genetic subgroup.",
+  "targets": {
+    "primary": ["FAD and FMN biosynthesis", "Mitochondrial complex I and II", "Methylenetetrahydrofolate reductase (MTHFR), a FAD-dependent enzyme"],
+    "secondary": ["Glutathione reductase", "Pyridoxine 5'-phosphate oxidase — the enzyme activating vitamin B6"]
+  },
+  "receptors": [],
+  "pathways": ["Oxidative phosphorylation", "Folate cycle (via MTHFR)", "Glutathione recycling", "Vitamin B6 activation"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Mitochondria throughout", "Brain", "Eye", "Skin and mucous membranes (deficiency sites)"],
+  "biomarkers": ["Erythrocyte glutathione reductase activation coefficient", "Homocysteine (in MTHFR TT carriers)", "Blood pressure (in MTHFR TT carriers)", "MTHFR C677T genotype — the variable that decides whether the blood pressure effect applies"],
+  "diseases": ["Riboflavin deficiency (ariboflavinosis)", "Migraine", "Hypertension in MTHFR 677TT carriers"],
+  "effects": {
+    "expected": [
+      "Correction of deficiency",
+      "Reduced migraine attack frequency at high dose, supported by a randomised controlled trial",
+      "Lower blood pressure in MTHFR 677TT carriers specifically — not a general antihypertensive effect",
+      "Bright yellow urine, which is harmless and is simply excess riboflavin being excreted"
+    ],
+    "sideEffects": [
+      "Essentially none; riboflavin is among the safest entries in this library",
+      "Harmless fluorescent yellow discolouration of urine, which people occasionally mistake for a problem"
+    ]
+  },
+  "contraindications": ["None meaningful"],
+  "interactions": [
+    "MTHFR GENOTYPE DECIDES WHETHER THE BLOOD PRESSURE EFFECT EXISTS. In people homozygous for the 677C>T variant, riboflavin supplementation has been shown to modify the genetic risk of hypertension, and a separate study examined DNA methylation of hypertension-related genes with riboflavin stratified by the same genotype. In everyone else the effect is not there. Anyone who has had MTHFR genotyping done — common among people taking methylfolate — has the information needed to know whether this applies to them. See [[b9]] and [[folinic]].",
+    "RIBOFLAVIN IS UPSTREAM OF BOTH B6 AND FOLATE, which is the practically useful part of its biochemistry. Pyridoxine 5'-phosphate oxidase, the enzyme that activates vitamin B6, is FMN-dependent, and MTHFR is FAD-dependent. Riboflavin deficiency therefore produces functional B6 and folate problems that supplementing B6 or folate alone will not fully resolve. See [[b6]].",
+    "MIGRAINE: the randomised evidence used 400 mg/day, roughly 300 times the dietary requirement, and the effect appeared over months rather than days. Observational data including a NHANES analysis and a retrospective paediatric series are consistent but weaker. Note that migraine prophylaxis is an area where placebo response is large, which is why the randomised trial carries the weight here.",
+    "IRON: riboflavin deficiency impairs iron handling and can contribute to anaemia that does not fully respond to iron alone. See [[iron]].",
+    "NOT A THYROID INTERACTANT in any established sense. Riboflavin has no documented effect on thyroid hormone absorption, and no thyroid claim is made here.",
+    "Photodegradation is a real practical point: riboflavin is destroyed by light, which is why milk in clear containers loses it."
+  ],
+  "evidence": {
+    "human": "A randomised controlled trial published in Neurology found high-dose riboflavin effective in migraine prophylaxis, and it remains the anchor for that use. The MTHFR gene-nutrient interaction is supported by work from the JINGO project showing riboflavin modifies the genetic risk of hypertension in 677TT carriers, with a companion study examining DNA methylation of hypertension-related genes by genotype. Deficiency and its correction are settled. Observational data on dietary riboflavin and migraine exist and are consistent but cannot carry the claim on their own.",
+    "animal": "Established the flavin coenzyme biochemistry and the FAD dependence of MTHFR.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short. Absorption is saturable, so the fraction absorbed falls as the dose rises — the bright yellow urine at 400 mg is the visible evidence of that ceiling.",
+    "bioavailability": "Good at nutritional doses, proportionally lower at the high doses used for migraine.",
+    "metabolism": "Converted to FMN and then FAD; both are recycled.",
+    "elimination": "Renal, and visibly so."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult requirement is on the order of 1.1-1.3 mg/day. The migraine trial used 400 mg/day. Blood pressure work in MTHFR TT carriers has used much lower doses, in the low milligrams.",
+    "notes": "The two evidence-based uses need very different doses, which is worth keeping straight: migraine prophylaxis is a high-dose intervention taking months to show effect, while the MTHFR blood-pressure effect appears at doses close to nutritional. Expect yellow urine at high dose and do not read it as a problem. Given the near-absence of toxicity, a several-month trial for migraine is one of the lower-risk experiments available in this library — but judge it against the fact that migraine responds strongly to placebo, so an uncontrolled personal trial is easy to over-interpret."
+  },
+  "unknowns": [
+    "Whether the migraine benefit generalises across migraine subtypes and to people already on other prophylactics is not well established.",
+    "Whether the MTHFR-riboflavin blood pressure effect translates into reduced cardiovascular events, as opposed to lower measured pressure, is untested.",
+    "The optimal dose for the genotype-specific blood pressure effect is not settled.",
+    "Whether riboflavin status meaningfully limits B6 and folate function in people eating ordinary diets, as opposed to in deficiency, is unquantified."
+  ],
+  "safetyNotes": "One of the few entries here where the safety section is genuinely uninteresting: riboflavin is non-toxic at every dose studied, and the worst that happens is fluorescent urine. That makes the risk-benefit unusually favourable for a monitored trial in migraine. The caution is interpretive rather than physical — migraine has a large placebo response and a slow natural fluctuation, so decide in advance how you will judge whether it worked.",
+  "references": [
+    {
+      "title": "Effectiveness of high-dose riboflavin in migraine prophylaxis. A randomized controlled trial (Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9484373/",
+      "type": "rct"
+    },
+    {
+      "title": "Impact of the common MTHFR 677C→T polymorphism on blood pressure in adulthood and role of riboflavin in modifying the genetic risk of hypertension: evidence from the JINGO project (BMC Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33172445/",
+      "type": "primary_study"
+    },
+    {
+      "title": "DNA methylation of hypertension-related genes and effect of riboflavin supplementation in adults stratified by genotype for the MTHFR C677T polymorphism (International Journal of Cardiology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32920065/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Nutritional intake of riboflavin (vitamin B2) and migraine: a cross-sectional analysis of the National Health and Nutrition Examination Survey (NHANES) 2001-2004 (Nutritional Neuroscience)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36175363/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Riboflavin — PubChem Compound Summary (CID 493570)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/493570",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "b-vitamin", "flavin", "migraine-prophylaxis", "mthfr-gene-nutrient", "genotype-specific", "activates-b6-and-folate", "non-toxic"],
+  "lastVerified": "2026-08-13"
+}

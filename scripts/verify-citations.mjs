@@ -227,14 +227,23 @@ async function check(url, terms){
     }
     return { status: res.status, verdict, finalUrl: res.url, title, topic };
   } catch (e) {
-    return { status: 0, verdict: e.name === 'AbortError' ? 'timeout' : 'dead', error: e.message };
+    /* A thrown fetch is a failure to LOOK, not a finding about the URL.
+       This previously returned 'dead' for anything that was not an abort,
+       which meant a DNS hiccup, a dropped socket or a host rate-limiting us
+       was indistinguishable from a genuine 404 — and --fix would delete the
+       citation. Seen for real: PubChem began refusing connections partway
+       through a run (curl reported HTTP 000) and six perfectly valid compound
+       pages were all reported dead at once. Dead is a verdict reserved for a
+       server that answered and said no. */
+    if (e.name === 'AbortError') return { status: 0, verdict: 'timeout', error: e.message };
+    return { status: 0, verdict: 'unreachable', error: e.message };
   } finally { clearTimeout(timer); }
 }
 
 async function main(){
   const files = fs.readdirSync(DIR).filter(f => f.endsWith('.json'))
     .filter(f => !ONLY || ONLY.has(f.replace('.json', '')));
-  const totals = { ok: 0, blocked: 0, dead: 0, timeout: 0 };
+  const totals = { ok: 0, blocked: 0, dead: 0, timeout: 0, unreachable: 0 };
   const problems = [];
   const suspects = [];
   const wrongPapers = [];
@@ -326,6 +335,7 @@ async function main(){
   console.log(`URLs ok                 : ${totals.ok || 0}  (of which ${confirmedByApi} confirmed title-exact against NCBI)`);
   console.log(`URLs blocked by publisher (kept, inconclusive) : ${totals.blocked || 0}`);
   console.log(`URLs timed out (kept)   : ${totals.timeout || 0}`);
+  console.log(`URLs unreachable (kept, inconclusive — network/rate-limit, NOT a finding) : ${totals.unreachable || 0}`);
   console.log(`URLs DEAD               : ${totals.dead || 0}${FIX ? ' (removed)' : ' (run with --fix to remove)'}`);
   console.log(`URLs resolving off-topic: ${suspects.length}${suspects.length ? ' (SUSPECT — check by hand; never auto-removed)' : ''}`);
   console.log(`PMIDs citing the WRONG PAPER : ${wrongPapers.length}${wrongPapers.length ? '  <-- fix these first' : ''}`);

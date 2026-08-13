@@ -1,0 +1,91 @@
+{
+  "id": "b5",
+  "name": "Pantothenic acid (B5)",
+  "aliases": ["vitamin B5", "pantothenate", "calcium pantothenate", "dexpanthenol", "pantethine"],
+  "libraryRef": "b5",
+  "identifiers": {
+    "pubchemCID": 6613,
+    "molecularFormula": "C9H17NO5",
+    "molecularWeight": "219.23",
+    "inchiKey": "GHOKWGTUZJEAQD-ZETCQYMHSA-N",
+    "source": "PubChem PUG REST (D-pantothenic acid; supplements usually supply the calcium salt, and pantethine is a distinct disulfide derivative with its own separate literature on lipids)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Water-soluble B vitamin; coenzyme A precursor",
+  "status": "otc",
+  "researchStatus": "The least eventful vitamin in this library, and the record says so rather than inflating it. Its name comes from the Greek for 'from everywhere', because it is present in essentially all foods — which is also why isolated human deficiency is close to nonexistent outside experimental depletion. The only pharmacological claim with any trial behind it is acne at high dose, and that evidence is a single small randomised study descending from a 1995 hypothesis paper rather than from any observed deficiency.",
+  "mechanism": "Pantothenic acid is the backbone of coenzyme A and of the acyl carrier protein domain of fatty acid synthase. Coenzyme A is the universal acyl-group carrier — it delivers acetyl groups into the citric acid cycle, carries fatty acids through beta-oxidation and synthesis, and participates in the acetylation of proteins including histones. That makes it one of the most broadly required molecules in metabolism, which cuts against rather than for supplementation: a cofactor needed everywhere is one the body works hard to conserve, and dietary supply is ubiquitous. The proposed acne mechanism is that limited coenzyme A availability shifts fatty acid handling toward sebum production, so supplying more pantothenate increases beta-oxidation and reduces sebum. That is a hypothesis, published as one, and it has never been demonstrated as the operative mechanism in human skin.",
+  "targets": {
+    "primary": ["Coenzyme A biosynthesis", "Acyl carrier protein of fatty acid synthase"],
+    "secondary": ["Beta-oxidation flux", "Protein acetylation, including histone acetylation"]
+  },
+  "receptors": [],
+  "pathways": ["Coenzyme A synthesis", "Fatty acid synthesis and beta-oxidation", "Citric acid cycle (acetyl-CoA entry)", "Acetylation reactions"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Liver", "Skin and sebaceous glands (the claimed target)", "Adrenal cortex"],
+  "biomarkers": ["Whole blood or urinary pantothenate — rarely measured, because deficiency is rarely suspected"],
+  "diseases": ["Pantothenic acid deficiency (essentially only experimental or in severe generalised malnutrition)", "Acne vulgaris (investigational, weak)"],
+  "effects": {
+    "expected": [
+      "Correction of deficiency, which almost never needs correcting",
+      "A modest reduction in facial acne lesions at high dose in one small randomised trial",
+      "No demonstrated benefit for energy, stress or adrenal function despite persistent marketing to that effect"
+    ],
+    "sideEffects": [
+      "Gastrointestinal upset and loose stools at gram doses",
+      "Otherwise benign; no meaningful toxicity is established"
+    ]
+  },
+  "contraindications": ["None meaningful"],
+  "interactions": [
+    "THE 'ADRENAL SUPPORT' CLAIM HAS NO HUMAN EVIDENCE BEHIND IT. Pantothenate is required for coenzyme A and therefore for steroid synthesis, and that biochemical fact has been stretched into marketing about adrenal fatigue and stress resilience. There is no controlled human evidence that supplementing it changes cortisol output, stress tolerance or energy in people who are not deficient — and deficiency is the part that essentially does not happen. This is a mechanistic story presented as a benefit, and it should be read as theoretical.",
+    "ACNE IS THE ONLY CLAIM WITH A TRIAL, AND THE TRIAL IS SMALL. A randomised, double-blind, placebo-controlled study of a pantothenic-acid-based supplement in mild to moderate facial acne reported a reduction in lesion counts. The idea originates in a 1995 Medical Hypotheses paper proposing pantothenic acid deficiency as the cause of acne — a hypothesis paper, not a finding, and the deficiency it proposed has never been demonstrated. Weigh accordingly against better-evidenced acne treatments.",
+    "PANTETHINE IS NOT THE SAME THING and should not be conflated with it: it is a disulfide derivative studied separately for lipid effects, and results with pantethine do not transfer to pantothenic acid.",
+    "BIOTIN shares an intestinal transporter with pantothenate, so very large doses of one could in principle compete with the other. This is a mechanistic point rather than a documented clinical problem — but it is worth noting here because high-dose biotin is separately consequential in this library for a quite different reason. See [[b7]].",
+    "NOT A THYROID INTERACTANT. No established effect on thyroid function or thyroid hormone absorption, and none claimed.",
+    "No meaningful interaction with the other B vitamins beyond appearing alongside them in a B-complex; see [[b1]] and [[b2]]."
+  ],
+  "evidence": {
+    "human": "The coenzyme A biochemistry is settled. Isolated dietary deficiency is essentially unknown in humans outside experimental depletion studies, which is the central fact about this vitamin. For acne, one randomised, double-blind, placebo-controlled study of a pantothenic-acid-based supplement in mild to moderate facial acne reported benefit; it is small and the hypothesis it tests originates in a 1995 Medical Hypotheses article rather than in observed deficiency. No controlled human evidence supports the widely marketed energy, stress or adrenal claims.",
+    "animal": "Established the coenzyme A and acyl carrier protein roles.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short; readily excreted, and body stores are not the limiting issue given ubiquitous dietary supply.",
+    "bioavailability": "Well absorbed at nutritional doses via a sodium-dependent multivitamin transporter shared with biotin.",
+    "metabolism": "Incorporated into coenzyme A through a multi-step pathway; coenzyme A is recycled rather than consumed stoichiometrically.",
+    "elimination": "Renal, largely unchanged."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adequate intake for adults is on the order of 5 mg/day and is met by almost any diet. Acne studies have used doses orders of magnitude higher, in the gram range, where gastrointestinal upset becomes the limiting factor. No tolerable upper intake level has been set, reflecting the absence of documented toxicity rather than a demonstration of safety at any dose.",
+    "notes": "For most people this is a supplement with nothing to do. It appears in B-complexes at nutritional doses, which is harmless and also pointless given dietary supply. The one situation where a trial is defensible is acne, at high dose, with the understanding that the evidence is a single small study and that the gastrointestinal ceiling arrives before very high doses do. If the reason for taking it is energy, stress or adrenal support, the honest answer is that no human evidence supports that use."
+  },
+  "unknowns": [
+    "Whether the acne result replicates in a larger trial, and whether it belongs to pantothenic acid or to the other ingredients of the tested formulation, is unresolved.",
+    "Whether any human population has meaningful subclinical pantothenate insufficiency is unestablished.",
+    "The proposed sebum mechanism has never been demonstrated in human skin.",
+    "Whether pantethine's lipid effects have any bearing on pantothenic acid is untested and should not be assumed."
+  ],
+  "safetyNotes": "Benign to the point of being uninteresting, and that is the finding rather than a gap in the record. The realistic risk here is not toxicity but opportunity cost and false confidence: pantothenic acid is widely sold for stress, energy and adrenal function on the strength of biochemistry alone, with no controlled human evidence, and the one use with a trial behind it — acne — rests on a single small study descending from a hypothesis paper. Gram doses cause loose stools before they cause anything else.",
+  "references": [
+    {
+      "title": "A randomized, double-blind, placebo-controlled study of a novel pantothenic Acid-based dietary supplement in subjects with mild to moderate facial acne (Dermatology and Therapy)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24831048/",
+      "type": "rct"
+    },
+    {
+      "title": "Pantothenic acid deficiency as the pathogenesis of acne vulgaris (Medical Hypotheses)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7476595/",
+      "type": "review"
+    },
+    {
+      "title": "Pantothenic acid — PubChem Compound Summary (CID 6613)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6613",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": ["vitamin", "b-vitamin", "coenzyme-a", "deficiency-essentially-absent", "acne-weak-evidence", "adrenal-claim-unsupported", "benign"],
+  "lastVerified": "2026-08-13"
+}

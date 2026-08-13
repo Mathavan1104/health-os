@@ -1,7 +1,139 @@
 {
   "generatedAt": "2026-08-13",
-  "compoundCount": 106,
+  "compoundCount": 112,
   "compounds": [
+    {
+      "id": "adeno",
+      "name": "Adenosylcobalamin",
+      "aliases": [
+        "adenosylcobalamin",
+        "coenzyme B12",
+        "dibencozide",
+        "cobamamide",
+        "5'-deoxyadenosylcobalamin"
+      ],
+      "libraryRef": "adeno",
+      "identifiers": {
+        "pubchemCID": 70678541,
+        "molecularFormula": "C72H100CoN18O17P-3",
+        "molecularWeight": "1579.6",
+        "inchiKey": "DFDCDQDATCDZSO-OUCXYWSSSA-L",
+        "source": "PubChem PUG REST (adenosylcobalamin; the recorded formula and mass are for the anionic form as PubChem represents it, and the molecule is the same coenzyme sold as dibencozide or cobamamide)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Cobalamin coenzyme form; mitochondrial B12",
+      "status": "otc",
+      "researchStatus": "One of the two coenzyme forms of vitamin B12 — the mitochondrial one, paired in marketing with methylcobalamin as the 'active' or 'bioidentical' alternative to cyanocobalamin. The marketing outruns the evidence. A review of the question concluded that the cobalamin coenzyme forms are NOT likely to be superior to cyanocobalamin or hydroxocobalamin for preventing or treating B12 deficiency, and no head-to-head human trial establishes otherwise. The biochemistry the claim rests on is real; the clinical superiority is not demonstrated.",
+      "mechanism": "Humans have exactly two B12-dependent enzymes, and each uses a different coenzyme form. Methylcobalamin serves methionine synthase in the cytosol, remethylating homocysteine to methionine. ADENOSYLCOBALAMIN SERVES METHYLMALONYL-CoA MUTASE IN THE MITOCHONDRION, converting methylmalonyl-CoA to succinyl-CoA so that propionate from odd-chain fatty acids and several amino acids can enter the citric acid cycle. That is why methylmalonic acid rises in B12 deficiency and why it is the more specific deficiency marker. THE ARGUMENT AGAINST THE SUPPLEMENT CLAIM IS ALSO MECHANISTIC: whatever form is swallowed is processed intracellularly through a common route — the cytosolic chaperone MMACHC strips the upper axial ligand from incoming cobalamins, producing a common intermediate that is then converted to whichever coenzyme form the cell needs. The cell makes its own adenosylcobalamin regardless of what was ingested, so supplying it preformed does not obviously bypass anything in a person with normal processing.",
+      "targets": {
+        "primary": [
+          "Methylmalonyl-CoA mutase (mitochondrial)"
+        ],
+        "secondary": [
+          "Intracellular cobalamin processing via MMACHC"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Propionate catabolism to succinyl-CoA",
+        "Citric acid cycle entry from odd-chain fatty acids and branched-chain amino acids",
+        "Cobalamin trafficking and coenzyme synthesis"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Mitochondria throughout",
+        "Liver",
+        "Nervous system",
+        "Bone marrow"
+      ],
+      "biomarkers": [
+        "Methylmalonic acid — the specific marker of the pathway this form serves, and the most useful test here",
+        "Serum B12, which is insensitive and can be normal in functional deficiency",
+        "Homocysteine — raised in B12 deficiency but not specific to it, since folate deficiency raises it too",
+        "Full blood count for macrocytosis"
+      ],
+      "diseases": [
+        "Vitamin B12 deficiency",
+        "Methylmalonic acidaemia (inherited, where the distinction between forms genuinely matters)",
+        "Pernicious anaemia"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of B12 deficiency, as any cobalamin form does",
+          "Normalisation of methylmalonic acid where it was raised",
+          "NO demonstrated advantage over cyanocobalamin or hydroxocobalamin for preventing or treating deficiency"
+        ],
+        "sideEffects": [
+          "Essentially none; B12 in all forms has no established toxicity",
+          "The realistic cost is financial and the risk is misplaced confidence in a form choice that has not been shown to matter"
+        ]
+      },
+      "contraindications": [
+        "None meaningful. Leber hereditary optic neuropathy is the traditional caution against cyanocobalamin specifically, and is one of the few places a form choice has a rationale"
+      ],
+      "interactions": [
+        "THE FORM DEBATE IS THE CONTENT OF THIS RECORD, SO STATE IT PLAINLY: a published assessment concluded that the coenzyme forms are not likely to be superior to cyanocobalamin or hydroxocobalamin in preventing or treating cobalamin deficiency. Intracellular processing converts ingested cobalamins through a common intermediate before the cell builds whichever coenzyme it needs, so the 'skip the conversion step' rationale has limited force in someone with normal processing. Hydroxocobalamin remains the best-evidenced injectable form. If a coenzyme form is chosen for tolerability or preference, that is reasonable; presenting it as therapeutically superior is not supported. See [[b12]].",
+        "METHYLMALONIC ACID IS THE TEST THAT MATTERS for this pathway, and it is more specific for B12 status than serum B12, which is insensitive and frequently normal in functional deficiency. If the question is whether B12 status is genuinely adequate, MMA answers it better than the number most people are shown.",
+        "FOLATE MASKS B12 DEFICIENCY, and this is the interaction with real consequences. Folate corrects the anaemia while neurological damage continues and can become permanent. Anyone supplementing folate should have B12 status established first. See [[b9]] and [[folinic]].",
+        "METFORMIN reduces B12 absorption with long-term use and is one of the most common causes of acquired deficiency in people who look otherwise well nourished.",
+        "PROTON PUMP INHIBITORS and H2 blockers reduce the gastric acid needed to release B12 from food protein, lowering absorption from food while leaving supplement absorption largely intact. See [[ppi]].",
+        "NITROUS OXIDE irreversibly oxidises cobalamin and can precipitate acute, sometimes severe neurological deficiency in someone already marginal — a genuinely under-recognised interaction.",
+        "NOT A THYROID INTERACTANT, although B12 deficiency is more common in autoimmune thyroid disease because pernicious anaemia and autoimmune thyroiditis cluster together. That is a shared-association point worth knowing rather than a drug interaction, and it is a reason to check B12 in anyone with autoimmune thyroid disease rather than a reason to take this particular form. See [[levo]]."
+      ],
+      "evidence": {
+        "human": "That adenosylcobalamin is the coenzyme for methylmalonyl-CoA mutase is settled biochemistry, as is the resulting rise in methylmalonic acid during deficiency. The claim that supplementing this form is superior to cyanocobalamin or hydroxocobalamin is not supported: a published assessment concluded the coenzyme forms are not likely to be superior for prevention or treatment of deficiency, and no head-to-head randomised comparison establishes an advantage. Work on intracellular cobalamin processing describes the common trafficking route through which all ingested forms pass, which undercuts the mechanistic rationale for preformed coenzyme supplementation in people with normal processing.",
+        "animal": "Not the decisive evidence base; the trafficking biochemistry and the inherited disorders of cobalamin processing were characterised in human genetics and cell biology.",
+        "level": "theoretical"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Long overall for body cobalamin — hepatic stores are measured in years, which is why deficiency from malabsorption develops slowly and why acute repletion urgency is rare outside neurological presentation.",
+        "bioavailability": "Absorption of physiological doses depends on intrinsic factor and is saturable; a small percentage of very large oral doses crosses by passive diffusion, which is why high-dose oral B12 works even in pernicious anaemia.",
+        "metabolism": "Processed intracellularly via MMACHC and related chaperones to a common intermediate, then converted to methylcobalamin in the cytosol or adenosylcobalamin in the mitochondrion according to need.",
+        "elimination": "Biliary with substantial enterohepatic recirculation; renal loss of excess."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult requirement is on the order of 2.4 mcg/day. Supplement doses of 500-1,000 mcg are common and reflect the low fractional absorption of large oral doses rather than a need for that quantity. Treatment of established deficiency, particularly with neurological features, is a clinical decision and is often parenteral.",
+        "notes": "If the reason for choosing this form over cyanocobalamin is a belief that it works better, the evidence does not support that belief. Reasonable reasons to choose it do exist — preference, tolerability, or avoiding the cyanide moiety in specific situations such as Leber hereditary optic neuropathy or renal impairment. Measure methylmalonic acid rather than serum B12 if the real question is whether status is adequate. If deficiency is established and there are neurological symptoms, that is a clinical situation rather than a supplement decision, and hydroxocobalamin injection is the best-evidenced route."
+      },
+      "unknowns": [
+        "Whether any coenzyme form offers an advantage in specific subgroups — inherited processing defects aside — is untested by head-to-head trial.",
+        "Whether combining adenosylcobalamin with methylcobalamin, as many products do, achieves anything beyond either alone is unstudied.",
+        "Optimal oral dosing to normalise methylmalonic acid in people with malabsorption is not well defined.",
+        "How much of the reported subjective difference between B12 forms is pharmacological rather than expectation has not been tested."
+      ],
+      "safetyNotes": "Safety is a non-issue: B12 has no established toxicity in any form. The thing to get right is the reasoning rather than the risk. This is the mitochondrial coenzyme form, and the biochemistry behind that is genuine, but the leap from 'this is the active form in the cell' to 'therefore supplementing it is better' does not survive contact with the evidence — the cell processes all ingested forms through a common route and builds what it needs. Choose it for preference or tolerability if you like; do not choose it expecting superiority, and use methylmalonic acid rather than serum B12 if the question is whether your status is actually adequate.",
+      "references": [
+        {
+          "title": "Cobalamin coenzyme forms are not likely to be superior to cyano- and hydroxyl-cobalamin in prevention or treatment of cobalamin deficiency (Molecular Nutrition & Food Research)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25820384/",
+          "type": "review"
+        },
+        {
+          "title": "Intracellular processing of vitamin B12 by MMACHC (CblC) (Vitamins and Hormones)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35337623/",
+          "type": "review"
+        },
+        {
+          "title": "Adenosylcobalamin — PubChem Compound Summary (CID 70678541)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/70678541",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "vitamin",
+        "b12",
+        "coenzyme-form",
+        "mitochondrial",
+        "methylmalonyl-coa-mutase",
+        "methylmalonic-acid",
+        "form-claim-unsupported",
+        "no-toxicity",
+        "form-comparison"
+      ],
+      "lastVerified": "2026-08-13"
+    },
     {
       "id": "agpc",
       "name": "Alpha-GPC",
@@ -643,6 +775,145 @@
       "lastVerified": "2026-08-11"
     },
     {
+      "id": "b1",
+      "name": "Thiamine (B1)",
+      "aliases": [
+        "vitamin B1",
+        "thiamin",
+        "benfotiamine",
+        "thiamine pyrophosphate"
+      ],
+      "libraryRef": "b1",
+      "identifiers": {
+        "pubchemCID": 1130,
+        "molecularFormula": "C12H17N4OS+",
+        "molecularWeight": "265.36",
+        "inchiKey": "JZRWCGZRTZMZEH-UHFFFAOYSA-N",
+        "source": "PubChem PUG REST (thiamine cation, CID 1130 — supplements supply it as the hydrochloride or mononitrate salt, and benfotiamine is a separate lipid-soluble S-acyl derivative rather than a salt of this molecule)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Water-soluble B vitamin; decarboxylase and transketolase coenzyme",
+      "status": "otc",
+      "researchStatus": "An essential nutrient that is almost never harmful and occasionally urgent. Ordinary supplementation is unremarkable and very safe. What makes thiamine worth a careful record is the deficiency end: Wernicke encephalopathy is a medical emergency that is easy to miss, cheap to prevent, and can be PRECIPITATED by well-intentioned treatment — giving glucose to a thiamine-depleted person before giving thiamine.",
+      "mechanism": "As thiamine pyrophosphate it is the coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase — respectively the entry point to the citric acid cycle, a step within it, and the non-oxidative arm of the pentose phosphate pathway. All three are high-flux carbohydrate-handling reactions, which is the key to the clinical picture: thiamine requirement RISES WITH CARBOHYDRATE LOAD. Tissues that depend most on aerobic glucose metabolism — brain and heart — fail first, giving the neurological syndrome and the high-output cardiac failure of wet beriberi. Benfotiamine is a lipid-soluble derivative developed for better tissue delivery, and it is a different molecule with its own evidence rather than a more absorbable packaging of the same one.",
+      "targets": {
+        "primary": [
+          "Pyruvate dehydrogenase",
+          "Alpha-ketoglutarate dehydrogenase",
+          "Transketolase"
+        ],
+        "secondary": [
+          "Branched-chain ketoacid dehydrogenase"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Citric acid cycle entry",
+        "Pentose phosphate pathway (non-oxidative)",
+        "Branched-chain amino acid catabolism"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Brain (mammillary bodies, thalamus)",
+        "Peripheral nerves",
+        "Heart",
+        "Gastrointestinal tract"
+      ],
+      "biomarkers": [
+        "Erythrocyte transketolase activity",
+        "Whole blood thiamine",
+        "Lactate (raised in deficiency)"
+      ],
+      "diseases": [
+        "Wernicke encephalopathy",
+        "Korsakoff syndrome",
+        "Beriberi (wet and dry)",
+        "Refeeding syndrome",
+        "Diabetic sensorimotor polyneuropathy (benfotiamine)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction and prevention of deficiency",
+          "Prevention of Wernicke encephalopathy in at-risk states, which is the highest-value use by a wide margin",
+          "Benfotiamine has been trialled in diabetic sensorimotor polyneuropathy with modest results"
+        ],
+        "sideEffects": [
+          "Essentially none orally; thiamine is one of the safest substances in this library",
+          "Anaphylaxis has been reported rarely with intravenous administration, which is a clinical-setting concern rather than a supplement one"
+        ]
+      },
+      "contraindications": [
+        "None meaningful for oral supplementation"
+      ],
+      "interactions": [
+        "GLUCOSE BEFORE THIAMINE CAN PRECIPITATE WERNICKE ENCEPHALOPATHY, and this is the single most important fact in the record. A carbohydrate load raises thiamine demand at exactly the moment stores are empty, consuming what little remains. In anyone at risk — chronic alcohol use, prolonged vomiting, malnutrition, bariatric surgery, hyperemesis — thiamine should come first or at least alongside. This is standard emergency practice and the reason a European guideline on Wernicke encephalopathy exists.",
+        "REFEEDING SYNDROME is the same mechanism in a slower form: reintroducing nutrition to a starved person drives carbohydrate metabolism and can unmask thiamine deficiency along with the electrolyte shifts. Relevant to prolonged fasting and to aggressive dieting, not only to hospital settings.",
+        "CHRONIC ALCOHOL USE is the classic cause and works through three routes at once — poor intake, impaired absorption, and impaired conversion to the active pyrophosphate.",
+        "LOOP DIURETICS, particularly furosemide, increase urinary thiamine loss, which matters in heart failure where the diuretic is chronic and the heart is already the organ that suffers from deficiency.",
+        "METFORMIN and long-term high-dose therapy can reduce thiamine status, as it does with [[b12]].",
+        "NOT A THYROID INTERACTANT. Thiamine has no established effect on thyroid function or on thyroid hormone absorption, and none is claimed here.",
+        "Thiamine is required alongside the other B vitamins in energy metabolism and is commonly supplied in a B-complex with [[b2]] and [[b6]]; there is no antagonism between them."
+      ],
+      "evidence": {
+        "human": "The coenzyme biochemistry, the deficiency syndromes and the emergency management of Wernicke encephalopathy are established, and a European Federation of Neurological Societies guideline covers diagnosis, therapy and prevention. Benfotiamine has been tested in diabetic sensorimotor polyneuropathy in a double-blind randomised placebo-controlled study over 12 months, described by its authors as a pilot — the honest reading is that the benefit is modest and the evidence base is small. Case reports document thiamine deficiency in non-drinkers, which is a useful corrective to the assumption that this is only an alcohol-related problem.",
+        "animal": "Established the coenzyme roles and the regional brain vulnerability seen in Wernicke encephalopathy.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short, with limited body stores — on the order of weeks of reserve, which is why deficiency can appear surprisingly quickly during vomiting, starvation or heavy drinking.",
+        "bioavailability": "Absorption of ordinary thiamine salts is saturable at higher doses, so very large oral doses deliver proportionally less. Benfotiamine's lipid solubility is the rationale for its use, since it bypasses that limit.",
+        "metabolism": "Phosphorylated to thiamine pyrophosphate, the active coenzyme.",
+        "elimination": "Renal, and increased by loop diuretics."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult requirement is on the order of 1.1-1.2 mg/day and is easily met by diet. Supplement doses of 50-100 mg are common and carry no particular risk. Benfotiamine has been studied around 300 mg/day. Treatment doses for suspected Wernicke encephalopathy are far higher and given parenterally — that is a hospital decision, not a supplement one.",
+        "notes": "As a daily supplement this is a low-stakes, low-benefit item for most people. It becomes genuinely important in specific settings: heavy alcohol use, after bariatric surgery, during prolonged vomiting or fasting, and in heart failure on long-term loop diuretics. If confusion, unsteadiness or eye movement abnormalities appear in any of those contexts, that is an emergency and not something to address with a supplement."
+      },
+      "unknowns": [
+        "Whether benfotiamine produces clinically meaningful benefit in diabetic neuropathy beyond the modest pilot-scale results is unresolved.",
+        "The optimal oral dose and duration for repletion after bariatric surgery is not standardised.",
+        "How commonly subclinical thiamine deficiency contributes to symptoms in heart failure on chronic diuretics is not well quantified.",
+        "Whether high-dose thiamine has any role in sepsis or critical illness remains contested."
+      ],
+      "safetyNotes": "Thiamine itself is about as safe as a supplement gets, and the risk in this record runs entirely in the other direction — from not having it when it is needed. The point worth carrying away is the sequencing one: in a depleted person, giving carbohydrate before thiamine can precipitate the very encephalopathy you are trying to avoid. Everything else here is unremarkable.",
+      "references": [
+        {
+          "title": "EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy (European Journal of Neurology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20642790/",
+          "type": "clinical_guideline"
+        },
+        {
+          "title": "Treatment with benfotiamine in patients with diabetic sensorimotor polyneuropathy: A double-blind, randomized, placebo-controlled, parallel group pilot study over 12 months (Journal of Diabetes and its Complications)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33069584/",
+          "type": "rct"
+        },
+        {
+          "title": "Thiamine Deficiency in a Nondrinker and Secondary Pulmonary Edema after Thiamine Replenishment (Internal Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31534090/",
+          "type": "case_report"
+        },
+        {
+          "title": "Thiamine — PubChem Compound Summary (CID 1130)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1130",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "coenzyme",
+        "wernicke",
+        "refeeding-risk",
+        "glucose-before-thiamine",
+        "benfotiamine",
+        "diuretic-depletion",
+        "very-safe"
+      ],
+      "lastVerified": "2026-08-13"
+    },
+    {
       "id": "b12",
       "name": "Vitamin B12",
       "aliases": [
@@ -737,6 +1008,150 @@
         "otc"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "b2",
+      "name": "Riboflavin (B2)",
+      "aliases": [
+        "vitamin B2",
+        "riboflavin-5'-phosphate",
+        "FAD precursor",
+        "FMN precursor"
+      ],
+      "libraryRef": "b2",
+      "identifiers": {
+        "pubchemCID": 493570,
+        "molecularFormula": "C17H20N4O6",
+        "molecularWeight": "376.4",
+        "inchiKey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+        "source": "PubChem PUG REST",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Water-soluble B vitamin; flavin coenzyme precursor",
+      "status": "otc",
+      "researchStatus": "Nutritionally dull and pharmacologically more interesting than it looks. Deficiency is uncommon in developed diets and the vitamin is essentially non-toxic. Two things give it a real record: a randomised trial supporting high-dose riboflavin for migraine prophylaxis, and a genuinely elegant gene-nutrient interaction in which riboflavin lowers blood pressure specifically in people carrying the MTHFR 677TT genotype and not in others.",
+      "mechanism": "Riboflavin is the precursor to FMN and FAD, the flavin coenzymes that carry electrons in the respiratory chain and in a long list of flavoenzymes. Two consequences matter clinically. FIRST, MITOCHONDRIAL: complex I and complex II both depend on flavins, and the migraine hypothesis rests on the idea that migraine involves impaired mitochondrial energy reserve in the brain, which high-dose riboflavin may partially compensate. SECOND, AND MORE ELEGANT: MTHFR is a FAD-dependent enzyme, and the common 677C>T variant produces an enzyme that binds its FAD cofactor more weakly. That makes the variant enzyme unusually sensitive to riboflavin status — supplying more riboflavin stabilises the enzyme in people who carry it. This is why riboflavin's blood pressure effect is genotype-specific rather than general, and it is one of the cleaner examples of a nutrient effect that only appears in the right genetic subgroup.",
+      "targets": {
+        "primary": [
+          "FAD and FMN biosynthesis",
+          "Mitochondrial complex I and II",
+          "Methylenetetrahydrofolate reductase (MTHFR), a FAD-dependent enzyme"
+        ],
+        "secondary": [
+          "Glutathione reductase",
+          "Pyridoxine 5'-phosphate oxidase — the enzyme activating vitamin B6"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Oxidative phosphorylation",
+        "Folate cycle (via MTHFR)",
+        "Glutathione recycling",
+        "Vitamin B6 activation"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Mitochondria throughout",
+        "Brain",
+        "Eye",
+        "Skin and mucous membranes (deficiency sites)"
+      ],
+      "biomarkers": [
+        "Erythrocyte glutathione reductase activation coefficient",
+        "Homocysteine (in MTHFR TT carriers)",
+        "Blood pressure (in MTHFR TT carriers)",
+        "MTHFR C677T genotype — the variable that decides whether the blood pressure effect applies"
+      ],
+      "diseases": [
+        "Riboflavin deficiency (ariboflavinosis)",
+        "Migraine",
+        "Hypertension in MTHFR 677TT carriers"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of deficiency",
+          "Reduced migraine attack frequency at high dose, supported by a randomised controlled trial",
+          "Lower blood pressure in MTHFR 677TT carriers specifically — not a general antihypertensive effect",
+          "Bright yellow urine, which is harmless and is simply excess riboflavin being excreted"
+        ],
+        "sideEffects": [
+          "Essentially none; riboflavin is among the safest entries in this library",
+          "Harmless fluorescent yellow discolouration of urine, which people occasionally mistake for a problem"
+        ]
+      },
+      "contraindications": [
+        "None meaningful"
+      ],
+      "interactions": [
+        "MTHFR GENOTYPE DECIDES WHETHER THE BLOOD PRESSURE EFFECT EXISTS. In people homozygous for the 677C>T variant, riboflavin supplementation has been shown to modify the genetic risk of hypertension, and a separate study examined DNA methylation of hypertension-related genes with riboflavin stratified by the same genotype. In everyone else the effect is not there. Anyone who has had MTHFR genotyping done — common among people taking methylfolate — has the information needed to know whether this applies to them. See [[b9]] and [[folinic]].",
+        "RIBOFLAVIN IS UPSTREAM OF BOTH B6 AND FOLATE, which is the practically useful part of its biochemistry. Pyridoxine 5'-phosphate oxidase, the enzyme that activates vitamin B6, is FMN-dependent, and MTHFR is FAD-dependent. Riboflavin deficiency therefore produces functional B6 and folate problems that supplementing B6 or folate alone will not fully resolve. See [[b6]].",
+        "MIGRAINE: the randomised evidence used 400 mg/day, roughly 300 times the dietary requirement, and the effect appeared over months rather than days. Observational data including a NHANES analysis and a retrospective paediatric series are consistent but weaker. Note that migraine prophylaxis is an area where placebo response is large, which is why the randomised trial carries the weight here.",
+        "IRON: riboflavin deficiency impairs iron handling and can contribute to anaemia that does not fully respond to iron alone. See [[iron]].",
+        "NOT A THYROID INTERACTANT in any established sense. Riboflavin has no documented effect on thyroid hormone absorption, and no thyroid claim is made here.",
+        "Photodegradation is a real practical point: riboflavin is destroyed by light, which is why milk in clear containers loses it."
+      ],
+      "evidence": {
+        "human": "A randomised controlled trial published in Neurology found high-dose riboflavin effective in migraine prophylaxis, and it remains the anchor for that use. The MTHFR gene-nutrient interaction is supported by work from the JINGO project showing riboflavin modifies the genetic risk of hypertension in 677TT carriers, with a companion study examining DNA methylation of hypertension-related genes by genotype. Deficiency and its correction are settled. Observational data on dietary riboflavin and migraine exist and are consistent but cannot carry the claim on their own.",
+        "animal": "Established the flavin coenzyme biochemistry and the FAD dependence of MTHFR.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short. Absorption is saturable, so the fraction absorbed falls as the dose rises — the bright yellow urine at 400 mg is the visible evidence of that ceiling.",
+        "bioavailability": "Good at nutritional doses, proportionally lower at the high doses used for migraine.",
+        "metabolism": "Converted to FMN and then FAD; both are recycled.",
+        "elimination": "Renal, and visibly so."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adult requirement is on the order of 1.1-1.3 mg/day. The migraine trial used 400 mg/day. Blood pressure work in MTHFR TT carriers has used much lower doses, in the low milligrams.",
+        "notes": "The two evidence-based uses need very different doses, which is worth keeping straight: migraine prophylaxis is a high-dose intervention taking months to show effect, while the MTHFR blood-pressure effect appears at doses close to nutritional. Expect yellow urine at high dose and do not read it as a problem. Given the near-absence of toxicity, a several-month trial for migraine is one of the lower-risk experiments available in this library — but judge it against the fact that migraine responds strongly to placebo, so an uncontrolled personal trial is easy to over-interpret."
+      },
+      "unknowns": [
+        "Whether the migraine benefit generalises across migraine subtypes and to people already on other prophylactics is not well established.",
+        "Whether the MTHFR-riboflavin blood pressure effect translates into reduced cardiovascular events, as opposed to lower measured pressure, is untested.",
+        "The optimal dose for the genotype-specific blood pressure effect is not settled.",
+        "Whether riboflavin status meaningfully limits B6 and folate function in people eating ordinary diets, as opposed to in deficiency, is unquantified."
+      ],
+      "safetyNotes": "One of the few entries here where the safety section is genuinely uninteresting: riboflavin is non-toxic at every dose studied, and the worst that happens is fluorescent urine. That makes the risk-benefit unusually favourable for a monitored trial in migraine. The caution is interpretive rather than physical — migraine has a large placebo response and a slow natural fluctuation, so decide in advance how you will judge whether it worked.",
+      "references": [
+        {
+          "title": "Effectiveness of high-dose riboflavin in migraine prophylaxis. A randomized controlled trial (Neurology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9484373/",
+          "type": "rct"
+        },
+        {
+          "title": "Impact of the common MTHFR 677C→T polymorphism on blood pressure in adulthood and role of riboflavin in modifying the genetic risk of hypertension: evidence from the JINGO project (BMC Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33172445/",
+          "type": "primary_study"
+        },
+        {
+          "title": "DNA methylation of hypertension-related genes and effect of riboflavin supplementation in adults stratified by genotype for the MTHFR C677T polymorphism (International Journal of Cardiology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32920065/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Nutritional intake of riboflavin (vitamin B2) and migraine: a cross-sectional analysis of the National Health and Nutrition Examination Survey (NHANES) 2001-2004 (Nutritional Neuroscience)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36175363/",
+          "type": "primary_study"
+        },
+        {
+          "title": "Riboflavin — PubChem Compound Summary (CID 493570)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/493570",
+          "type": "database"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "flavin",
+        "migraine-prophylaxis",
+        "mthfr-gene-nutrient",
+        "genotype-specific",
+        "activates-b6-and-folate",
+        "non-toxic"
+      ],
+      "lastVerified": "2026-08-13"
     },
     {
       "id": "b3nam",
@@ -1039,6 +1454,133 @@
         "sustained-release-risk",
         "surrogate-marker-failure",
         "form-comparison"
+      ],
+      "lastVerified": "2026-08-13"
+    },
+    {
+      "id": "b5",
+      "name": "Pantothenic acid (B5)",
+      "aliases": [
+        "vitamin B5",
+        "pantothenate",
+        "calcium pantothenate",
+        "dexpanthenol",
+        "pantethine"
+      ],
+      "libraryRef": "b5",
+      "identifiers": {
+        "pubchemCID": 6613,
+        "molecularFormula": "C9H17NO5",
+        "molecularWeight": "219.23",
+        "inchiKey": "GHOKWGTUZJEAQD-ZETCQYMHSA-N",
+        "source": "PubChem PUG REST (D-pantothenic acid; supplements usually supply the calcium salt, and pantethine is a distinct disulfide derivative with its own separate literature on lipids)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Water-soluble B vitamin; coenzyme A precursor",
+      "status": "otc",
+      "researchStatus": "The least eventful vitamin in this library, and the record says so rather than inflating it. Its name comes from the Greek for 'from everywhere', because it is present in essentially all foods — which is also why isolated human deficiency is close to nonexistent outside experimental depletion. The only pharmacological claim with any trial behind it is acne at high dose, and that evidence is a single small randomised study descending from a 1995 hypothesis paper rather than from any observed deficiency.",
+      "mechanism": "Pantothenic acid is the backbone of coenzyme A and of the acyl carrier protein domain of fatty acid synthase. Coenzyme A is the universal acyl-group carrier — it delivers acetyl groups into the citric acid cycle, carries fatty acids through beta-oxidation and synthesis, and participates in the acetylation of proteins including histones. That makes it one of the most broadly required molecules in metabolism, which cuts against rather than for supplementation: a cofactor needed everywhere is one the body works hard to conserve, and dietary supply is ubiquitous. The proposed acne mechanism is that limited coenzyme A availability shifts fatty acid handling toward sebum production, so supplying more pantothenate increases beta-oxidation and reduces sebum. That is a hypothesis, published as one, and it has never been demonstrated as the operative mechanism in human skin.",
+      "targets": {
+        "primary": [
+          "Coenzyme A biosynthesis",
+          "Acyl carrier protein of fatty acid synthase"
+        ],
+        "secondary": [
+          "Beta-oxidation flux",
+          "Protein acetylation, including histone acetylation"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Coenzyme A synthesis",
+        "Fatty acid synthesis and beta-oxidation",
+        "Citric acid cycle (acetyl-CoA entry)",
+        "Acetylation reactions"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver",
+        "Skin and sebaceous glands (the claimed target)",
+        "Adrenal cortex"
+      ],
+      "biomarkers": [
+        "Whole blood or urinary pantothenate — rarely measured, because deficiency is rarely suspected"
+      ],
+      "diseases": [
+        "Pantothenic acid deficiency (essentially only experimental or in severe generalised malnutrition)",
+        "Acne vulgaris (investigational, weak)"
+      ],
+      "effects": {
+        "expected": [
+          "Correction of deficiency, which almost never needs correcting",
+          "A modest reduction in facial acne lesions at high dose in one small randomised trial",
+          "No demonstrated benefit for energy, stress or adrenal function despite persistent marketing to that effect"
+        ],
+        "sideEffects": [
+          "Gastrointestinal upset and loose stools at gram doses",
+          "Otherwise benign; no meaningful toxicity is established"
+        ]
+      },
+      "contraindications": [
+        "None meaningful"
+      ],
+      "interactions": [
+        "THE 'ADRENAL SUPPORT' CLAIM HAS NO HUMAN EVIDENCE BEHIND IT. Pantothenate is required for coenzyme A and therefore for steroid synthesis, and that biochemical fact has been stretched into marketing about adrenal fatigue and stress resilience. There is no controlled human evidence that supplementing it changes cortisol output, stress tolerance or energy in people who are not deficient — and deficiency is the part that essentially does not happen. This is a mechanistic story presented as a benefit, and it should be read as theoretical.",
+        "ACNE IS THE ONLY CLAIM WITH A TRIAL, AND THE TRIAL IS SMALL. A randomised, double-blind, placebo-controlled study of a pantothenic-acid-based supplement in mild to moderate facial acne reported a reduction in lesion counts. The idea originates in a 1995 Medical Hypotheses paper proposing pantothenic acid deficiency as the cause of acne — a hypothesis paper, not a finding, and the deficiency it proposed has never been demonstrated. Weigh accordingly against better-evidenced acne treatments.",
+        "PANTETHINE IS NOT THE SAME THING and should not be conflated with it: it is a disulfide derivative studied separately for lipid effects, and results with pantethine do not transfer to pantothenic acid.",
+        "BIOTIN shares an intestinal transporter with pantothenate, so very large doses of one could in principle compete with the other. This is a mechanistic point rather than a documented clinical problem — but it is worth noting here because high-dose biotin is separately consequential in this library for a quite different reason. See [[b7]].",
+        "NOT A THYROID INTERACTANT. No established effect on thyroid function or thyroid hormone absorption, and none claimed.",
+        "No meaningful interaction with the other B vitamins beyond appearing alongside them in a B-complex; see [[b1]] and [[b2]]."
+      ],
+      "evidence": {
+        "human": "The coenzyme A biochemistry is settled. Isolated dietary deficiency is essentially unknown in humans outside experimental depletion studies, which is the central fact about this vitamin. For acne, one randomised, double-blind, placebo-controlled study of a pantothenic-acid-based supplement in mild to moderate facial acne reported benefit; it is small and the hypothesis it tests originates in a 1995 Medical Hypotheses article rather than in observed deficiency. No controlled human evidence supports the widely marketed energy, stress or adrenal claims.",
+        "animal": "Established the coenzyme A and acyl carrier protein roles.",
+        "level": "rct"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short; readily excreted, and body stores are not the limiting issue given ubiquitous dietary supply.",
+        "bioavailability": "Well absorbed at nutritional doses via a sodium-dependent multivitamin transporter shared with biotin.",
+        "metabolism": "Incorporated into coenzyme A through a multi-step pathway; coenzyme A is recycled rather than consumed stoichiometrically.",
+        "elimination": "Renal, largely unchanged."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Adequate intake for adults is on the order of 5 mg/day and is met by almost any diet. Acne studies have used doses orders of magnitude higher, in the gram range, where gastrointestinal upset becomes the limiting factor. No tolerable upper intake level has been set, reflecting the absence of documented toxicity rather than a demonstration of safety at any dose.",
+        "notes": "For most people this is a supplement with nothing to do. It appears in B-complexes at nutritional doses, which is harmless and also pointless given dietary supply. The one situation where a trial is defensible is acne, at high dose, with the understanding that the evidence is a single small study and that the gastrointestinal ceiling arrives before very high doses do. If the reason for taking it is energy, stress or adrenal support, the honest answer is that no human evidence supports that use."
+      },
+      "unknowns": [
+        "Whether the acne result replicates in a larger trial, and whether it belongs to pantothenic acid or to the other ingredients of the tested formulation, is unresolved.",
+        "Whether any human population has meaningful subclinical pantothenate insufficiency is unestablished.",
+        "The proposed sebum mechanism has never been demonstrated in human skin.",
+        "Whether pantethine's lipid effects have any bearing on pantothenic acid is untested and should not be assumed."
+      ],
+      "safetyNotes": "Benign to the point of being uninteresting, and that is the finding rather than a gap in the record. The realistic risk here is not toxicity but opportunity cost and false confidence: pantothenic acid is widely sold for stress, energy and adrenal function on the strength of biochemistry alone, with no controlled human evidence, and the one use with a trial behind it — acne — rests on a single small study descending from a hypothesis paper. Gram doses cause loose stools before they cause anything else.",
+      "references": [
+        {
+          "title": "A randomized, double-blind, placebo-controlled study of a novel pantothenic Acid-based dietary supplement in subjects with mild to moderate facial acne (Dermatology and Therapy)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24831048/",
+          "type": "rct"
+        },
+        {
+          "title": "Pantothenic acid deficiency as the pathogenesis of acne vulgaris (Medical Hypotheses)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7476595/",
+          "type": "review"
+        },
+        {
+          "title": "Pantothenic acid — PubChem Compound Summary (CID 6613)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6613",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "vitamin",
+        "b-vitamin",
+        "coenzyme-a",
+        "deficiency-essentially-absent",
+        "acne-weak-evidence",
+        "adrenal-claim-unsupported",
+        "benign"
       ],
       "lastVerified": "2026-08-13"
     },
@@ -4900,6 +5442,138 @@
         "compounded"
       ],
       "lastVerified": "2026-08-05"
+    },
+    {
+      "id": "folinic",
+      "name": "Folinic acid",
+      "aliases": [
+        "leucovorin",
+        "calcium folinate",
+        "5-formyltetrahydrofolate",
+        "citrovorum factor",
+        "levoleucovorin"
+      ],
+      "libraryRef": "folinic",
+      "identifiers": {
+        "pubchemCID": 135403648,
+        "molecularFormula": "C20H23N7O7",
+        "molecularWeight": "473.4",
+        "inchiKey": "VVIAGPKUTFNRDU-ABLWVSNPSA-N",
+        "source": "PubChem PUG REST (folinic acid, 5-formyltetrahydrofolate. Levoleucovorin is the single active L-isomer and is dosed at half the milligrams of the racemic calcium folinate used in most regimens — a distinction that matters when reading dosing figures)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Reduced folate; folate cycle intermediate and antidote to antifolate toxicity",
+      "status": "prescription",
+      "researchStatus": "A genuine prescription drug that also appears in supplements, and the two contexts have almost nothing in common. As leucovorin it is a standard rescue agent in methotrexate regimens where timing is set by protocol and getting it wrong is dangerous. As a supplement it is a reduced folate that bypasses MTHFR without carrying a methyl group, which is why it is the usual alternative for people who tolerate methylfolate badly.",
+      "mechanism": "Folinic acid is 5-formyltetrahydrofolate, a stable reduced folate that enters the folate cycle DOWNSTREAM of dihydrofolate reductase. That single fact explains both of its uses. Methotrexate works by inhibiting dihydrofolate reductase, starving cells of reduced folate; folinic acid restores the reduced folate pool without needing the blocked enzyme, which is why it rescues normal tissue from methotrexate toxicity. Separately, it enters the cycle upstream of the methylation step rather than as a methyl donor — unlike [[b9]] in its 5-methyltetrahydrofolate form — so it replenishes folate without delivering methyl groups. That is the pharmacological basis for it being better tolerated by people who become agitated or overstimulated on methylfolate, though that tolerability difference rests on clinical observation rather than on trial evidence.",
+      "targets": {
+        "primary": [
+          "Reduced folate pool (bypassing dihydrofolate reductase)",
+          "Thymidylate synthase — where it potentiates fluorouracil rather than rescuing from it"
+        ],
+        "secondary": [
+          "One-carbon transfer reactions",
+          "Purine and pyrimidine synthesis"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Folate cycle",
+        "One-carbon metabolism",
+        "Purine and thymidylate synthesis",
+        "Homocysteine remethylation (indirectly)"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Bone marrow",
+        "Gastrointestinal mucosa",
+        "Liver",
+        "Central nervous system (cerebral folate transport)"
+      ],
+      "biomarkers": [
+        "Serum methotrexate concentration — the variable that governs rescue dosing",
+        "Full blood count",
+        "Homocysteine",
+        "Serum B12, which must be checked before treating any folate deficiency"
+      ],
+      "diseases": [
+        "Methotrexate toxicity and delayed elimination",
+        "Folate deficiency",
+        "Cerebral folate deficiency",
+        "Colorectal cancer (as a fluorouracil modulator)"
+      ],
+      "effects": {
+        "expected": [
+          "Rescue of normal tissue from methotrexate toxicity when given on protocol",
+          "Repletion of folate status without requiring MTHFR activity",
+          "Better subjective tolerability than methylfolate in some people — an observation, not a trial result"
+        ],
+        "sideEffects": [
+          "Well tolerated as a supplement",
+          "POTENTIATES fluorouracil toxicity rather than reducing it — the opposite of its role with methotrexate",
+          "Allergic reactions are rare"
+        ]
+      },
+      "contraindications": [
+        "Untreated vitamin B12 deficiency, for the masking reason below",
+        "Concurrent fluorouracil therapy except where the potentiation is deliberate and supervised"
+      ],
+      "interactions": [
+        "METHOTREXATE TIMING IS SET BY A PRESCRIBER AND IS NOT NEGOTIABLE. Leucovorin rescue is dosed against serum methotrexate concentrations and renal clearance, and a European consensus recommendation exists specifically on managing delayed methotrexate elimination with supportive measures, leucovorin rescue and glucarpidase. Given too early or too generously it can rescue the tumour along with the patient; given too late or too little it fails to prevent mucositis and marrow suppression. Nobody should be adding, adjusting or skipping folinic acid around a methotrexate regimen on their own initiative, and that includes low-dose weekly methotrexate for autoimmune disease.",
+        "IT DOES THE OPPOSITE WITH FLUOROURACIL. With methotrexate, folinic acid is an antidote. With fluorouracil it is a deliberate potentiator — it stabilises the inhibitory complex at thymidylate synthase and increases both efficacy and toxicity. Same drug, opposite roles in two different regimens, which is exactly the kind of thing that gets misremembered.",
+        "IT MASKS B12 DEFICIENCY EXACTLY AS FOLIC ACID DOES. Any folate corrects the anaemia of B12 deficiency while the neurological damage continues unchecked, and that damage can become permanent. Check B12 status before treating apparent folate deficiency with any folate, this one included. See [[b12]] and [[adeno]].",
+        "MTHFR: folinic acid bypasses the MTHFR step, which is why it is used by people carrying reduced-function variants who do not tolerate methylfolate. Riboflavin is relevant here too, since MTHFR is a FAD-dependent enzyme — see [[b2]].",
+        "TRIMETHOPRIM, phenytoin, phenobarbital and sulfasalazine all interfere with folate status by different routes and are the common non-obvious causes of deficiency.",
+        "NOT A THYROID INTERACTANT. No established effect on thyroid function or thyroid hormone absorption is claimed here."
+      ],
+      "evidence": {
+        "human": "Its role in methotrexate rescue is established clinical practice and is covered by a European consensus recommendation on the management of delayed methotrexate elimination. Its role as a fluorouracil modulator is likewise established oncology practice. As a general folate supplement it repletes folate status by a well-understood route. The specific claim that it is better tolerated than methylfolate in people who react badly to the latter rests on clinical observation and patient report rather than on controlled comparison, and is presented here as such.",
+        "animal": "Not the relevant evidence base; the pharmacology was worked out in human oncology.",
+        "level": "clinical_guideline"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short. Rescue regimens are given repeatedly and titrated against measured methotrexate concentrations rather than to a fixed schedule.",
+        "bioavailability": "Well absorbed orally at the doses used in supplements; high-dose rescue is often given intravenously precisely because oral absorption saturates.",
+        "metabolism": "Converted within the folate cycle to the other reduced folate forms, including 5-methyltetrahydrofolate.",
+        "elimination": "Renal — which is why impaired renal function is central to delayed methotrexate elimination and to how rescue is dosed."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Supplement products typically supply a few hundred micrograms to around 1 mg. Clinical leucovorin rescue doses are orders of magnitude larger and are set against measured methotrexate levels. Levoleucovorin, the single active isomer, is given at half the milligram dose of racemic calcium folinate, so figures from the two are not interchangeable.",
+        "notes": "As a supplement, treat it as an alternative folate form rather than as something with its own benefits — the reason to choose it over [[b9]] is tolerability or a wish to avoid a methyl donor, not superior efficacy. Check B12 before treating any suspected folate deficiency. In any methotrexate context, this is a prescriber's decision entirely, and the timing is the part that carries the risk."
+      },
+      "unknowns": [
+        "Whether folinic acid is genuinely better tolerated than methylfolate in methyl-sensitive people, or whether that pattern reflects expectation and selection, has not been tested in a controlled comparison.",
+        "Whether the choice of folate form affects any clinical outcome in people without a specific indication is unestablished.",
+        "Optimal supplemental dosing for people with reduced MTHFR function is not defined.",
+        "The extent to which supplemental reduced folates influence cerebral folate transport in adults is not well characterised."
+      ],
+      "safetyNotes": "Two things dominate. First, anything involving methotrexate belongs to the prescriber — the rescue timing is calculated against blood levels, the consequences of getting it wrong run in both directions, and a European consensus document exists precisely because delayed elimination needs managing rather than improvising. Second, folinic acid masks B12 deficiency exactly as folic acid does, correcting the blood picture while neurological damage proceeds silently, so B12 status should be established before any folate is used to treat an anaemia. As an ordinary supplement in someone with neither of those situations, it is unremarkable and well tolerated.",
+      "references": [
+        {
+          "title": "A European consensus recommendation on the management of delayed methotrexate elimination: supportive measures, leucovorin rescue and glucarpidase treatment (Journal of Cancer Research and Clinical Oncology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39356310/",
+          "type": "clinical_guideline"
+        },
+        {
+          "title": "Folinic acid — PubChem Compound Summary (CID 135403648)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/135403648",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "vitamin",
+        "folate",
+        "reduced-folate",
+        "leucovorin",
+        "methotrexate-rescue",
+        "fluorouracil-potentiator",
+        "bypasses-mthfr",
+        "masks-b12-deficiency",
+        "prescriber-territory"
+      ],
+      "lastVerified": "2026-08-13"
     },
     {
       "id": "glycine",
@@ -11785,6 +12459,138 @@
       "lastVerified": "2026-08-11"
     },
     {
+      "id": "tocotri",
+      "name": "Tocotrienols",
+      "aliases": [
+        "alpha-tocotrienol",
+        "gamma-tocotrienol",
+        "delta-tocotrienol",
+        "annatto tocotrienol",
+        "tocotrienol-rich fraction"
+      ],
+      "libraryRef": "tocotri",
+      "identifiers": {
+        "pubchemCID": 5282349,
+        "molecularFormula": "C28H42O2",
+        "molecularWeight": "410.6",
+        "inchiKey": "OTXNTMVVOOBZCV-WAZJVIJMSA-N",
+        "source": "PubChem PUG REST (gamma-tocotrienol, CID 5282349 — chosen as the most-studied single member. 'Tocotrienols' are four compounds, alpha, beta, gamma and delta, and commercial products differ substantially in their ratio: annatto-derived material is largely delta and gamma with little or no alpha, while palm-derived material contains alpha as well)",
+        "fetchedAt": "2026-08-13"
+      },
+      "class": "Vitamin E subfamily; unsaturated-side-chain tocols",
+      "status": "otc",
+      "researchStatus": "The other half of vitamin E, and the half almost nobody takes. 'Vitamin E' is eight compounds — four tocopherols and four tocotrienols — and essentially all of the large supplementation trials, including the ones that found harm, used alpha-tocopherol alone. Tocotrienols therefore sit in an unusual position: they are not implicated in that negative record, but they also have nothing remotely comparable behind them. Human evidence is limited, and the meta-analytic lipid data are modest.",
+      "mechanism": "Tocotrienols differ from tocopherols by an unsaturated isoprenoid side chain, which changes how they move in membranes and gives them a shorter half-life and lower affinity for the hepatic alpha-tocopherol transfer protein. The proposed distinctive action is inhibition of HMG-CoA reductase — the statin target — but by a different route: rather than competing at the active site as a statin does, tocotrienols are described as promoting degradation of the reductase protein and suppressing its processing. That mechanistic difference is the basis for interest in them for lipids, and it is a mechanism story with only modest human confirmation behind it. Antioxidant activity in the lipid phase is shared with the tocopherols.",
+      "targets": {
+        "primary": [
+          "HMG-CoA reductase (degradation and processing, not active-site competition)",
+          "Lipid peroxyl radicals"
+        ],
+        "secondary": [
+          "Alpha-tocopherol transfer protein (low affinity — the reason for the short half-life)",
+          "Platelet aggregation"
+        ]
+      },
+      "receptors": [],
+      "pathways": [
+        "Cholesterol biosynthesis (mevalonate pathway)",
+        "Lipid peroxidation chain termination"
+      ],
+      "neurotransmitters": [],
+      "hormones": [],
+      "organs": [
+        "Liver",
+        "Adipose tissue",
+        "Cell membranes",
+        "Platelets"
+      ],
+      "biomarkers": [
+        "Lipid panel",
+        "Serum alpha-tocopherol and gamma-tocopherol",
+        "Liver enzymes if combined with a statin"
+      ],
+      "diseases": [
+        "Dyslipidaemia (investigational)",
+        "Non-alcoholic fatty liver disease (investigational)"
+      ],
+      "effects": {
+        "expected": [
+          "Modest effects on the lipid profile, per meta-analysis of randomised trials",
+          "Lipid-phase antioxidant activity",
+          "No demonstrated effect on cardiovascular events — nothing at that scale has been run"
+        ],
+        "sideEffects": [
+          "Antiplatelet activity, additive with other agents affecting bleeding",
+          "Generally well tolerated in the short trials conducted",
+          "Long-term safety at supplemental doses is not characterised"
+        ]
+      },
+      "contraindications": [
+        "Anticoagulant or antiplatelet therapy without supervision, on the basis of the antiplatelet activity",
+        "Planned surgery — the same bleeding consideration that applies to vitamin E generally"
+      ],
+      "interactions": [
+        "ALPHA-TOCOPHEROL INTERFERES WITH TOCOTRIENOLS, WHICH MAKES MOST COMBINATION PRODUCTS SELF-DEFEATING. The two compete, and alpha-tocopherol is preferentially retained by the hepatic transfer protein while tocotrienols are not. The practical consequence is that taking a conventional vitamin E supplement alongside tocotrienols, or taking a product that contains both, undercuts the tocotrienols. Direct experimental demonstration of the interference that I verified for this record comes from an ANIMAL feeding study — annatto tocotrienols in laying hens, where added alpha-tocopherol reduced tocotrienol transfer to egg yolk — so the mechanism is established outside humans and is consistent with the human transfer-protein biology, but it is animal evidence and is labelled as such. This is the reason annatto-derived, alpha-tocopherol-free products exist. See [[vite]].",
+        "STATINS: the shared HMG-CoA reductase target makes the combination mechanistically plausible and also means effects are not necessarily additive in a simple way, since the two act on the enzyme differently. Do not treat tocotrienols as a statin substitute — nothing in the evidence base supports that, and the outcome data that exist for statins have no counterpart here. See [[statin]].",
+        "BLEEDING RISK IS ADDITIVE and easy to under-count. Tocotrienols have antiplatelet activity that stacks with the other bleeding-relevant items in this library — fish oil, curcumin, and alpha-tocopherol itself. See [[omega3]], [[curcu]] and [[clopid]].",
+        "FAT-SOLUBLE ABSORPTION: take with dietary fat. Bile acid sequestrants and fat-absorption blockers reduce uptake, as with all tocols.",
+        "NOT A THYROID INTERACTANT. No established effect on thyroid function or thyroid hormone absorption is claimed here.",
+        "GAMMA-TOCOPHEROL SUPPRESSION is a concern that attaches to isolated alpha-tocopherol rather than to tocotrienols, and is covered in [[vite]]."
+      ],
+      "evidence": {
+        "human": "A meta-analysis of randomised controlled trials examined the effect of tocotrienol supplementation on the lipid profile; that is the strongest human evidence available and the effects reported are modest. There are no cardiovascular outcome trials, no long-term safety data at supplemental doses, and nothing approaching the scale of the alpha-tocopherol trials — which cuts both ways, since it also means tocotrienols were not the compound implicated in those trials' harm signals. Much of the wider tocotrienol literature is preclinical, including work on radiation countermeasures in nonhuman primates that has no bearing on supplemental use.",
+        "animal": "Substantial. Establishes the HMG-CoA reductase degradation mechanism and the alpha-tocopherol interference with tocotrienol uptake, the latter demonstrated in a poultry feeding study.",
+        "level": "meta_analysis"
+      },
+      "pharmacokinetics": {
+        "halfLife": "Short relative to alpha-tocopherol, driven by low affinity for the alpha-tocopherol transfer protein — tocotrienols are not retained and recirculated the way alpha-tocopherol is.",
+        "bioavailability": "Requires dietary fat. Substantially reduced by concurrent alpha-tocopherol, which is the central formulation issue.",
+        "metabolism": "Hepatic, via the same omega-oxidation route used for tocopherols.",
+        "elimination": "Biliary, as metabolites."
+      },
+      "dosing": {
+        "rangesFromLiterature": "Trials have generally used doses in the range of tens to a few hundred milligrams per day of a tocotrienol-rich fraction. No dietary requirement exists for tocotrienols specifically — vitamin E requirements are defined in terms of alpha-tocopherol — so there is no deficiency to correct and any use is pharmacological rather than nutritional.",
+        "notes": "If taking them at all, take them apart from any alpha-tocopherol-containing vitamin E and prefer an annatto-derived product if the aim is to avoid alpha-tocopherol entirely. Take with fat. Treat the lipid effect as modest and unproven at the outcome level, count the antiplatelet activity into the total bleeding risk of the stack, and stop before planned surgery. There is no basis for using these in place of a statin where a statin is indicated."
+      },
+      "unknowns": [
+        "Whether the modest lipid changes translate into any clinical outcome is entirely untested.",
+        "Whether the four tocotrienols differ meaningfully from one another in humans, and whether annatto delta/gamma products behave differently from palm-derived mixtures, is not resolved.",
+        "Long-term safety at supplemental doses is uncharacterised, and the alpha-tocopherol experience is a caution against assuming a vitamin E family member is safe at pharmacological dose merely because it is a vitamin.",
+        "The magnitude of the alpha-tocopherol interference in humans, as opposed to the direction of it, is not well quantified."
+      ],
+      "safetyNotes": "The honest summary is thin evidence rather than bad evidence. Tocotrienols are not the compound behind vitamin E's negative trial record, but they also have no outcome data of their own, no long-term safety characterisation, and only modest meta-analytic lipid effects. Two practical points carry: taking them with ordinary alpha-tocopherol vitamin E works against the reason for taking them, and their antiplatelet activity is real and adds to a bleeding-risk total that people rarely tally across supplements.",
+      "references": [
+        {
+          "title": "The effects of tocotrienol supplementation on lipid profile: A meta-analysis of randomized controlled trials (Complementary Therapies in Medicine)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32951713/",
+          "type": "meta_analysis"
+        },
+        {
+          "title": "Supplementation of laying-hen feed with annatto tocotrienols and impact of α-tocopherol on tocotrienol transfer to egg yolk (Journal of Agricultural and Food Chemistry)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25688649/",
+          "type": "primary_study"
+        },
+        {
+          "title": "gamma-Tocotrienol — PubChem Compound Summary (CID 5282349)",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5282349",
+          "type": "database"
+        }
+      ],
+      "confidence": "medium",
+      "tags": [
+        "vitamin",
+        "fat-soluble",
+        "vitamin-e-family",
+        "tocotrienol",
+        "hmg-coa-reductase",
+        "alpha-tocopherol-interference",
+        "annatto",
+        "bleeding-risk",
+        "thin-human-evidence"
+      ],
+      "lastVerified": "2026-08-13"
+    },
+    {
       "id": "trt",
       "name": "Testosterone (TRT)",
       "aliases": [],
@@ -13378,6 +14184,91 @@
   "graph": {
     "nodes": [
       {
+        "id": "compound_adeno",
+        "type": "compound",
+        "label": "Adenosylcobalamin"
+      },
+      {
+        "id": "target_n_methylmalonyl_coa_mutase_mitochondrial",
+        "type": "target",
+        "label": "Methylmalonyl-CoA mutase (mitochondrial)"
+      },
+      {
+        "id": "target_n_intracellular_cobalamin_processing_via_mmachc",
+        "type": "target",
+        "label": "Intracellular cobalamin processing via MMACHC"
+      },
+      {
+        "id": "pathway_n_propionate_catabolism_to_succinyl_coa",
+        "type": "pathway",
+        "label": "Propionate catabolism to succinyl-CoA"
+      },
+      {
+        "id": "pathway_n_citric_acid_cycle_entry_from_odd_chain_fatty_acids_and_branched_chain_amino_acids",
+        "type": "pathway",
+        "label": "Citric acid cycle entry from odd-chain fatty acids and branched-chain amino acids"
+      },
+      {
+        "id": "pathway_n_cobalamin_trafficking_and_coenzyme_synthesis",
+        "type": "pathway",
+        "label": "Cobalamin trafficking and coenzyme synthesis"
+      },
+      {
+        "id": "organ_n_mitochondria_throughout",
+        "type": "organ",
+        "label": "Mitochondria throughout"
+      },
+      {
+        "id": "organ_n_liver",
+        "type": "organ",
+        "label": "Liver"
+      },
+      {
+        "id": "organ_n_nervous_system",
+        "type": "organ",
+        "label": "Nervous system"
+      },
+      {
+        "id": "organ_n_bone_marrow",
+        "type": "organ",
+        "label": "Bone marrow"
+      },
+      {
+        "id": "biomarker_n_methylmalonic_acid_the_specific_marker_of_the_pathway_this_form_serves_and_the_most_useful_test_here",
+        "type": "biomarker",
+        "label": "Methylmalonic acid — the specific marker of the pathway this form serves, and the most useful test here"
+      },
+      {
+        "id": "biomarker_n_serum_b12_which_is_insensitive_and_can_be_normal_in_functional_deficiency",
+        "type": "biomarker",
+        "label": "Serum B12, which is insensitive and can be normal in functional deficiency"
+      },
+      {
+        "id": "biomarker_n_homocysteine_raised_in_b12_deficiency_but_not_specific_to_it_since_folate_deficiency_raises_it_too",
+        "type": "biomarker",
+        "label": "Homocysteine — raised in B12 deficiency but not specific to it, since folate deficiency raises it too"
+      },
+      {
+        "id": "biomarker_n_full_blood_count_for_macrocytosis",
+        "type": "biomarker",
+        "label": "Full blood count for macrocytosis"
+      },
+      {
+        "id": "disease_n_vitamin_b12_deficiency",
+        "type": "disease",
+        "label": "Vitamin B12 deficiency"
+      },
+      {
+        "id": "disease_n_methylmalonic_acidaemia_inherited_where_the_distinction_between_forms_genuinely_matters",
+        "type": "disease",
+        "label": "Methylmalonic acidaemia (inherited, where the distinction between forms genuinely matters)"
+      },
+      {
+        "id": "disease_n_pernicious_anaemia",
+        "type": "disease",
+        "label": "Pernicious anaemia"
+      },
+      {
         "id": "compound_agpc",
         "type": "compound",
         "label": "Alpha-GPC"
@@ -13486,11 +14377,6 @@
         "id": "organ_n_peripheral_nerves",
         "type": "organ",
         "label": "Peripheral nerves"
-      },
-      {
-        "id": "organ_n_liver",
-        "type": "organ",
-        "label": "Liver"
       },
       {
         "id": "organ_n_skeletal_muscle",
@@ -13828,6 +14714,101 @@
         "label": "Subclinical hypothyroidism (investigational, and a double-edged use)"
       },
       {
+        "id": "compound_b1",
+        "type": "compound",
+        "label": "Thiamine (B1)"
+      },
+      {
+        "id": "target_n_pyruvate_dehydrogenase",
+        "type": "target",
+        "label": "Pyruvate dehydrogenase"
+      },
+      {
+        "id": "target_n_alpha_ketoglutarate_dehydrogenase",
+        "type": "target",
+        "label": "Alpha-ketoglutarate dehydrogenase"
+      },
+      {
+        "id": "target_n_transketolase",
+        "type": "target",
+        "label": "Transketolase"
+      },
+      {
+        "id": "target_n_branched_chain_ketoacid_dehydrogenase",
+        "type": "target",
+        "label": "Branched-chain ketoacid dehydrogenase"
+      },
+      {
+        "id": "pathway_n_citric_acid_cycle_entry",
+        "type": "pathway",
+        "label": "Citric acid cycle entry"
+      },
+      {
+        "id": "pathway_n_pentose_phosphate_pathway_non_oxidative",
+        "type": "pathway",
+        "label": "Pentose phosphate pathway (non-oxidative)"
+      },
+      {
+        "id": "pathway_n_branched_chain_amino_acid_catabolism",
+        "type": "pathway",
+        "label": "Branched-chain amino acid catabolism"
+      },
+      {
+        "id": "organ_n_brain_mammillary_bodies_thalamus",
+        "type": "organ",
+        "label": "Brain (mammillary bodies, thalamus)"
+      },
+      {
+        "id": "organ_n_heart",
+        "type": "organ",
+        "label": "Heart"
+      },
+      {
+        "id": "organ_n_gastrointestinal_tract",
+        "type": "organ",
+        "label": "Gastrointestinal tract"
+      },
+      {
+        "id": "biomarker_n_erythrocyte_transketolase_activity",
+        "type": "biomarker",
+        "label": "Erythrocyte transketolase activity"
+      },
+      {
+        "id": "biomarker_n_whole_blood_thiamine",
+        "type": "biomarker",
+        "label": "Whole blood thiamine"
+      },
+      {
+        "id": "biomarker_n_lactate_raised_in_deficiency",
+        "type": "biomarker",
+        "label": "Lactate (raised in deficiency)"
+      },
+      {
+        "id": "disease_n_wernicke_encephalopathy",
+        "type": "disease",
+        "label": "Wernicke encephalopathy"
+      },
+      {
+        "id": "disease_n_korsakoff_syndrome",
+        "type": "disease",
+        "label": "Korsakoff syndrome"
+      },
+      {
+        "id": "disease_n_beriberi_wet_and_dry",
+        "type": "disease",
+        "label": "Beriberi (wet and dry)"
+      },
+      {
+        "id": "disease_n_refeeding_syndrome",
+        "type": "disease",
+        "label": "Refeeding syndrome"
+      },
+      {
+        "id": "disease_n_diabetic_sensorimotor_polyneuropathy_benfotiamine",
+        "type": "disease",
+        "label": "Diabetic sensorimotor polyneuropathy (benfotiamine)"
+      },
+      {
         "id": "compound_b12",
         "type": "compound",
         "label": "Vitamin B12"
@@ -13881,6 +14862,96 @@
         "id": "disease_n_b12_deficiency_pernicious_anaemia_and_other_causes",
         "type": "disease",
         "label": "B12 deficiency (pernicious anaemia and other causes)"
+      },
+      {
+        "id": "compound_b2",
+        "type": "compound",
+        "label": "Riboflavin (B2)"
+      },
+      {
+        "id": "target_n_fad_and_fmn_biosynthesis",
+        "type": "target",
+        "label": "FAD and FMN biosynthesis"
+      },
+      {
+        "id": "target_n_mitochondrial_complex_i_and_ii",
+        "type": "target",
+        "label": "Mitochondrial complex I and II"
+      },
+      {
+        "id": "target_n_methylenetetrahydrofolate_reductase_mthfr_a_fad_dependent_enzyme",
+        "type": "target",
+        "label": "Methylenetetrahydrofolate reductase (MTHFR), a FAD-dependent enzyme"
+      },
+      {
+        "id": "target_n_glutathione_reductase",
+        "type": "target",
+        "label": "Glutathione reductase"
+      },
+      {
+        "id": "target_n_pyridoxine_5_phosphate_oxidase_the_enzyme_activating_vitamin_b6",
+        "type": "target",
+        "label": "Pyridoxine 5'-phosphate oxidase — the enzyme activating vitamin B6"
+      },
+      {
+        "id": "pathway_n_oxidative_phosphorylation",
+        "type": "pathway",
+        "label": "Oxidative phosphorylation"
+      },
+      {
+        "id": "pathway_n_folate_cycle_via_mthfr",
+        "type": "pathway",
+        "label": "Folate cycle (via MTHFR)"
+      },
+      {
+        "id": "pathway_n_vitamin_b6_activation",
+        "type": "pathway",
+        "label": "Vitamin B6 activation"
+      },
+      {
+        "id": "organ_n_eye",
+        "type": "organ",
+        "label": "Eye"
+      },
+      {
+        "id": "organ_n_skin_and_mucous_membranes_deficiency_sites",
+        "type": "organ",
+        "label": "Skin and mucous membranes (deficiency sites)"
+      },
+      {
+        "id": "biomarker_n_erythrocyte_glutathione_reductase_activation_coefficient",
+        "type": "biomarker",
+        "label": "Erythrocyte glutathione reductase activation coefficient"
+      },
+      {
+        "id": "biomarker_n_homocysteine_in_mthfr_tt_carriers",
+        "type": "biomarker",
+        "label": "Homocysteine (in MTHFR TT carriers)"
+      },
+      {
+        "id": "biomarker_n_blood_pressure_in_mthfr_tt_carriers",
+        "type": "biomarker",
+        "label": "Blood pressure (in MTHFR TT carriers)"
+      },
+      {
+        "id": "biomarker_n_mthfr_c677t_genotype_the_variable_that_decides_whether_the_blood_pressure_effect_applies",
+        "type": "biomarker",
+        "label": "MTHFR C677T genotype — the variable that decides whether the blood pressure effect applies"
+      },
+      {
+        "id": "disease_n_riboflavin_deficiency_ariboflavinosis",
+        "type": "disease",
+        "label": "Riboflavin deficiency (ariboflavinosis)"
+      },
+      {
+        "id": "disease_n_migraine",
+        "type": "disease",
+        "label": "Migraine"
+      },
+      {
+        "id": "disease_n_hypertension_in_mthfr_677tt_carriers",
+        "type": "disease",
+        "label": "Hypertension in MTHFR 677TT carriers"
       },
       {
         "id": "compound_b3nam",
@@ -14068,6 +15139,76 @@
         "label": "Hypertriglyceridaemia"
       },
       {
+        "id": "compound_b5",
+        "type": "compound",
+        "label": "Pantothenic acid (B5)"
+      },
+      {
+        "id": "target_n_coenzyme_a_biosynthesis",
+        "type": "target",
+        "label": "Coenzyme A biosynthesis"
+      },
+      {
+        "id": "target_n_acyl_carrier_protein_of_fatty_acid_synthase",
+        "type": "target",
+        "label": "Acyl carrier protein of fatty acid synthase"
+      },
+      {
+        "id": "target_n_beta_oxidation_flux",
+        "type": "target",
+        "label": "Beta-oxidation flux"
+      },
+      {
+        "id": "target_n_protein_acetylation_including_histone_acetylation",
+        "type": "target",
+        "label": "Protein acetylation, including histone acetylation"
+      },
+      {
+        "id": "pathway_n_coenzyme_a_synthesis",
+        "type": "pathway",
+        "label": "Coenzyme A synthesis"
+      },
+      {
+        "id": "pathway_n_fatty_acid_synthesis_and_beta_oxidation",
+        "type": "pathway",
+        "label": "Fatty acid synthesis and beta-oxidation"
+      },
+      {
+        "id": "pathway_n_citric_acid_cycle_acetyl_coa_entry",
+        "type": "pathway",
+        "label": "Citric acid cycle (acetyl-CoA entry)"
+      },
+      {
+        "id": "pathway_n_acetylation_reactions",
+        "type": "pathway",
+        "label": "Acetylation reactions"
+      },
+      {
+        "id": "organ_n_skin_and_sebaceous_glands_the_claimed_target",
+        "type": "organ",
+        "label": "Skin and sebaceous glands (the claimed target)"
+      },
+      {
+        "id": "organ_n_adrenal_cortex",
+        "type": "organ",
+        "label": "Adrenal cortex"
+      },
+      {
+        "id": "biomarker_n_whole_blood_or_urinary_pantothenate_rarely_measured_because_deficiency_is_rarely_suspected",
+        "type": "biomarker",
+        "label": "Whole blood or urinary pantothenate — rarely measured, because deficiency is rarely suspected"
+      },
+      {
+        "id": "disease_n_pantothenic_acid_deficiency_essentially_only_experimental_or_in_severe_generalised_malnutrition",
+        "type": "disease",
+        "label": "Pantothenic acid deficiency (essentially only experimental or in severe generalised malnutrition)"
+      },
+      {
+        "id": "disease_n_acne_vulgaris_investigational_weak",
+        "type": "disease",
+        "label": "Acne vulgaris (investigational, weak)"
+      },
+      {
         "id": "compound_b6",
         "type": "compound",
         "label": "Vitamin B6 (P5P)"
@@ -14151,11 +15292,6 @@
         "id": "organ_n_peripheral_sensory_nerves_the_toxicity_site",
         "type": "organ",
         "label": "Peripheral sensory nerves (the toxicity site)"
-      },
-      {
-        "id": "organ_n_bone_marrow",
-        "type": "organ",
-        "label": "Bone marrow"
       },
       {
         "id": "biomarker_n_plasma_pyridoxal_5_phosphate",
@@ -14943,11 +16079,6 @@
         "label": "Epinephrine (acutely raised)"
       },
       {
-        "id": "organ_n_heart",
-        "type": "organ",
-        "label": "Heart"
-      },
-      {
         "id": "organ_n_liver_cyp1a2_metabolism",
         "type": "organ",
         "label": "Liver (CYP1A2 metabolism)"
@@ -15631,11 +16762,6 @@
         "id": "organ_n_liver_metabolism_and_the_site_of_the_interaction",
         "type": "organ",
         "label": "Liver (metabolism and the site of the interaction)"
-      },
-      {
-        "id": "organ_n_gastrointestinal_tract",
-        "type": "organ",
-        "label": "Gastrointestinal tract"
       },
       {
         "id": "biomarker_n_serum_potassium_and_magnesium_as_qt_risk_modifiers",
@@ -16521,6 +17647,86 @@
         "id": "disease_n_male_hypogonadism_secondary_hpg_axis_intact",
         "type": "disease",
         "label": "Male hypogonadism (secondary, HPG-axis-intact)"
+      },
+      {
+        "id": "compound_folinic",
+        "type": "compound",
+        "label": "Folinic acid"
+      },
+      {
+        "id": "target_n_reduced_folate_pool_bypassing_dihydrofolate_reductase",
+        "type": "target",
+        "label": "Reduced folate pool (bypassing dihydrofolate reductase)"
+      },
+      {
+        "id": "target_n_thymidylate_synthase_where_it_potentiates_fluorouracil_rather_than_rescuing_from_it",
+        "type": "target",
+        "label": "Thymidylate synthase — where it potentiates fluorouracil rather than rescuing from it"
+      },
+      {
+        "id": "target_n_one_carbon_transfer_reactions",
+        "type": "target",
+        "label": "One-carbon transfer reactions"
+      },
+      {
+        "id": "target_n_purine_and_pyrimidine_synthesis",
+        "type": "target",
+        "label": "Purine and pyrimidine synthesis"
+      },
+      {
+        "id": "pathway_n_folate_cycle",
+        "type": "pathway",
+        "label": "Folate cycle"
+      },
+      {
+        "id": "pathway_n_purine_and_thymidylate_synthesis",
+        "type": "pathway",
+        "label": "Purine and thymidylate synthesis"
+      },
+      {
+        "id": "pathway_n_homocysteine_remethylation_indirectly",
+        "type": "pathway",
+        "label": "Homocysteine remethylation (indirectly)"
+      },
+      {
+        "id": "organ_n_gastrointestinal_mucosa",
+        "type": "organ",
+        "label": "Gastrointestinal mucosa"
+      },
+      {
+        "id": "organ_n_central_nervous_system_cerebral_folate_transport",
+        "type": "organ",
+        "label": "Central nervous system (cerebral folate transport)"
+      },
+      {
+        "id": "biomarker_n_serum_methotrexate_concentration_the_variable_that_governs_rescue_dosing",
+        "type": "biomarker",
+        "label": "Serum methotrexate concentration — the variable that governs rescue dosing"
+      },
+      {
+        "id": "biomarker_n_serum_b12_which_must_be_checked_before_treating_any_folate_deficiency",
+        "type": "biomarker",
+        "label": "Serum B12, which must be checked before treating any folate deficiency"
+      },
+      {
+        "id": "disease_n_methotrexate_toxicity_and_delayed_elimination",
+        "type": "disease",
+        "label": "Methotrexate toxicity and delayed elimination"
+      },
+      {
+        "id": "disease_n_folate_deficiency",
+        "type": "disease",
+        "label": "Folate deficiency"
+      },
+      {
+        "id": "disease_n_cerebral_folate_deficiency",
+        "type": "disease",
+        "label": "Cerebral folate deficiency"
+      },
+      {
+        "id": "disease_n_colorectal_cancer_as_a_fluorouracil_modulator",
+        "type": "disease",
+        "label": "Colorectal cancer (as a fluorouracil modulator)"
       },
       {
         "id": "compound_glycine",
@@ -17913,11 +19119,6 @@
         "label": "Bone (main body store)"
       },
       {
-        "id": "organ_n_nervous_system",
-        "type": "organ",
-        "label": "Nervous system"
-      },
-      {
         "id": "organ_n_gut_absorption_and_laxative_effect",
         "type": "organ",
         "label": "Gut (absorption and laxative effect)"
@@ -18916,11 +20117,6 @@
         "id": "hormone_n_catecholamines_beta_2_mediated_cellular_uptake",
         "type": "hormone",
         "label": "Catecholamines (beta-2 mediated cellular uptake)"
-      },
-      {
-        "id": "organ_n_adrenal_cortex",
-        "type": "organ",
-        "label": "Adrenal cortex"
       },
       {
         "id": "biomarker_n_serum_potassium_conventionally_3_5_5_0_mmol_l_with_hyperkalaemia_usually_flagged_above_about_5_5_mmol_l",
@@ -20068,6 +21264,66 @@
         "label": "Non-alcoholic fatty liver disease (investigational)"
       },
       {
+        "id": "compound_tocotri",
+        "type": "compound",
+        "label": "Tocotrienols"
+      },
+      {
+        "id": "target_n_hmg_coa_reductase_degradation_and_processing_not_active_site_competition",
+        "type": "target",
+        "label": "HMG-CoA reductase (degradation and processing, not active-site competition)"
+      },
+      {
+        "id": "target_n_lipid_peroxyl_radicals",
+        "type": "target",
+        "label": "Lipid peroxyl radicals"
+      },
+      {
+        "id": "target_n_alpha_tocopherol_transfer_protein_low_affinity_the_reason_for_the_short_half_life",
+        "type": "target",
+        "label": "Alpha-tocopherol transfer protein (low affinity — the reason for the short half-life)"
+      },
+      {
+        "id": "target_n_platelet_aggregation",
+        "type": "target",
+        "label": "Platelet aggregation"
+      },
+      {
+        "id": "pathway_n_cholesterol_biosynthesis_mevalonate_pathway",
+        "type": "pathway",
+        "label": "Cholesterol biosynthesis (mevalonate pathway)"
+      },
+      {
+        "id": "pathway_n_lipid_peroxidation_chain_termination",
+        "type": "pathway",
+        "label": "Lipid peroxidation chain termination"
+      },
+      {
+        "id": "organ_n_cell_membranes",
+        "type": "organ",
+        "label": "Cell membranes"
+      },
+      {
+        "id": "biomarker_n_lipid_panel",
+        "type": "biomarker",
+        "label": "Lipid panel"
+      },
+      {
+        "id": "biomarker_n_serum_alpha_tocopherol_and_gamma_tocopherol",
+        "type": "biomarker",
+        "label": "Serum alpha-tocopherol and gamma-tocopherol"
+      },
+      {
+        "id": "biomarker_n_liver_enzymes_if_combined_with_a_statin",
+        "type": "biomarker",
+        "label": "Liver enzymes if combined with a statin"
+      },
+      {
+        "id": "disease_n_dyslipidaemia_investigational",
+        "type": "disease",
+        "label": "Dyslipidaemia (investigational)"
+      },
+      {
         "id": "compound_trt",
         "type": "compound",
         "label": "Testosterone (TRT)"
@@ -20593,11 +21849,6 @@
         "label": "Vitamin K-dependent clotting (antagonised at high dose)"
       },
       {
-        "id": "pathway_n_lipid_peroxidation_chain_termination",
-        "type": "pathway",
-        "label": "Lipid peroxidation chain termination"
-      },
-      {
         "id": "pathway_n_antioxidant_recycling_with_vitamin_c",
         "type": "pathway",
         "label": "Antioxidant recycling with vitamin C"
@@ -20989,6 +22240,86 @@
       }
     ],
     "edges": [
+      {
+        "from": "compound_adeno",
+        "to": "target_n_methylmalonyl_coa_mutase_mitochondrial",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "target_n_intracellular_cobalamin_processing_via_mmachc",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "pathway_n_propionate_catabolism_to_succinyl_coa",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "pathway_n_citric_acid_cycle_entry_from_odd_chain_fatty_acids_and_branched_chain_amino_acids",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "pathway_n_cobalamin_trafficking_and_coenzyme_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "organ_n_mitochondria_throughout",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "organ_n_nervous_system",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "organ_n_bone_marrow",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "biomarker_n_methylmalonic_acid_the_specific_marker_of_the_pathway_this_form_serves_and_the_most_useful_test_here",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "biomarker_n_serum_b12_which_is_insensitive_and_can_be_normal_in_functional_deficiency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "biomarker_n_homocysteine_raised_in_b12_deficiency_but_not_specific_to_it_since_folate_deficiency_raises_it_too",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "biomarker_n_full_blood_count_for_macrocytosis",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "disease_n_vitamin_b12_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "disease_n_methylmalonic_acidaemia_inherited_where_the_distinction_between_forms_genuinely_matters",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_adeno",
+        "to": "disease_n_pernicious_anaemia",
+        "type": "affects_disease"
+      },
       {
         "from": "compound_agpc",
         "to": "target_n_acetylcholine_synthesis_pathway_choline_substrate_supply",
@@ -21445,6 +22776,101 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_b1",
+        "to": "target_n_pyruvate_dehydrogenase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b1",
+        "to": "target_n_alpha_ketoglutarate_dehydrogenase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b1",
+        "to": "target_n_transketolase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b1",
+        "to": "target_n_branched_chain_ketoacid_dehydrogenase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b1",
+        "to": "pathway_n_citric_acid_cycle_entry",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b1",
+        "to": "pathway_n_pentose_phosphate_pathway_non_oxidative",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b1",
+        "to": "pathway_n_branched_chain_amino_acid_catabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b1",
+        "to": "organ_n_brain_mammillary_bodies_thalamus",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b1",
+        "to": "organ_n_peripheral_nerves",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b1",
+        "to": "organ_n_heart",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b1",
+        "to": "organ_n_gastrointestinal_tract",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b1",
+        "to": "biomarker_n_erythrocyte_transketolase_activity",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b1",
+        "to": "biomarker_n_whole_blood_thiamine",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b1",
+        "to": "biomarker_n_lactate_raised_in_deficiency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b1",
+        "to": "disease_n_wernicke_encephalopathy",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b1",
+        "to": "disease_n_korsakoff_syndrome",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b1",
+        "to": "disease_n_beriberi_wet_and_dry",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b1",
+        "to": "disease_n_refeeding_syndrome",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b1",
+        "to": "disease_n_diabetic_sensorimotor_polyneuropathy_benfotiamine",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_b12",
         "to": "target_n_methionine_synthase_cofactor",
         "type": "affects_target"
@@ -21492,6 +22918,106 @@
       {
         "from": "compound_b12",
         "to": "disease_n_b12_deficiency_pernicious_anaemia_and_other_causes",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b2",
+        "to": "target_n_fad_and_fmn_biosynthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b2",
+        "to": "target_n_mitochondrial_complex_i_and_ii",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b2",
+        "to": "target_n_methylenetetrahydrofolate_reductase_mthfr_a_fad_dependent_enzyme",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b2",
+        "to": "target_n_glutathione_reductase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b2",
+        "to": "target_n_pyridoxine_5_phosphate_oxidase_the_enzyme_activating_vitamin_b6",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b2",
+        "to": "pathway_n_oxidative_phosphorylation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b2",
+        "to": "pathway_n_folate_cycle_via_mthfr",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b2",
+        "to": "pathway_n_glutathione_recycling",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b2",
+        "to": "pathway_n_vitamin_b6_activation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b2",
+        "to": "organ_n_mitochondria_throughout",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b2",
+        "to": "organ_n_brain",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b2",
+        "to": "organ_n_eye",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b2",
+        "to": "organ_n_skin_and_mucous_membranes_deficiency_sites",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b2",
+        "to": "biomarker_n_erythrocyte_glutathione_reductase_activation_coefficient",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b2",
+        "to": "biomarker_n_homocysteine_in_mthfr_tt_carriers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b2",
+        "to": "biomarker_n_blood_pressure_in_mthfr_tt_carriers",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b2",
+        "to": "biomarker_n_mthfr_c677t_genotype_the_variable_that_decides_whether_the_blood_pressure_effect_applies",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b2",
+        "to": "disease_n_riboflavin_deficiency_ariboflavinosis",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b2",
+        "to": "disease_n_migraine",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b2",
+        "to": "disease_n_hypertension_in_mthfr_677tt_carriers",
         "type": "affects_disease"
       },
       {
@@ -21687,6 +23213,76 @@
       {
         "from": "compound_b3nia",
         "to": "disease_n_hypertriglyceridaemia",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b5",
+        "to": "target_n_coenzyme_a_biosynthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b5",
+        "to": "target_n_acyl_carrier_protein_of_fatty_acid_synthase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b5",
+        "to": "target_n_beta_oxidation_flux",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b5",
+        "to": "target_n_protein_acetylation_including_histone_acetylation",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_b5",
+        "to": "pathway_n_coenzyme_a_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b5",
+        "to": "pathway_n_fatty_acid_synthesis_and_beta_oxidation",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b5",
+        "to": "pathway_n_citric_acid_cycle_acetyl_coa_entry",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b5",
+        "to": "pathway_n_acetylation_reactions",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_b5",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b5",
+        "to": "organ_n_skin_and_sebaceous_glands_the_claimed_target",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b5",
+        "to": "organ_n_adrenal_cortex",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_b5",
+        "to": "biomarker_n_whole_blood_or_urinary_pantothenate_rarely_measured_because_deficiency_is_rarely_suspected",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_b5",
+        "to": "disease_n_pantothenic_acid_deficiency_essentially_only_experimental_or_in_severe_generalised_malnutrition",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_b5",
+        "to": "disease_n_acne_vulgaris_investigational_weak",
         "type": "affects_disease"
       },
       {
@@ -24387,6 +25983,106 @@
       {
         "from": "compound_enclo",
         "to": "disease_n_male_hypogonadism_secondary_hpg_axis_intact",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "target_n_reduced_folate_pool_bypassing_dihydrofolate_reductase",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "target_n_thymidylate_synthase_where_it_potentiates_fluorouracil_rather_than_rescuing_from_it",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "target_n_one_carbon_transfer_reactions",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "target_n_purine_and_pyrimidine_synthesis",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "pathway_n_folate_cycle",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "pathway_n_one_carbon_metabolism",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "pathway_n_purine_and_thymidylate_synthesis",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "pathway_n_homocysteine_remethylation_indirectly",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "organ_n_bone_marrow",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "organ_n_gastrointestinal_mucosa",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "organ_n_central_nervous_system_cerebral_folate_transport",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "biomarker_n_serum_methotrexate_concentration_the_variable_that_governs_rescue_dosing",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "biomarker_n_full_blood_count",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "biomarker_n_homocysteine",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "biomarker_n_serum_b12_which_must_be_checked_before_treating_any_folate_deficiency",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "disease_n_methotrexate_toxicity_and_delayed_elimination",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "disease_n_folate_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "disease_n_cerebral_folate_deficiency",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_folinic",
+        "to": "disease_n_colorectal_cancer_as_a_fluorouracil_modulator",
         "type": "affects_disease"
       },
       {
@@ -28920,6 +30616,81 @@
         "type": "affects_disease"
       },
       {
+        "from": "compound_tocotri",
+        "to": "target_n_hmg_coa_reductase_degradation_and_processing_not_active_site_competition",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "target_n_lipid_peroxyl_radicals",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "target_n_alpha_tocopherol_transfer_protein_low_affinity_the_reason_for_the_short_half_life",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "target_n_platelet_aggregation",
+        "type": "affects_target"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "pathway_n_cholesterol_biosynthesis_mevalonate_pathway",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "pathway_n_lipid_peroxidation_chain_termination",
+        "type": "affects_pathway"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "organ_n_liver",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "organ_n_adipose_tissue",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "organ_n_cell_membranes",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "organ_n_platelets",
+        "type": "affects_organ"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "biomarker_n_lipid_panel",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "biomarker_n_serum_alpha_tocopherol_and_gamma_tocopherol",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "biomarker_n_liver_enzymes_if_combined_with_a_statin",
+        "type": "affects_biomarker"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "disease_n_dyslipidaemia_investigational",
+        "type": "affects_disease"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "disease_n_non_alcoholic_fatty_liver_disease_investigational",
+        "type": "affects_disease"
+      },
+      {
         "from": "compound_trt",
         "to": "target_n_androgen_receptor",
         "type": "affects_target"
@@ -30098,10 +31869,20 @@
         "from": "compound_oxirac",
         "to": "compound_sunifi",
         "type": "related_compound"
+      },
+      {
+        "from": "compound_tocotri",
+        "to": "compound_vite",
+        "type": "related_compound"
       }
     ]
   },
   "searchIndex": [
+    {
+      "id": "adeno",
+      "name": "Adenosylcobalamin",
+      "haystack": "adenosylcobalamin | adenosylcobalamin | coenzyme b12 | dibencozide | cobamamide | 5'-deoxyadenosylcobalamin | cobalamin coenzyme form; mitochondrial b12 | vitamin | b12 | coenzyme-form | mitochondrial | methylmalonyl-coa-mutase | methylmalonic-acid | form-claim-unsupported | no-toxicity | form-comparison | methylmalonyl-coa mutase (mitochondrial) | intracellular cobalamin processing via mmachc | propionate catabolism to succinyl-coa | citric acid cycle entry from odd-chain fatty acids and branched-chain amino acids | cobalamin trafficking and coenzyme synthesis | vitamin b12 deficiency | methylmalonic acidaemia (inherited, where the distinction between forms genuinely matters) | pernicious anaemia"
+    },
     {
       "id": "agpc",
       "name": "Alpha-GPC",
@@ -30128,9 +31909,19 @@
       "haystack": "ashwagandha | withania somnifera | indian ginseng | ksm-66 | sensoril | adaptogenic botanical (solanaceae root extract); withanolide-containing | adaptogen | botanical | hpa-axis | cortisol | gaba | thyroid-interaction | hepatotoxicity | pregnancy-contraindicated | hypothalamic-pituitary-adrenal axis | gaba-a receptor (gaba-mimetic activity) | nrf2 antioxidant signalling | nf-kb inflammatory signalling | thyroid hormone output (see interactions) | gaba-a receptor | hpa axis regulation | cortisol signalling | gabaergic neurotransmission | inflammatory signalling | thyroid hormone axis | gaba | cortisol (reduced) | testosterone (increased in some male trials) | thyroid hormones t3 and t4 (increased — see cautions) | dhea-s | chronic stress | anxiety | insomnia | subclinical hypothyroidism (investigational, and a double-edged use)"
     },
     {
+      "id": "b1",
+      "name": "Thiamine (B1)",
+      "haystack": "thiamine (b1) | vitamin b1 | thiamin | benfotiamine | thiamine pyrophosphate | water-soluble b vitamin; decarboxylase and transketolase coenzyme | vitamin | b-vitamin | coenzyme | wernicke | refeeding-risk | glucose-before-thiamine | benfotiamine | diuretic-depletion | very-safe | pyruvate dehydrogenase | alpha-ketoglutarate dehydrogenase | transketolase | branched-chain ketoacid dehydrogenase | citric acid cycle entry | pentose phosphate pathway (non-oxidative) | branched-chain amino acid catabolism | wernicke encephalopathy | korsakoff syndrome | beriberi (wet and dry) | refeeding syndrome | diabetic sensorimotor polyneuropathy (benfotiamine)"
+    },
+    {
       "id": "b12",
       "name": "Vitamin B12",
       "haystack": "vitamin b12 | methylcobalamin | hydroxocobalamin | cobalamin (essential vitamin) | vitamin | cobalamin | methylation | deficiency-risk-groups | otc | methionine synthase (cofactor) | methylmalonyl-coa mutase (cofactor) | homocysteine remethylation | propionate metabolism | b12 deficiency (pernicious anaemia and other causes)"
+    },
+    {
+      "id": "b2",
+      "name": "Riboflavin (B2)",
+      "haystack": "riboflavin (b2) | vitamin b2 | riboflavin-5'-phosphate | fad precursor | fmn precursor | water-soluble b vitamin; flavin coenzyme precursor | vitamin | b-vitamin | flavin | migraine-prophylaxis | mthfr-gene-nutrient | genotype-specific | activates-b6-and-folate | non-toxic | fad and fmn biosynthesis | mitochondrial complex i and ii | methylenetetrahydrofolate reductase (mthfr), a fad-dependent enzyme | glutathione reductase | pyridoxine 5'-phosphate oxidase — the enzyme activating vitamin b6 | oxidative phosphorylation | folate cycle (via mthfr) | glutathione recycling | vitamin b6 activation | riboflavin deficiency (ariboflavinosis) | migraine | hypertension in mthfr 677tt carriers"
     },
     {
       "id": "b3nam",
@@ -30141,6 +31932,11 @@
       "id": "b3nia",
       "name": "Niacin (B3)",
       "haystack": "niacin (b3) | nicotinic acid | vitamin b3 | niaspan | extended-release niacin | water-soluble b vitamin at nutritional dose; hepatic lipid-modifying drug at pharmacological dose | vitamin | b-vitamin | nad-precursor | lipid-drug | flushing | gpr109a | hepatotoxicity | sustained-release-risk | surrogate-marker-failure | form-comparison | diacylglycerol acyltransferase-2 (dgat2) | gpr109a (hm74a) — flushing | nad+/nadp+ biosynthesis | hepatic vldl secretion | lipoprotein(a) | adipocyte lipolysis | gpr109a (hydroxycarboxylic acid receptor 2) | nad+ biosynthesis (preiss-handler pathway) | hepatic triglyceride and vldl assembly | reverse cholesterol transport | prostaglandin d2 signalling in skin | pellagra | dyslipidaemia (historical indication) | hypertriglyceridaemia"
+    },
+    {
+      "id": "b5",
+      "name": "Pantothenic acid (B5)",
+      "haystack": "pantothenic acid (b5) | vitamin b5 | pantothenate | calcium pantothenate | dexpanthenol | pantethine | water-soluble b vitamin; coenzyme a precursor | vitamin | b-vitamin | coenzyme-a | deficiency-essentially-absent | acne-weak-evidence | adrenal-claim-unsupported | benign | coenzyme a biosynthesis | acyl carrier protein of fatty acid synthase | beta-oxidation flux | protein acetylation, including histone acetylation | coenzyme a synthesis | fatty acid synthesis and beta-oxidation | citric acid cycle (acetyl-coa entry) | acetylation reactions | pantothenic acid deficiency (essentially only experimental or in severe generalised malnutrition) | acne vulgaris (investigational, weak)"
     },
     {
       "id": "b6",
@@ -30291,6 +32087,11 @@
       "id": "enclo",
       "name": "Enclomiphene",
       "haystack": "enclomiphene | selective estrogen receptor modulator (serm) | serm | hpg-axis | testosterone | not-fda-approved | compounded | estrogen receptor (hypothalamic/pituitary, antagonist) | estrogen receptor | hypothalamic-pituitary-gonadal (hpg) axis (stimulated) | lh (raised) | fsh (raised) | testosterone (raised, endogenous) | estradiol | male hypogonadism (secondary, hpg-axis-intact)"
+    },
+    {
+      "id": "folinic",
+      "name": "Folinic acid",
+      "haystack": "folinic acid | leucovorin | calcium folinate | 5-formyltetrahydrofolate | citrovorum factor | levoleucovorin | reduced folate; folate cycle intermediate and antidote to antifolate toxicity | vitamin | folate | reduced-folate | leucovorin | methotrexate-rescue | fluorouracil-potentiator | bypasses-mthfr | masks-b12-deficiency | prescriber-territory | reduced folate pool (bypassing dihydrofolate reductase) | thymidylate synthase — where it potentiates fluorouracil rather than rescuing from it | one-carbon transfer reactions | purine and pyrimidine synthesis | folate cycle | one-carbon metabolism | purine and thymidylate synthesis | homocysteine remethylation (indirectly) | methotrexate toxicity and delayed elimination | folate deficiency | cerebral folate deficiency | colorectal cancer (as a fluorouracil modulator)"
     },
     {
       "id": "glycine",
@@ -30566,6 +32367,11 @@
       "id": "tmg",
       "name": "TMG",
       "haystack": "tmg | trimethylglycine | betaine | betaine anhydrous | glycine betaine | methyl donor and organic osmolyte; homocysteine-lowering agent | methyl-donor | homocysteine | one-carbon-metabolism | mthfr | bhmt | raises-ldl | osmolyte | measurable-biomarker | betaine-homocysteine methyltransferase (bhmt) | cellular osmolyte balance | s-adenosylmethionine supply (downstream) | one-carbon metabolism / methylation cycle | homocysteine remethylation (folate-independent route) | sam-dependent methylation | osmotic regulation | homocystinuria (prescription indication) | elevated homocysteine | non-alcoholic fatty liver disease (investigational)"
+    },
+    {
+      "id": "tocotri",
+      "name": "Tocotrienols",
+      "haystack": "tocotrienols | alpha-tocotrienol | gamma-tocotrienol | delta-tocotrienol | annatto tocotrienol | tocotrienol-rich fraction | vitamin e subfamily; unsaturated-side-chain tocols | vitamin | fat-soluble | vitamin-e-family | tocotrienol | hmg-coa-reductase | alpha-tocopherol-interference | annatto | bleeding-risk | thin-human-evidence | hmg-coa reductase (degradation and processing, not active-site competition) | lipid peroxyl radicals | alpha-tocopherol transfer protein (low affinity — the reason for the short half-life) | platelet aggregation | cholesterol biosynthesis (mevalonate pathway) | lipid peroxidation chain termination | dyslipidaemia (investigational) | non-alcoholic fatty liver disease (investigational)"
     },
     {
       "id": "trt",

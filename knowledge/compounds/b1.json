@@ -1,0 +1,97 @@
+{
+  "id": "b1",
+  "name": "Thiamine (B1)",
+  "aliases": ["vitamin B1", "thiamin", "benfotiamine", "thiamine pyrophosphate"],
+  "libraryRef": "b1",
+  "identifiers": {
+    "pubchemCID": 1130,
+    "molecularFormula": "C12H17N4OS+",
+    "molecularWeight": "265.36",
+    "inchiKey": "JZRWCGZRTZMZEH-UHFFFAOYSA-N",
+    "source": "PubChem PUG REST (thiamine cation, CID 1130 — supplements supply it as the hydrochloride or mononitrate salt, and benfotiamine is a separate lipid-soluble S-acyl derivative rather than a salt of this molecule)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Water-soluble B vitamin; decarboxylase and transketolase coenzyme",
+  "status": "otc",
+  "researchStatus": "An essential nutrient that is almost never harmful and occasionally urgent. Ordinary supplementation is unremarkable and very safe. What makes thiamine worth a careful record is the deficiency end: Wernicke encephalopathy is a medical emergency that is easy to miss, cheap to prevent, and can be PRECIPITATED by well-intentioned treatment — giving glucose to a thiamine-depleted person before giving thiamine.",
+  "mechanism": "As thiamine pyrophosphate it is the coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase — respectively the entry point to the citric acid cycle, a step within it, and the non-oxidative arm of the pentose phosphate pathway. All three are high-flux carbohydrate-handling reactions, which is the key to the clinical picture: thiamine requirement RISES WITH CARBOHYDRATE LOAD. Tissues that depend most on aerobic glucose metabolism — brain and heart — fail first, giving the neurological syndrome and the high-output cardiac failure of wet beriberi. Benfotiamine is a lipid-soluble derivative developed for better tissue delivery, and it is a different molecule with its own evidence rather than a more absorbable packaging of the same one.",
+  "targets": {
+    "primary": ["Pyruvate dehydrogenase", "Alpha-ketoglutarate dehydrogenase", "Transketolase"],
+    "secondary": ["Branched-chain ketoacid dehydrogenase"]
+  },
+  "receptors": [],
+  "pathways": ["Citric acid cycle entry", "Pentose phosphate pathway (non-oxidative)", "Branched-chain amino acid catabolism"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Brain (mammillary bodies, thalamus)", "Peripheral nerves", "Heart", "Gastrointestinal tract"],
+  "biomarkers": ["Erythrocyte transketolase activity", "Whole blood thiamine", "Lactate (raised in deficiency)"],
+  "diseases": ["Wernicke encephalopathy", "Korsakoff syndrome", "Beriberi (wet and dry)", "Refeeding syndrome", "Diabetic sensorimotor polyneuropathy (benfotiamine)"],
+  "effects": {
+    "expected": [
+      "Correction and prevention of deficiency",
+      "Prevention of Wernicke encephalopathy in at-risk states, which is the highest-value use by a wide margin",
+      "Benfotiamine has been trialled in diabetic sensorimotor polyneuropathy with modest results"
+    ],
+    "sideEffects": [
+      "Essentially none orally; thiamine is one of the safest substances in this library",
+      "Anaphylaxis has been reported rarely with intravenous administration, which is a clinical-setting concern rather than a supplement one"
+    ]
+  },
+  "contraindications": ["None meaningful for oral supplementation"],
+  "interactions": [
+    "GLUCOSE BEFORE THIAMINE CAN PRECIPITATE WERNICKE ENCEPHALOPATHY, and this is the single most important fact in the record. A carbohydrate load raises thiamine demand at exactly the moment stores are empty, consuming what little remains. In anyone at risk — chronic alcohol use, prolonged vomiting, malnutrition, bariatric surgery, hyperemesis — thiamine should come first or at least alongside. This is standard emergency practice and the reason a European guideline on Wernicke encephalopathy exists.",
+    "REFEEDING SYNDROME is the same mechanism in a slower form: reintroducing nutrition to a starved person drives carbohydrate metabolism and can unmask thiamine deficiency along with the electrolyte shifts. Relevant to prolonged fasting and to aggressive dieting, not only to hospital settings.",
+    "CHRONIC ALCOHOL USE is the classic cause and works through three routes at once — poor intake, impaired absorption, and impaired conversion to the active pyrophosphate.",
+    "LOOP DIURETICS, particularly furosemide, increase urinary thiamine loss, which matters in heart failure where the diuretic is chronic and the heart is already the organ that suffers from deficiency.",
+    "METFORMIN and long-term high-dose therapy can reduce thiamine status, as it does with [[b12]].",
+    "NOT A THYROID INTERACTANT. Thiamine has no established effect on thyroid function or on thyroid hormone absorption, and none is claimed here.",
+    "Thiamine is required alongside the other B vitamins in energy metabolism and is commonly supplied in a B-complex with [[b2]] and [[b6]]; there is no antagonism between them."
+  ],
+  "evidence": {
+    "human": "The coenzyme biochemistry, the deficiency syndromes and the emergency management of Wernicke encephalopathy are established, and a European Federation of Neurological Societies guideline covers diagnosis, therapy and prevention. Benfotiamine has been tested in diabetic sensorimotor polyneuropathy in a double-blind randomised placebo-controlled study over 12 months, described by its authors as a pilot — the honest reading is that the benefit is modest and the evidence base is small. Case reports document thiamine deficiency in non-drinkers, which is a useful corrective to the assumption that this is only an alcohol-related problem.",
+    "animal": "Established the coenzyme roles and the regional brain vulnerability seen in Wernicke encephalopathy.",
+    "level": "rct"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short, with limited body stores — on the order of weeks of reserve, which is why deficiency can appear surprisingly quickly during vomiting, starvation or heavy drinking.",
+    "bioavailability": "Absorption of ordinary thiamine salts is saturable at higher doses, so very large oral doses deliver proportionally less. Benfotiamine's lipid solubility is the rationale for its use, since it bypasses that limit.",
+    "metabolism": "Phosphorylated to thiamine pyrophosphate, the active coenzyme.",
+    "elimination": "Renal, and increased by loop diuretics."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Adult requirement is on the order of 1.1-1.2 mg/day and is easily met by diet. Supplement doses of 50-100 mg are common and carry no particular risk. Benfotiamine has been studied around 300 mg/day. Treatment doses for suspected Wernicke encephalopathy are far higher and given parenterally — that is a hospital decision, not a supplement one.",
+    "notes": "As a daily supplement this is a low-stakes, low-benefit item for most people. It becomes genuinely important in specific settings: heavy alcohol use, after bariatric surgery, during prolonged vomiting or fasting, and in heart failure on long-term loop diuretics. If confusion, unsteadiness or eye movement abnormalities appear in any of those contexts, that is an emergency and not something to address with a supplement."
+  },
+  "unknowns": [
+    "Whether benfotiamine produces clinically meaningful benefit in diabetic neuropathy beyond the modest pilot-scale results is unresolved.",
+    "The optimal oral dose and duration for repletion after bariatric surgery is not standardised.",
+    "How commonly subclinical thiamine deficiency contributes to symptoms in heart failure on chronic diuretics is not well quantified.",
+    "Whether high-dose thiamine has any role in sepsis or critical illness remains contested."
+  ],
+  "safetyNotes": "Thiamine itself is about as safe as a supplement gets, and the risk in this record runs entirely in the other direction — from not having it when it is needed. The point worth carrying away is the sequencing one: in a depleted person, giving carbohydrate before thiamine can precipitate the very encephalopathy you are trying to avoid. Everything else here is unremarkable.",
+  "references": [
+    {
+      "title": "EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy (European Journal of Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20642790/",
+      "type": "clinical_guideline"
+    },
+    {
+      "title": "Treatment with benfotiamine in patients with diabetic sensorimotor polyneuropathy: A double-blind, randomized, placebo-controlled, parallel group pilot study over 12 months (Journal of Diabetes and its Complications)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33069584/",
+      "type": "rct"
+    },
+    {
+      "title": "Thiamine Deficiency in a Nondrinker and Secondary Pulmonary Edema after Thiamine Replenishment (Internal Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31534090/",
+      "type": "case_report"
+    },
+    {
+      "title": "Thiamine — PubChem Compound Summary (CID 1130)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1130",
+      "type": "database"
+    }
+  ],
+  "confidence": "high",
+  "tags": ["vitamin", "b-vitamin", "coenzyme", "wernicke", "refeeding-risk", "glucose-before-thiamine", "benfotiamine", "diuretic-depletion", "very-safe"],
+  "lastVerified": "2026-08-13"
+}

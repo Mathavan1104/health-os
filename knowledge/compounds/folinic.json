@@ -1,0 +1,87 @@
+{
+  "id": "folinic",
+  "name": "Folinic acid",
+  "aliases": ["leucovorin", "calcium folinate", "5-formyltetrahydrofolate", "citrovorum factor", "levoleucovorin"],
+  "libraryRef": "folinic",
+  "identifiers": {
+    "pubchemCID": 135403648,
+    "molecularFormula": "C20H23N7O7",
+    "molecularWeight": "473.4",
+    "inchiKey": "VVIAGPKUTFNRDU-ABLWVSNPSA-N",
+    "source": "PubChem PUG REST (folinic acid, 5-formyltetrahydrofolate. Levoleucovorin is the single active L-isomer and is dosed at half the milligrams of the racemic calcium folinate used in most regimens — a distinction that matters when reading dosing figures)",
+    "fetchedAt": "2026-08-13"
+  },
+  "class": "Reduced folate; folate cycle intermediate and antidote to antifolate toxicity",
+  "status": "prescription",
+  "researchStatus": "A genuine prescription drug that also appears in supplements, and the two contexts have almost nothing in common. As leucovorin it is a standard rescue agent in methotrexate regimens where timing is set by protocol and getting it wrong is dangerous. As a supplement it is a reduced folate that bypasses MTHFR without carrying a methyl group, which is why it is the usual alternative for people who tolerate methylfolate badly.",
+  "mechanism": "Folinic acid is 5-formyltetrahydrofolate, a stable reduced folate that enters the folate cycle DOWNSTREAM of dihydrofolate reductase. That single fact explains both of its uses. Methotrexate works by inhibiting dihydrofolate reductase, starving cells of reduced folate; folinic acid restores the reduced folate pool without needing the blocked enzyme, which is why it rescues normal tissue from methotrexate toxicity. Separately, it enters the cycle upstream of the methylation step rather than as a methyl donor — unlike [[b9]] in its 5-methyltetrahydrofolate form — so it replenishes folate without delivering methyl groups. That is the pharmacological basis for it being better tolerated by people who become agitated or overstimulated on methylfolate, though that tolerability difference rests on clinical observation rather than on trial evidence.",
+  "targets": {
+    "primary": ["Reduced folate pool (bypassing dihydrofolate reductase)", "Thymidylate synthase — where it potentiates fluorouracil rather than rescuing from it"],
+    "secondary": ["One-carbon transfer reactions", "Purine and pyrimidine synthesis"]
+  },
+  "receptors": [],
+  "pathways": ["Folate cycle", "One-carbon metabolism", "Purine and thymidylate synthesis", "Homocysteine remethylation (indirectly)"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Bone marrow", "Gastrointestinal mucosa", "Liver", "Central nervous system (cerebral folate transport)"],
+  "biomarkers": ["Serum methotrexate concentration — the variable that governs rescue dosing", "Full blood count", "Homocysteine", "Serum B12, which must be checked before treating any folate deficiency"],
+  "diseases": ["Methotrexate toxicity and delayed elimination", "Folate deficiency", "Cerebral folate deficiency", "Colorectal cancer (as a fluorouracil modulator)"],
+  "effects": {
+    "expected": [
+      "Rescue of normal tissue from methotrexate toxicity when given on protocol",
+      "Repletion of folate status without requiring MTHFR activity",
+      "Better subjective tolerability than methylfolate in some people — an observation, not a trial result"
+    ],
+    "sideEffects": [
+      "Well tolerated as a supplement",
+      "POTENTIATES fluorouracil toxicity rather than reducing it — the opposite of its role with methotrexate",
+      "Allergic reactions are rare"
+    ]
+  },
+  "contraindications": ["Untreated vitamin B12 deficiency, for the masking reason below", "Concurrent fluorouracil therapy except where the potentiation is deliberate and supervised"],
+  "interactions": [
+    "METHOTREXATE TIMING IS SET BY A PRESCRIBER AND IS NOT NEGOTIABLE. Leucovorin rescue is dosed against serum methotrexate concentrations and renal clearance, and a European consensus recommendation exists specifically on managing delayed methotrexate elimination with supportive measures, leucovorin rescue and glucarpidase. Given too early or too generously it can rescue the tumour along with the patient; given too late or too little it fails to prevent mucositis and marrow suppression. Nobody should be adding, adjusting or skipping folinic acid around a methotrexate regimen on their own initiative, and that includes low-dose weekly methotrexate for autoimmune disease.",
+    "IT DOES THE OPPOSITE WITH FLUOROURACIL. With methotrexate, folinic acid is an antidote. With fluorouracil it is a deliberate potentiator — it stabilises the inhibitory complex at thymidylate synthase and increases both efficacy and toxicity. Same drug, opposite roles in two different regimens, which is exactly the kind of thing that gets misremembered.",
+    "IT MASKS B12 DEFICIENCY EXACTLY AS FOLIC ACID DOES. Any folate corrects the anaemia of B12 deficiency while the neurological damage continues unchecked, and that damage can become permanent. Check B12 status before treating apparent folate deficiency with any folate, this one included. See [[b12]] and [[adeno]].",
+    "MTHFR: folinic acid bypasses the MTHFR step, which is why it is used by people carrying reduced-function variants who do not tolerate methylfolate. Riboflavin is relevant here too, since MTHFR is a FAD-dependent enzyme — see [[b2]].",
+    "TRIMETHOPRIM, phenytoin, phenobarbital and sulfasalazine all interfere with folate status by different routes and are the common non-obvious causes of deficiency.",
+    "NOT A THYROID INTERACTANT. No established effect on thyroid function or thyroid hormone absorption is claimed here."
+  ],
+  "evidence": {
+    "human": "Its role in methotrexate rescue is established clinical practice and is covered by a European consensus recommendation on the management of delayed methotrexate elimination. Its role as a fluorouracil modulator is likewise established oncology practice. As a general folate supplement it repletes folate status by a well-understood route. The specific claim that it is better tolerated than methylfolate in people who react badly to the latter rests on clinical observation and patient report rather than on controlled comparison, and is presented here as such.",
+    "animal": "Not the relevant evidence base; the pharmacology was worked out in human oncology.",
+    "level": "clinical_guideline"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Short. Rescue regimens are given repeatedly and titrated against measured methotrexate concentrations rather than to a fixed schedule.",
+    "bioavailability": "Well absorbed orally at the doses used in supplements; high-dose rescue is often given intravenously precisely because oral absorption saturates.",
+    "metabolism": "Converted within the folate cycle to the other reduced folate forms, including 5-methyltetrahydrofolate.",
+    "elimination": "Renal — which is why impaired renal function is central to delayed methotrexate elimination and to how rescue is dosed."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Supplement products typically supply a few hundred micrograms to around 1 mg. Clinical leucovorin rescue doses are orders of magnitude larger and are set against measured methotrexate levels. Levoleucovorin, the single active isomer, is given at half the milligram dose of racemic calcium folinate, so figures from the two are not interchangeable.",
+    "notes": "As a supplement, treat it as an alternative folate form rather than as something with its own benefits — the reason to choose it over [[b9]] is tolerability or a wish to avoid a methyl donor, not superior efficacy. Check B12 before treating any suspected folate deficiency. In any methotrexate context, this is a prescriber's decision entirely, and the timing is the part that carries the risk."
+  },
+  "unknowns": [
+    "Whether folinic acid is genuinely better tolerated than methylfolate in methyl-sensitive people, or whether that pattern reflects expectation and selection, has not been tested in a controlled comparison.",
+    "Whether the choice of folate form affects any clinical outcome in people without a specific indication is unestablished.",
+    "Optimal supplemental dosing for people with reduced MTHFR function is not defined.",
+    "The extent to which supplemental reduced folates influence cerebral folate transport in adults is not well characterised."
+  ],
+  "safetyNotes": "Two things dominate. First, anything involving methotrexate belongs to the prescriber — the rescue timing is calculated against blood levels, the consequences of getting it wrong run in both directions, and a European consensus document exists precisely because delayed elimination needs managing rather than improvising. Second, folinic acid masks B12 deficiency exactly as folic acid does, correcting the blood picture while neurological damage proceeds silently, so B12 status should be established before any folate is used to treat an anaemia. As an ordinary supplement in someone with neither of those situations, it is unremarkable and well tolerated.",
+  "references": [
+    {
+      "title": "A European consensus recommendation on the management of delayed methotrexate elimination: supportive measures, leucovorin rescue and glucarpidase treatment (Journal of Cancer Research and Clinical Oncology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39356310/",
+      "type": "clinical_guideline"
+    },
+    {
+      "title": "Folinic acid — PubChem Compound Summary (CID 135403648)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/135403648",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": ["vitamin", "folate", "reduced-folate", "leucovorin", "methotrexate-rescue", "fluorouracil-potentiator", "bypasses-mthfr", "masks-b12-deficiency", "prescriber-territory"],
+  "lastVerified": "2026-08-13"
+}
