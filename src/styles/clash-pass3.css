@@ -101,17 +101,35 @@ html[data-theme=clash] body::before{
    repeating-radial-gradient gives evenly spaced domes in one declaration.
    The far band is desaturated and lightened toward the sky colour, which
    is the only cue that actually reads as depth at this scale. */
+/* CORRECTED. These were written as repeating-radial-gradient, which does not
+   do what the original comment claimed. A repeating radial gradient repeats
+   its stops OUTWARD FROM ONE CENTRE, so instead of a row of domes it drew
+   enormous concentric arcs sweeping across the whole band — on screen it read
+   as a rendering fault, not as hills. Only visible by looking at it; it
+   measures perfectly either way.
+
+   A row of domes is a SINGLE radial-gradient tiled horizontally with
+   background-size + repeat-x. background-size sets the hill spacing, and the
+   gradient radius sets how wide each dome is within its tile. */
 #clWorld .clHills{
   position:absolute;left:-6%;right:-6%;top:47%;height:16%;
-  background:repeating-radial-gradient(circle at 50% 100%,
-    #6fae57 0 78px, rgba(111,174,87,0) 78px 156px);
+  background-image:radial-gradient(circle at 50% 100%,
+    #6fae57 0 62px, rgba(111,174,87,0) 63px);
+  background-size:132px 100%;
+  background-repeat:repeat-x;
+  background-position:0 100%;
   filter:blur(.6px);opacity:.85;
   transform:translateY(var(--par-mid,0px));
 }
+/* Offset half a tile and made wider so the near band's crests fall between
+   the far band's, which is what reads as two ranges rather than one doubled. */
 #clWorld .clHills2{
   position:absolute;left:-8%;right:-8%;top:53%;height:14%;
-  background:repeating-radial-gradient(circle at 50% 100%,
-    #57a137 0 116px, rgba(87,161,55,0) 116px 232px);
+  background-image:radial-gradient(circle at 50% 100%,
+    #57a137 0 94px, rgba(87,161,55,0) 95px);
+  background-size:196px 100%;
+  background-repeat:repeat-x;
+  background-position:98px 100%;
   transform:translateY(var(--par-near,0px));
 }
 
@@ -120,9 +138,19 @@ html[data-theme=clash] body::before{
   position:absolute;left:0;right:0;top:60%;bottom:0;
   background:
     linear-gradient(180deg, rgba(255,255,255,.22) 0 2px, rgba(255,255,255,0) 3px),
-    repeating-radial-gradient(circle at 12% 30%, rgba(58,120,34,.30) 0 2px, rgba(58,120,34,0) 2px 26px),
-    repeating-radial-gradient(circle at 68% 74%, rgba(139,196,90,.26) 0 2px, rgba(139,196,90,0) 2px 34px),
+    /* Same correction as the hills: these two were repeating-radial-gradients
+       intended as scattered grass tufts, and they drew metre-wide concentric
+       rings across the lawn instead. Tiled single radial gradients at two
+       different sizes and offsets give actual scatter. */
+    radial-gradient(circle at 30% 40%, rgba(58,120,34,.17) 0 2px, rgba(58,120,34,0) 3px),
+    radial-gradient(circle at 70% 65%, rgba(139,196,90,.15) 0 2px, rgba(139,196,90,0) 3px),
     linear-gradient(180deg, var(--grass-1) 0%, var(--grass-2) 100%);
+  /* One size per layer, in the same order as the background-image list. The
+     seam highlight and the base gradient stay full-bleed. */
+  /* Near-coprime periods on purpose: 26/26 against 37/41 still beats into a
+     visible lattice, and a lawn that repeats on a grid reads as wallpaper
+     rather than as ground. */
+  background-size:100% 100%, 29px 23px, 43px 37px, 100% 100%;
   transform:translateY(var(--par-near,0px));
 }
 /* Vignette: pushes the corners down so the parchment panels sit in a pool
@@ -442,12 +470,28 @@ html[data-theme=clash] .celebBanner .cn{
 }
 html[data-theme=clash] .celebBanner .cd{color:var(--ink-2);font-weight:700}
 
-/* Toasts slide up from the floor with a small overshoot. */
-html[data-theme=clash] .toast{animation:clToastIn .42s var(--spring-o) both}
+/* Toasts slide up from the floor with a small overshoot.
+
+   TWO BUGS FIXED HERE, both from the original single line, and both only
+   findable by looking at the app:
+
+   1. The animation was applied to .toast rather than .toast.on. The base
+      stylesheet keeps the toast permanently in the DOM and hides it with
+      opacity:0, revealing it via .on. animation-fill-mode:both makes an
+      element HOLD its final keyframe, so opacity:1 was pinned on forever and
+      beat the base rule. The empty toast container sat on screen in every
+      view as a small wood disc floating over the content — visible in three
+      separate screenshots before anyone worked out what it was.
+
+   2. transform:none in the closing keyframe destroyed the translateX(-50%)
+      that centres the toast, so it was anchored at left:50% with no pull-back
+      and rendered half a toast-width right of centre. Every keyframe now
+      carries the translateX so the centring survives the animation. */
+html[data-theme=clash] .toast.on{animation:clToastIn .42s var(--spring-o) both}
 @keyframes clToastIn{
-  0%{opacity:0;transform:translateY(26px) scale(.94)}
-  70%{opacity:1;transform:translateY(-3px) scale(1.01)}
-  100%{opacity:1;transform:none}
+  0%{opacity:0;transform:translateX(-50%) translateY(26px) scale(.94)}
+  70%{opacity:1;transform:translateX(-50%) translateY(-3px) scale(1.01)}
+  100%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}
 }
 
 /* Unlocked achievements shimmer; locked ones stay flat, so the difference is
