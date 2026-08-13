@@ -1,0 +1,109 @@
+{
+  "id": "akg",
+  "name": "Calcium AKG",
+  "aliases": ["calcium alpha-ketoglutarate", "Ca-AKG", "alpha-ketoglutarate", "2-oxoglutarate", "AKG"],
+  "libraryRef": "akg",
+  "identifiers": {
+    "pubchemCID": 3018235,
+    "molecularFormula": "C5H4CaO5",
+    "molecularWeight": "184.16",
+    "inchiKey": "LADYPAWUSNPKJF-UHFFFAOYSA-L",
+    "source": "PubChem PUG REST (calcium 2-oxoglutarate, CID 3018235 — the calcium salt actually sold. The free acid, alpha-ketoglutaric acid, is CID 51, C5H6O5, MW 146.10; both were fetched live this session because the difference between them is the whole calcium-load issue below)",
+    "fetchedAt": "2026-08-14"
+  },
+  "class": "Citric acid cycle intermediate; calcium salt marketed as a geroprotector",
+  "status": "otc",
+  "researchStatus": "A genuine and essential metabolite sold on a longevity thesis that has weakened rather than strengthened. The enthusiasm traces to a 2020 mouse study reporting extended lifespan and compressed morbidity. In 2026 the NIA Interventions Testing Program — the most rigorous mouse lifespan protocol in the field, run across multiple sites in genetically heterogeneous animals — reported that alpha-ketoglutarate DID NOT increase lifespan. The human trial designed to test biological age has published a protocol and a recruitment paper but no results. So the animal evidence is now contradictory at best, and the human evidence does not yet exist.",
+  "mechanism": "Alpha-ketoglutarate is a citric acid cycle intermediate sitting between isocitrate and succinyl-CoA, and it is also the nitrogen acceptor in glutamate dehydrogenase and transaminase reactions, which is why it sits at the junction of carbon and amino acid metabolism. THE GEROSCIENCE INTEREST IS EPIGENETIC RATHER THAN METABOLIC: AKG is the obligate co-substrate for the 2-oxoglutarate-dependent dioxygenases, a family that includes the TET DNA demethylases and the Jumonji-domain histone demethylases, plus the prolyl hydroxylases that regulate HIF. That makes cellular AKG availability a plausible lever on the epigenome, and it is the mechanistic story behind the supplement. It is a mechanism, not a demonstrated benefit — and it is worth noting that ingested AKG is a very ordinary metabolite that the body makes and consumes continuously, so whether an oral dose meaningfully shifts the intracellular pool that these enzymes see is not established.",
+  "targets": {
+    "primary": ["Citric acid cycle (alpha-ketoglutarate dehydrogenase step)", "2-oxoglutarate-dependent dioxygenases"],
+    "secondary": ["TET DNA demethylases", "Jumonji-domain histone demethylases", "Prolyl hydroxylases / HIF pathway", "Glutamate dehydrogenase and transaminases"]
+  },
+  "receptors": [],
+  "pathways": ["Citric acid cycle", "Nitrogen handling and transamination", "DNA and histone demethylation", "HIF oxygen sensing"],
+  "neurotransmitters": [],
+  "hormones": [],
+  "organs": ["Mitochondria throughout", "Liver", "Kidney", "Bone"],
+  "biomarkers": [
+    "Serum calcium — this product contributes a real calcium load, see below",
+    "25(OH)D and PTH if calcium intake is being totalled",
+    "TSH, if taken by anyone on thyroid replacement, because of the calcium timing issue"
+  ],
+  "diseases": ["No approved indication. Studied in ageing, and separately used in renal and nutritional contexts as a nitrogen scavenger"],
+  "effects": {
+    "expected": [
+      "No demonstrated effect on any human clinical outcome — the relevant trial has not reported",
+      "Contribution to daily elemental calcium intake, which is a certainty rather than a possibility"
+    ],
+    "sideEffects": [
+      "Generally well tolerated at the doses sold",
+      "The calcium content is the practical issue rather than a side effect of AKG itself",
+      "Gastrointestinal upset at higher doses"
+    ]
+  },
+  "contraindications": ["Hypercalcaemia", "Conditions where additional calcium is undesirable, including a history of calcium-containing kidney stones"],
+  "interactions": [
+    "THE CALCIUM IS THE INTERACTION, AND IT IS EASY TO MISS BECAUSE NOBODY THINKS OF THIS AS A CALCIUM SUPPLEMENT. Calcium alpha-ketoglutarate is roughly 22% elemental calcium by mass — computed here from the fetched molecular weights, 40.08 for calcium against 184.16 for the salt, so this is arithmetic rather than a figure from a source. At the commonly sold 1,000 mg/day that is about 218 mg of elemental calcium arriving every day under a longevity label. Anyone totalling their calcium intake, or avoiding calcium near a medicine, has to count it.",
+    "THYROID — THIS IS WHY THE CALCIUM MATTERS HERE. Calcium substantially reduces levothyroxine absorption: a human crossover study found roughly 20-25% lower thyroxine exposure with 500 mg of elemental calcium, and the reduction was the same for carbonate, citrate AND acetate, so the salt is not the escape. A daily 218 mg dose is a meaningful fraction of that, and the failure mode is silent — it shows up as a drifting TSH on a dose that used to be stable, not as a symptom you could attribute. Separate it from thyroid hormone by at least 4 hours and keep the gap consistent day to day. See [[calcium]], [[levo]] and [[liothy]].",
+    "THE SAME LOGIC APPLIES TO EVERYTHING ELSE CALCIUM BINDS: quinolone and tetracycline antibiotics, bisphosphonates, and iron. See [[cipro]] and [[ironbis]].",
+    "OTHER GEROPROTECTORS: worth reading against [[nmn]], [[spermi]] and [[urolith]], which share the pattern of strong preclinical data and thin human outcome evidence. Notably, the same 2026 Interventions Testing Program report that found no lifespan effect for alpha-ketoglutarate also found none for astaxanthin, pioglitazone, meclizine, mifepristone, methotrexate and an atorvastatin-telmisartan combination.",
+    "No established interaction with thyroid hormone SYNTHESIS or metabolism — the thyroid issue here is purely one of gut-lumen binding and timing, and it belongs to the calcium rather than to the AKG."
+  ],
+  "evidence": {
+    "human": "NO COMPLETED HUMAN OUTCOME TRIAL. A randomised trial of alpha-ketoglutarate against biological age in middle-aged adults (ABLE) has published an intervention protocol and a separate recruitment evaluation, which establishes that the trial exists and is under way — not that it worked. An observational analysis in a cohort of exceptionally healthy individuals reported associations between various supplements and biological age, which is hypothesis-generating and cannot support a causal claim. Anyone citing 'human trials' for this compound should be asked which results they mean.",
+    "animal": "CONTRADICTORY, AND THE STRONGER STUDY IS THE NEGATIVE ONE. A 2020 Cell Metabolism study reported that alpha-ketoglutarate extended lifespan and compressed morbidity in ageing mice, and that result is the origin of the supplement. In 2026 the NIA Interventions Testing Program — genetically heterogeneous UM-HET3 mice, multiple independent sites, the design specifically built to filter out single-lab and single-strain artefacts — reported that alpha-ketoglutarate did NOT increase lifespan. Work in Drosophila has also examined lifespan effects. The library summary describing AKG as having 'extended lifespan in mice' reflects the 2020 result and predates the ITP finding.",
+    "level": "animal_only"
+  },
+  "pharmacokinetics": {
+    "halfLife": "Not established for supplemental dosing. AKG is an endogenous metabolite with continuous turnover, so a plasma half-life is a less meaningful quantity here than for a xenobiotic, and no reliable figure was verified for this record.",
+    "bioavailability": "Not well characterised. Whether oral AKG raises the intracellular pool available to the 2-oxoglutarate-dependent dioxygenases — the pool the entire mechanistic rationale depends on — is unresolved.",
+    "metabolism": "Enters the citric acid cycle directly; also consumed in transamination.",
+    "elimination": "Metabolised rather than excreted intact. The calcium is handled by ordinary calcium homeostasis."
+  },
+  "dosing": {
+    "rangesFromLiterature": "Products are commonly sold at 1,000 mg/day of calcium AKG, which carries approximately 218 mg of elemental calcium by the calculation above. There is no established human dose because there is no completed human outcome trial to establish one; the figure circulating is a product convention rather than a trial-derived dose.",
+    "notes": "If taking it, the practical points are unglamorous but real. Count the calcium toward your daily total rather than treating this as calcium-free. Keep it at least 4 hours from thyroid hormone, at a consistent time each day. And hold the benefit claim lightly: the mouse evidence is now contradictory with the more rigorous study negative, and the human trial has not reported. A free-acid or non-calcium AKG salt avoids the calcium issue entirely if the AKG itself is the point."
+  },
+  "unknowns": [
+    "Why the 2020 single-strain result and the 2026 Interventions Testing Program result disagree is unresolved — strain, sex, diet, dose, formulation and start age all differ between them.",
+    "Whether oral AKG raises intracellular 2-oxoglutarate enough to affect the demethylases the mechanism depends on is unestablished.",
+    "Whether any effect belongs to AKG or to the calcium it is delivered with has not been separated in the supplement literature.",
+    "The ABLE trial's results are not yet available, so the biological-age question is genuinely open rather than answered in either direction."
+  ],
+  "safetyNotes": "The safety issue is not toxicity, it is a hidden calcium dose and a benefit claim that has quietly weakened. At about 22% elemental calcium, a 1,000 mg daily serving delivers roughly 218 mg of calcium under a label nobody reads as a calcium supplement — which matters for anyone on levothyroxine, where calcium reduces absorption by around a fifth and the only sign is a drifting TSH. Meanwhile the reason for taking it has got weaker: the rigorous multi-site mouse programme found no lifespan benefit, and the human trial has not reported. Treat it as an experiment with a known cost and an unknown payoff, and time it away from thyroid hormone.",
+  "references": [
+    {
+      "title": "Alpha-Ketoglutarate, an Endogenous Metabolite, Extends Lifespan and Compresses Morbidity in Aging Mice (Cell Metabolism)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32877690/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Astaxanthin, meclizine, mitoglitazone, pioglitazone, alpha-ketoglutarate, mifepristone, methotrexate, and atorvastatin-telmisartan do not increase lifespan in UM-HET3 mice (GeroScience)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41843349/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Alpha-ketoglutarate supplementation and BiologicaL agE in middle-aged adults (ABLE)-intervention study protocol (GeroScience)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37217632/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Recruitment evaluation of a gerotherapeutic randomized controlled trial testing alpha-ketoglutarate in biologically older, middle-aged adults (ABLE) (Experimental Gerontology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40819772/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Supplements and Drugs Are Associated With Biological Age in a Cohort of Exceptionally Healthy Individuals (Aging Cell)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42166733/",
+      "type": "primary_study"
+    },
+    {
+      "title": "Calcium 2-oxoglutarate — PubChem Compound Summary (CID 3018235)",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3018235",
+      "type": "database"
+    }
+  ],
+  "confidence": "medium",
+  "tags": ["longevity", "geroprotector", "tca-intermediate", "epigenetic-cofactor", "hidden-calcium-load", "levothyroxine-timing", "itp-negative", "no-human-outcome-data"],
+  "lastVerified": "2026-08-14"
+}
