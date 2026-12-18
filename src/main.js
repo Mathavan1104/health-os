@@ -19,7 +19,7 @@ import { LIB } from './data/library.js';
 import { seedEvents, emit, evLog, projectAt, rewindSummary, eventsOfType, eventsBetween } from './state/events.js';
 import { facts, factNow, factAsOf, factTimeline, SOURCES } from './state/facts.js';
 
-import { toggleDose, adherence } from './engine/scheduling.js';
+import { toggleDose, adherence, dosesFor, taken } from './engine/scheduling.js';
 import { computeFlags } from './engine/interactions.js';
 import {
   met, setMet, energyModel, execScore, bioAge, forecast, twinProject, twinBase, limiters,
@@ -46,6 +46,9 @@ import { ico, hydrateIcons } from './ui/icons.js';
 import { countUp } from './ui/charts.js';
 import { setTheme, toggleTheme } from './ui/theme.js';
 import { initClashFx } from './ui/clash-fx.js';
+import { initShell, renderHud, openMenu, HOME } from './ui/shell.js';
+import { renderVillage, openSlot, fixSchedule } from './ui/village.js';
+import { prog, levelState, quests, nowAction, streakState, hold, tickDay } from './engine/progression.js';
 import { VIEWS, cmdOpen, cmdClose, cmdFilter, cmdRun, cmdMove, initCmdk } from './ui/cmdk.js';
 import {
   RMQ, FX, fxAdd, fxDel, energyCore, corePulse, celebrate, burst, sfx, adaptTheme,
@@ -98,7 +101,8 @@ Object.assign(window, {
   go, render, openEdit, openMono, renderMono, archive, saveItem, delItem, pickFreq,
   libPick, openLab, saveLab, delLab, setLog, setLogText, loadProto, closeModal,
   previewIx, runPair, hitDose, ico, cmdOpen, cmdClose, cmdFilter, cmdRun, cmdMove,
-  setTheme, toggleTheme, hydrateIcons, VIEWS,
+  setTheme, toggleTheme, hydrateIcons, VIEWS, openMenu, openSlot, renderVillage,
+  fixSchedule, prog, levelState, quests, nowAction, streakState, hold, tickDay, dosesFor, taken,
   renderSys, renderCal, renderViz, calShift, countUp, tl24SVG, sysItems, sysFlags,
   dayStats, renderMarkerCharts, renderLib, renderIx, renderStack, freqLabel, ixCard,
   renderMission, renderEnergy, renderRec, renderBrain, renderSysmap, renderKnow,
@@ -135,7 +139,6 @@ Object.assign(window, {
 function wireChrome(){
   $('#mask').addEventListener('click', e => { if (e.target.id === 'mask') closeModal(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-  $('#nav').addEventListener('click', e => { const b = e.target.closest('button'); if (b) go(b.dataset.v); });
   $('#btnAdd').onclick = () => openEdit();
   $('#btnAddTop').onclick = () => openEdit();
   $('#btnPrevDay').onclick = () => { UI.viewDate = addDays(UI.viewDate, -1); render(); };
@@ -193,6 +196,7 @@ function seedViews(){
 function boot(){
   seedViews();
   wireChrome();
+  initShell();
 
   S.mission = S.mission || missionDefault();
   S.metrics = S.metrics || {}; S.cog = S.cog || []; S.ach = S.ach || {}; S.twinD = S.twinD || {};
@@ -237,7 +241,7 @@ function boot(){
     }, 450);
   }
 
-  go('mission');
+  go(HOME);
   render();
 }
 

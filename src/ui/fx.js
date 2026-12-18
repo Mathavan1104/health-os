@@ -231,13 +231,26 @@ export function adaptTheme(){
   else if(h>=21||h<5)hue='violet';
   else if(h<11)hue='electric';
   else hue='emerald';
-  const map={emerald:['#00E5A0','#3B9EFF','#8B5CFF'],
-    electric:['#3B9EFF','#00E5A0','#8B5CFF'],
-    violet:['#8B5CFF','#3B9EFF','#00E5A0']};
+  /* Theme-aware ramps. This function sets --brand/--grad as INLINE styles on
+     <html>, which beats every stylesheet including the theme's own tokens —
+     so a hardcoded neon map here silently repainted the whole clash palette
+     cyan no matter what the CSS said. The clash ramp keeps the same
+     three-step structure (accent, secondary, tertiary) in warm hues. */
+  const clash=document.documentElement.getAttribute('data-theme')==='clash';
+  const map=clash?{
+      emerald:['#f5a623','#ffd76e','#c97d0a'],
+      electric:['#ffc94d','#f5a623','#b06ee8'],
+      violet:['#c97d0a','#f5a623','#8b4fc4']}
+    :{emerald:['#00E5A0','#3B9EFF','#8B5CFF'],
+      electric:['#3B9EFF','#00E5A0','#8B5CFF'],
+      violet:['#8B5CFF','#3B9EFF','#00E5A0']};
   const [a,b,c]=map[hue];
   const r=document.documentElement.style;
   r.setProperty('--brand',a);r.setProperty('--brand-2',b);r.setProperty('--brand-3',c);
   r.setProperty('--grad','linear-gradient(135deg,'+a+' 0%,'+b+' 55%,'+c+' 100%)');
+  /* The canvas layers read these directly via getComputedStyle. */
+  if(clash){r.setProperty('--emerald',a);r.setProperty('--electric',b)}
+  else{r.removeProperty('--emerald');r.removeProperty('--electric')}
   document.documentElement.dataset.hue=hue;
 }
 

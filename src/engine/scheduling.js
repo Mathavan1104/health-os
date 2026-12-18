@@ -34,9 +34,27 @@ export function toggleDose(date,key){
   S.log[date]=S.log[date]||{taken:[]};const t=S.log[date].taken=S.log[date].taken||[];
   const i=t.indexOf(key); if(i>=0)t.splice(i,1);else t.push(key); save();
 }
+/* Doses you deliberately HELD are removed from both sides of the ratio, not
+   counted as misses. Two reasons, and the second one matters more:
+
+   1. It is the correct definition. Adherence measures the doses you were
+      meant to take. A medicine your clinician told you to stop was not one
+      of them, so scoring it as a failure is simply a wrong number.
+   2. The alternative is corrosive. If holding a dose costs you the same as
+      forgetting one, the cheapest way to protect the figure is to stop
+      recording holds — and every correlation, interaction check and lab
+      comparison downstream is then built on a log that quietly lies.
+
+   S.holds is read directly rather than imported from progression.js, which
+   imports this module; going through it would close the cycle. */
 export function adherence(days){
-  let tot=0,tk=0; for(let i=0;i<days;i++){const d=addDays(today(),-i);
-    const ds=dosesFor(d).filter(x=>(x.it.freq||{}).t!=='prn'); if(!ds.length)continue;
-    const t=taken(d); tot+=ds.length; tk+=ds.filter(x=>t.includes(x.key)).length;}
+  let tot=0,tk=0;
+  for(let i=0;i<days;i++){
+    const d=addDays(today(),-i);
+    const held=(S.holds&&S.holds[d])||{};
+    const ds=dosesFor(d).filter(x=>(x.it.freq||{}).t!=='prn'&&!held[x.key]);
+    if(!ds.length)continue;
+    const t=taken(d); tot+=ds.length; tk+=ds.filter(x=>t.includes(x.key)).length;
+  }
   return tot?{pct:Math.round(tk/tot*100),tot,tk}:null;
 }

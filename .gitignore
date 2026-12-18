@@ -10,3 +10,4 @@ shots/
 
 # Cloud review staging artifact (source tarball) — never commit
 _cloud_stage/
+.claude/

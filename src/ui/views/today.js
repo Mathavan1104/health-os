@@ -29,12 +29,19 @@ import { kbCount } from '../../data/knowledge-base.js';
 import { renderBodyExplorer, bodyExplorerVisibility } from './body-explorer.js';
 import { renderSimulations, stopSims } from './simulations.js';
 import { tweenCount } from '../tween-numbers.js';
+import { showView, syncShell, HOME } from '../shell.js';
 
-export function go(v){UI.curView=v;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
-  const cb=$('#crumbNow'),vv=VIEWS.find(x=>x[0]===v); if(cb&&vv)cb.textContent=vv[1];
-  $$('section[data-p]').forEach(s=>s.hidden=s.dataset.p!==v); render(); window.scrollTo(0,0);
+/* Routing. The shell decides whether this view is the world (home) or a
+   window over it; everything below is unchanged from the sidebar build —
+   the sections and their renderers never learned the difference. */
+export function go(v){
+  UI.curView=v;
+  const vv=VIEWS.find(x=>x[0]===v);
+  $$('section[data-p]').forEach(s=>s.hidden=s.dataset.p!==v);
+  showView(v, vv?vv[1]:v);
+  render();
   const s=document.querySelector('section[data-p="'+v+'"]');
-  if(s&&!RMQ.matches){s.classList.add('cascade');
+  if(s&&!RMQ.matches&&v!==HOME){s.classList.add('cascade');
     [...s.children].forEach((c,i)=>c.style.animationDelay=(i*.055)+'s');
     setTimeout(()=>s.classList.remove('cascade'),1200)}}
 export function render(){
@@ -53,6 +60,9 @@ export function render(){
   const nix=$('#n-ix');tweenCount(nix,groupFlags(f).length);
   nix.classList.toggle('alert',f.some(x=>x.s==='crit'||x.s==='high'));
   const nkb=$('#n-kb');if(nkb&&kbCount())tweenCount(nkb,kbCount());
+  /* HUD resources and the village recompute from the same state the views
+     do, so they can never drift out of agreement with what is on screen. */
+  syncShell();
   if(UI.curView==='today')renderToday(f);
   if(UI.curView==='stack')renderStack();
   if(UI.curView==='ix')renderIx(f);
@@ -158,9 +168,14 @@ export function renderToday(flags){
   $('#schedule').innerHTML=h;
 
   // alerts
-  const top=flags.filter(x=>x.s==='crit'||x.s==='high').slice(0,4);
-  $('#todayAlerts').innerHTML=top.length?top.map(f=>ixCard(f,true)).join('')+
-    (flags.length>top.length?'<div style="text-align:center"><button class="btn sm" onclick="go(\'ix\')">See all '+flags.length+' flags →</button></div>':'')
+  /* Grouped by pair, exactly as the Interactions screen does it. Ungrouped,
+     four mechanisms on one pair printed the same two compound names four
+     times and the panel read as a rendering fault rather than as four
+     separate findings. */
+  const groups=groupFlags(flags).filter(g=>g.f.s==='crit'||g.f.s==='high');
+  const top=groups.slice(0,4);
+  $('#todayAlerts').innerHTML=top.length?top.map(g=>ixCard(g.f,true,g.extra)).join('')+
+    (groups.length>top.length?'<div style="text-align:center"><button class="btn sm" onclick="go(\'ix\')">See all '+groupFlags(flags).length+' flags →</button></div>':'')
     :'<div class="empty" style="padding:18px">No high-priority flags in your current stack.<div style="font-size:11px;margin-top:6px">That is not the same as "safe" — see the Interactions tab.</div></div>';
 
   // cycles

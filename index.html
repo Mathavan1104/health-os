@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="clash">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -9,68 +9,36 @@
 </head>
 <body>
 <div class="app">
-  <aside class="side">
-    <div class="brand">
-      <div class="logo"><span data-ico="logo"></span></div>
-      <div><h1>Health OS</h1><div class="sub">local · private</div></div>
-    </div>
-    <nav class="nav" id="nav">
-      <div class="navsec">Mission</div>
-      <button data-v="mission" class="on"><span data-ico="target"></span>Mission Control</button>
-      <button data-v="energy"><span data-ico="zap"></span>Energy</button>
-      <button data-v="rec"><span data-ico="sparkles"></span>What to fix next</button>
-      <div class="navsec">Daily</div>
-      <button data-v="today"><span data-ico="today"></span>Today<span class="cnt" id="n-today">0</span></button>
-      <button data-v="log"><span data-ico="pen"></span>Journal</button>
-      <button data-v="cal"><span data-ico="calendar"></span>Calendar</button>
-      <button data-v="cog"><span data-ico="target"></span>Cognitive</button>
-      <div class="navsec">Your stack</div>
-      <button data-v="stack"><span data-ico="stack"></span>Compounds<span class="cnt" id="n-stack">0</span></button>
-      <button data-v="ix"><span data-ico="alert"></span>Interactions<span class="cnt" id="n-ix">0</span></button>
-      <button data-v="sim"><span data-ico="flask"></span>Simulator</button>
-      <div class="navsec">Intelligence</div>
-      <button data-v="discover"><span data-ico="sparkles"></span>Active knowledge</button>
-      <button data-v="causal"><span data-ico="chart"></span>Causal inference</button>
-      <button data-v="decide"><span data-ico="target"></span>Decision engine</button>
-      <button data-v="hypo"><span data-ico="sparkles"></span>Hypotheses</button>
-      <button data-v="mc"><span data-ico="flask"></span>Simulation</button>
-      <button data-v="council"><span data-ico="shield"></span>Specialist council</button>
-      <button data-v="engines"><span data-ico="grid"></span>Engines</button>
-      <div class="navsec">Systems</div>
-      <button data-v="body3d"><span data-ico="body"></span>Body explorer</button>
-      <button data-v="sims"><span data-ico="flask"></span>Simulations</button>
-      <button data-v="brain"><span data-ico="body"></span>Brain network</button>
-      <button data-v="sys"><span data-ico="body"></span>Body systems</button>
-      <button data-v="smap"><span data-ico="grid"></span>Systems map</button>
-      <button data-v="know"><span data-ico="book"></span>Knowledge graph</button>
-      <div class="navsec">Progress</div>
-      <button data-v="labs"><span data-ico="drop"></span>Biomarkers</button>
-      <button data-v="viz"><span data-ico="chart"></span>Insights</button>
-      <button data-v="work"><span data-ico="chart"></span>Work</button>
-      <button data-v="ach"><span data-ico="shield"></span>Achievements</button>
-      <div class="navsec">Reference</div>
-      <button data-v="lib"><span data-ico="book"></span>Library<span class="cnt" id="n-lib">0</span></button>
-      <button data-v="kb"><span data-ico="grid"></span>Knowledge base<span class="cnt" id="n-kb">0</span></button>
-      <button data-v="proto"><span data-ico="checks"></span>Protocols</button>
-      <button data-v="set"><span data-ico="settings"></span>Data &amp; settings</button>
-      <button data-v="methodology"><span data-ico="book"></span>Methodology</button>
-    </nav>
-    <div class="sidefoot">
-      <b>Not medical advice</b>
-      An organiser and a reference, not a clinician. Every flag is a prompt to ask a pharmacist — never a verdict.
-    </div>
-  </aside>
 
-  <main class="main">
-    <header class="topbar">
-      <div class="crumb"><span data-ico="grid" style="width:14px;height:14px;display:block;opacity:.5"></span> Health OS <span style="opacity:.4">/</span> <b id="crumbNow">Today</b></div>
-      <div class="sp"></div>
-      <button class="kbtn" id="searchBtn"><span data-ico="search"></span> Search compounds, views, actions<span class="kbd" id="kHint">⌘K</span></button>
-      <button class="iconbtn" id="themeBtn" title="Switch theme" aria-label="Switch theme"><span data-ico="moon"></span></button>
-      <button class="btn pri" id="btnAddTop"><span data-ico="plus"></span>Add compound</button>
-    </header>
+  <!-- HUD: the four resources, always visible, always the same four -->
+  <header class="hud">
+    <div class="hud-brand">
+      <div class="hud-logo"><span data-ico="logo"></span></div>
+      <div class="hud-name">HEALTH OS<small>LOCAL &middot; PRIVATE</small></div>
+    </div>
+    <div class="hud-level" id="hudLevel"></div>
+    <div class="hud-res" id="hudRes"></div>
+    <div class="sp"></div>
+    <button class="hud-search" id="searchBtn"><span data-ico="search"></span>Search everything<span class="kbd" id="kHint">&#8984;K</span></button>
+    <button class="gbtn icon stone" id="themeBtn" title="Switch theme" aria-label="Switch theme"><span data-ico="moon"></span></button>
+    <button class="gbtn green" id="btnAddTop"><span data-ico="plus"></span>Add compound</button>
+  </header>
 
+  <!-- STAGE: the village. Home screen and the daily collect loop. -->
+  <main class="stage" id="stage">
+    <div class="village" id="village"></div>
+  </main>
+
+  <!-- WINDOW: all 30 views render inside this frame, over the world -->
+  <div class="win" id="win" hidden>
+    <div class="win-frame">
+      <div class="win-bar">
+        <h2 id="winTitle">Today</h2>
+        <button class="win-x" id="winX" aria-label="Close"><span data-ico="x"></span></button>
+      </div>
+      <div class="win-body" id="winBody">
     <div class="page">
+
     <!-- ============ MISSION CONTROL ============ -->
     <section data-p="mission">
       <div class="cc">
@@ -539,7 +507,12 @@
       </div>
     </section>
     </div>
-  </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- DOCK: five objects; everything else is one tile-grid away -->
+  <nav class="dock" id="dock"></nav>
 </div>
 
 <div class="mask" id="mask"><div class="modal" id="modal" role="dialog" aria-modal="true" tabindex="-1"></div></div>

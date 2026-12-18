@@ -1,6 +1,7 @@
 /* Cascade order matters — this mirrors the original single <style> block
    exactly. The cinematic layer intentionally redeclares tokens from the
    first file to layer dark-mode refinements on top. */
+@import './display-face.css';
 @import './tokens-base.css';
 @import './layout-surfaces.css';
 @import './controls-lists.css';
@@ -10,10 +11,10 @@
 @import './body-explorer.css';
 @import './graph-engine.css';
 @import './bio-stage.css';
+/* The clash layer is now TWO files, not five. clash.css keeps the component
+   recipes; clash-os.css owns the game shell (HUD, village, dock, window) and
+   the readability work. The three former override passes were deleted rather
+   than reordered — four stylesheets re-overriding the same twenty selectors
+   is the reason the previous build looked muddy. */
 @import './clash.css';
-@import './clash-pass2.css';
-@import './clash-pass3.css';
-/* Identity layer: display type, heavier objects, gem primary. Loaded last so
-   it can raise stroke weights without fighting the earlier passes — and it
-   deliberately does NOT restate .sev colours, which are contrast-measured. */
-@import './clash-rebuild.css';
+@import './clash-os.css';

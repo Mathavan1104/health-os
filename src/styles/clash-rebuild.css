@@ -101,8 +101,10 @@ html[data-theme=clash] h3{
 
 /* Buttons, nav and badges are objects with words on them, so the words get
    the same moulded treatment at object scale. */
+/* `.nav a` appeared here originally and matched NOTHING — the nav is built
+   from <button data-v="..."> elements, so the sidebar was untouched by the
+   pass that claimed to restyle it. The real selector is in section 8. */
 html[data-theme=clash] .btn,
-html[data-theme=clash] .nav a,
 html[data-theme=clash] .pill,
 html[data-theme=clash] .kbtn{
   font-family:var(--cd);
@@ -236,21 +238,7 @@ html[data-theme=clash] .btn.pri svg{stroke:#f2ffe6}
    4 · THE SIDEBAR AS A CARVED WALL
    ══════════════════════════════════════════════════════════════════════ */
 
-html[data-theme=clash] .nav a{
-  border-radius:var(--r-sm);
-  letter-spacing:.01em;
-  transition:transform .12s var(--spring-o), background .14s var(--ease);
-}
-html[data-theme=clash] .nav a:hover{transform:translateX(4px)}
-/* The active item is a lit gold plaque pressed into the wall, not a tint. */
-html[data-theme=clash] .nav a.on{
-  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 60%, var(--gold-3) 100%);
-  color:#4a2d14;
-  border:2.5px solid var(--wood-dark);
-  text-shadow:0 1px 0 rgba(255,255,255,.5);
-  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.75), 0 4px 0 0 rgba(74,45,20,.75);
-}
-html[data-theme=clash] .nav a.on svg{stroke:#4a2d14}
+/* (Dead .nav a rules removed — see section 8 for the real #nav button rules.) */
 
 /* ══════════════════════════════════════════════════════════════════════════
    5 · THE TOP BAR AS A RESOURCE STRIP
@@ -320,6 +308,222 @@ html[data-theme=clash] .cnt.alert{
    ══════════════════════════════════════════════════════════════════════ */
 @media (prefers-reduced-motion:reduce){
   html[data-theme=clash] .btn:hover,
-  html[data-theme=clash] .btn:active,
-  html[data-theme=clash] .nav a:hover{transform:none}
+  html[data-theme=clash] .btn:active{transform:none}
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   8 · SCALE AND CHROME — the part that actually decides the genre
+
+   The first pass added moulded type and a gem button and it still read as a
+   dashboard. Looking again with fresh eyes, the reason is structural rather
+   than decorative: this is a 246px text-list sidebar beside a card grid, at
+   13.5px type with 38px rows. No amount of wood grain on a compact web nav
+   makes it a game. Game UI is BIG, heavily framed, and saturated.
+
+   Correcting an error while I am here: the previous section styled `.nav a`,
+   and the nav contains no anchors at all — the items are
+   <button data-v="..."> elements. That rule matched nothing, which is why
+   the sidebar was untouched by a pass that claimed to restyle it.
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* ── the sidebar becomes a stone wall ─────────────────────────────────── */
+html[data-theme=clash] .side{
+  width:268px;flex:0 0 268px;
+  padding:18px 13px 20px;
+  background:
+    /* mortar courses — a faint horizontal banding that reads as masonry */
+    repeating-linear-gradient(180deg, rgba(0,0,0,.055) 0 1px, rgba(0,0,0,0) 1px 46px),
+    linear-gradient(180deg,#7d5230 0%, #6b4423 42%, #593718 100%);
+  border-right:6px solid var(--wood-dark);
+  box-shadow:inset -4px 0 10px -4px rgba(20,10,0,.5), 4px 0 16px -6px rgba(20,10,0,.55);
+}
+
+/* Section labels as carved banner strips rather than faint grey captions. */
+html[data-theme=clash] .navsec{
+  font-family:var(--cd);
+  font-weight:900;
+  font-size:10.5px;
+  letter-spacing:.14em;
+  color:#f6d99a;
+  margin:16px 4px 8px;
+  padding:4px 10px;
+  border-radius:var(--r-xs);
+  background:linear-gradient(180deg, rgba(0,0,0,.24), rgba(0,0,0,.10));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10), inset 0 -1px 0 rgba(0,0,0,.28);
+  text-shadow:0 1px 0 rgba(0,0,0,.55);
+}
+
+/* ── nav items as chunky carved plaques ───────────────────────────────── */
+html[data-theme=clash] #nav button{
+  width:100%;
+  min-height:50px;
+  padding:10px 13px;
+  gap:12px;
+  font-family:var(--cd);
+  font-weight:900;
+  font-size:14.5px;
+  letter-spacing:.012em;
+  color:#f3ddb4;
+  border:3px solid rgba(40,22,8,.55);
+  border-radius:var(--r-sm);
+  background:linear-gradient(180deg, rgba(255,255,255,.09) 0%, rgba(0,0,0,.16) 100%);
+  box-shadow:inset 0 2px 0 0 rgba(255,255,255,.13), 0 3px 0 0 rgba(30,16,4,.55);
+  text-shadow:0 1px 0 rgba(0,0,0,.5);
+  transition:transform .1s var(--spring-o), box-shadow .1s var(--ease), background .14s var(--ease);
+}
+html[data-theme=clash] #nav button .ic{width:1.35em;height:1.35em;stroke-width:2.1}
+html[data-theme=clash] #nav button:hover{
+  background:linear-gradient(180deg, rgba(255,255,255,.16) 0%, rgba(0,0,0,.10) 100%);
+  transform:translateX(3px);
+}
+html[data-theme=clash] #nav button:active{
+  transform:translateY(3px);
+  box-shadow:inset 0 2px 4px rgba(20,10,0,.45), 0 0 0 0 rgba(30,16,4,.55);
+}
+
+/* The selected item is a lit gold plaque bolted to the wall. */
+html[data-theme=clash] #nav button.on{
+  color:#4a2d14;
+  border-color:var(--wood-dark);
+  background:linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 58%, var(--gold-3) 100%);
+  text-shadow:0 1px 0 rgba(255,255,255,.55);
+  box-shadow:
+    inset 0 3px 0 0 rgba(255,255,255,.8),
+    inset 0 -3px 0 0 rgba(120,72,4,.42),
+    0 4px 0 0 var(--wood-dark),
+    0 9px 14px -6px rgba(20,10,0,.5);
+}
+html[data-theme=clash] #nav button.on .ic{stroke:#4a2d14}
+html[data-theme=clash] #nav button.on:hover{transform:translateX(3px) translateY(-1px)}
+
+/* ── the brand block becomes a hanging sign ───────────────────────────── */
+html[data-theme=clash] .brand{
+  padding:12px 12px 14px;
+  margin-bottom:6px;
+  border:3px solid var(--wood-dark);
+  border-radius:var(--r-md);
+  background:linear-gradient(180deg, rgba(255,255,255,.12), rgba(0,0,0,.20));
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.16), 0 4px 0 rgba(30,16,4,.5);
+}
+html[data-theme=clash] .brand .logo{
+  border:3px solid var(--wood-dark);
+  border-radius:var(--r-sm);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.4), 0 3px 0 rgba(30,16,4,.55);
+}
+
+/* ── panels become framed windows ─────────────────────────────────────── */
+/* A single border reads as a card. Two concentric edges — dark outer rail,
+   light inner bead — read as a frame, which is what every Clash window has
+   and what separates "panel" from "object". Done with an outline plus the
+   existing border so no extra element is needed. */
+html[data-theme=clash] .panel{
+  padding:26px;
+  outline:3px solid rgba(40,22,8,.55);
+  outline-offset:3px;
+}
+html[data-theme=clash] .panel > h3,
+html[data-theme=clash] .card > h3{
+  font-size:12.5px;
+  letter-spacing:.10em;
+}
+
+/* ── everything gets more air ─────────────────────────────────────────── */
+html[data-theme=clash] .btn{
+  min-height:44px;
+  padding-inline:18px;
+  font-size:14px;
+  border-radius:var(--r-md);
+}
+html[data-theme=clash] .pill{
+  min-height:38px;
+  padding:0 16px;
+  font-size:13.5px;
+  border-width:3px;
+  border-radius:var(--r-full);
+}
+html[data-theme=clash] .topbar{padding:14px 30px}
+
+@media (prefers-reduced-motion:reduce){
+  html[data-theme=clash] #nav button:hover,
+  html[data-theme=clash] #nav button:active,
+  html[data-theme=clash] #nav button.on:hover{transform:none}
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   9 · EVERY CARD GETS A NAMEPLATE
+
+   The larger panels already had wood banner headers; the stat cards did not,
+   so their labels sat as small grey caps directly on parchment. That split
+   was the last thing making the content area read as a dashboard while the
+   sidebar read as a game — half the surfaces were signposted like objects
+   and half like table cells.
+
+   The card's own padding is set to zero here and reapplied per-child on
+   purpose. Full-bleeding a header with negative margins requires knowing the
+   parent padding exactly, and that value lives in another stylesheet and can
+   move; owning both sides makes the bleed impossible to misalign.
+   ══════════════════════════════════════════════════════════════════════ */
+html[data-theme=clash] .stat{padding:0 0 15px;overflow:hidden}
+html[data-theme=clash] .stat > .k{
+  margin:0 0 13px;
+  padding:9px 15px;
+  font-family:var(--cd);
+  font-weight:900;
+  font-size:11px;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  color:#ffe9bd;
+  text-shadow:0 1px 0 rgba(0,0,0,.5);
+  background:
+    /* two rivets, one at each end of the plaque */
+    radial-gradient(circle at 9px 50%, rgba(255,226,163,.55) 0 2px, rgba(255,226,163,0) 3px),
+    radial-gradient(circle at calc(100% - 9px) 50%, rgba(255,226,163,.55) 0 2px, rgba(255,226,163,0) 3px),
+    linear-gradient(180deg, var(--wood-light) 0%, var(--wood) 55%, #593718 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.14), inset 0 -2px 0 rgba(0,0,0,.30), 0 2px 0 rgba(0,0,0,.16);
+}
+html[data-theme=clash] .stat > .k .ic{stroke:#ffd98a}
+html[data-theme=clash] .stat > .v,
+html[data-theme=clash] .stat > .d{padding-inline:15px}
+
+/* Richer parchment. The old fill was close to a flat tan; a warmer, slightly
+   more saturated gradient with a lit top edge makes the panels read as
+   moulded material rather than as paper. */
+html[data-theme=clash]{
+  --panel:#f7e7c2;
+  --panel-2:#e6cf9c;
+}
+
+/* ── the mission-control modules get the same nameplate ────────────────── */
+/* These are `.mod` cards with a `.modH` header — a different component from
+   `.stat`, which is why the rule above did not touch them. I found that only
+   by hit-testing the pixel I was actually looking at: the `.stat` I had been
+   measuring lived at y=2189, far below the fold, so every check said "applied"
+   while the visible cards were untouched. Measure the element on screen, not
+   the first one the selector happens to return.
+
+   `:has(> .modH)` rather than a bare `.mod` because THE CLASS IS OVERLOADED —
+   `.mod` is also the moderate-severity class on interaction cards, and
+   zeroing padding on a bare `.mod` would wreck every moderate flag in the
+   app. The :has() guard restricts this to cards that actually contain a
+   module header.
+
+   It also fixes a contrast problem: the label was 10px #96794d on parchment,
+   about 3.35:1, under the 4.5 floor. Ivory on wood clears it comfortably. */
+html[data-theme=clash] .mod:has(> .modH){padding:0 0 16px;overflow:hidden}
+html[data-theme=clash] .mod > .modH{
+  margin:0 0 13px;
+  padding:9px 15px;
+  font-family:var(--cd);
+  font-weight:900;
+  font-size:11px;
+  letter-spacing:.11em;
+  color:#ffe9bd;
+  text-shadow:0 1px 0 rgba(0,0,0,.5);
+  background:
+    radial-gradient(circle at 9px 50%, rgba(255,226,163,.55) 0 2px, rgba(255,226,163,0) 3px),
+    radial-gradient(circle at calc(100% - 9px) 50%, rgba(255,226,163,.55) 0 2px, rgba(255,226,163,0) 3px),
+    linear-gradient(180deg, var(--wood-light) 0%, var(--wood) 55%, #593718 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.14), inset 0 -2px 0 rgba(0,0,0,.30), 0 2px 0 rgba(0,0,0,.16);
+}
+html[data-theme=clash] .mod > .modH .ic{stroke:#ffd98a}
+html[data-theme=clash] .mod:has(> .modH) > *:not(.modH){padding-inline:15px}

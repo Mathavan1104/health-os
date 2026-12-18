@@ -65,8 +65,19 @@ function buildWorld(){
     return `<i style="--y:${c.y};--s:${c.s};--dur:${c.dur}s;--o:${c.o};--delay:${delay.toFixed(1)}s"></i>`;
   }).join('');
 
+  /* Deterministic star field — same sky on every load, so a visual
+     regression is something you can see rather than argue about. */
+  let stars = '';
+  for (let i = 0; i < 54; i++){
+    const h = (i * 2654435761) >>> 0;
+    stars += '<i style="left:' + ((h % 1000) / 10).toFixed(1) + '%;top:' +
+      (((h >> 11) % 1000) / 10 * 0.9).toFixed(1) + '%;--d:' + (2.4 + (h % 40) / 10).toFixed(1) +
+      's;--dl:' + ((h % 70) / 10).toFixed(1) + 's"></i>';
+  }
+
   el.innerHTML =
     '<div class="clSun"></div>' +
+    '<div class="clStars">' + stars + '</div>' +
     '<div class="clClouds">' + clouds + '</div>' +
     '<div class="clHills"></div>' +
     '<div class="clHills2"></div>' +

@@ -37,10 +37,21 @@ export function flash(sel){const el=$(sel);if(!el||RM)return;el.classList.remove
 
 /* --- svg helpers --- */
 export let _gid=0;
-export function defs(){const id='g'+(++_gid);return{id,d:
+/* The three stops were hardcoded neon, so under the clash theme every ring,
+   area and gauge painted #00e5b0 straight onto parchment — the one place in
+   the app where the old dark palette was still visibly leaking through.
+   Reading them from CSS variables lets each theme own its own chart ramp. */
+const RAMP = () => {
+  const cs = getComputedStyle(document.documentElement);
+  const v = (n, f) => (cs.getPropertyValue(n) || '').trim() || f;
+  return document.documentElement.getAttribute('data-theme') === 'clash'
+    ? [v('--gold-1', '#ffd76e'), v('--gold-2', '#f5a623'), v('--gold-3', '#c97d0a')]
+    : ['#00e5b0', '#4da8ff', '#7c5cff'];
+};
+export function defs(){const id='g'+(++_gid);const R=RAMP();return{id,d:
  '<defs>'+
- '<linearGradient id="'+id+'a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00e5b0"/><stop offset="52%" stop-color="#4da8ff"/><stop offset="100%" stop-color="#7c5cff"/></linearGradient>'+
- '<linearGradient id="'+id+'f" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00e5b0" stop-opacity=".38"/><stop offset="100%" stop-color="#00e5b0" stop-opacity="0"/></linearGradient>'+
+ '<linearGradient id="'+id+'a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="'+R[0]+'"/><stop offset="52%" stop-color="'+R[1]+'"/><stop offset="100%" stop-color="'+R[2]+'"/></linearGradient>'+
+ '<linearGradient id="'+id+'f" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="'+R[1]+'" stop-opacity=".38"/><stop offset="100%" stop-color="'+R[1]+'" stop-opacity="0"/></linearGradient>'+
  '<filter id="'+id+'gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'+
  '</defs>'}}
 export function svg(vb,inner,cls){return '<svg class="viz '+(cls||'')+'" viewBox="'+vb+'" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">'+inner+'</svg>'}
@@ -59,7 +70,7 @@ export function ringSVG(pct,size,label){
    '<circle cx="'+c+'" cy="'+c+'" r="'+r+'" fill="none" stroke="url(#'+D.id+'a)" stroke-width="10" stroke-linecap="round"'+
    ' transform="rotate(-90 '+c+' '+c+')" class="arc-anim" filter="url(#'+D.id+'gl)" opacity=".9"'+
    ' style="--circ:'+C.toFixed(1)+';--off:'+off.toFixed(1)+';stroke-dasharray:'+C.toFixed(1)+';stroke-dashoffset:'+off.toFixed(1)+'"/>'+
-   '<text x="'+c+'" y="'+(c+4)+'" text-anchor="middle" style="font-size:'+(size*.235).toFixed(0)+'px;font-weight:600;fill:var(--ink);font-family:var(--mono);letter-spacing:-.05em">'+Math.round(pct*100)+'<tspan style="font-size:'+(size*.11).toFixed(0)+'px;fill:var(--ink-3)">%</tspan></text>'+
+   '<text x="'+c+'" y="'+(c+4)+'" text-anchor="middle" style="font-size:'+(size*.235).toFixed(0)+'px;font-weight:800;fill:var(--ink);font-family:var(--mono);letter-spacing:-.05em">'+Math.round(pct*100)+'<tspan style="font-size:'+(size*.11).toFixed(0)+'px;fill:var(--ink-3)">%</tspan></text>'+
    '<text x="'+c+'" y="'+(c+21)+'" text-anchor="middle" class="lbl">'+esc(label||'')+'</text>')
 }
 /* tiny inline sparkline for hero stat cards */
